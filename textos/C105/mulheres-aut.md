@@ -3,35 +3,35 @@ Formato escolhido: contagem ensinada — sigla aplicada passo a passo
 
 ### FALA
 
-Ela voltou ao mercado depois de um tempo fora. Tempo curto, filho pequeno, uma vaga de manhã pra estudar.
+Ela voltou ao mercado depois de um tempo fora. Tempo curto, filho pequeno, uma vaga de manhê pra estudar.
 
-Não dá pra gastar essa janela aprendendo IA do jeito errado. Então aqui vai o método rápido: VAULT. Cinco letras, cinco perguntas antes de confiar em qualquer resposta de IA.
+Nêo dá pra gastar essa janela aprendendo IA do jeito errado. Entêo aqui vai o método rápido: VAULT. Cinco letras, cinco perguntas antes de confiar em qualquer resposta de IA.
 
-V de Verify. A informação bate com a fonte original? Se não sabe, não usa.
+V de Verify. A informaçêo bate com a fonte original? Se nêo sabe, nêo usa.
 
 A de Augment. A IA está ajudando você a pensar, ou pensando no seu lugar? Uma é ferramenta. A outra é dependência.
 
-U de Understand the Why. Antes de perguntar "como fazer com IA", pergunta "por que isso precisa ser feito". Quem entende o motivo não cai em resposta bonita e vazia.
+U de Understand the Why. Antes de perguntar "como fazer com IA", pergunta "por que isso precisa ser feito". Quem entende o motivo nêo cai em resposta bonita e vazia.
 
-L de Loop Humans In. Quanto mais a decisão mexe com dinheiro, cliente ou dado sensível, mais humano tem que estar olhando. Isso não é desconfiança da tecnologia. É responsabilidade.
+L de Loop Humans In. Quanto mais a decisêo mexe com dinheiro, cliente ou dado sensível, mais humano tem que estar olhando. Isso nêo é desconfiança da tecnologia. É responsabilidade.
 
-T de Transparency. Anota de onde veio a informação. Se um dia alguém perguntar "por que você decidiu isso", você tem resposta, não desculpa.
+T de Transparency. Anota de onde veio a informaçêo. Se um dia alguém perguntar "por que você decidiu isso", você tem resposta, nêo desculpa.
 
-Nem toda tarefa precisa virar "agente de IA". Regra clara e repetitiva, automação simples resolve mais barato e é mais fácil de auditar. IA entra quando a tarefa pede interpretação.
+Nem toda tarefa precisa virar "agente de IA". Regra clara e repetitiva, automaçêo simples resolve mais barato e é mais fácil de auditar. IA entra quando a tarefa pede interpretaçêo.
 
-Guarda o princípio: você não usa IA pra parar de pensar. Usa pra pensar com mais dado e menos tempo perdido.
+Guarda o princípio: você nêo usa IA pra parar de pensar. Usa pra pensar com mais dado e menos tempo perdido.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): TEMPO CURTO. JANELA PEQUENA. UMA CHANCE.
-RETENÇÃO (miolo): as 5 letras de VAULT, uma pergunta por letra
-PROVA: automação determinística + IA, não "tudo agente"
-ENGAJAMENTO: qual letra você ainda não faz? comenta a letra
+ATENÇêO (0–2s): TEMPO CURTO. JANELA PEQUENA. UMA CHANCE.
+RETENÇêO (miolo): as 5 letras de VAULT, uma pergunta por letra
+PROVA: automaçêo determinística + IA, nêo "tudo agente"
+ENGAJAMENTO: qual letra você ainda nêo faz? comenta a letra
 CTA (fecho): guarda o princípio antes de fechar o vídeo
 
 ## IMAGENS
 IMAGEM 1 — "Ela voltou ao mercado depois" [pertencimento, recomeço]
 headline: TEMPO CURTO | JANELA PEQUENA
-hook: uma vaga de manhã decide {o método certo}
+hook: uma vaga de manhê decide {o método certo}
 A woman studying at a small kitchen table early morning, laptop and notebook open, a child's toy visible slightly out of focus in the background, warm morning light through a window, focused expression
 
 IMAGEM 2 — "método rápido: VAULT" [prova declarada]
@@ -39,9 +39,9 @@ headline: V . A . U . L . T
 hook: cinco letras, cinco perguntas antes de {confiar}
 Five glowing minimalist letters V-A-U-L-T arranged vertically down the left side of a dark screen, each letter softly numbered, clean typographic composition, no other text
 
-IMAGEM 3 — "V de Verify. A informação bate" [confiança verificada]
+IMAGEM 3 — "V de Verify. A informaçêo bate" [confiança verificada]
 headline: VERIFY | BATE COM A FONTE?
-hook: se não sabe a origem, {não usa}
+hook: se nêo sabe a origem, {nêo usa}
 Close-up of a woman's hands comparing a phone screen to a printed source document side by side on a desk, focused verifying gesture, natural daylight
 
 IMAGEM 4 — "A de Augment. Ajudando ou pensando" [orgulho, autonomia]
@@ -61,21 +61,21 @@ A woman reviewing a financial spreadsheet on a second monitor while a chat AI wi
 
 IMAGEM 7 — "T de Transparency. Anota de onde veio" [alívio de estar coberta]
 headline: TRANSPARENCY | ANOTA A ORIGEM
-hook: resposta pronta, não {desculpa depois}
+hook: resposta pronta, nêo {desculpa depois}
 Close-up of a small notebook page with a short handwritten source citation next to a laptop keyboard, tidy handwriting, warm directional light, sense of order
 
 IMAGEM 8 — "Nem toda tarefa vira agente" [alívio, simplicidade]
-headline: REGRA CLARA | NÃO PRECISA DE AGENTE
-hook: automação simples é mais barata e mais fácil de {auditar}
+headline: REGRA CLARA | NêO PRECISA DE AGENTE
+hook: automaçêo simples é mais barata e mais fácil de {auditar}
 Split image, left side a simple clean flowchart with clear arrows on paper, right side a tangled glowing neural network illustration, contrast between order and complexity, neutral lighting
 
 IMAGEM 9 — "Guarda o princípio" [pertencimento, fechamento]
-headline: PENSAR COM MAIS DADO | NÃO PENSAR MENOS
+headline: PENSAR COM MAIS DADO | NêO PENSAR MENOS
 hook: essa é a diferença entre {usar} e ser usada
 A woman closing her laptop calmly, a satisfied composed expression, morning light filling the small home office, sense of resolution and control
 
 ## ESTRUTURA
 Abre com a cena da mulher que voltou ao mercado com pouco tempo, ligando a dor à urgência do método.
 Miolo ensina as 5 letras de VAULT uma por uma, cada letra com um exemplo prático e específico.
-Fecha citando automação vs agente e repete o princípio central, sem marca nem CTA comercial.
+Fecha citando automaçêo vs agente e repete o princípio central, sem marca nem CTA comercial.
 

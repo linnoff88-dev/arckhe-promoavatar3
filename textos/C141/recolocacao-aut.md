@@ -3,37 +3,37 @@ Formato escolhido: desmontagem de um erro
 
 ### FALA
 Você acha que precisa mandar currículo pra mais vagas. Entende pela metade.
-O erro não é quantidade. É não adaptar o currículo pra cada vaga específica — e isso, feito na mão, toma um tempo que você não tem.
-O que muda o jogo: usar IA pra reescrever seu currículo em minutos, destacando exatamente o que aquela vaga pede, sem inventar experiência que você não tem.
-Isso não é trapacear o sistema. É parar de perder oportunidade por preguiça de personalizar.
-O princípio: currículo certo pra vaga errada não serve. Currículo certo pra vaga certa é o que abre porta.
+O erro nêo é quantidade. É nêo adaptar o currículo pra cada vaga específica — e isso, feito na mêo, toma um tempo que você nêo tem.
+O que muda o jogo: usar IA pra reescrever seu currículo em minutos, destacando exatamente o que aquela vaga pede, sem inventar experiência que você nêo tem.
+Isso nêo é trapacear o sistema. É parar de perder oportunidade por preguiça de personalizar.
+O princípio: currículo certo pra vaga errada nêo serve. Currículo certo pra vaga certa é o que abre porta.
 Salva este vídeo antes de mandar o próximo currículo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): NÃO É | quantidade
-RETENÇÃO (miolo): o erro de não adaptar o currículo pra cada vaga
+ATENÇêO (0–2s): NêO É | quantidade
+RETENÇêO (miolo): o erro de nêo adaptar o currículo pra cada vaga
 PROVA: currículo genérico ao lado de currículo adaptado com IA em minutos
 ENGAJAMENTO: salva este vídeo antes de mandar o próximo currículo
 CTA (fecho): salva agora
 
 ### IMAGENS
 IMAGEM 1 — "Você acha que precisa mandar mais" [confronto de crença]
-headline: NÃO É | quantidade
-hook: é {adaptação}
+headline: NêO É | quantidade
+hook: é {adaptaçêo}
 A hand hovering over a "send" button with hesitation, cold light, uncertain moment
 
-IMAGEM 2 — "O erro não é quantidade" [revelação]
-headline: NÃO ADAPTAR | pra cada vaga
-hook: toma tempo que você {não tem}
+IMAGEM 2 — "O erro nêo é quantidade" [revelaçêo]
+headline: NêO ADAPTAR | pra cada vaga
+hook: toma tempo que você {nêo tem}
 A generic template resume with faded edges, cold office light, symbolic sameness
 
-IMAGEM 3 — "O que muda o jogo" [demonstração]
+IMAGEM 3 — "O que muda o jogo" [demonstraçêo]
 headline: REESCREVA COM | IA em minutos
 hook: destacando o que a {vaga} pede
 A resume being highlighted and reshaped on a screen in real time, warm focused light
 
-IMAGEM 4 — "Não é trapacear o sistema" [honestidade]
-headline: NÃO É | trapaça
+IMAGEM 4 — "Nêo é trapacear o sistema" [honestidade]
+headline: NêO É | trapaça
 hook: é parar de perder por {preguiça}
 Hands honestly reviewing a document, warm desk light, integrity in the scene
 
@@ -48,4 +48,4 @@ hook: guarde para {aplicar} agora
 Hand tapping a bookmark icon over a resume document, focused warm lighting
 
 ### ESTRUTURA
-Desmontagem de erro (quantidade vs. adaptação); autoridade demonstrada por método de personalização honesta com IA; fecha com princípio repetível; CTA de salvar.
+Desmontagem de erro (quantidade vs. adaptaçêo); autoridade demonstrada por método de personalizaçêo honesta com IA; fecha com princípio repetível; CTA de salvar.

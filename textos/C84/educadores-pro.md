@@ -1,16 +1,16 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
 Seu aluno já usa IA melhor que o quadro.
-Se você continuar fingindo que essa ferramenta não existe dentro da sala, quem ensina o aluno a usar bem, vai ser qualquer um, menos você.
+Se você continuar fingindo que essa ferramenta nêo existe dentro da sala, quem ensina o aluno a usar bem, vai ser qualquer um, menos você.
 E a consequência disso é séria: sua matéria vira decoreba de coisa que a IA já responde melhor, enquanto o que só um professor ensina — julgar, questionar, aplicar — fica sem dono.
-O primeiro passo é pequeno: escolhe UMA atividade da sua próxima semana e pergunta pros alunos "onde a IA erraria isso, e por quê". Não proíbe, não finge que não existe. Usa.
+O primeiro passo é pequeno: escolhe UMA atividade da sua próxima semana e pergunta pros alunos "onde a IA erraria isso, e por quê". Nêo proíbe, nêo finge que nêo existe. Usa.
 Comenta aqui qual atividade você vai adaptar primeiro — isso é seu compromisso com a próxima aula.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): o aluno usa IA melhor que você usa o quadro
-RETENÇÃO (miolo): fingir que não existe entrega o ensino pra outro alguém
+ATENÇêO (0-2s): o aluno usa IA melhor que você usa o quadro
+RETENÇêO (miolo): fingir que nêo existe entrega o ensino pra outro alguém
 PROVA: julgar e questionar é o que só o professor ensina
 ENGAJAMENTO: comenta qual atividade você vai adaptar primeiro
 CTA (fecho): assume o compromisso com a próxima aula
@@ -23,12 +23,12 @@ A traditional chalkboard beside a glowing tablet on a teacher's desk, contrast i
 
 IMAGEM 2 — "Se você continuar fingindo que"
 headline: ALGUÉM VAI ENSINAR
-hook: se não for você, {quem será}?
+hook: se nêo for você, {quem será}?
 An empty teacher's chair at the front of a classroom, students' desks blurred in soft focus, no text.
 
 IMAGEM 3 — "E a consequência disso é"
 headline: DECOREBA X JULGAR
-hook: o que a IA não faz é {julgar}
+hook: o que a IA nêo faz é {julgar}
 A worn textbook next to a blank sheet of paper with a single pencil resting diagonally, natural light, no text.
 
 IMAGEM 4 — "O primeiro passo é pequeno"

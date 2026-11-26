@@ -1,7 +1,7 @@
 #!/bin/bash
 # Sintetiza a paleta de SFX do reel (sem baixar nada) no diretório de destino.
-# Uso: make-sfx.sh <dir-destino>   (por padrão: ./sfx)
-# Sutis, sem música. São misturados em pós com mix-sfx.py.
+# Uso: make-sfx.sh <dir-destino>   (por padrêo: ./sfx)
+# Sutis, sem música. Sêo misturados em pós com mix-sfx.py.
 set -euo pipefail
 DIR="${1:-sfx}"
 mkdir -p "$DIR"
@@ -15,7 +15,7 @@ ffmpeg -y -f lavfi -i "anoisesrc=d=0.5:c=pink:a=0.7" \
 ffmpeg -y -f lavfi -i "sine=frequency=760:duration=0.14" \
   -af "afade=t=out:st=0.03:d=0.11,volume=0.7" -ar 48000 -ac 2 "$DIR/pop.wav" -loglevel error
 
-# type — tique de digitação (terminal)
+# type — tique de digitaçêo (terminal)
 ffmpeg -y -f lavfi -i "anoisesrc=d=0.045:c=white:a=0.6" \
   -af "highpass=f=1800,afade=t=out:st=0.006:d=0.035,volume=0.7" -ar 48000 -ac 2 "$DIR/type.wav" -loglevel error
 
@@ -23,7 +23,7 @@ ffmpeg -y -f lavfi -i "anoisesrc=d=0.045:c=white:a=0.6" \
 ffmpeg -y -f lavfi -i "sine=frequency=150:duration=0.35" \
   -af "tremolo=f=28:d=0.85,afade=t=out:st=0.18:d=0.16,volume=0.6" -ar 48000 -ac 2 "$DIR/buzz.wav" -loglevel error
 
-# boom — impacto grave (reveal / transição forte)
+# boom — impacto grave (reveal / transiçêo forte)
 ffmpeg -y -f lavfi -i "sine=frequency=68:duration=0.55" \
   -af "afade=t=out:st=0.08:d=0.45,volume=1.0" -ar 48000 -ac 2 "$DIR/boom.wav" -loglevel error
 

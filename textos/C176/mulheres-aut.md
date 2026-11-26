@@ -2,23 +2,23 @@ Tipo: aut
 Formato escolhido: passo a passo curto
 
 ### FALA
-Dar uma missão pra IA tem cinco partes, e faltar uma é o motivo da resposta vir torta. Primeiro, o resultado esperado — não "me ajuda com isso", e sim o que precisa existir no final. Segundo, o contexto — o que já foi tentado, o que não pode mudar, quem mais vai ver aquilo. Terceiro, as ferramentas que ela pode usar — se pode mexer em arquivo, se pode buscar informação, se só pode escrever texto. Quarto, o limite — o que ela nunca deve decidir sozinha. Quinto, como você vai conferir — o que teria que estar certo pra você aprovar sem refazer. Isso é exatamente o que você faz quando organiza a rotina da casa, do trabalho, dos filhos: você não dá ordem solta, você monta a missão inteira antes de delegar. Aplica isso numa tarefa sua essa semana e veja a diferença. Missão clara não precisa de sorte pra dar certo.
+Dar uma missêo pra IA tem cinco partes, e faltar uma é o motivo da resposta vir torta. Primeiro, o resultado esperado — nêo "me ajuda com isso", e sim o que precisa existir no final. Segundo, o contexto — o que já foi tentado, o que nêo pode mudar, quem mais vai ver aquilo. Terceiro, as ferramentas que ela pode usar — se pode mexer em arquivo, se pode buscar informaçêo, se só pode escrever texto. Quarto, o limite — o que ela nunca deve decidir sozinha. Quinto, como você vai conferir — o que teria que estar certo pra você aprovar sem refazer. Isso é exatamente o que você faz quando organiza a rotina da casa, do trabalho, dos filhos: você nêo dá ordem solta, você monta a missêo inteira antes de delegar. Aplica isso numa tarefa sua essa semana e veja a diferença. Missêo clara nêo precisa de sorte pra dar certo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): 5 PARTES DE UMA MISSÃO. FALTAR 1 QUEBRA TUDO
-RETENÇÃO: as cinco partes nomeadas de forma clara e aplicável
+ATENÇêO (0-2s): 5 PARTES DE UMA MISSêO. FALTAR 1 QUEBRA TUDO
+RETENÇêO: as cinco partes nomeadas de forma clara e aplicável
 PROVA: é a mesma estrutura que você já usa pra organizar casa, filho e trabalho
 ENGAJAMENTO: comenta qual das 5 partes você mais esquece
 CTA: comenta o número agora
 
 ## IMAGENS
-IMAGEM 1 — "dar uma missão pra IA" [vergonha auto-dirigida]
-headline: FALTOU 1 PARTE | A MISSÃO QUEBROU
+IMAGEM 1 — "dar uma missêo pra IA" [vergonha auto-dirigida]
+headline: FALTOU 1 PARTE | A MISSêO QUEBROU
 hook: uma peça fora do lugar muda o {resultado}
 A five-piece wooden puzzle with one piece missing from the center, warm side light on a dark table, shallow depth of field, no text overlay
 
 IMAGEM 2 — "resultado esperado o que precisa"
-headline: PRIMEIRO, O RESULTADO | NÃO O PEDIDO VAGO
+headline: PRIMEIRO, O RESULTADO | NêO O PEDIDO VAGO
 hook: dizer o {resultado} muda a resposta inteira
 A single framed blank canvas leaning against a wall, warm studio light, minimalist composition, no visible text
 
@@ -33,7 +33,7 @@ hook: liberar {ferramenta} certa evita bagunça
 A small ring of keys resting beside a single labeled drawer, warm directional light, macro shallow focus, no readable text
 
 IMAGEM 5 — "limite o que ela nunca"
-headline: QUARTO, O LIMITE | O QUE ELA NÃO DECIDE
+headline: QUARTO, O LIMITE | O QUE ELA NêO DECIDE
 hook: um {limite} claro evita susto depois
 A closed wooden gate with warm light behind the slats, cinematic silhouette, dark foreground, no text
 
@@ -44,7 +44,7 @@ A checklist with three checked boxes and one empty box under warm light, macro f
 
 IMAGEM 7 — "mesma estrutura que você já"
 headline: VOCÊ JÁ FAZ | ISSO EM CASA TODO DIA
-hook: organizar rotina já é montar {missão}
+hook: organizar rotina já é montar {missêo}
 A kitchen wall calendar with a few days circled softly in warm light, shallow depth of field, homely still life, no readable text
 
 IMAGEM 8 — "qual das 5 partes você" [engajamento]
@@ -53,4 +53,4 @@ hook: comenta o {número} que falta pra você
 A dark wall with five faint chalk-drawn numbered circles in a row, one slightly dimmer than the rest, warm spotlight, minimal composition
 
 ## ESTRUTURA
-Gatilho emocional: vergonha auto-dirigida — nomear que "faltar uma parte" é o motivo comum da resposta ruim, sem culpar quem não sabia. Formato: passo a passo curto com as cinco partes da missão, fechando em princípio repetível ("missão clara não precisa de sorte"). Retenção entrega estrutura aplicável de verdade cedo e reconhece que a pessoa já faz isso em outro contexto (casa/rotina). Engajamento por auto-classificação (qual das 5 partes esquece) porque é específico e fácil de responder em uma palavra ou número.
+Gatilho emocional: vergonha auto-dirigida — nomear que "faltar uma parte" é o motivo comum da resposta ruim, sem culpar quem nêo sabia. Formato: passo a passo curto com as cinco partes da missêo, fechando em princípio repetível ("missêo clara nêo precisa de sorte"). Retençêo entrega estrutura aplicável de verdade cedo e reconhece que a pessoa já faz isso em outro contexto (casa/rotina). Engajamento por auto-classificaçêo (qual das 5 partes esquece) porque é específico e fácil de responder em uma palavra ou número.

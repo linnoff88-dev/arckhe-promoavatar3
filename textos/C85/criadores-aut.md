@@ -2,11 +2,11 @@ Tipo: aut
 Formato escolhido: desmontagem de erro
 
 ### FALA
-Você acha que "prompt bom, resultado bom". É só metade da história. Um prompt perfeito num problema errado te dá um vídeo bem escrito que ninguém precisa assistir. O erro não é escrever mal o comando, é pular a pergunta de antes: qual dor exata da sua audiência esse vídeo resolve. Testa isso: antes de abrir a IA, escreve numa linha quem é a pessoa, o que ela sente, e o que ela precisa entender depois de ver o vídeo. Só depois escreve o prompt. Modelo muda, comando muda, essa ordem não muda. É o princípio: primeiro o problema, depois a ferramenta — nunca o contrário.
+Você acha que "prompt bom, resultado bom". É só metade da história. Um prompt perfeito num problema errado te dá um vídeo bem escrito que ninguém precisa assistir. O erro nêo é escrever mal o comando, é pular a pergunta de antes: qual dor exata da sua audiência esse vídeo resolve. Testa isso: antes de abrir a IA, escreve numa linha quem é a pessoa, o que ela sente, e o que ela precisa entender depois de ver o vídeo. Só depois escreve o prompt. Modelo muda, comando muda, essa ordem nêo muda. É o princípio: primeiro o problema, depois a ferramenta — nunca o contrário.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "PROMPT BOM = RESULTADO BOM" É METADE DA VERDADE
-RETENÇÃO (miolo): prompt perfeito, problema errado — o vídeo fica bonito e ninguém assiste
+ATENÇêO (0-2s): "PROMPT BOM = RESULTADO BOM" É METADE DA VERDADE
+RETENÇêO (miolo): prompt perfeito, problema errado — o vídeo fica bonito e ninguém assiste
 PROVA: contraste entre tela de chat com prompt refinado repetido vs papel com pessoa → dor → processo rabiscado antes de qualquer prompt
 ENGAJAMENTO: teste de uma linha antes de abrir a IA — quem é a pessoa, o que ela sente, o que ela precisa entender
 CTA (fecho): salva esse vídeo e testa no próximo roteiro
@@ -24,11 +24,11 @@ Split composition: top half shows a glowing perfect paragraph of text, bottom ha
 
 IMAGEM 3 — "prompt perfeito num problema errado" [desmontagem]
 headline: PROMPT PERFEITO | PROBLEMA ERRADO
-hook: a ferramenta certa não salva {o alvo} errado
+hook: a ferramenta certa nêo salva {o alvo} errado
 A perfectly sharpened arrow stuck in a wall far away from a target board across the room, target board empty and untouched, dramatic side lighting, tension between precision and missed aim
 
-IMAGEM 4 — "O erro não é escrever mal"
-headline: O ERRO NÃO É | ESCREVER MAL O COMANDO
+IMAGEM 4 — "O erro nêo é escrever mal"
+headline: O ERRO NêO É | ESCREVER MAL O COMANDO
 hook: o erro é pular a pergunta de {antes}
 Close-up of hands typing fast on a keyboard, blurred motion, while a small notepad beside the keyboard sits completely blank and untouched, contrast between speed and emptiness
 
@@ -53,16 +53,16 @@ hook: a ordem certa é {problema} antes da ferramenta
 Laptop now open with a chat interface glowing, but the index card from before sits propped against the screen, visible in frame, sequence implied, warm to cool lighting transition
 
 IMAGEM 9 — "Modelo muda, comando muda" [princípio repetível]
-headline: MODELO MUDA | ISSO NÃO MUDA
-hook: o que sustenta é {a ordem}, não o app
+headline: MODELO MUDA | ISSO NêO MUDA
+hook: o que sustenta é {a ordem}, nêo o app
 Old and new smartphone models placed side by side, both fading slightly into transparency, while a solid stone tablet-like slab in the center stays sharp and grounded, symbolic permanence
 
 IMAGEM 10 — "primeiro o problema, depois a" [fecho]
 headline: PRIMEIRO O PROBLEMA | DEPOIS A FERRAMENTA
-hook: guarda essa ordem — ela {não expira}
+hook: guarda essa ordem — ela {nêo expira}
 A compass resting on an open notebook page, needle pointing steadily at a hand-drawn circle representing "problem", laptop blurred and out of focus in the background, sharp foreground focus
 
 ## ESTRUTURA
 Formato escolhido: desmontagem de erro
-Emoção do gatilho: vergonha de já ter percebido e não ter feito nada
+Emoçêo do gatilho: vergonha de já ter percebido e nêo ter feito nada
 Convite de engajamento: compromisso público (salvar e testar no próximo roteiro)

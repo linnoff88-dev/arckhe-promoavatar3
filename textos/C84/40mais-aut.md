@@ -2,15 +2,15 @@ Tipo: autoridade
 Formato escolhido: princípio nomeado
 
 ### FALA
-Recomeçar do zero aos quarenta e poucos dá vergonha. Mas não é isso que tá em jogo.
-Repara numa coisa: um mecânico troca de ferramenta a cada geração de carro. Ele não vira "obsoleto" — porque o que ele domina é o motor, não a chave de boca.
+Recomeçar do zero aos quarenta e poucos dá vergonha. Mas nêo é isso que tá em jogo.
+Repara numa coisa: um mecânico troca de ferramenta a cada geraçêo de carro. Ele nêo vira "obsoleto" — porque o que ele domina é o motor, nêo a chave de boca.
 Com IA é igual. Quem trava tentando "aprender a ferramenta X" cai quando ela vira Y no ano seguinte. Quem entende como ela pensa por dentro, atravessa qualquer troca.
-Isso tem nome: princípio da ferramenta descartável. Você não guarda lealdade a nenhuma IA — guarda o entendimento de como qualquer uma delas resolve problema.
-Testa isso essa semana: pega uma dor real de alguém perto de você e pergunta "como eu resolveria isso, não importa a ferramenta". Salva esse vídeo pra lembrar do princípio.
+Isso tem nome: princípio da ferramenta descartável. Você nêo guarda lealdade a nenhuma IA — guarda o entendimento de como qualquer uma delas resolve problema.
+Testa isso essa semana: pega uma dor real de alguém perto de você e pergunta "como eu resolveria isso, nêo importa a ferramenta". Salva esse vídeo pra lembrar do princípio.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): o mecânico nunca fica obsoleto
-RETENÇÃO (miolo): ele domina o motor, não a chave
+ATENÇêO (0-2s): o mecânico nunca fica obsoleto
+RETENÇêO (miolo): ele domina o motor, nêo a chave
 PROVA: princípio da ferramenta descartável, nomeado e aplicável
 ENGAJAMENTO: testa essa semana com uma dor real perto de você
 CTA (fecho): salva esse vídeo agora
@@ -22,8 +22,8 @@ hook: mas será que é isso que está em {jogo}?
 A person in their 40s standing at a workbench in warm light, hands resting on tools, contemplative posture, no text, realistic photography style.
 
 IMAGEM 2 — "Repara numa coisa: um mecânico"
-headline: O MECÂNICO NÃO SOME
-hook: ele troca de {ferramenta}, não de ofício
+headline: O MECÂNICO NêO SOME
+hook: ele troca de {ferramenta}, nêo de ofício
 Close shot of a mechanic's hands switching between an old wrench and a modern diagnostic scanner over an engine, warm garage light, no text.
 
 IMAGEM 3 — "Com IA é igual. Quem trava"
@@ -42,4 +42,4 @@ hook: pega uma dor real e {resolve o motor}
 Notebook open on a desk with a simple handwritten diagram of a "problem" connected to a "solution", pen resting beside it, natural light, no text visible on notebook.
 
 ## ESTRUTURA
-Ensina via analogia do mecânico, nomeia o princípio ("ferramenta descartável") e fecha com tarefa prática de aplicação — sem repetir o gancho de crença do vídeo -alc.
+Ensina via analogia do mecânico, nomeia o princípio ("ferramenta descartável") e fecha com tarefa prática de aplicaçêo — sem repetir o gancho de crença do vídeo -alc.

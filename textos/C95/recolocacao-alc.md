@@ -1,5 +1,5 @@
 Tipo: alcance (-alc)
-Formato escolhido: afirmação provocativa
+Formato escolhido: afirmaçêo provocativa
 
 ### FALA
 
@@ -7,13 +7,13 @@ Seu currículo morreu antes de alguém ler.
 
 Um filtro descarta em três segundos, sem chegar no seu nome.
 
-Ele procura uma palavra que você não tem — e ninguém te disse qual é.
+Ele procura uma palavra que você nêo tem — e ninguém te disse qual é.
 
 Enquanto isso, tem gente sem nenhuma experiência criando um vídeo, um app, uma peça inteira só pedindo pra uma IA.
 
 E colando isso no lugar do currículo.
 
-Não é papel bonito que abre porta agora.
+Nêo é papel bonito que abre porta agora.
 
 É mostrar uma coisa pronta que você fez.
 
@@ -21,12 +21,12 @@ Responde aqui: 1 se seu currículo já foi descartado numa vaga que você sabia 
 
 Quem só entrega papel espera resposta.
 
-Quem entrega resultado pronto não precisa pedir uma chance.
+Quem entrega resultado pronto nêo precisa pedir uma chance.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "SEU CURRÍCULO | JÁ MORREU"
-RETENÇÃO (miolo): abre a lacuna em "ninguém te disse qual é" (a palavra que falta) — fecha quando aparece "mostrar uma coisa pronta que você fez" como resposta ao filtro.
+ATENÇêO (0–2s): "SEU CURRÍCULO | JÁ MORREU"
+RETENÇêO (miolo): abre a lacuna em "ninguém te disse qual é" (a palavra que falta) — fecha quando aparece "mostrar uma coisa pronta que você fez" como resposta ao filtro.
 PROVA: uma tela dividida — de um lado um formulário de vaga travando em "processando", do outro a mesma tela virando um vídeo/app pronto gerado a partir de um pedido simples digitado.
 ENGAJAMENTO: "responde 1 ou 2: 1 é currículo descartado numa vaga que você sabia fazer, 2 é nunca ter sabido por quê"
 CTA (fecho): "marca alguém que manda currículo toda semana"
@@ -49,12 +49,12 @@ hook: {ninguém} te avisou
 Prompt: A stack of printed paper resumes piling up unopened in a wire office tray, dust settling faintly on top, warm desk lamp casting a small circle of light beside the pile, muted color grade, no text visible on paper.
 
 IMAGEM 4 — "Tem gente criando um vídeo"
-headline: OUTROS JÁ ESTÃO | ENTREGANDO PRONTO
+headline: OUTROS JÁ ESTêO | ENTREGANDO PRONTO
 hook: um pedido virando {resultado}
 Prompt: Split composition, left half a blank white page under harsh desk light, right half the same desk now showing a laptop screen filled with colorful finished video timeline thumbnails, warm light spilling from the laptop side, no readable text on either screen.
 
-IMAGEM 5 — "Não é papel bonito, é mostrar pronto"
-headline: PAPEL NÃO ABRE | MAIS PORTA NENHUMA
+IMAGEM 5 — "Nêo é papel bonito, é mostrar pronto"
+headline: PAPEL NêO ABRE | MAIS PORTA NENHUMA
 hook: mostrar em vez de {descrever}
 Prompt: A closed office door with a paper resume slid halfway under it on the floor, versus a tablet propped against the same door displaying a finished colorful project mockup, moody hallway lighting, no text rendered on any surface.
 
@@ -65,4 +65,4 @@ Prompt: Two identical wooden doors side by side in a dim corridor, one door slig
 
 ### ESTRUTURA
 
-Emoção: vergonha de ser descartado sem explicação. Retenção: a lacuna "que palavra falta" só fecha quando a fala mostra que o problema não é o texto, é não ter algo pronto pra mostrar. Engajamento: escolha binária 1/2 sobre a própria experiência de descarte — não se repete nos outros dois (que usam medo e injustiça, e fecham em compromisso/marcação, não em autoclassificação).
+Emoçêo: vergonha de ser descartado sem explicaçêo. Retençêo: a lacuna "que palavra falta" só fecha quando a fala mostra que o problema nêo é o texto, é nêo ter algo pronto pra mostrar. Engajamento: escolha binária 1/2 sobre a própria experiência de descarte — nêo se repete nos outros dois (que usam medo e injustiça, e fecham em compromisso/marcaçêo, nêo em autoclassificaçêo).

@@ -2,7 +2,7 @@ Tipo: pro
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
-Você está esgotado de postar. E a IA não aliviou nada.
+Você está esgotado de postar. E a IA nêo aliviou nada.
 
 Você pede ajuda, ela devolve algo sem a sua cara, e você reescreve tudo. Trabalho em dobro.
 
@@ -12,21 +12,21 @@ Primeiro passo, hoje: pega o seu último vídeo que mais prendeu. Cola o roteiro
 
 Cada vídeo, uma regra a mais. O arquivo é o que faz ela soar como você.
 
-A ferramenta é igual pra todo mundo. O seu arquivo, não.
+A ferramenta é igual pra todo mundo. O seu arquivo, nêo.
 
 Escreve nos comentários qual vídeo seu vai virar o primeiro exemplo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "ESGOTADO DE POSTAR"
-RETENÇÃO (miolo): trabalho em dobro → risco de largar o ritmo → o vídeo que mais prendeu vira exemplo
+ATENÇêO (0–2s): "ESGOTADO DE POSTAR"
+RETENÇêO (miolo): trabalho em dobro → risco de largar o ritmo → o vídeo que mais prendeu vira exemplo
 PROVA: arquivo de tom e regras crescendo a cada vídeo
 ENGAJAMENTO: "comenta qual vídeo vira o primeiro exemplo"
 CTA (fecho): "escreve o seu vídeo"
 
 ## IMAGENS
-IMAGEM 1 — "você está esgotado de postar." [tensão]
+IMAGEM 1 — "você está esgotado de postar." [tensêo]
 headline: ESGOTADO | DE POSTAR
-hook: e a IA não {aliviou} nada
+hook: e a IA nêo {aliviou} nada
 a creator slumped in a chair at night in front of a turned-off ring light, a camera still on its tripod, photographic, no text, no lettering
 
 IMAGEM 2 — "você pede ajuda, ela devolve"
@@ -55,4 +55,4 @@ hook: comenta qual vídeo vira o {primeiro} exemplo
 a creator smiling while recording in a cozy home studio at golden hour, photographic, no text, no lettering
 
 ## ESTRUTURA
-Direção: dor (esgotamento de postagem) → consequência (largar o ritmo) → primeiro passo nomeado (vídeo que mais prendeu vira exemplo, erros viram regras) → frase repetível → compromisso público.
+Direçêo: dor (esgotamento de postagem) → consequência (largar o ritmo) → primeiro passo nomeado (vídeo que mais prendeu vira exemplo, erros viram regras) → frase repetível → compromisso público.

@@ -1,29 +1,29 @@
 Tipo: autoridade
-Formato escolhido: ensina o que é "autonomia" na prática, não no discurso
+Formato escolhido: ensina o que é "autonomia" na prática, nêo no discurso
 
 ### FALA
-Autonomia não é "não depender de ninguém". Isso não existe.
+Autonomia nêo é "nêo depender de ninguém". Isso nêo existe.
 Autonomia é depender de menos gente pra decidir menos coisas por você.
-Em 1900, quem tinha carro próprio não dependia mais de horário de bonde nem de carroceiro.
+Em 1900, quem tinha carro próprio nêo dependia mais de horário de bonde nem de carroceiro.
 Na prática hoje: toda vez que você usa IA pra resolver uma tarefa sozinha, sem esperar alguém disponível, isso é autonomia.
-Não é sobre fazer tudo. É sobre não ficar na fila de quem pode te ajudar.
-Quem aprende a usar a ferramenta, sai da fila. Quem não aprende, continua esperando.
+Nêo é sobre fazer tudo. É sobre nêo ficar na fila de quem pode te ajudar.
+Quem aprende a usar a ferramenta, sai da fila. Quem nêo aprende, continua esperando.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "AUTONOMIA NÃO É NÃO DEPENDER DE NINGUÉM" — texto central sobre fundo escuro.
-RETENÇÃO (miolo): texto "depender de menos gente" surgindo palavra por palavra.
+ATENÇêO (0–2s): "AUTONOMIA NêO É NêO DEPENDER DE NINGUÉM" — texto central sobre fundo escuro.
+RETENÇêO (miolo): texto "depender de menos gente" surgindo palavra por palavra.
 PROVA: quadro "10 pessoas comuns vs 2 pessoas + 50 agentes de IA" como exemplo de menos dependência de terceiros.
 ENGAJAMENTO: "comenta: qual tarefa você ainda espera alguém disponível pra resolver?"
 CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozinho no corte.
 
 ### IMAGENS
-IMAGEM 1 — "Autonomia não é não depender de" [ATENÇÃO]
-headline: AUTONOMIA NÃO É | NÃO DEPENDER DE NINGUÉM
-hook: a definição certa muda o {caminho}
+IMAGEM 1 — "Autonomia nêo é nêo depender de" [ATENÇêO]
+headline: AUTONOMIA NêO É | NêO DEPENDER DE NINGUÉM
+hook: a definiçêo certa muda o {caminho}
 A woman standing confidently at a bright window in her home, calm and self-assured posture, natural daylight, cinematic portrait, no readable text in scene
 
-IMAGEM 2 — "Em 1900, quem tinha carro próprio" [RETENÇÃO]
-headline: QUEM TINHA CARRO | NÃO DEPENDIA DO BONDE
+IMAGEM 2 — "Em 1900, quem tinha carro próprio" [RETENÇêO]
+headline: QUEM TINHA CARRO | NêO DEPENDIA DO BONDE
 hook: uma ferramenta a menos, uma espera a {menos}
 Vintage photograph of an early automobile parked outside a modest house, contrasted with a distant streetcar in the background, sepia cinematic tone, sense of independence, no readable text
 

@@ -1,30 +1,30 @@
 Tipo: alcance
-Formato escolhido: afirmação provocativa
+Formato escolhido: afirmaçêo provocativa
 
 ### FALA
 Enquanto você lê isso, um robô tá aprendendo a fazer seu trabalho por 1 dólar a hora.
 
-Não é exagero. É o que o Tesla Optimus promete: trabalhar o dia inteiro, em fábrica, em loja, e depois dentro de casa.
+Nêo é exagero. É o que o Tesla Optimus promete: trabalhar o dia inteiro, em fábrica, em loja, e depois dentro de casa.
 
-E tem uma parte que quase ninguém explica direito: quando um desses robôs aprende uma tarefa nova, ele não guarda pra ele.
+E tem uma parte que quase ninguém explica direito: quando um desses robôs aprende uma tarefa nova, ele nêo guarda pra ele.
 
 Esse aprendizado se espalha pra frota inteira, praticamente ao mesmo tempo.
 
-Então enquanto uma pessoa leva meses pra aprender uma habilidade, um robô aprende uma vez e milhares replicam na hora.
+Entêo enquanto uma pessoa leva meses pra aprender uma habilidade, um robô aprende uma vez e milhares replicam na hora.
 
-Isso não é sobre você perder o emprego amanhã. É sobre uma pergunta que fica: o que vale o seu trabalho quando trabalhar quase não custa nada?
+Isso nêo é sobre você perder o emprego amanhê. É sobre uma pergunta que fica: o que vale o seu trabalho quando trabalhar quase nêo custa nada?
 
 Comenta aqui: você acha que isso vai chegar rápido, ou é exagero por enquanto?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): UM ROBÔ APRENDE SEU TRABALHO AGORA
-RETENÇÃO (miolo): a parte que quase ninguém explica — o aprendizado que se espalha
+ATENÇêO (0–2s): UM ROBÔ APRENDE SEU TRABALHO AGORA
+RETENÇêO (miolo): a parte que quase ninguém explica — o aprendizado que se espalha
 PROVA: 1 dólar/hora vs. meses de aprendizado humano
 ENGAJAMENTO: comenta se acha que isso chega rápido ou é exagero
-CTA (fecho): comenta sua opinião agora
+CTA (fecho): comenta sua opiniêo agora
 
 ## IMAGENS
-IMAGEM 1 — "um robô tá aprendendo seu trabalho" [tensão imediata]
+IMAGEM 1 — "um robô tá aprendendo seu trabalho" [tensêo imediata]
 headline: 1 DÓLAR | POR HORA
 hook: enquanto você lê isso, algo {está mudando}
 A humanoid robot standing still in an ordinary retail store aisle at closing time, price tags visible on shelves around it, empty store, cold overhead light, photorealistic
@@ -36,11 +36,11 @@ A robot silhouette overlapping across three faint transparent environments — f
 
 IMAGEM 3 — "quase ninguém explica direito"
 headline: A PARTE | QUE FALTA EXPLICAR
-hook: não é sobre o robô, é sobre {como ele aprende}
+hook: nêo é sobre o robô, é sobre {como ele aprende}
 Close-up of a robotic head's sensor array, focus pulling to reveal a faint data cable running out of frame, technical and quiet, photorealistic
 
-IMAGEM 4 — "não guarda pra ele"
-headline: NÃO GUARDA | PRA ELE
+IMAGEM 4 — "nêo guarda pra ele"
+headline: NêO GUARDA | PRA ELE
 hook: o que ele aprende {se espalha}
 A single robotic hand completing a task, with a faint light pulse traveling outward from it toward the edge of frame, symbolic transmission, photorealistic
 
@@ -66,8 +66,8 @@ A blank comment box mockup feel avoided — instead: an empty chair facing a win
 
 ## ESTRUTURA
 - Ideia escolhida do assunto: o aprendizado compartilhado da frota é a parte pouco explicada que acelera tudo, mais do que o robô em si.
-- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Enquanto você lê isso, um robô tá aprendendo a fazer seu trabalho por 1 dólar a hora." (venceu — presente contínuo cria urgência real sem inventar prazo, usa o dado do assunto direto); 2) "Um robô vai trabalhar por 1 dólar a hora." (descartada — mais fraca, menos pessoal); 3) "Você já ficou pra trás sem perceber." (descartada — soa vago e acusatório sem base concreta); 4) "Tem uma coisa sobre robôs que ninguém te contou." (descartada — clichê "ninguém te contou"); 5) "O trabalho mais chato do mundo agora custa 1 dólar." (descartada — menos direto, perde a tensão pessoal).
+- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Enquanto você lê isso, um robô tá aprendendo a fazer seu trabalho por 1 dólar a hora." (venceu — presente contínuo cria urgência real sem inventar prazo, usa o dado do assunto direto); 2) "Um robô vai trabalhar por 1 dólar a hora." (descartada — mais fraca, menos pessoal); 3) "Você já ficou pra trás sem perceber." (descartada — soa vago e acusatório sem base concreta); 4) "Tem uma coisa sobre robôs que ninguém te contou." (descartada — clichê "ninguém te contou"); 5) "O trabalho mais chato do mundo agora custa 1 dólar." (descartada — menos direto, perde a tensêo pessoal).
 - Gatilho emocional usado: medo de ficar pra trás.
-- Retenção: entrega o fato central (1 dólar/hora) na abertura e revela a parte pouco explicada (aprendizado compartilhado) no meio, antes da pergunta final.
-- Engajamento: auto-classificação (acha que chega rápido ou é exagero).
-- Formato do tipo: afirmação provocativa.
+- Retençêo: entrega o fato central (1 dólar/hora) na abertura e revela a parte pouco explicada (aprendizado compartilhado) no meio, antes da pergunta final.
+- Engajamento: auto-classificaçêo (acha que chega rápido ou é exagero).
+- Formato do tipo: afirmaçêo provocativa.

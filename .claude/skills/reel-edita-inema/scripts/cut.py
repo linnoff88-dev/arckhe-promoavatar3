@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """FASE 1 (passo 2) — Monta o corte a partir de islands.json (as ilhotas com keep=true),
 colando-as sem pausas. Pad para DENTRO do silêncio (seguro: há >=0.35s de silêncio entre
-ilhotas, não há bleed da frase vizinha).
+ilhotas, nêo há bleed da frase vizinha).
 
 Uso: cut.py --islands islands.json --out edicion/corte-final.mp4 [--crf 17]
 """
@@ -18,7 +18,7 @@ def main():
     keeps = [(max(0.0, isl["start"]-pin), min(dur, isl["end"]+pout))
              for isl in d["islands"] if isl["keep"]]
     if not keeps:
-        print("ERRO: não há ilhotas com keep=true"); return 1
+        print("ERRO: nêo há ilhotas com keep=true"); return 1
     total = sum(e-s for s,e in keeps)
     print(f"montando {len(keeps)} ilhotas -> ~{total:.2f}s")
     parts=[]

@@ -4,29 +4,29 @@ Formato escolhido: cena do dia a dia
 ### FALA
 Todo mundo parece estar tirando proveito de IA, menos você.
 
-Isso é o que parece. Não é o que é.
+Isso é o que parece. Nêo é o que é.
 
-Hoje a maioria das pessoas usa IA só pra tirar dúvida rápida e esquece no minuto seguinte, enquanto acha que os outros estão fazendo algo muito mais avançado.
+Hoje a maioria das pessoas usa IA só pra tirar dúvida rápida e esquece no minuto seguinte, enquanto acha que os outros estêo fazendo algo muito mais avançado.
 
-Em 2027 a diferença não vai estar em quem usa IA — quase todo mundo vai usar. Vai estar em quem sabe alguns truques simples que economizam tempo de verdade.
+Em 2027 a diferença nêo vai estar em quem usa IA — quase todo mundo vai usar. Vai estar em quem sabe alguns truques simples que economizam tempo de verdade.
 
 Você usa IA hoje ou ainda acha complicado? Comenta aqui embaixo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "TODO MUNDO TIRANDO PROVEITO DE IA, MENOS VOCÊ"
-RETENÇÃO (miolo): a diferença é aparência, não realidade de uso
+ATENÇêO (0–2s): "TODO MUNDO TIRANDO PROVEITO DE IA, MENOS VOCÊ"
+RETENÇêO (miolo): a diferença é aparência, nêo realidade de uso
 PROVA: maioria usando IA de forma básica sem perceber
 ENGAJAMENTO: "você usa IA hoje ou ainda acha complicado?"
 CTA (fecho): "comenta aqui embaixo"
 
 ## IMAGENS
-IMAGEM 1 — "todo mundo parece estar tirando" [tensão]
+IMAGEM 1 — "todo mundo parece estar tirando" [tensêo]
 headline: TODO MUNDO | MENOS VOCÊ
-hook: a {impressão} de ficar pra trás
+hook: a {impressêo} de ficar pra trás
 A crowded street where everyone looks down at glowing phones except one person looking around confused, cool tone
 
-IMAGEM 2 — "isso é o que parece" [tensão]
-headline: PARECE | NÃO É
+IMAGEM 2 — "isso é o que parece" [tensêo]
+headline: PARECE | NêO É
 hook: a {diferença} entre aparência e realidade
 A mirror reflecting a busier version of the same empty room, symbolic distortion, dim light
 
@@ -35,7 +35,7 @@ headline: USO BÁSICO | E ESQUECE NO MINUTO SEGUINTE
 hook: o {uso real} é mais simples do que parece
 A phone screen with a single quick question typed and closed right after, casual setting
 
-IMAGEM 4 — "em 2027 a diferença não" [virada]
+IMAGEM 4 — "em 2027 a diferença nêo" [virada]
 headline: EM 2027 | QUASE TODO MUNDO VAI USAR
 hook: a {vantagem} muda de lugar
 A room full of identical glowing phone screens, uniform and unremarkable, neutral lighting

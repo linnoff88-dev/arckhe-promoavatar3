@@ -1,12 +1,12 @@
 Tipo: alcance
-Formato escolhido: confissão + escolha binária
+Formato escolhido: confissêo + escolha binária
 
 ### FALA
-A IA ficou mais esperta e você não percebeu.
+A IA ficou mais esperta e você nêo percebeu.
 
-Ela era uma estagiária boba faz um ano. Hoje pensa quase sozinha. Só que a maioria continua explicando passo a passo, igual quem não confia.
+Ela era uma estagiária boba faz um ano. Hoje pensa quase sozinha. Só que a maioria continua explicando passo a passo, igual quem nêo confia.
 
-Um cara testou o contrário: parou de dar ordem miúda, começou a dar o problema inteiro. Cortou instrução, cortou enfeite. A IA ficou mais rápida e acertou mais.
+Um cara testou o contrário: parou de dar ordem miúda, começou a dar o problema inteiro. Cortou instruçêo, cortou enfeite. A IA ficou mais rápida e acertou mais.
 
 Se você tá voltando pro mercado depois de um tempo fora, isso muda o jogo: menos tempo digitando comando, mais tempo pensando.
 
@@ -15,16 +15,16 @@ Responde aqui, 1 ou 2: 1, eu ainda trato a IA como estagiária. 2, eu já mudei 
 Quanto mais esperta a ferramenta, menos ordem e mais clareza ela precisa de você.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): A IA ficou mais esperta. Você não.
-RETENÇÃO (miolo): de estagiária pra sócia sênior — sem ninguém avisar
-PROVA: cortou instrução, cortou enfeite, IA acertou mais
+ATENÇêO (0–2s): A IA ficou mais esperta. Você nêo.
+RETENÇêO (miolo): de estagiária pra sócia sênior — sem ninguém avisar
+PROVA: cortou instruçêo, cortou enfeite, IA acertou mais
 ENGAJAMENTO: 1 ou 2: 1) ainda trato como estagiária 2) já mudei e funcionou
 CTA (fecho): quanto mais esperta a IA, menos ordem ela precisa
 
 ### IMAGENS
-IMAGEM 1 — "A IA ficou mais esperta" [ATENÇÃO/capa]
+IMAGEM 1 — "A IA ficou mais esperta" [ATENÇêO/capa]
 headline: A IA CRESCEU | VOCÊ AINDA MANDA IGUAL
-hook: ela não é mais {estagiária}
+hook: ela nêo é mais {estagiária}
 close-up of a woman's hands typing on a laptop keyboard at a kitchen table, morning light, focused expression, no face visible directly to camera, shallow depth of field, warm domestic setting
 
 IMAGEM 2 — "estagiária boba faz um ano"
@@ -32,7 +32,7 @@ headline: ERA ESTAGIÁRIA | HÁ UM ANO
 hook: você ainda trata como {novata}
 split visual metaphor, left side a messy cluttered desk with sticky notes everywhere, right side a clean organized desk with a single notebook, contrast lighting, no text embedded
 
-IMAGEM 3 — "cortou instrução, cortou enfeite"
+IMAGEM 3 — "cortou instruçêo, cortou enfeite"
 headline: MENOS ORDEM | MAIS RESULTADO
 hook: o excesso vira {ruído}
 overhead shot of hands crumpling and removing sticky notes from a board, only a few clean notes remaining, minimalist composition, natural light
@@ -48,8 +48,8 @@ hook: qual dos dois é {você}
 two open notebooks side by side on a table, one filled with dense handwritten notes, one with a single clear sentence, top-down flat lay photography
 
 ### ESTRUTURA
-Emoção do gancho: vergonha de já ter percebido e não ter feito nada
-5 primeiras frases candidatas: 1) Ela trata a IA como estagiária assustada. 2) Você já perdeu tempo explicando o óbvio pra IA. 3) Tem gente usando IA há um ano do jeito errado. 4) A IA ficou mais esperta e você não percebeu. 5) Ninguém te contou que a IA cresceu.
-Por que a escolhida venceu: cria lacuna imediata (esperta em quê? percebeu o quê?) sem soar acusação direta, puxa pro corpo do vídeo.
+Emoçêo do gancho: vergonha de já ter percebido e nêo ter feito nada
+5 primeiras frases candidatas: 1) Ela trata a IA como estagiária assustada. 2) Você já perdeu tempo explicando o óbvio pra IA. 3) Tem gente usando IA há um ano do jeito errado. 4) A IA ficou mais esperta e você nêo percebeu. 5) Ninguém te contou que a IA cresceu.
+Por que a escolhida venceu: cria lacuna imediata (esperta em quê? percebeu o quê?) sem soar acusaçêo direta, puxa pro corpo do vídeo.
 Engajamento escolhido: escolha binária numerada
-Formato: confissão pessoal do autor + pergunta binária
+Formato: confissêo pessoal do autor + pergunta binária

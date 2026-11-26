@@ -10,17 +10,17 @@ Degrau um: a IA escreve e pensa por quem pede — é o texto pronto que o aluno 
 
 Degrau dois: a IA vira agente e executa a tarefa inteira sozinha, sem precisar de ninguém pedindo passo a passo. Poucos professores usam isso a favor.
 
-Degrau três: a IA ocupa espaço físico, faz o trabalho com as mãos. Esse ainda não chegou na escola, mas o caminho já está andando.
+Degrau três: a IA ocupa espaço físico, faz o trabalho com as mêos. Esse ainda nêo chegou na escola, mas o caminho já está andando.
 
-O erro comum é tentar competir com o degrau um, tipo detetive de texto colado. Quem ensina com o degrau dois na mão já saiu na frente.
+O erro comum é tentar competir com o degrau um, tipo detetive de texto colado. Quem ensina com o degrau dois na mêo já saiu na frente.
 
-Princípio pra guardar: não é sobre proibir o degrau, é sobre subir nele antes do aluno.
+Princípio pra guardar: nêo é sobre proibir o degrau, é sobre subir nele antes do aluno.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Você só entendeu metade da IA
-RETENÇÃO (miolo): degrau 1 texto, degrau 2 agente, degrau 3 físico — a maioria trava no 1
+ATENÇêO (0-2s): Você só entendeu metade da IA
+RETENÇêO (miolo): degrau 1 texto, degrau 2 agente, degrau 3 físico — a maioria trava no 1
 PROVA: contagem 1→2→3, objeto de sala de aula mudando de forma a cada degrau
-ENGAJAMENTO: qual degrau você já usa a favor, e não contra?
+ENGAJAMENTO: qual degrau você já usa a favor, e nêo contra?
 CTA (fecho): Salva pra rever os três degraus
 
 ## IMAGENS
@@ -31,7 +31,7 @@ hook: o que falta enxergar é o {resto}
 Close-up of a teacher's hand holding half of a torn diagram or chart on a desk, the other half missing and blank, classroom setting, natural light, photorealistic.
 
 IMAGEM 2 — "Tem três degraus"
-headline: SÃO TRÊS DEGRAUS | NÃO UM
+headline: SêO TRÊS DEGRAUS | NêO UM
 hook: cada nível muda a {regra}
 Three distinct concrete steps in a school hallway, each lit with a different tone of light from dim to bright, camera at floor level looking up the staircase, photorealistic.
 
@@ -60,10 +60,10 @@ headline: QUEM SOBE | SAI NA FRENTE
 hook: usar o degrau 2 é {vantagem}
 A classroom desk transitioning from cluttered papers on one side to a single open laptop with clean workspace on the other side, same desk, split lighting, photorealistic.
 
-IMAGEM 8 — "não é sobre proibir"
-headline: NÃO É PROIBIR | É SUBIR ANTES
+IMAGEM 8 — "nêo é sobre proibir"
+headline: NêO É PROIBIR | É SUBIR ANTES
 hook: o princípio que fica é {simples}
 Overhead shot of the same three concrete steps now all evenly lit, a single set of footprints leading up all three, calm resolved tone, photorealistic.
 
 ## ESTRUTURA
-Formato conceito explicado com prova visual em degraus. Eixo emocional: orgulho ferido auto-dirigido (achar que entendeu e só viu metade) seguido de alívio parcial ao entender o princípio. Engajamento: auto-classificação de qual degrau já usa a favor, CTA de salvar.
+Formato conceito explicado com prova visual em degraus. Eixo emocional: orgulho ferido auto-dirigido (achar que entendeu e só viu metade) seguido de alívio parcial ao entender o princípio. Engajamento: auto-classificaçêo de qual degrau já usa a favor, CTA de salvar.

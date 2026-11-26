@@ -1,12 +1,12 @@
 Tipo: autoridade
-Formato escolhido: demonstração
+Formato escolhido: demonstraçêo
 
 ### FALA
-Se você quer usar IA no seu próprio trabalho, comece olhando pra uma tarefa só: aquela que se repete toda semana e nunca some da sua lista. Pode ser responder a mesma pergunta de cliente, montar orçamento parecido, revisar o mesmo tipo de documento. Escreva o passo a passo dessa tarefa do jeito que você faz hoje, sem pular nada — é esse detalhe que uma ferramenta de IA precisa pra assumir a parte repetida por você. Você continua decidindo, revisando e assinando embaixo; a IA entra só na parte que consome seu tempo sem exigir seu julgamento. O princípio que fica: a IA não substitui a sua experiência, ela protege o tempo que a sua experiência merece.
+Se você quer usar IA no seu próprio trabalho, comece olhando pra uma tarefa só: aquela que se repete toda semana e nunca some da sua lista. Pode ser responder a mesma pergunta de cliente, montar orçamento parecido, revisar o mesmo tipo de documento. Escreva o passo a passo dessa tarefa do jeito que você faz hoje, sem pular nada — é esse detalhe que uma ferramenta de IA precisa pra assumir a parte repetida por você. Você continua decidindo, revisando e assinando embaixo; a IA entra só na parte que consome seu tempo sem exigir seu julgamento. O princípio que fica: a IA nêo substitui a sua experiência, ela protege o tempo que a sua experiência merece.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Comece olhando pra uma tarefa só, a que se repete toda semana.
-RETENÇÃO (miolo): escreva o passo a passo dessa tarefa do jeito que você faz hoje
+ATENÇêO (0–2s): Comece olhando pra uma tarefa só, a que se repete toda semana.
+RETENÇêO (miolo): escreva o passo a passo dessa tarefa do jeito que você faz hoje
 PROVA: você decide e assina embaixo, a IA entra só na parte repetida
 ENGAJAMENTO: a IA protege o tempo que sua experiência merece
 CTA (fecho): Salva esse vídeo e escreve o passo a passo da sua tarefa mais repetitiva.
@@ -44,7 +44,7 @@ A single gear turning quietly in the corner of an otherwise still desk scene, cl
 
 IMAGEM 7 — "o princípio" [síntese]
 headline: A IA PROTEGE | O TEMPO DA SUA EXPERIÊNCIA
-hook: não substitui, {protege}
+hook: nêo substitui, {protege}
 A glass dome protecting a small lit candle from the wind, close up, warm light
 
 IMAGEM 8 — "escreve o passo a passo" [fecho]
@@ -53,4 +53,4 @@ hook: comece {hoje mesmo}
 A bookmark placed in an open notebook at a fresh blank page, warm reading light
 
 ## ESTRUTURA
-Demonstração: autoridade construída ensinando como mapear uma tarefa repetitiva do próprio negócio pra entregar à IA, mantendo decisão e assinatura com a profissional. Fecha em princípio memorável e CTA de salvar — diferente do -alc (desmonta mito sem ensinar prática) e do -pro (nomeia curso como caminho formal depois de ver o princípio funcionar).
+Demonstraçêo: autoridade construída ensinando como mapear uma tarefa repetitiva do próprio negócio pra entregar à IA, mantendo decisêo e assinatura com a profissional. Fecha em princípio memorável e CTA de salvar — diferente do -alc (desmonta mito sem ensinar prática) e do -pro (nomeia curso como caminho formal depois de ver o princípio funcionar).

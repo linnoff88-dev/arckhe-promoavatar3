@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """FASE 1 (passo 1) — Detecta as ILHOTAS de voz do bruto com silencedetect (ffmpeg,
-energia de áudio: limites EXATOS, não os timestamps com jitter do Whisper) e propõe qual
+energia de áudio: limites EXATOS, nêo os timestamps com jitter do Whisper) e propõe qual
 ilhota conservar ficando com a ÚLTIMA TOMADA de cada frase.
 
 Por quê: os brutos costumam ter cada frase regravada 2-4 vezes + falsos começos +
@@ -17,7 +17,7 @@ Saída:
   - JSON (islands.json): lista de ilhotas com campo "keep" (bool) e faixas já com padding.
 
 Fluxo: revise a tabela, corrija os "keep" no JSON se for preciso (bloopers/tangentes que
-a heurística não pega), e passe-o para cut.py. SEMPRE verifique o resultado com verify-cut.py.
+a heurística nêo pega), e passe-o para cut.py. SEMPRE verifique o resultado com verify-cut.py.
 """
 import json, re, sys, subprocess, argparse
 from difflib import SequenceMatcher
@@ -47,15 +47,15 @@ def build_islands(media, noise, d, min_island):
     # Ilhota de voz = intervalo entre o fim de um silêncio e o início do seguinte.
     # Construímos a linha temporal das bordas.
     pts = []
-    # ponto inicial: se o áudio NÃO começa em silêncio, a voz arranca em 0
+    # ponto inicial: se o áudio NêO começa em silêncio, a voz arranca em 0
     cur = 0.0
     # Mesclar starts/ends em ordem
-    # Percorremos os silêncios na ordem de aparição
+    # Percorremos os silêncios na ordem de apariçêo
     sil = sorted(list(zip(starts, ["s"]*len(starts))) + list(zip(ends, ["e"]*len(ends))))
     islands = []
     speech_start = 0.0
     in_speech = True
-    # Reconstrução robusta: alternar usando starts/ends emparelhados
+    # Reconstruçêo robusta: alternar usando starts/ends emparelhados
     # silencedetect emite start e depois end; nós os emparelhamos sequencialmente
     pairs = []
     si = 0

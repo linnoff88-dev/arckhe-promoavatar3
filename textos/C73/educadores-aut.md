@@ -1,45 +1,45 @@
 Tipo: aut
-Formato escolhido: princípio ensinado / demonstração conceitual
+Formato escolhido: princípio ensinado / demonstraçêo conceitual
 
 ### FALA
 Parar de inventar mais uma prova é o primeiro passo pra parar de se afogar em plano de aula.
 
-Existe uma pergunta que quem resolve problema de verdade sempre faz antes de construir qualquer coisa: qual é a causa real disso, não o sintoma que aparece na sua frente.
+Existe uma pergunta que quem resolve problema de verdade sempre faz antes de construir qualquer coisa: qual é a causa real disso, nêo o sintoma que aparece na sua frente.
 
-Quando um aluno erra a mesma questão de novo, o sintoma é o erro. A causa pode ser outra — ele não entendeu o passo anterior, ou nem sabe o que a pergunta pede.
+Quando um aluno erra a mesma questêo de novo, o sintoma é o erro. A causa pode ser outra — ele nêo entendeu o passo anterior, ou nem sabe o que a pergunta pede.
 
 Se seu último plano de aula saiu antes de você perguntar isso pro aluno, esse princípio é pra você.
 
-O princípio é esse: antes de desenhar a solução, pergunte onde ele trava. A resposta dele decide o que você vai fazer, não o contrário.
+O princípio é esse: antes de desenhar a soluçêo, pergunte onde ele trava. A resposta dele decide o que você vai fazer, nêo o contrário.
 
 Salva esse vídeo pra revisar antes do seu próximo plano de aula.
 
-Quem pergunta antes de construir gasta menos tempo corrigindo o que não precisava existir.
+Quem pergunta antes de construir gasta menos tempo corrigindo o que nêo precisava existir.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): parar de inventar mais uma prova é o primeiro passo
-RETENÇÃO (miolo): sintoma não é causa — são coisas diferentes
-PROVA: pergunte onde ele trava antes de desenhar a solução
+ATENÇêO (0-2s): parar de inventar mais uma prova é o primeiro passo
+RETENÇêO (miolo): sintoma nêo é causa — sêo coisas diferentes
+PROVA: pergunte onde ele trava antes de desenhar a soluçêo
 ENGAJAMENTO: se seu plano saiu antes de perguntar, isso é pra você
 CTA (fecho): salva esse vídeo
 
 ## IMAGENS
-IMAGEM 1 — "Parar de inventar mais uma prova" [ATENÇÃO]
+IMAGEM 1 — "Parar de inventar mais uma prova" [ATENÇêO]
 headline: PARE DE | INVENTAR MAIS
 hook: o primeiro passo é {parar}
 A teacher's desk covered in stacked graded tests, a hand pausing mid-motion instead of reaching for another blank test, still moment, natural window light, no readable text.
 
-IMAGEM 2 — "que quem resolve problema de verdade" [RETENÇÃO]
+IMAGEM 2 — "que quem resolve problema de verdade" [RETENÇêO]
 headline: A PERGUNTA | ANTES DE CONSTRUIR
 hook: qual é a causa {real}
 A simple index card with a single plain question mark shape drawn on it, resting on an open notebook, minimalist composition, soft light, no readable text.
 
-IMAGEM 3 — "Quando um aluno erra a mesma" [RETENÇÃO]
+IMAGEM 3 — "Quando um aluno erra a mesma" [RETENÇêO]
 headline: SINTOMA | OU CAUSA
 hook: o erro repete, {mas por quê}
 Two overlapping notebook pages showing the same exercise attempted twice, subtle difference in handwriting pressure, close-up, natural light, no readable text.
 
-IMAGEM 4 — "ele não entendeu o passo anterior" [RETENÇÃO]
+IMAGEM 4 — "ele nêo entendeu o passo anterior" [RETENÇêO]
 headline: UM PASSO | ANTES
 hook: a trava pode estar {atrás}
 A staircase built from stacked open books, one step visibly missing in the middle, symbolic simple composition, soft even light, no readable text.
@@ -65,4 +65,4 @@ hook: {menos tempo} corrigindo o que sobrou
 An empty classroom at the end of the day, chairs neatly stacked, soft late afternoon light through the windows, calm resolved mood, no readable text.
 
 ## ESTRUTURA
-Formato princípio ensinado. Gatilho emocional: alívio negado (corrigir sem fim sem nunca resolver a causa). Retenção pela distinção sintoma x causa real, sem estudo de caso inventado. Engajamento por auto-classificação ("isso é pra você" se o plano saiu sem ouvir o aluno). CTA de salvar. Fecho entrega o princípio repetível, não a ordem.
+Formato princípio ensinado. Gatilho emocional: alívio negado (corrigir sem fim sem nunca resolver a causa). Retençêo pela distinçêo sintoma x causa real, sem estudo de caso inventado. Engajamento por auto-classificaçêo ("isso é pra você" se o plano saiu sem ouvir o aluno). CTA de salvar. Fecho entrega o princípio repetível, nêo a ordem.

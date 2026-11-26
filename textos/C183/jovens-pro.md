@@ -1,12 +1,12 @@
 Tipo: pro
-Formato escolhido: direção (dor → consequência → primeiro passo)
+Formato escolhido: direçêo (dor → consequência → primeiro passo)
 
 ### FALA
-Sem experiência? Então comece a construir a sua.
+Sem experiência? Entêo comece a construir a sua.
 
 Toda vez que você abre a IA do zero, perde o mesmo tempo explicando o seu projeto, o que já foi feito, o que falta.
 
-E quanto mais você usa, mais você repete. Isso não melhora sozinho.
+E quanto mais você usa, mais você repete. Isso nêo melhora sozinho.
 
 O primeiro passo é pequeno e é de hoje: escolhe um projeto pequeno seu e cria uma pasta com um arquivo dizendo o objetivo, as regras e onde você parou.
 
@@ -17,14 +17,14 @@ Quem monta o lugar para de pedir e começa a continuar.
 Escreve nos comentários: qual é a primeira coisa que vai entrar nesse arquivo esta semana?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "SEM EXPERIÊNCIA? ENTÃO COMECE A CONSTRUIR A SUA"
-RETENÇÃO (miolo): a repetição que não melhora sozinha, até o passo de hoje
+ATENÇêO (0–2s): "SEM EXPERIÊNCIA? ENTêO COMECE A CONSTRUIR A SUA"
+RETENÇêO (miolo): a repetiçêo que nêo melhora sozinha, até o passo de hoje
 PROVA: a página única sendo escrita — quem sou / o que faço / como quero
 ENGAJAMENTO: "escreve o que vai entrar no seu arquivo esta semana"
 CTA (fecho): "comenta o seu compromisso"
 
 ## IMAGENS
-IMAGEM 1 — "sem experiência? então comece a" [tensão]
+IMAGEM 1 — "sem experiência? entêo comece a" [tensêo]
 headline: CONSTRUIR | FORA DO PAPEL
 hook: o que muda com {um arquivo}
 a young person's nearly empty resume on a desk beside a single organized project folder, strong contrast, photographic, no text, no lettering
@@ -35,7 +35,7 @@ hook: explicando tudo de {novo}
 a clock on a wall with the same hour circled in chalk again and again, photographic, no text, no lettering
 
 IMAGEM 3 — "e quanto mais você usa"
-headline: NÃO MELHORA | SOZINHO
+headline: NêO MELHORA | SOZINHO
 hook: quanto mais usa, mais {repete}
 a treadmill in an empty room, running, going nowhere, photographic, no text, no lettering
 
@@ -55,4 +55,4 @@ hook: escreve o seu {compromisso} da semana
 an open notebook with an empty checklist and a pen resting across it, first box about to be ticked, photographic, no text, no lettering
 
 ## ESTRUTURA
-Direção: gancho → dor da repetição → consequência (não melhora sozinho) → primeiro passo nomeado de hoje → frase repetível → compromisso público.
+Direçêo: gancho → dor da repetiçêo → consequência (nêo melhora sozinho) → primeiro passo nomeado de hoje → frase repetível → compromisso público.

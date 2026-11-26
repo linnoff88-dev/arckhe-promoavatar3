@@ -4,27 +4,27 @@ Formato escolhido: desmontagem de erro
 ## 5 GANCHOS CANDIDATOS
 1. Todo mundo com mais de 40 comete o mesmo erro com IA.
 2. Você tá usando o ChatGPT como se ele fosse um estagiário burro.
-3. O erro não é não saber IA. É perguntar do jeito errado.
-4. Quem tem 25 anos de profissão erra a IA de um jeito específico.
+3. O erro nêo é nêo saber IA. É perguntar do jeito errado.
+4. Quem tem 25 anos de profissêo erra a IA de um jeito específico.
 5. Sua experiência tá sendo desperdiçada num prompt de três palavras.
-(escolhido: nº 5 — motivo: nomeia com precisão o erro concreto [prompt de três palavras], carrega vergonha auto-dirigida sem atacar ninguém, e abre espaço pra ensinar algo demonstrável.)
+(escolhido: nº 5 — motivo: nomeia com precisêo o erro concreto [prompt de três palavras], carrega vergonha auto-dirigida sem atacar ninguém, e abre espaço pra ensinar algo demonstrável.)
 
 ### FALA
 Sua experiência tá sendo desperdiçada num prompt de três palavras.
-Isso é o erro mais comum de quem tem trinta anos de profissão e seis meses de IA.
+Isso é o erro mais comum de quem tem trinta anos de profissêo e seis meses de IA.
 Você escreve "faz um contrato pra mim" e espera um milagre.
-Só que quem tem estrada não trabalha assim com um estagiário novo.
+Só que quem tem estrada nêo trabalha assim com um estagiário novo.
 Você explica o contexto, o histórico do cliente, o que já deu errado antes.
 Faz isso com a IA e o resultado muda completamente.
 Em vez de "faz um contrato", você diz o tipo de cliente, o risco que te preocupa, o tom que você usa há vinte anos.
-Isso não é aprender tecnologia do zero.
+Isso nêo é aprender tecnologia do zero.
 É ensinar pra IA o que você já sabe fazer de olhos fechados.
 O princípio é esse: quanto mais contexto de experiência você dá, melhor a resposta fica.
 Salva esse vídeo e testa isso hoje com uma tarefa que você já domina.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): SUA EXPERIÊNCIA | DESPERDIÇADA EM 3 PALAVRAS
-RETENÇÃO (miolo): a comparação prompt curto vs prompt com contexto de experiência, mostrando a virada de resultado
+ATENÇêO (0–2s): SUA EXPERIÊNCIA | DESPERDIÇADA EM 3 PALAVRAS
+RETENÇêO (miolo): a comparaçêo prompt curto vs prompt com contexto de experiência, mostrando a virada de resultado
 PROVA: exemplo lado a lado "faz um contrato pra mim" vs prompt detalhado com contexto real
 ENGAJAMENTO: salva o vídeo e testa com uma tarefa que você já domina
 CTA (fecho): salva esse vídeo agora
@@ -66,8 +66,8 @@ headline: TIPO DE CLIENTE | RISCO | TOM DE VOZ
 hook: os três elementos que faltam em {noventa por cento} dos prompts
 Three small labeled wooden blocks arranged in a row on a table, each block plain and unmarked but distinctly separated, warm directional light, realistic still life photography, no text on blocks.
 
-IMAGEM 8 — "Isso não é aprender tecnologia"
-headline: NÃO É APRENDER | DO ZERO
+IMAGEM 8 — "Isso nêo é aprender tecnologia"
+headline: NêO É APRENDER | DO ZERO
 hook: é ensinar a IA o que você já sabe fazer de {olhos fechados}
 A pair of hands (cropped at wrist) confidently shaping clay on a pottery wheel without looking down, eyes-level framing suggesting expertise, realistic photography, warm studio light.
 
@@ -82,4 +82,4 @@ hook: escolhe uma tarefa que você já domina e {aplica agora}
 A bookmark ribbon placed inside a well-used notebook, marking a specific page, soft natural light from a window, realistic photography, no text visible.
 
 ## ESTRUTURA
-Formato desmontagem de erro: parte de um erro específico e reconhecível (prompt curto demais) e mostra o antes/depois de corrigir com contexto de experiência. Eixo emocional: vergonha auto-dirigida (perceber que desperdiça o próprio conhecimento), sem atacar ninguém. Retenção por prova concreta (o exemplo de prompt ruim vs prompt bom). Engajamento por compromisso: salvar e testar com uma tarefa real, fechando num princípio repetível.
+Formato desmontagem de erro: parte de um erro específico e reconhecível (prompt curto demais) e mostra o antes/depois de corrigir com contexto de experiência. Eixo emocional: vergonha auto-dirigida (perceber que desperdiça o próprio conhecimento), sem atacar ninguém. Retençêo por prova concreta (o exemplo de prompt ruim vs prompt bom). Engajamento por compromisso: salvar e testar com uma tarefa real, fechando num princípio repetível.

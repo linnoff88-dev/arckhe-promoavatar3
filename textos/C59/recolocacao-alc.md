@@ -2,11 +2,11 @@ Tipo: alcance
 Formato escolhido: mito versus realidade
 
 ### FALA
-Quem perde o emprego acha que precisa virar programador pra recomeçar. Isso é mito. O que ninguém te conta é que a experiência que você já tem — anos entendendo clientes, prazos, o que dá errado numa entrega — vale mais agora do que antes, porque virou matéria-prima pra IA. Você não precisa aprender a programar: precisa juntar o que já sabe da sua profissão com alguém que entende de tecnologia, e construir junto uma versão mais moderna do trabalho que você já faz. A parte técnica é dele. A experiência é sua. E isso rende mais rápido do que recomeçar do zero numa área que você nem domina. Recomeço não é apagar o que você sabe — é atualizar.
+Quem perde o emprego acha que precisa virar programador pra recomeçar. Isso é mito. O que ninguém te conta é que a experiência que você já tem — anos entendendo clientes, prazos, o que dá errado numa entrega — vale mais agora do que antes, porque virou matéria-prima pra IA. Você nêo precisa aprender a programar: precisa juntar o que já sabe da sua profissêo com alguém que entende de tecnologia, e construir junto uma versêo mais moderna do trabalho que você já faz. A parte técnica é dele. A experiência é sua. E isso rende mais rápido do que recomeçar do zero numa área que você nem domina. Recomeço nêo é apagar o que você sabe — é atualizar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Quem perde o emprego acha que precisa virar programador. Isso é mito.
-RETENÇÃO (miolo): a experiência virou matéria-prima pra IA — vale mais agora, não menos
+ATENÇêO (0–2s): Quem perde o emprego acha que precisa virar programador. Isso é mito.
+RETENÇêO (miolo): a experiência virou matéria-prima pra IA — vale mais agora, nêo menos
 PROVA: anos entendendo clientes, prazos, erros de entrega — conhecimento que nenhum curso rápido substitui
 ENGAJAMENTO: qual foi o erro mais repetido no seu antigo trabalho?
 CTA (fecho): Comenta aí: qual erro mais se repetia no seu trabalho antigo?
@@ -19,7 +19,7 @@ An old printed resume sitting on an empty office chair, packed moving boxes besi
 
 IMAGEM 2 — "Isso é mito" [virada]
 headline: ISSO É | MITO
-hook: o que trava não é {a falta de código}
+hook: o que trava nêo é {a falta de código}
 A single red marker line struck diagonally across a printed page on a table, close up, no readable text
 
 IMAGEM 3 — "a experiência que você já tem" [prova]
@@ -42,10 +42,10 @@ headline: RENDE MAIS RÁPIDO | DO QUE RECOMEÇAR DO ZERO
 hook: o atalho que {já existe}
 A single footpath through a field with a visible shortcut worn diagonally across the grass, morning light, no text
 
-IMAGEM 7 — "recomeço não é apagar" [fecho]
-headline: RECOMEÇO NÃO É APAGAR | É ATUALIZAR
+IMAGEM 7 — "recomeço nêo é apagar" [fecho]
+headline: RECOMEÇO NêO É APAGAR | É ATUALIZAR
 hook: a pergunta que fica: {o que travava}?
 An old photograph being placed gently next to a new blank one on a table, side by side, warm light, no text
 
 ## ESTRUTURA
-Mito versus realidade: a virada é desmontar a crença de que recolocação exige aprender a programar, revelando que a experiência de profissão é o ativo raro. Sem citar curso, comunidade ou produto; termina em pergunta pros comentários, diferente do -aut (que ensina um teste em 3 passos) e do -pro (que nomeia a solução e chama pro inema.club).
+Mito versus realidade: a virada é desmontar a crença de que recolocaçêo exige aprender a programar, revelando que a experiência de profissêo é o ativo raro. Sem citar curso, comunidade ou produto; termina em pergunta pros comentários, diferente do -aut (que ensina um teste em 3 passos) e do -pro (que nomeia a soluçêo e chama pro inema.club).

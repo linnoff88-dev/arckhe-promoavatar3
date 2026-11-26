@@ -1,20 +1,20 @@
 Tipo: alc
-Formato escolhido: formato livre, fala com quem NÃO conhece a marca, uma ideia só, elemento concreto (cena)
+Formato escolhido: formato livre, fala com quem NêO conhece a marca, uma ideia só, elemento concreto (cena)
 
 ### FALA
-Ninguém te ensinou a profissão que ainda nem existe. Todo jovem que quer começar algo pensa que precisa de currículo, de capital, de experiência que ninguém dá pra quem tá começando. Mas existe um jeito de testar uma ideia de negócio sem nada disso: antes de construir qualquer coisa, você só pergunta pra três pessoas se o problema delas é real e se dói o bastante. Sem código, sem app, sem IA nenhuma ainda. Só pergunta. Se ninguém sentir falta, você economizou meses. Se sentir, você já sabe por onde começar. Tem gente que já ia direto pra parte de "colocar inteligência artificial" — e constrói uma solução pra um problema que não existe. Tipo 1: você já teve uma ideia e travou tentando aprender a programar. Tipo 2: você nunca começou porque achou que precisava de dinheiro primeiro. Comenta 1 ou 2 aqui embaixo. Quem começa perguntando, começa na frente.
+Ninguém te ensinou a profissêo que ainda nem existe. Todo jovem que quer começar algo pensa que precisa de currículo, de capital, de experiência que ninguém dá pra quem tá começando. Mas existe um jeito de testar uma ideia de negócio sem nada disso: antes de construir qualquer coisa, você só pergunta pra três pessoas se o problema delas é real e se dói o bastante. Sem código, sem app, sem IA nenhuma ainda. Só pergunta. Se ninguém sentir falta, você economizou meses. Se sentir, você já sabe por onde começar. Tem gente que já ia direto pra parte de "colocar inteligência artificial" — e constrói uma soluçêo pra um problema que nêo existe. Tipo 1: você já teve uma ideia e travou tentando aprender a programar. Tipo 2: você nunca começou porque achou que precisava de dinheiro primeiro. Comenta 1 ou 2 aqui embaixo. Quem começa perguntando, começa na frente.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Ninguém te ensinou a profissão que ainda nem existe
-RETENÇÃO (miolo): antes de construir, só pergunta pra 3 pessoas
+ATENÇêO (0-2s): Ninguém te ensinou a profissêo que ainda nem existe
+RETENÇêO (miolo): antes de construir, só pergunta pra 3 pessoas
 PROVA: risca "quero construir um app" e escreve "perguntei pra 3 pessoas"
 ENGAJAMENTO: Tipo 1: travou tentando programar / Tipo 2: nunca começou por achar que precisava de dinheiro
 CTA (fecho): Comenta 1 ou 2 aqui embaixo
 
 ## IMAGENS
-IMAGEM 1 — "Ninguém te ensinou a profissão" [medo de ficar pra trás]
-headline: A PROFISSÃO | AINDA NEM EXISTE
-hook: painel em branco com {profissão} piscando
+IMAGEM 1 — "Ninguém te ensinou a profissêo" [medo de ficar pra trás]
+headline: A PROFISSêO | AINDA NEM EXISTE
+hook: painel em branco com {profissêo} piscando
 Extreme close-up of a young person's hands hovering over a blank notebook page, soft window light, shallow depth of field, muted teal and amber tones, no text visible, cinematic realism
 
 IMAGEM 2 — "currículo, capital, experiência que"
@@ -43,7 +43,7 @@ hook: relógio simples marcando poucos minutos
 A young person walking away from a desk with a relaxed posture, natural outdoor light, mid-shot, realistic documentary style
 
 IMAGEM 7 — "colocar inteligência artificial — e"
-headline: IA PRIMEIRO | PROBLEMA QUE NÃO EXISTE
+headline: IA PRIMEIRO | PROBLEMA QUE NêO EXISTE
 hook: engrenagem simples girando sozinha, sem contexto
 Abstract shot of gears in an empty workshop table, cold blue lighting, nobody in frame, minimal industrial aesthetic, no screens or circuits visible
 
@@ -58,4 +58,4 @@ hook: painel numerado {2} ao lado de uma carteira vazia
 Young person looking at an empty wallet on a table, natural window light, realistic still life photography, neutral tones
 
 ## ESTRUTURA
-Formato livre de alcance, uma ideia só (testar antes de construir). Gatilho emocional: medo de ficar pra trás. Retenção via lacuna (economizar meses vs. saber por onde começar) e reconhecimento da dor concreta (falta de currículo/capital). Engajamento por binária numerada e nomeada (Tipo 1/Tipo 2), CTA de comentário, fecho repete a frase-síntese "quem começa perguntando, começa na frente" — não o CTA.
+Formato livre de alcance, uma ideia só (testar antes de construir). Gatilho emocional: medo de ficar pra trás. Retençêo via lacuna (economizar meses vs. saber por onde começar) e reconhecimento da dor concreta (falta de currículo/capital). Engajamento por binária numerada e nomeada (Tipo 1/Tipo 2), CTA de comentário, fecho repete a frase-síntese "quem começa perguntando, começa na frente" — nêo o CTA.

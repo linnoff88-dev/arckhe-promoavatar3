@@ -1,12 +1,12 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
-Você tá sem resposta há semanas, e o curso de IA que comprou pra acelerar isso não trouxe o retorno que precisava. Se continuar mandando o mesmo currículo do mesmo jeito, vai continuar recebendo o mesmo silêncio — porque o que mudou não foi o seu esforço, foi o que o mercado passou a pedir. O primeiro passo não é fazer outro curso. É pegar o currículo que você já tem hoje e reescrever UMA experiência trocando nome de ferramenta por resultado concreto. Escreve aqui embaixo qual experiência você vai reescrever.
+Você tá sem resposta há semanas, e o curso de IA que comprou pra acelerar isso nêo trouxe o retorno que precisava. Se continuar mandando o mesmo currículo do mesmo jeito, vai continuar recebendo o mesmo silêncio — porque o que mudou nêo foi o seu esforço, foi o que o mercado passou a pedir. O primeiro passo nêo é fazer outro curso. É pegar o currículo que você já tem hoje e reescrever UMA experiência trocando nome de ferramenta por resultado concreto. Escreve aqui embaixo qual experiência você vai reescrever.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "SEM RESPOSTA | HÁ SEMANAS?"
-RETENÇÃO (miolo): a virada de "mesmo currículo, mesmo silêncio" pra "reescrever uma experiência" segura até o primeiro passo
+ATENÇêO (0-2s): "SEM RESPOSTA | HÁ SEMANAS?"
+RETENÇêO (miolo): a virada de "mesmo currículo, mesmo silêncio" pra "reescrever uma experiência" segura até o primeiro passo
 PROVA: uma experiência do currículo reescrita trocando ferramenta por resultado
 ENGAJAMENTO: compromisso público — qual experiência vai reescrever
 CTA: "Escreve aqui embaixo o que você vai reescrever"
@@ -17,9 +17,9 @@ headline: SEM RESPOSTA | HÁ SEMANAS?
 hook: o {silêncio} repetido tem uma causa que dá pra ajustar
 A person checking an empty inbox on a laptop repeatedly, tired but composed expression, realistic home office.
 
-IMAGEM 2 — "o curso não trouxe o retorno"
-headline: O CURSO | NÃO TROUXE RETORNO?
-hook: {curso feito} sem ajuste no currículo não muda o resultado sozinho
+IMAGEM 2 — "o curso nêo trouxe o retorno"
+headline: O CURSO | NêO TROUXE RETORNO?
+hook: {curso feito} sem ajuste no currículo nêo muda o resultado sozinho
 An old course certificate sitting beside an unchanged resume file, muted realistic still life.
 
 IMAGEM 3 — "continuar mandando o mesmo currículo"
@@ -39,7 +39,7 @@ A hand editing a resume line on a laptop, replacing a tool name with a described
 
 IMAGEM 6 — "escreve aqui embaixo qual experiência"
 headline: ESCREVE AQUI | O QUE VOCÊ VAI REESCREVER
-hook: nomear a {experiência} é o que transforma intenção em currículo novo
+hook: nomear a {experiência} é o que transforma intençêo em currículo novo
 Close-up of hands typing a short comment on a phone, warm everyday realism.
 
 ### ESTRUTURA

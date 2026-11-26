@@ -1,5 +1,5 @@
 Tipo: autoridade
-Formato escolhido: demonstração passo a passo (cena de pergunta feita ao filho, mostrando o método, não declarando)
+Formato escolhido: demonstraçêo passo a passo (cena de pergunta feita ao filho, mostrando o método, nêo declarando)
 
 ### FALA
 Seu filho chega com uma dúvida de dever de casa.
@@ -18,15 +18,15 @@ Ele erra, refaz, chega numa resposta que é dele.
 
 Levou três minutos a mais. Só isso.
 
-Mas esses três minutos são o que nenhuma IA vai fazer no lugar dele.
+Mas esses três minutos sêo o que nenhuma IA vai fazer no lugar dele.
 
-Não é sobre ser contra a tecnologia. É sobre quem pensa primeiro: ele, ou a tela.
+Nêo é sobre ser contra a tecnologia. É sobre quem pensa primeiro: ele, ou a tela.
 
-Toda dúvida que o filho traz é uma chance de ensinar a pensar, não só de dar a resposta.
+Toda dúvida que o filho traz é uma chance de ensinar a pensar, nêo só de dar a resposta.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): SEU FILHO CHEGA COM UMA DÚVIDA — E AGORA?
-RETENÇÃO (miolo): dois caminhos concretos (dar a resposta vs devolver a pergunta) demonstrados em cena
+ATENÇêO (0–2s): SEU FILHO CHEGA COM UMA DÚVIDA — E AGORA?
+RETENÇêO (miolo): dois caminhos concretos (dar a resposta vs devolver a pergunta) demonstrados em cena
 PROVA: a sequência de perguntas ("o que você já tentou", "e se fosse ao contrário") como método replicável
 ENGAJAMENTO: qual dos dois caminhos você usou da última vez que seu filho travou?
 CTA (fecho): próxima dúvida, teste o segundo caminho
@@ -39,7 +39,7 @@ A child standing in a doorway holding an open homework notebook, looking up expe
 
 IMAGEM 2 — "Você dá a resposta, ele copia" [vergonha auto-dirigida]
 headline: CAMINHO 1 | RESPOSTA PRONTA
-hook: copiar é rápido, mas não deixa {rastro}
+hook: copiar é rápido, mas nêo deixa {rastro}
 Close-up of a hand copying an answer directly from a parent's finger pointing at a page, mechanical and fast, cool detached lighting
 
 IMAGEM 3 — "Você devolve a pergunta" [alívio negado]
@@ -49,7 +49,7 @@ A parent's hand gently pushing a notebook back across the table toward the child
 
 IMAGEM 4 — "Ele trava, ótimo" [alívio negado]
 headline: ELE TRAVA | É ALI QUE COMEÇA
-hook: travar não é falha, é o {atrito} necessário
+hook: travar nêo é falha, é o {atrito} necessário
 A child pausing mid-thought, pencil hovering over paper, visible concentration, soft light emphasizing the pause not the failure
 
 IMAGEM 5 — "E se fosse ao contrário" [pertencimento]
@@ -73,4 +73,4 @@ hook: a resposta rápida tem custo: {quem decide}
 Split composition: a glowing phone screen on one side, a child's thoughtful face lit by natural window light on the other, visual tension between the two
 
 ### ESTRUTURA
-Gancho emocional: pertencimento — cena comum de qualquer casa, todo pai reconhece o momento. Retenção: demonstra o método em cena real (pergunta por pergunta), não declara teoria. Engajamento: auto-classificação (qual caminho você usou da última vez). Última frase repetível porque vira regra de bolso aplicável na próxima dúvida do filho.
+Gancho emocional: pertencimento — cena comum de qualquer casa, todo pai reconhece o momento. Retençêo: demonstra o método em cena real (pergunta por pergunta), nêo declara teoria. Engajamento: auto-classificaçêo (qual caminho você usou da última vez). Última frase repetível porque vira regra de bolso aplicável na próxima dúvida do filho.

@@ -1,12 +1,12 @@
 Tipo: promocional
-Formato escolhido: dor → consequência → solução → benefício → CTA
+Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você passou anos construindo um conhecimento que hoje corre o risco de virar peso morto, só porque ninguém te mostrou como usar IA em cima dele. A consequência é séria: enquanto você hesita achando que precisa "aprender tecnologia do zero", gente com metade da sua experiência está usando IA pra atender mais gente, organizar mais rápido e cobrar melhor por menos esforço. Isso não é falta de capacidade sua — é que ninguém te explicou que a IA não troca o que você sabe, ela multiplica. Por isso a trilha de IA do seu perfil no inema.club existe: você entra com a experiência que já tem, e sai sabendo aplicar IA pra fazer sozinho o que antes precisava de equipe — atendimento, conteúdo, dados, proposta, tudo com o Nei e a Tiza acompanhando o caminho. O resultado é o mesmo conhecimento que você já tinha, agora rendendo mais, com menos esforço repetitivo. Sua experiência vale mais quando é multiplicada pela IA — comece pela trilha de IA do seu perfil no inema.club.
+Você passou anos construindo um conhecimento que hoje corre o risco de virar peso morto, só porque ninguém te mostrou como usar IA em cima dele. A consequência é séria: enquanto você hesita achando que precisa "aprender tecnologia do zero", gente com metade da sua experiência está usando IA pra atender mais gente, organizar mais rápido e cobrar melhor por menos esforço. Isso nêo é falta de capacidade sua — é que ninguém te explicou que a IA nêo troca o que você sabe, ela multiplica. Por isso a trilha de IA do seu perfil no inema.club existe: você entra com a experiência que já tem, e sai sabendo aplicar IA pra fazer sozinho o que antes precisava de equipe — atendimento, conteúdo, dados, proposta, tudo com o Nei e a Tiza acompanhando o caminho. O resultado é o mesmo conhecimento que você já tinha, agora rendendo mais, com menos esforço repetitivo. Sua experiência vale mais quando é multiplicada pela IA — comece pela trilha de IA do seu perfil no inema.club.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Anos de conhecimento correndo o risco de virar peso morto.
-RETENÇÃO (miolo): enquanto você hesita, gente com metade da sua experiência já usa IA e cobra melhor
+ATENÇêO (0–2s): Anos de conhecimento correndo o risco de virar peso morto.
+RETENÇêO (miolo): enquanto você hesita, gente com metade da sua experiência já usa IA e cobra melhor
 PROVA: tela dividida, uma pessoa só operando atendimento, conteúdo, dados e proposta — o que antes era trabalho de equipe
 ENGAJAMENTO: o mesmo conhecimento que você já tinha, agora rendendo mais
 CTA (fecho): A trilha de IA do seu perfil no inema.club.
@@ -27,12 +27,12 @@ headline: METADE DA EXPERIÊNCIA | JÁ USA IA
 hook: cobrando {melhor}, por menos esforço
 Two desks side by side, one cluttered and dim, the other bright with a single open laptop glowing, contrast composition
 
-IMAGEM 4 — "não é falta de capacidade sua" [alívio]
-headline: NÃO É FALTA | DE CAPACIDADE SUA
+IMAGEM 4 — "nêo é falta de capacidade sua" [alívio]
+headline: NêO É FALTA | DE CAPACIDADE SUA
 hook: era só faltar quem {mostrasse}
 A closed door with warm light spilling from underneath it, inviting but not yet opened, minimal composition
 
-IMAGEM 5 — "a trilha de IA do seu perfil existe" [solução nomeada]
+IMAGEM 5 — "a trilha de IA do seu perfil existe" [soluçêo nomeada]
 headline: A TRILHA DE IA | DO SEU PERFIL
 hook: você entra com a {experiência} que já tem
 An open pathway of stepping stones leading toward soft light in the distance, calm and clear direction, no readable text
@@ -44,7 +44,7 @@ A laptop screen split into four active simple panels representing conversation, 
 
 IMAGEM 7 — "com o Nei e a Tiza acompanhando" [prova social]
 headline: COM ACOMPANHAMENTO | DOS GESTORES DA COMUNIDADE
-hook: você não caminha {sozinho}
+hook: você nêo caminha {sozinho}
 Two chairs positioned side by side facing the same direction, warm collaborative light, no faces visible
 
 IMAGEM 8 — "o mesmo conhecimento, agora rendendo mais" [benefício]
@@ -58,4 +58,4 @@ hook: comece pela trilha do seu perfil em {inema.club}
 A single signpost with one arrow pointing forward along a quiet sunlit path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor (conhecimento virando peso morto) → consequência (concorrência com metade da experiência já usando IA) → solução nomeada (trilha de IA do seu perfil no inema.club) → benefício (mesmo conhecimento rendendo mais) → CTA único e comercial, com prova social (Nei e Tiza). Diferente do -alc, que não vende nada e fecha em pergunta, e do -aut, que ensina um princípio sem citar produto.
+Dor (conhecimento virando peso morto) → consequência (concorrência com metade da experiência já usando IA) → soluçêo nomeada (trilha de IA do seu perfil no inema.club) → benefício (mesmo conhecimento rendendo mais) → CTA único e comercial, com prova social (Nei e Tiza). Diferente do -alc, que nêo vende nada e fecha em pergunta, e do -aut, que ensina um princípio sem citar produto.

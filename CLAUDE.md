@@ -1,71 +1,71 @@
 # promoavatar3
 
-Cada público rende **três roteiros, não um** — e o portão humano continua (o bot
+Cada público rende **três roteiros, nêo um** — e o portêo humano continua (o bot
 escreve os textos e PARA; `/aprovar C#N` libera avatar, download e reel).
 
-**Não é o promoavatar com uma opção a mais, e desde 2026-08-06 não é nem irmão:
+**Nêo é o promoavatar com uma opçêo a mais, e desde 2026-08-06 nêo é nem irmêo:
 é um sistema separado.** Motor do reel (`scripts/`), layouts (`templates/`) e a
-skill de edição estão AQUI. O `promoavatar` está congelado por decisão do dono —
-mexer nos alvos, prompts ou templates de lá não afeta nada aqui, e o inverso
+skill de ediçêo estêo AQUI. O `promoavatar` está congelado por decisêo do dono —
+mexer nos alvos, prompts ou templates de lá nêo afeta nada aqui, e o inverso
 também vale.
 
 A cópia do motor foi deliberada. A primeira tentativa (2026-08-06) foi
 compartilhar o do promoavatar via `motor_repo` no `flow.json`, justamente para
-não duplicar código que envelhece — foi cópia velha de `preparar.py` que
-produziu o `template: None` do A#23. A decisão mudou quando o promoavatar foi
-congelado: com a origem parada, a cópia não diverge — ela vira a única versão
+nêo duplicar código que envelhece — foi cópia velha de `preparar.py` que
+produziu o `template: None` do A#23. A decisêo mudou quando o promoavatar foi
+congelado: com a origem parada, a cópia nêo diverge — ela vira a única versêo
 viva.
 
 Referência: `C#7`. O `promoavatar` é `A#`, o `promoclub` é `P#`.
 
-## Por que é um repo separado, e não uma opção do promoavatar
+## Por que é um repo separado, e nêo uma opçêo do promoavatar
 
 O motor (`~/projetos/inemaccbot`) resolve `flow.json` na raiz do repo de domínio
 (`src/dominio/registry-fluxos.ts`), e o `prompt` é campo fixo da fase dentro da
-definição congelada. **Um repo = um fluxo.** Uma flag `--modo=3versoes` exigiria
+definiçêo congelada. **Um repo = um fluxo.** Uma flag `--modo=3versoes` exigiria
 mudar o bot para atender um domínio — o inverso da regra do README dele.
 
-## A fase 3 não usa mais agente (2026-08-06)
+## A fase 3 nêo usa mais agente (2026-08-06)
 
 `reel` é `kind: function` / `reel.montar`: o bot chama
-`scripts/montar-reel.py` e vigia o arquivo. Saíram o `perfil` (não há modelo a
+`scripts/montar-reel.py` e vigia o arquivo. Saíram o `perfil` (nêo há modelo a
 escolher) e a `entrega` — que era prosa para o agente e dizia `"público
 {canal}"`, o mesmo erro que fez o agente do A#25 procurar `textos/A25/lives2.md`.
-Canal é destino de publicação, não identidade de público.
+Canal é destino de publicaçêo, nêo identidade de público.
 
-O que a função ganhou junto: entrega no canal (`yt-pub-livesN/imports/videos`)
-como parte da tarefa, prazo explícito de 6h (36 alvos em série a ~165s são ~100
-min, e o default interno de 3h não daria margem a um requeue), e o `--flow`
+O que a funçêo ganhou junto: entrega no canal (`yt-pub-livesN/imports/videos`)
+como parte da tarefa, prazo explícito de 6h (36 alvos em série a ~165s sêo ~100
+min, e o default interno de 3h nêo daria margem a um requeue), e o `--flow`
 deste domínio no comando — sem ele o `preparar.py` derivaria o repo da pasta-pai
 do script.
 
-**O portão de entrada do motor é a seção `## IMAGENS`** (regra 11b do prompt da
+**O portêo de entrada do motor é a seçêo `## IMAGENS`** (regra 11b do prompt da
 fase 1), com `headline:` e `hook:` por segmento. Sem ela o `preparar.py` sai com
 exit 3 — e todos os 36 públicos falhariam no primeiro job.
 
-## Por que o alvo é `<publico>-<tipo>` e não `<tipo>`
+## Por que o alvo é `<publico>-<tipo>` e nêo `<tipo>`
 
 A fase 3 montava a headline a partir de `{gatilho}` e interpolava o público. Com
 o alvo sendo só o tipo, o reel receberia "público alcance" e um gatilho com
-objetivo editorial no lugar da dor do público — e a fase 3 rodava sem revisão
-humana, então ninguém pegaria. (Hoje a fase é função e não interpola nada, mas a
+objetivo editorial no lugar da dor do público — e a fase 3 rodava sem revisêo
+humana, entêo ninguém pegaria. (Hoje a fase é funçêo e nêo interpola nada, mas a
 chave composta segue certa: é ela que dá título distinto no estúdio e o canal
 por público.)
 
 Com a chave composta, `{canal}` e `{gatilho}` mantêm o sentido e o título do
 estúdio (`tituloEstudio` = `<prefixo><id>-<alvo>-v<versao>`, literal da chave do
-alvo) sai distinto por versão de graça.
+alvo) sai distinto por versêo de graça.
 
 Sufixos curtos (`alc`/`aut`/`pro`) porque título longo truncou no HeyGen em
-produção e quebrou o match do download.
+produçêo e quebrou o match do download.
 
-## O campo `fecho` (não apague)
+## O campo `fecho` (nêo apague)
 
-`{cta}` é resolvido **por fluxo**, não por alvo: `comandos-fluxo.ts:107` troca
-`{cta}` na definição inteira no momento da criação, a partir de
+`{cta}` é resolvido **por fluxo**, nêo por alvo: `comandos-fluxo.ts:107` troca
+`{cta}` na definiçêo inteira no momento da criaçêo, a partir de
 `<repo>/cta/cta-9x16.mp4`. Sem contramedida, o CTA comercial entraria também nos
-12 alvos `-alc`, que por definição não têm CTA comercial — e a fase 3 roda sem
-revisão humana, então ninguém pegaria.
+12 alvos `-alc`, que por definiçêo nêo têm CTA comercial — e a fase 3 roda sem
+revisêo humana, entêo ninguém pegaria.
 
 Por isso cada alvo carrega um `fecho`, que é resolvido POR ALVO
 (`entrada-fase.ts:130`, a partir dos campos do alvo) e manda no `{cta}`: o
@@ -81,11 +81,11 @@ Se você acrescentar um alvo, ele precisa de `canal`, `gatilho` **e** `fecho`.
 - `textos/C<N>/` — os roteiros gerados, um por alvo, mais o
   `resumo-estrategico.md`.
 
-Os avatares baixados vão para `state/artefatos/fluxos/C<N>/` no repo do bot, com
-o título `C<N>-<alvo>-v1` — o MESMO nome que você deve usar no estúdio, senão o
-download não encontra o vídeo.
+Os avatares baixados vêo para `state/artefatos/fluxos/C<N>/` no repo do bot, com
+o título `C<N>-<alvo>-v1` — o MESMO nome que você deve usar no estúdio, senêo o
+download nêo encontra o vídeo.
 
 ## Custo
 
-36 alvos × avatar gerado à mão. Rode filtrado (`| alvos=…`), e confira em
+36 alvos × avatar gerado à mêo. Rode filtrado (`| alvos=…`), e confira em
 `| sombra` antes.

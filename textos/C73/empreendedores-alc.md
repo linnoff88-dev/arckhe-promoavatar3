@@ -2,11 +2,11 @@ Tipo: alc
 Formato escolhido: fala direta pra câmera, ideia única, cena concreta de contraste
 
 ### FALA
-Todo negócio que morre por causa de IA morre pela mesma razão: construiu antes de perguntar. Você já viu isso: alguém gasta semanas montando um "assistente inteligente" pro cliente, lança, e ninguém usa. Não é a tecnologia que falhou. É que ninguém perguntou pra três pessoas reais se aquilo resolvia alguma coisa que elas pagariam pra resolver. Repara na diferença: de um lado, um quadro cheio de setas, IA, automação, funil. Do outro lado, uma pergunta simples mandada no WhatsApp pra três clientes: "isso te ajudaria?". O segundo é mais chato de fazer. E é o único que funciona. Se você tá pensando em construir alguma coisa agora, me diz nos comentários: você já perguntou pra alguém, ou já tá construindo?
+Todo negócio que morre por causa de IA morre pela mesma razêo: construiu antes de perguntar. Você já viu isso: alguém gasta semanas montando um "assistente inteligente" pro cliente, lança, e ninguém usa. Nêo é a tecnologia que falhou. É que ninguém perguntou pra três pessoas reais se aquilo resolvia alguma coisa que elas pagariam pra resolver. Repara na diferença: de um lado, um quadro cheio de setas, IA, automaçêo, funil. Do outro lado, uma pergunta simples mandada no WhatsApp pra três clientes: "isso te ajudaria?". O segundo é mais chato de fazer. E é o único que funciona. Se você tá pensando em construir alguma coisa agora, me diz nos comentários: você já perguntou pra alguém, ou já tá construindo?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): todo negócio que morre por IA morre do mesmo jeito
-RETENÇÃO (miolo): ninguém perguntou antes de construir
+ATENÇêO (0-2s): todo negócio que morre por IA morre do mesmo jeito
+RETENÇêO (miolo): ninguém perguntou antes de construir
 PROVA: quadro cheio de setas x pergunta simples no whatsapp pra 3 clientes
 ENGAJAMENTO: comenta aqui — você já perguntou pra alguém, ou já tá construindo?
 CTA (fecho): comenta: perguntou ou construiu
@@ -39,7 +39,7 @@ Close-up of a smartphone resting on a wooden table showing a plain chat bubble i
 
 IMAGEM 6 — "o segundo é mais chato de"
 headline: É MAIS CHATO | E É O ÚNICO QUE FUNCIONA
-hook: mão escrevendo em {caderno}
+hook: mêo escrevendo em {caderno}
 Close-up of a hand writing with a pen in a plain notebook on a kitchen table, early morning light, unglamorous and real setting, no embedded text
 
 IMAGEM 7 — "se você tá pensando em"
@@ -53,4 +53,4 @@ hook: dois caminhos se abrindo em {escolha}
 Wide shot of two paths diverging on a wooden floor, one leading toward a window with daylight, the other toward a cluttered desk, symbolic but literal composition, no embedded text
 
 ## ESTRUTURA
-Formato livre falado direto à câmera com cortes de cena concreta; gatilho emocional único: medo de ficar pra trás (construir errado e perder tempo/dinheiro). Retenção via contraste visual repetido (quadro de setas x pergunta simples) e nomeação do sentimento não formulado ("não é a tecnologia que falhou"). Engajamento por binária numerada e nomeada falada e escrita: "perguntou ou construiu". Fecho pede só o comentário, sem promessa de continuação.
+Formato livre falado direto à câmera com cortes de cena concreta; gatilho emocional único: medo de ficar pra trás (construir errado e perder tempo/dinheiro). Retençêo via contraste visual repetido (quadro de setas x pergunta simples) e nomeaçêo do sentimento nêo formulado ("nêo é a tecnologia que falhou"). Engajamento por binária numerada e nomeada falada e escrita: "perguntou ou construiu". Fecho pede só o comentário, sem promessa de continuaçêo.

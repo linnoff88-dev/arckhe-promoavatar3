@@ -1,31 +1,31 @@
 Tipo: alcance
 Formato escolhido: erro comum
-Ganchos descartados: 1) "Você sabe usar IA, mas não sabe construir com ela" — quebra a regra de não afirmação que já se basta, e soa acusação genérica. 2) "Seu colega mais novo não é mais esperto que você" — bom gatilho de dor mas revela o assunto cedo demais, sem lacuna real. 3) "A maioria confunde testar ferramenta com saber IA" — afirmação completa, não abre pergunta. 4) "Tem uma diferença que ninguém te falou" — clichê de curso, viola regra de gancho vago proibido.
+Ganchos descartados: 1) "Você sabe usar IA, mas nêo sabe construir com ela" — quebra a regra de nêo afirmaçêo que já se basta, e soa acusaçêo genérica. 2) "Seu colega mais novo nêo é mais esperto que você" — bom gatilho de dor mas revela o assunto cedo demais, sem lacuna real. 3) "A maioria confunde testar ferramenta com saber IA" — afirmaçêo completa, nêo abre pergunta. 4) "Tem uma diferença que ninguém te falou" — clichê de curso, viola regra de gancho vago proibido.
 
 ### FALA
-Testar ferramenta de IA não é saber trabalhar com IA. Tem gente usando ChatGPT todo dia e travada no mesmo lugar há um ano. Enquanto isso, o colega mais novo entrega em duas horas o que você leva dois dias pra fazer. A diferença não é a ferramenta que ele usa. É que ele aprendeu a montar alguma coisa que funciona do início ao fim — um processo, uma automação, um sistema pequeno que resolve um problema de verdade. Você pode continuar só testando prompt solto. Ou pode aprender a construir. Quem constrói vira insubstituível. Quem só testa, vira reposição.
+Testar ferramenta de IA nêo é saber trabalhar com IA. Tem gente usando ChatGPT todo dia e travada no mesmo lugar há um ano. Enquanto isso, o colega mais novo entrega em duas horas o que você leva dois dias pra fazer. A diferença nêo é a ferramenta que ele usa. É que ele aprendeu a montar alguma coisa que funciona do início ao fim — um processo, uma automaçêo, um sistema pequeno que resolve um problema de verdade. Você pode continuar só testando prompt solto. Ou pode aprender a construir. Quem constrói vira insubstituível. Quem só testa, vira reposiçêo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): TESTAR IA NÃO É SABER USAR IA
-RETENÇÃO (miolo): a diferença não é a ferramenta — é o que ele sabe fazer com ela
-PROVA: tela mostrando uma automação sendo montada passo a passo, reduzindo uma tarefa repetitiva
+ATENÇêO (0-2s): TESTAR IA NêO É SABER USAR IA
+RETENÇêO (miolo): a diferença nêo é a ferramenta — é o que ele sabe fazer com ela
+PROVA: tela mostrando uma automaçêo sendo montada passo a passo, reduzindo uma tarefa repetitiva
 ENGAJAMENTO: comenta aqui se você testa ferramenta ou constrói alguma coisa com ela
 CTA (fecho): para de testar. Comece a construir.
 
 ### IMAGENS
-IMAGEM 1 — "Testar ferramenta de IA não é" [ATENÇÃO]
-headline: TESTAR NÃO É | CONSTRUIR
-hook: você já testou {vinte} ferramentas e não terminou nenhum projeto
+IMAGEM 1 — "Testar ferramenta de IA nêo é" [ATENÇêO]
+headline: TESTAR NêO É | CONSTRUIR
+hook: você já testou {vinte} ferramentas e nêo terminou nenhum projeto
 prompt: A cluttered desk with a laptop showing dozens of browser tabs open, all identical chatbot icons repeated, next to it an empty notebook with a single unfinished sentence and a pen resting on top, harsh overhead light, shallow depth of field, photographic realism, no embedded text
 
-IMAGEM 2 — "Tem gente usando ChatGPT todo dia" [RETENÇÃO]
+IMAGEM 2 — "Tem gente usando ChatGPT todo dia" [RETENÇêO]
 headline: UM ANO | NO MESMO LUGAR
 hook: um ano inteiro no mesmo lugar apesar do {uso diário}
 prompt: A calendar on a wall with 365 identical checkmarks in a straight unchanging line, no progress markers, dust settling on the desk below it, muted office lighting, documentary photography style, no embedded text
 
-IMAGEM 3 — "colega mais novo entrega em duas horas" [RETENÇÃO]
+IMAGEM 3 — "colega mais novo entrega em duas horas" [RETENÇêO]
 headline: DUAS HORAS | CONTRA DOIS DIAS
-hook: a distância entre vocês dois não é {idade}
+hook: a distância entre vocês dois nêo é {idade}
 prompt: Two identical desks side by side from a top-down angle, one covered in scattered loose papers and an empty coffee cup, the other clean with a single small working prototype device sitting finished in the center, stark lighting contrast between the two halves, no embedded text
 
 IMAGEM 4 — "montar alguma coisa que funciona" [PROVA]

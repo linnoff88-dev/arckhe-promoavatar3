@@ -3,11 +3,11 @@ Formato escolhido: erro comum
 
 ### FALA
 
-O erro não é não saber IA. É outro.
+O erro nêo é nêo saber IA. É outro.
 
 O erro é achar que só especialista pode orientar o filho nisso.
 
-Você não precisa programar nada.
+Você nêo precisa programar nada.
 
 Seu filho vai precisar de alguém que já mandou uma IA trabalhar sozinha numa tarefa — organizar estudo, resolver o repetitivo — pra saber separar o que é útil do que é atalho perigoso.
 
@@ -21,27 +21,27 @@ Filho que só vê o pai proibindo aprende a esconder.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "O ERRO NÃO É NÃO SABER IA | É OUTRO"
-RETENÇÃO (miolo): a lacuna é "qual é o erro de verdade" — aberta na primeira linha, fecha em "o erro é achar que só especialista pode orientar o filho nisso".
-PROVA: split de tela — de um lado uma lista de tarefas manuscrita riscada à mão, do outro a mesma lista marcada como concluída por um comando simples de IA, no mesmo quadro.
+ATENÇêO (0–2s): "O ERRO NêO É NêO SABER IA | É OUTRO"
+RETENÇêO (miolo): a lacuna é "qual é o erro de verdade" — aberta na primeira linha, fecha em "o erro é achar que só especialista pode orientar o filho nisso".
+PROVA: split de tela — de um lado uma lista de tarefas manuscrita riscada à mêo, do outro a mesma lista marcada como concluída por um comando simples de IA, no mesmo quadro.
 ENGAJAMENTO: "Se classifica: time 1, você já orientou seu filho nisso; time 2, você nunca chegou perto desse assunto."
 CTA (fecho): Comenta time 1 ou time 2 agora.
 
 ### IMAGENS
 
-IMAGEM 1 — "O erro não é não saber" [vergonha]
-headline: O ERRO NÃO É NÃO SABER IA | É OUTRO
+IMAGEM 1 — "O erro nêo é nêo saber" [vergonha]
+headline: O ERRO NêO É NêO SABER IA | É OUTRO
 hook: qual é o {erro} de verdade que ninguém nomeia
 A parent sitting at a kitchen table late at night, laptop closed in front of them, hands folded, a child's homework folder open and untouched beside it, the room otherwise dark except one lamp, an unfinished expression of hesitation, no on-screen text.
 
 IMAGEM 2 — "O erro é achar que só especialista"
-headline: NÃO PRECISA SER ESPECIALISTA | PRECISA TESTAR UMA VEZ
+headline: NêO PRECISA SER ESPECIALISTA | PRECISA TESTAR UMA VEZ
 hook: o que muda quando alguém {testa} antes de proibir
 A cracked reading glasses lens resting on top of a thick technical manual, the manual pushed aside, replaced by a simple handwritten sticky note on a phone screen, contrast between complexity and simplicity, no lettering in scene.
 
-IMAGEM 3 — "Você não precisa programar nada"
-headline: PROGRAMAR NÃO É O PONTO | MANDAR TRABALHAR É
-hook: o que sobra quando tiram a {desculpa} de não saber código
+IMAGEM 3 — "Você nêo precisa programar nada"
+headline: PROGRAMAR NêO É O PONTO | MANDAR TRABALHAR É
+hook: o que sobra quando tiram a {desculpa} de nêo saber código
 Two hands typing a short plain-language request into a phone, no code visible, the phone propped against a coffee mug on a cluttered home office desk, natural window light, ordinary domestic setting, no text overlays.
 
 IMAGEM 4 — "alguém que já mandou uma IA trabalhar"
@@ -61,4 +61,4 @@ A parent and a teenager side by side at the same table, each looking at their ow
 
 ### ESTRUTURA
 
-Vergonha (não saber orientar, medo de parecer atrasado) sustenta o vídeo; retenção fecha nomeando o erro real (achar que precisa ser especialista); engajamento é auto-classificação "time 1 ou time 2" falada explicitamente. Diferente do -alc (medo do futuro) e do -pro (orgulho de gerar valor) — aqui a tensão é a competência do próprio pai/mãe, não a do filho.
+Vergonha (nêo saber orientar, medo de parecer atrasado) sustenta o vídeo; retençêo fecha nomeando o erro real (achar que precisa ser especialista); engajamento é auto-classificaçêo "time 1 ou time 2" falada explicitamente. Diferente do -alc (medo do futuro) e do -pro (orgulho de gerar valor) — aqui a tensêo é a competência do próprio pai/mêe, nêo a do filho.

@@ -4,35 +4,35 @@ Formato escolhido: dor específica → consequência → primeiro passo
 ### FALA
 Você fica tarde da noite tentando aprender IA e cochila no meio do vídeo.
 
-Rotina dupla não deixa espaço pra decorar mais uma técnica que muda toda semana.
+Rotina dupla nêo deixa espaço pra decorar mais uma técnica que muda toda semana.
 
 E se você continuar só correndo atrás do prompt certo, vai ficar sempre um passo atrás de quem também tá correndo atrás disso.
 
 Mas tem uma coisa que você já sabe fazer, que ninguém te ensinou e você nunca decora, porque já é seu: enxergar o problema de uma pessoa antes dela nem terminar de falar.
 
-Isso é o que dá autonomia de verdade quando a ferramenta muda de novo. Não o prompt.
+Isso é o que dá autonomia de verdade quando a ferramenta muda de novo. Nêo o prompt.
 
-O primeiro passo não é abrir mais um curso de prompt.
+O primeiro passo nêo é abrir mais um curso de prompt.
 
 É pegar um problema real de alguém perto de você essa semana e escrever, num papel só, qual é a dor, quem sente, e o que teria que acontecer pra resolver.
 
 Escreve nos comentários qual problema você vai mapear essa semana.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): você cochila tentando aprender IA de madrugada
-RETENÇÃO (miolo): rotina dupla não deixa espaço — e não precisa deixar
-PROVA: caçar prompt na tela vs papel com dor → pessoa → processo escrito à mão
+ATENÇêO (0-2s): você cochila tentando aprender IA de madrugada
+RETENÇêO (miolo): rotina dupla nêo deixa espaço — e nêo precisa deixar
+PROVA: caçar prompt na tela vs papel com dor → pessoa → processo escrito à mêo
 ENGAJAMENTO: escreve nos comentários qual problema você vai mapear essa semana
 CTA (fecho): escreve nos comentários
 
 ## IMAGENS
-IMAGEM 1 — "Você fica tarde da noite" [tensão]
+IMAGEM 1 — "Você fica tarde da noite" [tensêo]
 headline: COCHILANDO NO | MEIO DO VÍDEO
 hook: tentar decorar {técnica} nova toda semana cansa
 A phone screen glowing in a dark bedroom, propped against a pillow, playing a paused tutorial video, while a hand rests limp beside it mid-scroll, eyes-closed exhaustion implied through composition, blue screen light against dark room
 
-IMAGEM 2 — "Rotina dupla não deixa"
-headline: A ROTINA DUPLA | NÃO PARA
+IMAGEM 2 — "Rotina dupla nêo deixa"
+headline: A ROTINA DUPLA | NêO PARA
 hook: entre a casa e o trabalho, sobra pouco pro {aprendizado}
 A kitchen counter at night with a laundry basket, a work bag, and a closed laptop stacked together, single overhead light casting long shadows, sense of accumulated tasks with no space left
 
@@ -56,8 +56,8 @@ headline: AUTONOMIA DE | VERDADE
 hook: o que sustenta quando a {ferramenta} muda de novo
 A single sturdy wooden root system illustration-style object (a real gnarled tree root on a table) staying still while paper airplanes labeled with nothing, just blank, fly chaotically past it in a blurred motion trail, symbolic stability vs churn
 
-IMAGEM 7 — "primeiro passo não é abrir"
-headline: NÃO É MAIS | UM CURSO
+IMAGEM 7 — "primeiro passo nêo é abrir"
+headline: NêO É MAIS | UM CURSO
 hook: o {primeiro passo} cabe numa folha só
 A hand pushing a stack of course certificates and printouts to the side of a table, clearing space for a single blank sheet of paper and a pen in the center, deliberate decisive motion, natural window light
 

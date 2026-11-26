@@ -1,12 +1,12 @@
 Tipo: pro
-Formato escolhido: direção (dor → consequência → primeiro passo)
+Formato escolhido: direçêo (dor → consequência → primeiro passo)
 
 ### FALA
-Você não precisa entender de tecnologia. Precisa disto.
+Você nêo precisa entender de tecnologia. Precisa disto.
 
-Toda vez que você abre a IA do zero, perde o mesmo tempo explicando quem você é, quais são as suas contas, como você gosta que explique.
+Toda vez que você abre a IA do zero, perde o mesmo tempo explicando quem você é, quais sêo as suas contas, como você gosta que explique.
 
-E quanto mais você usa, mais você repete. Isso não melhora sozinho.
+E quanto mais você usa, mais você repete. Isso nêo melhora sozinho.
 
 O primeiro passo é pequeno e é de hoje: escreve num papel ou num arquivo três coisas: quem você é, no que precisa de ajuda e como gosta que te expliquem.
 
@@ -17,14 +17,14 @@ Quem monta o lugar para de pedir e começa a continuar.
 Escreve nos comentários: qual é a primeira coisa que vai entrar nesse arquivo esta semana?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "VOCÊ NÃO PRECISA ENTENDER DE TECNOLOGIA. PRECISA DISTO"
-RETENÇÃO (miolo): a repetição que não melhora sozinha, até o passo de hoje
+ATENÇêO (0–2s): "VOCÊ NêO PRECISA ENTENDER DE TECNOLOGIA. PRECISA DISTO"
+RETENÇêO (miolo): a repetiçêo que nêo melhora sozinha, até o passo de hoje
 PROVA: a página única sendo escrita — quem sou / o que faço / como quero
 ENGAJAMENTO: "escreve o que vai entrar no seu arquivo esta semana"
 CTA (fecho): "comenta o seu compromisso"
 
 ## IMAGENS
-IMAGEM 1 — "você não precisa entender de" [tensão]
+IMAGEM 1 — "você nêo precisa entender de" [tensêo]
 headline: MEMÓRIA | FORA DO PAPEL
 hook: o que muda com {um arquivo}
 an elderly person's reading glasses resting on a neatly organized household folder of bills, kitchen table, morning light, photographic, no text, no lettering
@@ -35,7 +35,7 @@ hook: explicando tudo de {novo}
 a clock on a wall with the same hour circled in chalk again and again, photographic, no text, no lettering
 
 IMAGEM 3 — "e quanto mais você usa"
-headline: NÃO MELHORA | SOZINHO
+headline: NêO MELHORA | SOZINHO
 hook: quanto mais usa, mais {repete}
 a treadmill in an empty room, running, going nowhere, photographic, no text, no lettering
 
@@ -55,4 +55,4 @@ hook: escreve o seu {compromisso} da semana
 an open notebook with an empty checklist and a pen resting across it, first box about to be ticked, photographic, no text, no lettering
 
 ## ESTRUTURA
-Direção: gancho → dor da repetição → consequência (não melhora sozinho) → primeiro passo nomeado de hoje → frase repetível → compromisso público.
+Direçêo: gancho → dor da repetiçêo → consequência (nêo melhora sozinho) → primeiro passo nomeado de hoje → frase repetível → compromisso público.

@@ -1,4 +1,4 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
@@ -6,12 +6,12 @@ Currículo ignorado de novo. E de novo. Isso cansa mais do que qualquer prova de
 Se você continuar mandando o mesmo currículo genérico pra todo lugar, o resultado vai continuar o mesmo — silêncio.
 A consequência de insistir nisso é ficar competindo com milhares de currículo igual ao seu, na pilha de ninguém olha.
 O primeiro passo é escolher UMA vaga que você realmente quer, e produzir UM exemplo pequeno do trabalho que ela pede — mesmo sem ser contratado ainda.
-Isso já te tira da pilha genérica. Não resolve tudo, mas muda o jogo dessa vaga específica.
+Isso já te tira da pilha genérica. Nêo resolve tudo, mas muda o jogo dessa vaga específica.
 Comenta aqui qual vaga você vai escolher pra fazer isso essa semana. Esse é seu compromisso.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): currículo ignorado de novo cansa mais que prova
-RETENÇÃO (miolo): currículo genérico compete com milhares iguais
+ATENÇêO (0-2s): currículo ignorado de novo cansa mais que prova
+RETENÇêO (miolo): currículo genérico compete com milhares iguais
 PROVA: um exemplo pequeno tira você da pilha
 ENGAJAMENTO: comenta qual vaga você escolhe essa semana
 CTA (fecho): assume o compromisso nos comentários

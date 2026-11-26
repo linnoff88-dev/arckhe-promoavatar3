@@ -4,34 +4,34 @@ Formato escolhido: consequência inesperada
 ### FALA
 Imagina você em 2027 ainda dependendo inteiramente do salário fixo, enquanto outra mulher na sua mesma rotina corrida montou uma renda extra usando IA em horários que ela mesma escolheu.
 
-Não é sobre ter mais talento. É sobre ter testado antes.
+Nêo é sobre ter mais talento. É sobre ter testado antes.
 
 Quem esperar sobrar tempo perfeito continua exatamente onde está. Quem usa o tempo picado que já tem começa a construir autonomia aos poucos.
 
-O primeiro passo não é abrir um negócio: é escolher, essa semana, uma habilidade sua e testar se uma IA ajuda a transformar ela em algo pequeno e vendável.
+O primeiro passo nêo é abrir um negócio: é escolher, essa semana, uma habilidade sua e testar se uma IA ajuda a transformar ela em algo pequeno e vendável.
 
 Escreve aqui embaixo qual habilidade você escolheu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "SALÁRIO FIXO | OU RENDA EXTRA CONSTRUÍDA COM IA"
-RETENÇÃO (miolo): testar antes é o que diferencia, não talento
+ATENÇêO (0–2s): "SALÁRIO FIXO | OU RENDA EXTRA CONSTRUÍDA COM IA"
+RETENÇêO (miolo): testar antes é o que diferencia, nêo talento
 PROVA: renda extra construída em horários próprios
 ENGAJAMENTO: compromisso público — "qual habilidade você escolheu"
 CTA (fecho): "comenta agora"
 
 ## IMAGENS
-IMAGEM 1 — "imagina você em 2027 ainda" [tensão]
+IMAGEM 1 — "imagina você em 2027 ainda" [tensêo]
 headline: SALÁRIO FIXO | OU RENDA EXTRA
 hook: o mesmo {tempo}, resultados diferentes
 Two identical calendars side by side, one blank and repetitive, the other with small extra entries marked in color, split composition
 
-IMAGEM 2 — "não é sobre ter mais" [retenção]
-headline: NÃO É TALENTO | É TER TESTADO ANTES
+IMAGEM 2 — "nêo é sobre ter mais" [retençêo]
+headline: NêO É TALENTO | É TER TESTADO ANTES
 hook: {começar} pesa mais que talento
 A single seed already sprouting next to an unopened seed packet, symbolic contrast, warm light
 
 IMAGEM 3 — "quem esperar sobrar tempo perfeito" [virada]
-headline: ESPERAR O TEMPO PERFEITO | NÃO CONSTRÓI NADA
+headline: ESPERAR O TEMPO PERFEITO | NêO CONSTRÓI NADA
 hook: o {tempo ideal} nunca chega sozinho
 An empty chair by a window with a closed notebook, waiting posture implied, quiet light
 
@@ -40,7 +40,7 @@ headline: TEMPO PICADO | CONSTRÓI AUTONOMIA
 hook: pequenos {momentos} somados
 A phone propped up during a short break, notes being taken quickly, natural candid light
 
-IMAGEM 5 — "o primeiro passo não é" [ação]
+IMAGEM 5 — "o primeiro passo nêo é" [açêo]
 headline: O PRIMEIRO PASSO | É TESTAR UMA HABILIDADE
 hook: escolher {algo} que você já sabe fazer
 A handwritten list of personal skills on paper, one item circled, natural light

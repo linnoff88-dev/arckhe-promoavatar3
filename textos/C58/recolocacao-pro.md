@@ -1,13 +1,13 @@
 Tipo: promocional
-Formato escolhido: dor → consequência → solução → benefício → CTA
+Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Perder o emprego ou querer mudar de área mexe com a confiança de qualquer pessoa, e o caminho mais comum é mandar currículo atrás de currículo, esperando alguém decidir seu valor. Isso demora, cansa, e nem sempre reflete o que você realmente sabe fazer. Existe outro caminho, que poucos consideram: usar a experiência que você já tem — de anos de trabalho num setor, numa função — pra construir, junto de alguém que entende de IA, uma primeira solução prática pra um problema real desse setor. Não é abrir empresa nem virar programador da noite pro dia. É dar um primeiro passo prático, mostrando na prática o que você sabe fazer, em vez de só descrever num papel. O benefício é retomar controle sobre sua trajetória, com algo concreto nas mãos. Se quiser dar esse primeiro passo, a trilha de IA do seu perfil no inema.club é por onde começar.
+Perder o emprego ou querer mudar de área mexe com a confiança de qualquer pessoa, e o caminho mais comum é mandar currículo atrás de currículo, esperando alguém decidir seu valor. Isso demora, cansa, e nem sempre reflete o que você realmente sabe fazer. Existe outro caminho, que poucos consideram: usar a experiência que você já tem — de anos de trabalho num setor, numa funçêo — pra construir, junto de alguém que entende de IA, uma primeira soluçêo prática pra um problema real desse setor. Nêo é abrir empresa nem virar programador da noite pro dia. É dar um primeiro passo prático, mostrando na prática o que você sabe fazer, em vez de só descrever num papel. O benefício é retomar controle sobre sua trajetória, com algo concreto nas mêos. Se quiser dar esse primeiro passo, a trilha de IA do seu perfil no inema.club é por onde começar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Perder o emprego ou mudar de área mexe com a confiança de qualquer pessoa.
-RETENÇÃO (miolo): mandar currículo atrás de currículo demora e nem sempre reflete o que você sabe
-PROVA: existe outro caminho — usar a experiência pra construir uma primeira solução prática
+ATENÇêO (0–2s): Perder o emprego ou mudar de área mexe com a confiança de qualquer pessoa.
+RETENÇêO (miolo): mandar currículo atrás de currículo demora e nem sempre reflete o que você sabe
+PROVA: existe outro caminho — usar a experiência pra construir uma primeira soluçêo prática
 ENGAJAMENTO: mostrar na prática o que sabe fazer, em vez de só descrever num papel
 CTA (fecho): Trilha de IA do seu perfil no inema.club.
 
@@ -32,19 +32,19 @@ headline: EXISTE OUTRO CAMINHO | QUE POUCOS CONSIDERAM
 hook: usar {a experiência que você já tem}
 A single unmarked side path branching off a crowded main road, wide shot, symbolic alternative
 
-IMAGEM 5 — "construir uma primeira solução prática" [solução nomeada]
-headline: UMA PRIMEIRA SOLUÇÃO PRÁTICA | JUNTO DE QUEM ENTENDE DE IA
+IMAGEM 5 — "construir uma primeira soluçêo prática" [soluçêo nomeada]
+headline: UMA PRIMEIRA SOLUÇêO PRÁTICA | JUNTO DE QUEM ENTENDE DE IA
 hook: pra um {problema real} do setor
 Two hands shaping a small object together on a workbench, collaborative craft, warm light
 
-IMAGEM 6 — "não é abrir empresa" [alívio]
-headline: NÃO É ABRIR EMPRESA | NEM VIRAR PROGRAMADOR
+IMAGEM 6 — "nêo é abrir empresa" [alívio]
+headline: NêO É ABRIR EMPRESA | NEM VIRAR PROGRAMADOR
 hook: é dar {um primeiro passo prático}
 A single small step stone placed at the start of a longer path, modest and clear, morning light
 
 IMAGEM 7 — "retomar controle sobre sua trajetória" [benefício]
 headline: RETOMAR CONTROLE | SOBRE SUA TRAJETÓRIA
-hook: com {algo concreto nas mãos}
+hook: com {algo concreto nas mêos}
 An open hand holding a small finished object, symbolic of tangible result, warm light
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
@@ -53,4 +53,4 @@ hook: o primeiro passo está em {inema.club}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 
 ## ESTRUTURA
-Dor → consequência → solução nomeada → benefício → CTA: nomeia a construção de uma primeira solução prática como alternativa ao ciclo de currículos, fecha com CTA pra trilha. Difere do -alc (reformula a pergunta sem solução) e do -aut (ensina inventário de experiência sem vender).
+Dor → consequência → soluçêo nomeada → benefício → CTA: nomeia a construçêo de uma primeira soluçêo prática como alternativa ao ciclo de currículos, fecha com CTA pra trilha. Difere do -alc (reformula a pergunta sem soluçêo) e do -aut (ensina inventário de experiência sem vender).

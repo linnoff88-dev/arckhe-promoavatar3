@@ -1,5 +1,5 @@
 Tipo: autoridade
-Formato escolhido: demonstração de método com princípio final
+Formato escolhido: demonstraçêo de método com princípio final
 
 ### FALA
 Você mandou cem currículos e ninguém respondeu.
@@ -10,8 +10,8 @@ Isso que você acabou de escrever é processo — e processo é o que uma empres
 O princípio: quem sabe transformar experiência em processo escrito entra por uma porta que currículo nenhum abre.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): CEM CURRÍCULOS E NINGUÉM RESPONDEU
-RETENÇÃO (miolo): escrever a tarefa que você fazia de cabeça em passos
+ATENÇêO (0-2s): CEM CURRÍCULOS E NINGUÉM RESPONDEU
+RETENÇêO (miolo): escrever a tarefa que você fazia de cabeça em passos
 PROVA: isso que você escreveu é processo, o que falta pra dirigir um sistema de IA
 ENGAJAMENTO: qual tarefa do seu último emprego você faria de cabeça sem pensar?
 CTA (fecho): comenta a tarefa que você escreveria em passos agora
@@ -27,22 +27,22 @@ headline: UMA TAREFA | QUE VOCÊ FAZIA DE COR
 hook: aquilo que virava automático no {trabalho} antigo, sem nem perceber
 A hand hovering over a blank sheet of paper, pen ready, desk otherwise empty, focused daylight.
 
-IMAGEM 3 — "escreve em passos" [construção]
+IMAGEM 3 — "escreve em passos" [construçêo]
 headline: O QUE OLHAVA | O QUE DECIDIA
 hook: transformar hábito silencioso em {sequência} visível de decisões
 Close-up of a numbered list being written by hand, three steps already visible, ink still wet on the page.
 
-IMAGEM 4 — "isso é processo" [nomeação]
+IMAGEM 4 — "isso é processo" [nomeaçêo]
 headline: ISSO QUE VOCÊ ESCREVEU | É PROCESSO
 hook: a experiência virou algo que um {sistema} consegue seguir
 A single completed handwritten flow diagram pinned to a corkboard, well-lit, no other papers around it.
 
-IMAGEM 5 — "porta que currículo não abre" [princípio]
-headline: UMA PORTA | QUE CURRÍCULO NÃO ABRE
-hook: quem escreve {processo} entra onde formação passada não decide mais
+IMAGEM 5 — "porta que currículo nêo abre" [princípio]
+headline: UMA PORTA | QUE CURRÍCULO NêO ABRE
+hook: quem escreve {processo} entra onde formaçêo passada nêo decide mais
 A narrow open doorway with warm light coming from inside, contrasted against a dim corridor, no figure in frame.
 
 ### ESTRUTURA
 Gatilho emocional: desgaste acumulado (cem currículos) transformado em método concreto de virada.
-Retenção: guia passo a passo do exercício antes de revelar o motivo (processo = o que empresas precisam).
+Retençêo: guia passo a passo do exercício antes de revelar o motivo (processo = o que empresas precisam).
 Engajamento: pede a tarefa pessoal específica de cada espectador, gerando resposta única.

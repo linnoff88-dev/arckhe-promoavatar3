@@ -4,24 +4,24 @@ Formato escolhido: desmontagem de erro — pega o hábito comum ("peço pra IA m
 ### FALA
 Você pergunta. Tem gente que manda a IA trabalhar.
 
-Se você usa IA pra "melhorar seu currículo", você acha que já está fazendo o máximo que dá. Não está. Você está usando 20% do que a ferramenta faz.
+Se você usa IA pra "melhorar seu currículo", você acha que já está fazendo o máximo que dá. Nêo está. Você está usando 20% do que a ferramenta faz.
 
-Repara na diferença: quando você pede "melhora meu currículo", a IA reescreve o que já existe. Ela não sai procurando vaga. Não filtra empresa. Não decide nada. Ela só devolve texto mais bonito pro mesmo problema.
+Repara na diferença: quando você pede "melhora meu currículo", a IA reescreve o que já existe. Ela nêo sai procurando vaga. Nêo filtra empresa. Nêo decide nada. Ela só devolve texto mais bonito pro mesmo problema.
 
-Agora o outro modo: você dá o objetivo — "pesquisa vagas que combinam com meu perfil e me diz por quê" — e um agente de IA vai lá sozinho, cruza a vaga com o que você tem, filtra o que não serve, e volta com uma lista pronta, não um texto pronto.
+Agora o outro modo: você dá o objetivo — "pesquisa vagas que combinam com meu perfil e me diz por quê" — e um agente de IA vai lá sozinho, cruza a vaga com o que você tem, filtra o que nêo serve, e volta com uma lista pronta, nêo um texto pronto.
 
-A diferença não tá na IA. As duas usam o mesmo motor. A diferença tá em quem aprendeu a dar o comando certo: um pede resposta, o outro pede execução.
+A diferença nêo tá na IA. As duas usam o mesmo motor. A diferença tá em quem aprendeu a dar o comando certo: um pede resposta, o outro pede execuçêo.
 
 Isso já dá pra testar hoje, com qualquer IA que você já usa: em vez de "melhora meu currículo", escreve "pesquisa 5 vagas que combinam comigo e me diz por que cada uma serve". Repara na diferença do que volta.
 
-Salva esse vídeo antes de esquecer o comando. O princípio fica: você não muda de ferramenta, você muda o que pede.
+Salva esse vídeo antes de esquecer o comando. O princípio fica: você nêo muda de ferramenta, você muda o que pede.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): VOCÊ PERGUNTA. | TEM GENTE QUE MANDA TRABALHAR.
-RETENÇÃO (miolo): 20% DO QUE A FERRAMENTA FAZ
+ATENÇêO (0–2s): VOCÊ PERGUNTA. | TEM GENTE QUE MANDA TRABALHAR.
+RETENÇêO (miolo): 20% DO QUE A FERRAMENTA FAZ
 PROVA: "MELHORA MEU CURRÍCULO" x "PESQUISA VAGAS E ME DIZ POR QUÊ"
 ENGAJAMENTO: SALVA ANTES DE ESQUECER O COMANDO
-CTA (fecho): NÃO MUDA DE FERRAMENTA. MUDA O QUE PEDE.
+CTA (fecho): NêO MUDA DE FERRAMENTA. MUDA O QUE PEDE.
 
 ### IMAGENS
 IMAGEM 1 — "Você pergunta. Tem gente" [gancho]
@@ -30,23 +30,23 @@ hook: o problema nunca foi a {ferramenta}, foi o {comando}
 A measuring tape stretched across a job application form, but only the first fifth of the tape is unrolled and readable while the rest sits coiled and untouched on the desk, close-up shot, cool office lighting, high detail.
 
 IMAGEM 2 — "acha que já está fazendo" [máximo que dá]
-headline: VOCÊ ACHA QUE JÁ FAZ O MÁXIMO | NÃO FAZ
+headline: VOCÊ ACHA QUE JÁ FAZ O MÁXIMO | NêO FAZ
 hook: entre achar que sabe e {usar} de verdade tem uma lacuna
 A person's hand reaching for a light switch on a wall, but the switch is one of twenty identical switches in a row and only the very first one is flipped on, dim hallway, single small light illuminated at the far end, cinematic wide shot.
 
-IMAGEM 3 — "ela reescreve o que já existe" [não procura vaga]
-headline: REESCREVE O TEXTO | NÃO RESOLVE O PROBLEMA
-hook: um texto mais bonito não muda o {resultado} por baixo
+IMAGEM 3 — "ela reescreve o que já existe" [nêo procura vaga]
+headline: REESCREVE O TEXTO | NêO RESOLVE O PROBLEMA
+hook: um texto mais bonito nêo muda o {resultado} por baixo
 A freshly repainted door handle on a door that is still locked shut, the paint gleams new but the door hasn't moved an inch, close-up macro detail, warm but flat lighting.
 
 IMAGEM 4 — "você dá o objetivo" [agente vai sozinho]
 headline: VOCÊ DÁ O OBJETIVO | ELA EXECUTA SOZINHA
-hook: o que muda quando o pedido vira uma {ordem}, não uma {pergunta}
+hook: o que muda quando o pedido vira uma {ordem}, nêo uma {pergunta}
 A vending machine that instead of dispensing a snack, dispenses a sealed folder labeled "candidatura pronta" sliding out through the delivery flap, arcade lighting, unusual and specific framing.
 
-IMAGEM 5 — "cruza a vaga com o que você tem" [filtra o que não serve]
-headline: FILTRA O QUE NÃO SERVE | ANTES DE VOCÊ VER
-hook: menos opção na tela pode significar mais {precisão}
+IMAGEM 5 — "cruza a vaga com o que você tem" [filtra o que nêo serve]
+headline: FILTRA O QUE NêO SERVE | ANTES DE VOCÊ VER
+hook: menos opçêo na tela pode significar mais {precisêo}
 A large pile of job postings printed on paper being sorted by an invisible force into two stacks, one stack much smaller and neatly squared, the other messy and pushed off to the side, top-down flat lay shot.
 
 IMAGEM 6 — "a diferença tá em quem aprendeu" [comando certo]
@@ -61,13 +61,13 @@ A blank text cursor blinking on an otherwise empty screen displayed on a laptop 
 
 IMAGEM 8 — "salva esse vídeo" [engajamento]
 headline: SALVA ANTES DE ESQUECER | O COMANDO CERTO
-hook: o que fica salvo hoje é o que você {usa} amanhã
+hook: o que fica salvo hoje é o que você {usa} amanhê
 A bookmark ribbon falling into place between the pages of a thick book exactly at the one page that has a folded corner, warm library lighting, close focused shot.
 
-IMAGEM 9 — "você não muda de ferramenta" [fecho / princípio]
+IMAGEM 9 — "você nêo muda de ferramenta" [fecho / princípio]
 headline: MESMA FERRAMENTA | O QUE PEDE É QUE MUDA
 hook: o atalho nunca foi trocar de {app}, foi trocar o {pedido}
 The same hammer photographed twice side by side, in the first it's tapping weakly against a nail that barely moves, in the second the same hammer drives the nail flush in one hit, split frame, workshop lighting.
 
 ### ESTRUTURA
-Formato: desmontagem de erro (hábito comum: "só peço pra melhorar o currículo") com prova passo a passo do comando errado vs certo. Eixo 1 (emoção do gancho): vergonha/orgulho ferido auto-dirigido — "você acha que já faz o máximo, não faz". Eixo 2 (retenção): a lacuna dos 20% mantém tensão até o comando concreto aparecer. Eixo 3 (engajamento): salvar o vídeo pelo comando, reforçado com o princípio repetível no fecho. Essência preservada: ensina a migrar de pergunta pra ação com exemplo demonstrado, 2027 citado só implicitamente via urgência de aprender o comando certo agora, sem inventar dado.
+Formato: desmontagem de erro (hábito comum: "só peço pra melhorar o currículo") com prova passo a passo do comando errado vs certo. Eixo 1 (emoçêo do gancho): vergonha/orgulho ferido auto-dirigido — "você acha que já faz o máximo, nêo faz". Eixo 2 (retençêo): a lacuna dos 20% mantém tensêo até o comando concreto aparecer. Eixo 3 (engajamento): salvar o vídeo pelo comando, reforçado com o princípio repetível no fecho. Essência preservada: ensina a migrar de pergunta pra açêo com exemplo demonstrado, 2027 citado só implicitamente via urgência de aprender o comando certo agora, sem inventar dado.

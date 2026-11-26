@@ -2,22 +2,22 @@ Tipo: alcance (alc)
 Formato escolhido: erro comum
 
 ### FALA
-Você acha que não tem nada de especial pra mostrar. Quase todo mundo acha isso — e quase todo mundo está errado. Aquele jeito que você resolve as coisas, a receita que só você faz do jeito certo, o conserto que você aprendeu sozinho: isso é conhecimento, mesmo sem diploma nenhum. O erro não é falta de valor. O erro é achar que valor só existe com currículo. Hoje dá pra pegar o que você já sabe fazer e transformar isso em algo que as pessoas enxergam. Comenta: o que você sabe fazer bem, que ninguém nunca valorizou?
+Você acha que nêo tem nada de especial pra mostrar. Quase todo mundo acha isso — e quase todo mundo está errado. Aquele jeito que você resolve as coisas, a receita que só você faz do jeito certo, o conserto que você aprendeu sozinho: isso é conhecimento, mesmo sem diploma nenhum. O erro nêo é falta de valor. O erro é achar que valor só existe com currículo. Hoje dá pra pegar o que você já sabe fazer e transformar isso em algo que as pessoas enxergam. Comenta: o que você sabe fazer bem, que ninguém nunca valorizou?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Você acha que não tem nada de especial"
-RETENÇÃO: o erro que quase todo mundo comete sem perceber
+ATENÇêO (0–2s): "Você acha que nêo tem nada de especial"
+RETENÇêO: o erro que quase todo mundo comete sem perceber
 PROVA: o jeito que só você tem, a receita, o conserto aprendido sozinho
 ENGAJAMENTO: comenta o que você sabe fazer bem e ninguém nunca valorizou
 CTA (fecho): nenhum CTA comercial
 
 ## IMAGENS
-IMAGEM 1 — "Você acha que não tem" [ATENÇÃO]
-headline: VOCÊ ACHA | QUE NÃO TEM NADA
+IMAGEM 1 — "Você acha que nêo tem" [ATENÇêO]
+headline: VOCÊ ACHA | QUE NêO TEM NADA
 hook: quase todo mundo pensa isso e {erra}
 A single handwritten recipe card, stained and worn from years of use, sitting alone on an empty modern kitchen counter, sharp side lighting, nothing else in frame, photographic realism
 
-IMAGEM 2 — "Quase todo mundo acha isso" [RETENÇÃO]
+IMAGEM 2 — "Quase todo mundo acha isso" [RETENÇêO]
 headline: QUASE TODO MUNDO | ESTÁ ERRADO
 hook: o erro que quase ninguém {percebe}
 A cracked ceramic bowl repaired with visible gold seams resting on a plain wooden table, single overhead light, macro detail, still life
@@ -33,16 +33,16 @@ hook: o que vive só na sua {memória}
 An open empty notebook with only fingerprints and stains on the pages, no writing, beside a worn wooden spoon, moody still life
 
 IMAGEM 5 — "isso é conhecimento, mesmo sem diploma" [virada]
-headline: CONHECIMENTO | NÃO PRECISA DE DIPLOMA
-hook: valor não pede {certificado}
+headline: CONHECIMENTO | NêO PRECISA DE DIPLOMA
+hook: valor nêo pede {certificado}
 A single blank picture frame hanging on a plain wall, empty where a diploma would normally go, soft daylight, minimalist
 
 IMAGEM 6 — "O erro é achar que valor só existe com currículo" [reforço]
-headline: VALOR NÃO É | SÓ CURRÍCULO
-hook: currículo mostra cargo, não mostra {habilidade}
+headline: VALOR NêO É | SÓ CURRÍCULO
+hook: currículo mostra cargo, nêo mostra {habilidade}
 A folded blank sheet of paper beside a small, intricately carved wooden object, contrasting formal absence with tangible skill, studio lighting
 
-IMAGEM 7 — "transformar isso em algo que as pessoas enxergam" [solução]
+IMAGEM 7 — "transformar isso em algo que as pessoas enxergam" [soluçêo]
 headline: O QUE É SEU | PODE SER VISTO
 hook: dar forma ao que já {existe}
 A single seed placed beside a small sprouted plant inside a clear glass, both under the same light, before-and-after in one frame

@@ -1,23 +1,23 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo concreto
 
 ### FALA
-Se você continuar esperando aprender "o prompt certo" antes de começar, você não começa nunca. Porque essa espera vem de um medo específico: achar que existe um jeito técnico de fazer isso, que só quem é novo entende. Só que quanto mais você espera, mais parece que o mundo te deixou pra trás — e não é verdade, ninguém te deixou, você só estava esperando a porta errada abrir. A porta certa é simples: dizer o que você quer, com a mesma clareza que você usa quando pede um favor a alguém de confiança. Primeiro passo, hoje, sem estudar nada antes: abra qualquer IA e escreva uma frase dizendo exatamente o que você precisa, pra quem é, e o que não pode faltar. Só isso. Escreve aqui embaixo qual é essa primeira frase que você vai tentar hoje.
+Se você continuar esperando aprender "o prompt certo" antes de começar, você nêo começa nunca. Porque essa espera vem de um medo específico: achar que existe um jeito técnico de fazer isso, que só quem é novo entende. Só que quanto mais você espera, mais parece que o mundo te deixou pra trás — e nêo é verdade, ninguém te deixou, você só estava esperando a porta errada abrir. A porta certa é simples: dizer o que você quer, com a mesma clareza que você usa quando pede um favor a alguém de confiança. Primeiro passo, hoje, sem estudar nada antes: abra qualquer IA e escreva uma frase dizendo exatamente o que você precisa, pra quem é, e o que nêo pode faltar. Só isso. Escreve aqui embaixo qual é essa primeira frase que você vai tentar hoje.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Se você espera aprender o" | "prompt certo, não começa nunca"
-RETENÇÃO (miolo): a virada de "medo de tecnologia" pra "você só esperava a porta errada" desarma a resistência aos poucos.
+ATENÇêO (0-2s): "Se você espera aprender o" | "prompt certo, nêo começa nunca"
+RETENÇêO (miolo): a virada de "medo de tecnologia" pra "você só esperava a porta errada" desarma a resistência aos poucos.
 PROVA: uma porta trancada com fechadura complicada ao lado de uma porta simples já aberta, ambas levando ao mesmo lugar.
 ENGAJAMENTO: compromisso público — pedido pra escrever a primeira frase que vai tentar hoje.
 CTA: "Escreve aqui sua primeira frase de hoje"
 
 ### IMAGENS
 IMAGEM 1 — "Se você continuar esperando aprender"
-headline: ESPERAR O PROMPT CERTO | É NÃO COMEÇAR NUNCA
+headline: ESPERAR O PROMPT CERTO | É NêO COMEÇAR NUNCA
 hook: a {espera} vira o próprio obstáculo
 A single unopened letter sitting on a doormat for what looks like years, dust settling on top, dim entryway light.
 
-IMAGEM 2 — "o prompt certo, você não"
+IMAGEM 2 — "o prompt certo, você nêo"
 headline: NUNCA | É MUITO TEMPO
 hook: {tempo} perdido esperando o momento certo
 A calendar with pages falling off one by one into darkness, none of them ever marked, somber lighting.
@@ -29,12 +29,12 @@ A complicated control panel with dozens of switches, contrasted with a single si
 
 IMAGEM 4 — "vem de um medo específico"
 headline: SÓ QUEM É NOVO | ENTENDE — MENTIRA
-hook: a crença de que é só pra {jovens} não resiste
+hook: a crença de que é só pra {jovens} nêo resiste
 An elderly hand and a young hand both reaching toward the same simple light switch, equal distance, warm even lighting.
 
 IMAGEM 5 — "Só que quanto mais você"
 headline: QUANTO MAIS ESPERA | MAIS PARECE TARDE
-hook: a {espera} distorce a percepção do tempo
+hook: a {espera} distorce a percepçêo do tempo
 A shadow growing longer and longer across a room as the light dims gradually, single frame time compression, moody light.
 
 IMAGEM 6 — "espera, mais parece que o"
@@ -44,7 +44,7 @@ A person standing calmly beside a road while others rush past, unaware their own
 
 IMAGEM 7 — "mundo te deixou pra trás"
 headline: A PORTA CERTA | É SIMPLES
-hook: {clareza} abre o que a técnica não abria
+hook: {clareza} abre o que a técnica nêo abria
 A heavy ornate locked door beside a plain unlocked wooden door standing slightly ajar with warm light spilling through, side by side.
 
 IMAGEM 8 — "Primeiro passo, hoje, sem estudar"
@@ -63,4 +63,4 @@ hook: declare o {começo} em voz alta
 An open window with warm morning light pouring into a quiet room, curtains gently moving, inviting and calm.
 
 ### ESTRUTURA
-O arco dor-consequência-primeiro passo mira o medo de tecnologia e a sensação de estar fora do jogo, nomeando a espera como o verdadeiro inimigo em vez da tecnologia em si. O gatilho é alívio negado se tornando permissão: a pessoa recebe autorização para começar sem pré-requisito nenhum. O compromisso público de escrever a primeira frase é o menor primeiro passo possível, coerente com um público que precisa de baixíssima fricção pra sair da inércia.
+O arco dor-consequência-primeiro passo mira o medo de tecnologia e a sensaçêo de estar fora do jogo, nomeando a espera como o verdadeiro inimigo em vez da tecnologia em si. O gatilho é alívio negado se tornando permissêo: a pessoa recebe autorizaçêo para começar sem pré-requisito nenhum. O compromisso público de escrever a primeira frase é o menor primeiro passo possível, coerente com um público que precisa de baixíssima fricçêo pra sair da inércia.

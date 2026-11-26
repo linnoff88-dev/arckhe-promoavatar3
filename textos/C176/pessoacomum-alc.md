@@ -2,18 +2,18 @@ Tipo: alc
 Formato escolhido: mito x realidade
 
 ### FALA
-Achar que "usar IA" é só perguntar coisa é o motivo de você sentir que tá ficando pra trás. Mito: quem usa bem IA sabe programar ou entende de tecnologia. Realidade: quem usa bem IA aprendeu a dar uma missão — dizer o resultado que quer, o contexto da situação, o que pode e o que não pode ser feito, e como vai conferir se ficou certo. Isso não é habilidade técnica, é a mesma coisa que qualquer um já fez ao explicar um trabalho pra outra pessoa. O problema não é você ser leigo. É que ninguém te mostrou que dá pra tratar a IA como alguém que trabalha pra você, não como um oráculo que só responde pergunta. Enquanto uns ficam perguntando e copiando resposta, outros já estão delegando tarefa inteira e recebendo o trabalho pronto.
+Achar que "usar IA" é só perguntar coisa é o motivo de você sentir que tá ficando pra trás. Mito: quem usa bem IA sabe programar ou entende de tecnologia. Realidade: quem usa bem IA aprendeu a dar uma missêo — dizer o resultado que quer, o contexto da situaçêo, o que pode e o que nêo pode ser feito, e como vai conferir se ficou certo. Isso nêo é habilidade técnica, é a mesma coisa que qualquer um já fez ao explicar um trabalho pra outra pessoa. O problema nêo é você ser leigo. É que ninguém te mostrou que dá pra tratar a IA como alguém que trabalha pra você, nêo como um oráculo que só responde pergunta. Enquanto uns ficam perguntando e copiando resposta, outros já estêo delegando tarefa inteira e recebendo o trabalho pronto.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): USAR IA NÃO É | SÓ PERGUNTAR COISA
-RETENÇÃO: dar missão não exige saber programar, exige saber explicar trabalho
+ATENÇêO (0-2s): USAR IA NêO É | SÓ PERGUNTAR COISA
+RETENÇêO: dar missêo nêo exige saber programar, exige saber explicar trabalho
 PROVA: é a mesma coisa que você já faz ao explicar tarefa pra alguém
 ENGAJAMENTO: comenta SÓ PERGUNTO ou JÁ DELEGO
 CTA: comenta agora qual dos dois é você
 
 ## IMAGENS
 IMAGEM 1 — "achar que usar IA é" [medo de ficar pra trás]
-headline: USAR IA | NÃO É SÓ PERGUNTAR
+headline: USAR IA | NêO É SÓ PERGUNTAR
 hook: perguntar é só a {ponta} do que dá pra fazer
 A single small tip of an iceberg-shaped object visible above a dark reflective table surface, the rest hidden in shadow below, cinematic lighting, no text overlay
 
@@ -23,8 +23,8 @@ hook: esse {mito} afasta quem mais precisava
 A crossed-out technical diagram sketch torn in half on a dark desk, warm dim light, shallow depth of field, no readable text
 
 IMAGEM 3 — "realidade quem usa bem IA"
-headline: REALIDADE | É QUEM SABE DAR MISSÃO
-hook: dar {missão} é a habilidade real
+headline: REALIDADE | É QUEM SABE DAR MISSêO
+hook: dar {missêo} é a habilidade real
 A short handwritten list of four lines on paper, pen resting beside it, warm directional light, macro shallow focus, no readable text
 
 IMAGEM 4 — "mesma coisa que qualquer um"
@@ -48,4 +48,4 @@ hook: comenta qual {frase} é a sua
 A dark wall with two faint chalk-drawn labels side by side, one dimmer one brighter, warm spotlight, minimal symbolic composition, no other readable text
 
 ## ESTRUTURA
-Gatilho emocional: medo de ficar pra trás — a sensação de estar perdendo o momento por achar que IA exige conhecimento técnico. Formato: mito x realidade, desmontando a crença de que usar bem IA é coisa de quem "entende de tecnologia". Retenção reconhece o desconforto real (ninguém explicou isso) e entrega cedo o que muda tudo (dar missão = explicar trabalho, habilidade que todo mundo já tem). Engajamento por escolha binária declarada (SÓ PERGUNTO / JÁ DELEGO) para posicionamento rápido sem exigir opinião elaborada.
+Gatilho emocional: medo de ficar pra trás — a sensaçêo de estar perdendo o momento por achar que IA exige conhecimento técnico. Formato: mito x realidade, desmontando a crença de que usar bem IA é coisa de quem "entende de tecnologia". Retençêo reconhece o desconforto real (ninguém explicou isso) e entrega cedo o que muda tudo (dar missêo = explicar trabalho, habilidade que todo mundo já tem). Engajamento por escolha binária declarada (SÓ PERGUNTO / JÁ DELEGO) para posicionamento rápido sem exigir opiniêo elaborada.

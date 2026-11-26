@@ -9,17 +9,17 @@ Peguei um script de trinta linhas essa semana. Regra fixa, sem ambiguidade, sem 
 
 Rodava mais devagar. Custava mais caro. E quando dava errado, ninguém sabia dizer por quê.
 
-Isso não é modernização. Isso é medo de ficar pra trás disfarçado de arquitetura.
+Isso nêo é modernizaçêo. Isso é medo de ficar pra trás disfarçado de arquitetura.
 
-Tem uma pergunta que separa quem constrói sistema de quem só empilha prompt: essa tarefa tem regra clara? Se tem, é automação determinística. Só vira IA quando a tarefa pede interpretação, linguagem, julgamento.
+Tem uma pergunta que separa quem constrói sistema de quem só empilha prompt: essa tarefa tem regra clara? Se tem, é automaçêo determinística. Só vira IA quando a tarefa pede interpretaçêo, linguagem, julgamento.
 
-Agora responde rápido, sem pensar duas vezes: o último "agente de IA" que você criou — ele tinha regra clara ou não tinha?
+Agora responde rápido, sem pensar duas vezes: o último "agente de IA" que você criou — ele tinha regra clara ou nêo tinha?
 
-Se tinha, comenta REGRA. Se não tinha, comenta JULGAMENTO.
+Se tinha, comenta REGRA. Se nêo tinha, comenta JULGAMENTO.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "agents" — pasta que tem em todo projeto
-RETENÇÃO (miolo): script de 30 linhas virou agente sem precisar
+ATENÇêO (0–2s): "agents" — pasta que tem em todo projeto
+RETENÇêO (miolo): script de 30 linhas virou agente sem precisar
 PROVA: mais lento, mais caro, ninguém sabe por quê quando quebra
 ENGAJAMENTO: REGRA ou JULGAMENTO nos comentários
 CTA (fecho): responde rápido, sem pensar duas vezes
@@ -47,12 +47,12 @@ Dashboard mockup on a monitor showing a latency graph trending upward and a cost
 
 IMAGEM 5 — "quando dava errado, ninguém sabia"
 headline: QUEBROU | NINGUÉM SABE POR QUÊ
-hook: sem log de {decisão}, o erro vira mistério em produção
+hook: sem log de {decisêo}, o erro vira mistério em produçêo
 Person alone at a desk at night staring at a red error stack trace on a large monitor, hands on temples, frustrated posture, blue monitor light on face, cinematic realism, no text overlay
 
 IMAGEM 6 — "medo de ficar pra trás disfarçado"
-headline: NÃO É MODERNIZAÇÃO | É MEDO
-hook: colocar {IA} em tudo não é evolução, é insegurança disfarçada
+headline: NêO É MODERNIZAÇêO | É MEDO
+hook: colocar {IA} em tudo nêo é evoluçêo, é insegurança disfarçada
 Symbolic image of a shiny futuristic robot mask lying on a desk next to a simple worn hand tool, contrast between fake novelty and plain function, dramatic side lighting, dark tones
 
 IMAGEM 7 — "essa tarefa tem regra clara?"
@@ -66,5 +66,5 @@ hook: seu último {agente de IA} — qual dos dois ele era, na real
 Close-up of two hands hovering over a keyboard about to type, screen shows two glowing buttons side by side, one labeled with a gear icon one with a brain icon, decisive tense mood, cool blue lighting
 
 ## ESTRUTURA
-Abre com a pasta "agents" que todo repo tem hoje, cria tensão com o script de 30 linhas transformado em agente sem necessidade, mostra a consequência prática (lento, caro, opaco), nomeia o critério real (regra clara vs julgamento) e fecha forçando o espectador a classificar o próprio último projeto em REGRA ou JULGAMENTO.
+Abre com a pasta "agents" que todo repo tem hoje, cria tensêo com o script de 30 linhas transformado em agente sem necessidade, mostra a consequência prática (lento, caro, opaco), nomeia o critério real (regra clara vs julgamento) e fecha forçando o espectador a classificar o próprio último projeto em REGRA ou JULGAMENTO.
 

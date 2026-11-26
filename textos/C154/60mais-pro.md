@@ -1,24 +1,24 @@
-Tipo: direção
-Formato escolhido: dor específica → consequência de não agir → primeiro passo nomeado, com compromisso público como engajamento (sem marca/curso na fala).
+Tipo: direçêo
+Formato escolhido: dor específica → consequência de nêo agir → primeiro passo nomeado, com compromisso público como engajamento (sem marca/curso na fala).
 
 ### FALA
-Você já percebeu isso e não fez nada.
+Você já percebeu isso e nêo fez nada.
 
 Você viu a notícia sobre inteligência artificial escrevendo texto sozinha. Viu a notícia sobre ela executando tarefa inteira sem ajuda. E, agora, viu a notícia sobre robôs que fazem trabalho físico.
 
 Cada vez você pensou "depois eu vejo isso" e fechou o aplicativo.
 
-O problema não é a sua idade. O problema é que "depois" vira "tarde demais" bem mais rápido do que qualquer um imagina.
+O problema nêo é a sua idade. O problema é que "depois" vira "tarde demais" bem mais rápido do que qualquer um imagina.
 
-Você não precisa entender de tecnologia. Você precisa dar o primeiro passo, que é pequeno: reservar meia hora esta semana só pra aprender o básico de como essa ferramenta funciona, sem pressa e sem cobrança.
+Você nêo precisa entender de tecnologia. Você precisa dar o primeiro passo, que é pequeno: reservar meia hora esta semana só pra aprender o básico de como essa ferramenta funciona, sem pressa e sem cobrança.
 
-Não é sobre garantir emprego nem prometer renda. É sobre não ficar de fora de uma mudança que já começou.
+Nêo é sobre garantir emprego nem prometer renda. É sobre nêo ficar de fora de uma mudança que já começou.
 
-Comenta aqui o dia da semana que você separa essa meia hora. Escreve o dia. Isso é o seu compromisso, não o meu.
+Comenta aqui o dia da semana que você separa essa meia hora. Escreve o dia. Isso é o seu compromisso, nêo o meu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VOCÊ JÁ PERCEBEU | E NÃO FEZ NADA
-RETENÇÃO (miolo): as 3 notícias que você já viu e adiou, uma a uma
+ATENÇêO (0-2s): VOCÊ JÁ PERCEBEU | E NêO FEZ NADA
+RETENÇêO (miolo): as 3 notícias que você já viu e adiou, uma a uma
 PROVA: calendário com a mesma semana repetida, sempre a tarefa empurrada pra frente
 ENGAJAMENTO: Comenta o dia da semana que você separa a meia hora
 CTA (fecho): Escreve o dia agora, nos comentários
@@ -26,7 +26,7 @@ CTA (fecho): Escreve o dia agora, nos comentários
 ## IMAGENS
 
 IMAGEM 1 — "Você já percebeu isso" [gatilho]
-headline: VOCÊ JÁ PERCEBEU | E NÃO FEZ NADA
+headline: VOCÊ JÁ PERCEBEU | E NêO FEZ NADA
 hook: quanto tempo faz que você {adia} isso
 A smartphone lying face-up on a kitchen table showing a dimmed news notification, next to it a cup of coffee gone cold with a film on top, photorealistic, morning light, sense of time passed
 
@@ -50,14 +50,14 @@ headline: O PRIMEIRO PASSO | É PEQUENO
 hook: meia hora, sem pressa e sem {cobrança}
 An analog kitchen timer set to thirty minutes sitting next to an open notebook and a pen, warm table light, photorealistic, calm and unhurried composition
 
-IMAGEM 6 — "Não é sobre garantir emprego"
-headline: NÃO É PROMESSA | É NÃO FICAR DE FORA
+IMAGEM 6 — "Nêo é sobre garantir emprego"
+headline: NêO É PROMESSA | É NêO FICAR DE FORA
 hook: a mudança já {começou}, com ou sem você
 An open window in an old house, daylight streaming in, curtains gently moving, view showing a construction site far in the background already underway, photorealistic, symbolic but concrete
 
 IMAGEM 7 — "Comenta o dia"
 headline: ESCREVE O DIA | NOS COMENTÁRIOS
-hook: esse compromisso é {seu}, não meu
+hook: esse compromisso é {seu}, nêo meu
 A blank page of a weekly planner on a wooden table with a pen resting diagonally across it, one day of the week left visibly open and unmarked, photorealistic, warm natural light
 
 ## ESTRUTURA

@@ -2,18 +2,18 @@ Tipo: autoridade (aut)
 Formato escolhido: passo a passo curto
 
 ### FALA
-Todo mundo que está em transição de carreira acha que o primeiro passo é aprender a área nova do zero. Só que isso é a metade da história. O primeiro passo de verdade é diferente: listar o que você já sabe fazer, sem julgar se serve ou não pra área nova. Segundo passo: separar isso em duas colunas — o que é específico do seu antigo emprego, e o que é transferível, tipo organizar processos, resolver problema com gente, conduzir projeto. Terceiro passo: usar inteligência artificial pra traduzir esse segundo grupo pra linguagem da área que você quer entrar. Isso não é enfeitar currículo. É mapear ativos que você já tem e que estavam invisíveis porque ninguém tinha te mostrado o exercício. O princípio por trás disso é simples: você não troca de profissão, você translada experiência. Salva esse vídeo e faz esse exercício com o que você já viveu.
+Todo mundo que está em transiçêo de carreira acha que o primeiro passo é aprender a área nova do zero. Só que isso é a metade da história. O primeiro passo de verdade é diferente: listar o que você já sabe fazer, sem julgar se serve ou nêo pra área nova. Segundo passo: separar isso em duas colunas — o que é específico do seu antigo emprego, e o que é transferível, tipo organizar processos, resolver problema com gente, conduzir projeto. Terceiro passo: usar inteligência artificial pra traduzir esse segundo grupo pra linguagem da área que você quer entrar. Isso nêo é enfeitar currículo. É mapear ativos que você já tem e que estavam invisíveis porque ninguém tinha te mostrado o exercício. O princípio por trás disso é simples: você nêo troca de profissêo, você translada experiência. Salva esse vídeo e faz esse exercício com o que você já viveu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "O primeiro passo não é aprender do zero"
-RETENÇÃO: os 3 passos que ninguém te mostra na transição
+ATENÇêO (0–2s): "O primeiro passo nêo é aprender do zero"
+RETENÇêO: os 3 passos que ninguém te mostra na transiçêo
 PROVA: listar → separar (específico vs transferível) → traduzir com IA
 ENGAJAMENTO: salva e faz o exercício com sua própria experiência
 CTA (fecho): salva este vídeo e testa o exercício
 
 ## IMAGENS
-IMAGEM 1 — "Todo mundo que está em transição" [ATENÇÃO]
-headline: NÃO É APRENDER | DO ZERO
+IMAGEM 1 — "Todo mundo que está em transiçêo" [ATENÇêO]
+headline: NêO É APRENDER | DO ZERO
 hook: o primeiro passo real é {outro}
 A person standing at a literal fork in a hallway made of two different flooring materials, old worn wood on one side, new polished concrete on the other, feet visible mid-step, cinematic lighting
 
@@ -29,7 +29,7 @@ A wooden table split by a strip of masking tape down the middle, different objec
 
 IMAGEM 4 — "resolver problema com gente, conduzir projeto" [exemplo]
 headline: HABILIDADES QUE | ATRAVESSAM ÁREAS
-hook: conduzir, organizar, resolver — isso não tem {prazo de validade}
+hook: conduzir, organizar, resolver — isso nêo tem {prazo de validade}
 A compass resting on top of several different maps stacked together, pointing consistently in one direction regardless of which map is on top, macro shot
 
 IMAGEM 5 — "usar inteligência artificial pra traduzir" [passo 3]
@@ -42,9 +42,9 @@ headline: ATIVOS INVISÍVEIS | AGORA VISÍVEIS
 hook: eles sempre estiveram lá, faltava {o mapa}
 A dark room where a single flashlight beam reveals stacked boxes previously hidden in shadow, dramatic contrast, cinematic
 
-IMAGEM 7 — "você não troca de profissão, translada" [PRINCÍPIO]
-headline: VOCÊ NÃO TROCA | VOCÊ TRANSLADA
-hook: a experiência muda de {endereço}, não de dono
+IMAGEM 7 — "você nêo troca de profissêo, translada" [PRINCÍPIO]
+headline: VOCÊ NêO TROCA | VOCÊ TRANSLADA
+hook: a experiência muda de {endereço}, nêo de dono
 A single potted plant being carefully transplanted from an old cracked pot into a new one, roots and soil intact, hands visible, natural light
 
 IMAGEM 8 — "Salva esse vídeo e faz esse exercício" [ENGAJAMENTO]

@@ -1,6 +1,6 @@
 # 11-worker-mkivideos.md — Rodar/entregar pelo worker (mkivideos)
 
-**mkivideos** (`~/projetos/mkivideos`) é a **fila/worker** de vídeos: recebe um job (via openpcbot/Telegram ou CLI), sobe um agente Claude headless (`claude -p`) que roda a skill, notifica e **entrega no Telegram**. Ele NÃO é uma skill nem um agente em `~/.claude/agents` — é o runner.
+**mkivideos** (`~/projetos/mkivideos`) é a **fila/worker** de vídeos: recebe um job (via openpcbot/Telegram ou CLI), sobe um agente Claude headless (`claude -p`) que roda a skill, notifica e **entrega no Telegram**. Ele NêO é uma skill nem um agente em `~/.claude/agents` — é o runner.
 
 ## Como esta skill se encaixa
 `reel-edita-inema` é uma **skill que o worker roda**, igual a `video-explicativo`. O input do job é o caminho do avatar (e/ou explicativo).
@@ -10,7 +10,7 @@
 # submete um job que roda esta skill; --enviar entrega o MP4 final no Telegram
 mkivideos add reel-edita-inema "/caminho/avatar.mp4" --enviar
 ```
-(Ajuste ao contrato real do `mkivideos add` — ver `~/projetos/mkivideos/README.md`. Se a versão do CLI exigir `--vertical`/`--dest`, passe `--dest ~/projetos/output/reels/<slug>`.)
+(Ajuste ao contrato real do `mkivideos add` — ver `~/projetos/mkivideos/README.md`. Se a versêo do CLI exigir `--vertical`/`--dest`, passe `--dest ~/projetos/output/reels/<slug>`.)
 
 ## Entrada "pelo bot"
 Quando o job nasce no **openpcbot**, o vídeo enviado no Telegram já chega como arquivo local; o worker passa esse caminho como input da skill. Trate igual ao "caminho apontado" do `09-modos.md`.

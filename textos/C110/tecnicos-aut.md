@@ -9,7 +9,7 @@ Ferramenta é usar uma coisa isolada pra resolver uma tarefa e parar.
 
 Sistema é pegar três ou quatro dessas ferramentas e fazer elas conversarem entre si, sem você precisar abrir uma por uma toda vez.
 
-O primeiro sinal de que você virou construtor de sistema, e não só testador, é quando alguma coisa continua rodando mesmo com você offline.
+O primeiro sinal de que você virou construtor de sistema, e nêo só testador, é quando alguma coisa continua rodando mesmo com você offline.
 
 Enquanto ferramenta te deixa dependente de repetir a mesma tarefa, sistema devolve seu tempo de volta.
 
@@ -17,25 +17,25 @@ Guarda esse princípio: teste ferramentas à vontade, mas o valor real tá em co
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "FERRAMENTA OU | SISTEMA"
-RETENÇÃO (miolo): distinção explicada com o sinal concreto de virada (rodar offline)
-PROVA: um pequeno fluxo entre ferramentas rodando sozinho sem intervenção manual
+ATENÇêO (0–2s): "FERRAMENTA OU | SISTEMA"
+RETENÇêO (miolo): distinçêo explicada com o sinal concreto de virada (rodar offline)
+PROVA: um pequeno fluxo entre ferramentas rodando sozinho sem intervençêo manual
 ENGAJAMENTO: "salva esse princípio"
 CTA (fecho): "testa conectar em vez de só testar"
 
 ### IMAGENS
 
-IMAGEM 1 — "Existe uma diferença entre" [conceito/tensão]
+IMAGEM 1 — "Existe uma diferença entre" [conceito/tensêo]
 headline: FERRAMENTA | OU SISTEMA
 hook: a diferença decide seu {valor de mercado}
 Two identical toolboxes, one closed and isolated, one open with tools connected by visible wires, no text
 
-IMAGEM 2 — "Ferramenta é usar uma" [comparação]
+IMAGEM 2 — "Ferramenta é usar uma" [comparaçêo]
 headline: RESOLVE UMA TAREFA | E PARA
-hook: isolada, sem {conexão}
+hook: isolada, sem {conexêo}
 A single tool lying alone on an empty table, no text
 
-IMAGEM 3 — "Sistema é pegar três" [demonstração]
+IMAGEM 3 — "Sistema é pegar três" [demonstraçêo]
 headline: TRÊS FERRAMENTAS | CONVERSANDO ENTRE SI
 hook: sem abrir {uma por uma}
 Three small gears connected and turning together, macro mechanical shot, no text

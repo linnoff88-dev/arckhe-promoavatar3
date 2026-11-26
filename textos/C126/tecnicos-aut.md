@@ -1,9 +1,9 @@
 Tipo: autoridade
-Formato escolhido: explicação prática
+Formato escolhido: explicaçêo prática
 
 ### FALA
 
-A diferença entre testar ferramenta e construir sistema está numa palavra: repetição.
+A diferença entre testar ferramenta e construir sistema está numa palavra: repetiçêo.
 
 Repara: uma tarefa que exigia um profissional e um dia inteiro, hoje qualquer pessoa resolve sozinha, em minutos, com IA. Isso já virou tutorial de todo mundo.
 
@@ -19,17 +19,17 @@ Salva esse vídeo antes de abrir mais um tutorial de ferramenta nova hoje.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "TESTAR OU CONSTRUIR — A DIFERENÇA É UMA PALAVRA".
-RETENÇÃO (miolo): "ferramenta, uma vez" riscado vs "sistema, sempre" em destaque.
+ATENÇêO (0–2s): "TESTAR OU CONSTRUIR — A DIFERENÇA É UMA PALAVRA".
+RETENÇêO (miolo): "ferramenta, uma vez" riscado vs "sistema, sempre" em destaque.
 PROVA: linha do tempo "profissional, um dia → uma pessoa, minutos → sistema se repetindo".
 ENGAJAMENTO: "salva esse vídeo antes do próximo tutorial".
 CTA (fecho): sem CTA comercial — convite a salvar reforçado na tela.
 
 ### IMAGENS
 
-IMAGEM 1 — "testar vs construir" [ATENÇÃO]
+IMAGEM 1 — "testar vs construir" [ATENÇêO]
 headline: TESTAR OU | CONSTRUIR?
-hook: a diferença entre as duas coisas está numa {palavra}: repetição.
+hook: a diferença entre as duas coisas está numa {palavra}: repetiçêo.
 A desk with a laptop open to a code editor and a blank flowchart sketch beside it, warm light, no text.
 
 IMAGEM 2 — "profissional e um dia inteiro" [PROVA]
@@ -42,7 +42,7 @@ headline: AGORA É | UMA PESSOA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de quem sabe usar.
 A person working calmly at a minimalist desk with one glowing screen, cinematic contrast, no text.
 
-IMAGEM 4 — "robôs entrando em fábrica e linha" [RETENÇÃO]
+IMAGEM 4 — "robôs entrando em fábrica e linha" [RETENÇêO]
 headline: A PRÓXIMA | ETAPA JÁ COMEÇOU
 hook: depois da mente barata, vem o {corpo} barato também.
 A robotic arm on a small factory line, cool lighting, no text.
@@ -59,4 +59,4 @@ A hand tapping a save icon glowing on a phone screen, dark background, no other 
 
 ## ESTRUTURA
 
-Formato: explicação prática com princípio corretivo. Emoção: clareza técnica, senso de direção. Engajamento: salvar o vídeo. Fecho repetível: "ferramenta resolve uma vez, sistema resolve sempre".
+Formato: explicaçêo prática com princípio corretivo. Emoçêo: clareza técnica, senso de direçêo. Engajamento: salvar o vídeo. Fecho repetível: "ferramenta resolve uma vez, sistema resolve sempre".

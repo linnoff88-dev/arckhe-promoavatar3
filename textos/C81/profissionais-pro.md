@@ -1,12 +1,12 @@
 Tipo: pro
-Formato escolhido: dor específica → consequência → primeiro passo nomeado | emoção do gancho: perda
+Formato escolhido: dor específica → consequência → primeiro passo nomeado | emoçêo do gancho: perda
 
 ### FALA
-Seu colega mais novo entrega em duas horas o que leva seu dia inteiro. Não é porque ele é mais esperto. É porque ele para de pedir e começa a comandar a IA. Enquanto você escreve "me ajuda com isso aí" e recebe uma resposta genérica, ele escreve um comando específico e recebe o trabalho difícil já mastigado — a checagem, as lacunas, a comparação. Se você continuar só conversando com a ferramenta, a distância entre vocês dois não para de crescer, porque modelos como GPT-5.6 e Opus 5 seguem instrução bem o bastante pra recompensar quem comanda e ignorar quem só pede. O primeiro passo não é aprender outra ferramenta. É pegar a próxima tarefa que você tem hoje e, em vez de pedir ajuda, escrever um comando: peça pra IA verificar a realidade do que você quer fazer antes de continuar. Comenta aqui embaixo "vou testar" se você topa fazer isso ainda hoje.
+Seu colega mais novo entrega em duas horas o que leva seu dia inteiro. Nêo é porque ele é mais esperto. É porque ele para de pedir e começa a comandar a IA. Enquanto você escreve "me ajuda com isso aí" e recebe uma resposta genérica, ele escreve um comando específico e recebe o trabalho difícil já mastigado — a checagem, as lacunas, a comparaçêo. Se você continuar só conversando com a ferramenta, a distância entre vocês dois nêo para de crescer, porque modelos como GPT-5.6 e Opus 5 seguem instruçêo bem o bastante pra recompensar quem comanda e ignorar quem só pede. O primeiro passo nêo é aprender outra ferramenta. É pegar a próxima tarefa que você tem hoje e, em vez de pedir ajuda, escrever um comando: peça pra IA verificar a realidade do que você quer fazer antes de continuar. Comenta aqui embaixo "vou testar" se você topa fazer isso ainda hoje.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "ELE ENTREGA EM 2H O QUE VOCÊ LEVA O DIA"
-RETENÇÃO (miolo): a diferença não é talento, é comando x pedido
+ATENÇêO (0-2s): "ELE ENTREGA EM 2H O QUE VOCÊ LEVA O DIA"
+RETENÇêO (miolo): a diferença nêo é talento, é comando x pedido
 PROVA: pedido genérico vs comando específico gerando resultados desiguais na mesma tarefa
 ENGAJAMENTO: comenta "vou testar" se você topa fazer isso ainda hoje
 CTA (fecho): comenta "vou testar" agora
@@ -17,9 +17,9 @@ headline: 2 HORAS x O DIA INTEIRO
 hook: a mesma tarefa, tempos {opostos}
 Split composition of two identical desks under the same office window light, left side shows a clock reading late afternoon with a stressed person still working, right side shows an early clock with an empty clean desk and a closed laptop, cinematic realism, no text
 
-IMAGEM 2 — "não é porque ele é mais esperto" [desmistificação]
-headline: NÃO É TALENTO
-hook: é o {comando}, não o QI
+IMAGEM 2 — "nêo é porque ele é mais esperto" [desmistificaçêo]
+headline: NêO É TALENTO
+hook: é o {comando}, nêo o QI
 Two identical light bulbs on a dark surface, both equally bright, dispelling any sense one is special, minimalist product photography, no text
 
 IMAGEM 3 — "para de pedir e começa a comandar" [virada central]
@@ -37,17 +37,17 @@ headline: COMANDO ESPECÍFICO
 hook: o {trabalho difícil} já vem pronto
 Close-up of a precisely cut key fitting perfectly into a lock, mechanical precision, warm directional light, sense of exact fit, photographic realism, no text
 
-IMAGEM 6 — "checagem, lacunas, comparação" [prova detalhada]
+IMAGEM 6 — "checagem, lacunas, comparaçêo" [prova detalhada]
 headline: CHECAR. ACHAR. COMPARAR.
 hook: três filtros que {separam} quem comanda
 Three sieves of decreasing mesh size stacked and filtering sand from coarse to fine, industrial lighting, sense of refinement through stages, cinematic still life
 
-IMAGEM 7 — "distância entre vocês não para de crescer" [consequência de não agir]
+IMAGEM 7 — "distância entre vocês nêo para de crescer" [consequência de nêo agir]
 headline: A DISTÂNCIA CRESCE
 hook: quem só {pede} fica pra trás
 Two paths diverging in a dark forest, one well lit and clear, one dim and overgrown, dramatic depth, cinematic landscape photography, no text
 
-IMAGEM 8 — "modelos seguem instrução bem o bastante" [contexto técnico]
+IMAGEM 8 — "modelos seguem instruçêo bem o bastante" [contexto técnico]
 headline: A IA JÁ RECOMPENSA QUEM COMANDA
 hook: o {modelo} está pronto, falta o comando
 A finely tuned instrument dial sitting precisely on the optimal mark, studio lighting, sense of readiness and calibration, photographic realism, no text
@@ -63,4 +63,4 @@ hook: comenta se você {topa}
 A single hand about to press a bold physical red button on a control panel, dramatic spotlight, moment of commitment, cinematic close-up, no text
 
 ### ESTRUTURA
-Dor específica (colega mais rápido) leva à consequência de não agir (a distância cresce), fechando com primeiro passo nomeado e concreto (comando de verificação na próxima tarefa) e CTA de compromisso público no comentário.
+Dor específica (colega mais rápido) leva à consequência de nêo agir (a distância cresce), fechando com primeiro passo nomeado e concreto (comando de verificaçêo na próxima tarefa) e CTA de compromisso público no comentário.

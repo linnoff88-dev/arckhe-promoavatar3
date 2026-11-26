@@ -6,7 +6,7 @@ Seu currículo pode estar tecnicamente correto e ainda assim ser descartado ante
 
 O erro é escrever o currículo pensando só na pessoa, esquecendo do sistema que filtra antes dela.
 
-Passo um: pegue a descrição da vaga e identifique as palavras repetidas nela. Passo dois: peça pra uma IA comparar essas palavras com seu currículo atual. Passo três: ajuste seu currículo pra incluir o que faz sentido e é verdade sobre você.
+Passo um: pegue a descriçêo da vaga e identifique as palavras repetidas nela. Passo dois: peça pra uma IA comparar essas palavras com seu currículo atual. Passo três: ajuste seu currículo pra incluir o que faz sentido e é verdade sobre você.
 
 Quem ignora esse filtro compete às cegas. Quem ajusta o currículo pro sistema aumenta a chance de chegar até a pessoa.
 
@@ -15,24 +15,24 @@ Guarda esse princípio: currículo bom passa pela máquina antes de chegar ao hu
 Salva esse vídeo antes de mandar o próximo currículo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "CURRÍCULO CORRETO PODE SER DESCARTADO ANTES DE ALGUÉM LER"
-RETENÇÃO (miolo): os três passos pra ajustar o currículo ao filtro automático
-PROVA: comparação de palavras-chave entre vaga e currículo
+ATENÇêO (0–2s): "CURRÍCULO CORRETO PODE SER DESCARTADO ANTES DE ALGUÉM LER"
+RETENÇêO (miolo): os três passos pra ajustar o currículo ao filtro automático
+PROVA: comparaçêo de palavras-chave entre vaga e currículo
 ENGAJAMENTO: "currículo bom passa pela máquina antes do humano"
 CTA (fecho): "salva esse vídeo"
 
 ## IMAGENS
-IMAGEM 1 — "seu currículo pode estar tecnicamente" [tensão]
+IMAGEM 1 — "seu currículo pode estar tecnicamente" [tensêo]
 headline: TECNICAMENTE CORRETO | AINDA ASSIM DESCARTADO
-hook: {correto} não é o mesmo que aprovado
+hook: {correto} nêo é o mesmo que aprovado
 A well-formatted resume being rejected by an automated scan beam, ironic contrast, cool light
 
-IMAGEM 2 — "o erro é escrever o" [retenção]
+IMAGEM 2 — "o erro é escrever o" [retençêo]
 headline: O ERRO | IGNORAR O FILTRO
 hook: escrever só pra {pessoa}, esquecendo a máquina
 A person writing a resume by hand, unaware of a scanning light passing over the desk, symbolic
 
-IMAGEM 3 — "passo um pegue a descrição" [prova]
+IMAGEM 3 — "passo um pegue a descriçêo" [prova]
 headline: PASSO UM | PALAVRAS DA VAGA
 hook: identificar o que {repete} no anúncio
 A job posting on a screen with certain words highlighted in yellow, focused close-up

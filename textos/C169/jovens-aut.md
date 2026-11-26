@@ -1,12 +1,12 @@
 Tipo: autoridade
-Formato escolhido: comparação técnica
+Formato escolhido: comparaçêo técnica
 
 ### FALA
-Compare dois jeitos de estudar IA: um decora prompt e atalho de ferramenta específica, outro entende como modelo de linguagem processa informação, no geral. O primeiro fica pronto pra usar amanhã, mas perde validade rápido. O segundo demora mais pra render resultado visível, mas continua valendo quando a ferramenta muda de nome, e ela sempre muda. Quem só decorou atalho vira dependente de tutorial novo toda semana. Quem entende o fundamento aprende a nova ferramenta sozinho, só olhando ela funcionar uma vez. O princípio: fundamento é o que te deixa independente de tutorial.
+Compare dois jeitos de estudar IA: um decora prompt e atalho de ferramenta específica, outro entende como modelo de linguagem processa informaçêo, no geral. O primeiro fica pronto pra usar amanhê, mas perde validade rápido. O segundo demora mais pra render resultado visível, mas continua valendo quando a ferramenta muda de nome, e ela sempre muda. Quem só decorou atalho vira dependente de tutorial novo toda semana. Quem entende o fundamento aprende a nova ferramenta sozinho, só olhando ela funcionar uma vez. O princípio: fundamento é o que te deixa independente de tutorial.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "DOIS JEITOS | DE ESTUDAR IA"
-RETENÇÃO (miolo): a comparação atalho-vs-fundamento segura até o princípio de independência
+ATENÇêO (0-2s): "DOIS JEITOS | DE ESTUDAR IA"
+RETENÇêO (miolo): a comparaçêo atalho-vs-fundamento segura até o princípio de independência
 PROVA: alguém aprendendo uma ferramenta nova sozinho, sem tutorial, só testando
 ENGAJAMENTO: pedir para salvar como guia de estudo
 CTA: "Salva pra decidir como você vai estudar"
@@ -43,4 +43,4 @@ hook: {independência} de tutorial é o que separa quem estuda de quem só segue
 A person closing a tutorial tab and opening a blank notebook instead, symbolic shift, warm confident lighting.
 
 ### ESTRUTURA
-Comparação técnica contrasta dois modos de estudo (atalho vs fundamento), prova com a cena de aprender sozinho, fecha em princípio sobre independência — autoridade pela demonstração da diferença prática.
+Comparaçêo técnica contrasta dois modos de estudo (atalho vs fundamento), prova com a cena de aprender sozinho, fecha em princípio sobre independência — autoridade pela demonstraçêo da diferença prática.

@@ -1,15 +1,15 @@
 Tipo: pro
-Formato escolhido: consequência de não agir → primeiro passo
+Formato escolhido: consequência de nêo agir → primeiro passo
 
 ### FALA
-Se você continuar ensinando só conteúdo, um robô já mostrou que isso se aprende sozinho vendo vídeo. O Tesla Optimus observa uma tarefa doméstica e reproduz, e esse aprendizado se espalha pra outros robôs sem repetir o processo. Se a sua aula for só isso — passar informação — ela compete com algo que nunca cansa, nunca falta, nunca esquece. A consequência de não mudar é continuar noites preparando o que já pode ser assistido sozinho. Então hoje, escolha uma aula sua e identifique um momento nela onde você não passou conteúdo, você guiou uma decisão do aluno — e fortaleça exatamente esse momento. Não é sobre lutar contra a tecnologia. É sobre nomear o que só você faz na sala. Comenta aqui: qual foi o momento de guiar que você identificou?
+Se você continuar ensinando só conteúdo, um robô já mostrou que isso se aprende sozinho vendo vídeo. O Tesla Optimus observa uma tarefa doméstica e reproduz, e esse aprendizado se espalha pra outros robôs sem repetir o processo. Se a sua aula for só isso — passar informaçêo — ela compete com algo que nunca cansa, nunca falta, nunca esquece. A consequência de nêo mudar é continuar noites preparando o que já pode ser assistido sozinho. Entêo hoje, escolha uma aula sua e identifique um momento nela onde você nêo passou conteúdo, você guiou uma decisêo do aluno — e fortaleça exatamente esse momento. Nêo é sobre lutar contra a tecnologia. É sobre nomear o que só você faz na sala. Comenta aqui: qual foi o momento de guiar que você identificou?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Se você ensina só conteúdo, um robô já aprende isso sozinho vendo vídeo.
-RETENÇÃO (miolo): consequência de continuar competindo em conteúdo puro
+ATENÇêO (0-2s): Se você ensina só conteúdo, um robô já aprende isso sozinho vendo vídeo.
+RETENÇêO (miolo): consequência de continuar competindo em conteúdo puro
 PROVA: aprendizado por vídeo compartilhado entre robôs sem repetir o processo
 ENGAJAMENTO: compromisso público — comentar o momento de guiar identificado
-CTA (fecho): Hoje, identifique numa aula sua um momento em que você guiou, não só transmitiu, e fortaleça ele.
+CTA (fecho): Hoje, identifique numa aula sua um momento em que você guiou, nêo só transmitiu, e fortaleça ele.
 
 ## IMAGENS
 IMAGEM 1 — "se você ensina só conteúdo" [consequência]
@@ -19,7 +19,7 @@ A desk cluttered with lesson plan papers late at night, tired lamp light
 
 IMAGEM 2 — "observa uma tarefa e reproduz" [contexto]
 headline: OBSERVA | E REPRODUZ
-hook: a lição que {vem} de assistir, não de aula
+hook: a liçêo que {vem} de assistir, nêo de aula
 A paused video frame of hands doing a household task, a still robotic arm in front
 
 IMAGEM 3 — "se espalha sem repetir o processo" [prova/escala]
@@ -53,9 +53,9 @@ hook: a resposta que {só você} tem
 Empty classroom desk with an open notebook, soft light, inviting an answer
 
 ## ESTRUTURA
-5 primeiras frases candidatas: 1) Se você ensina só conteúdo, um robô já aprende isso sozinho vendo vídeo. 2) Existe uma consequência real de continuar só transmitindo informação. 3) O que compete com você sem cansar, sem faltar, sem esquecer? 4) Sua noite de preparação pode estar indo pro lugar errado. 5) Um robô aprende tarefa sozinho, e isso muda o que sua aula precisa ser.
-Frase escolhida e por quê: a primeira — liga diretamente a consequência prática (competir com algo que aprende sozinho) à ação pedida no CTA.
-Emoção-gatilho: medo de ser substituído
-Pessoa concreta / cena: educador identificando, dentro da própria aula, um momento de guiar decisão em vez de só passar conteúdo
+5 primeiras frases candidatas: 1) Se você ensina só conteúdo, um robô já aprende isso sozinho vendo vídeo. 2) Existe uma consequência real de continuar só transmitindo informaçêo. 3) O que compete com você sem cansar, sem faltar, sem esquecer? 4) Sua noite de preparaçêo pode estar indo pro lugar errado. 5) Um robô aprende tarefa sozinho, e isso muda o que sua aula precisa ser.
+Frase escolhida e por quê: a primeira — liga diretamente a consequência prática (competir com algo que aprende sozinho) à açêo pedida no CTA.
+Emoçêo-gatilho: medo de ser substituído
+Pessoa concreta / cena: educador identificando, dentro da própria aula, um momento de guiar decisêo em vez de só passar conteúdo
 Engajamento escolhido: compromisso público (comentar o momento identificado)
-Frase final repetível: não é lutar contra a tecnologia, é nomear o que só você faz na sala.
+Frase final repetível: nêo é lutar contra a tecnologia, é nomear o que só você faz na sala.

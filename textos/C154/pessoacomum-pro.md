@@ -1,17 +1,17 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo nomeado, bem simples, sem CTA comercial (compromisso público como engajamento).
 
 ### FALA
 Você usa IA só pra tirar dúvida boba, e por dentro sabe que dá pra mais.
 Enquanto isso, a tarefa que você faz do jeito difícil, alguém já resolveu do jeito fácil.
-E o degrau que vem depois desse não pergunta se você tá pronto.
+E o degrau que vem depois desse nêo pergunta se você tá pronto.
 Hoje mesmo, pega uma coisa que você faz sempre do jeito manual e pergunta pra IA como fazer diferente.
-Não precisa saber nada técnico, só precisa perguntar uma vez.
+Nêo precisa saber nada técnico, só precisa perguntar uma vez.
 Comenta aqui embaixo qual tarefa você vai testar hoje.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Você usa IA só pra dúvida boba, e sabe disso
-RETENÇÃO (miolo): tarefa manual sua vs. já resolvida fácil por outros → degrau seguinte não avisa
+ATENÇêO (0-2s): Você usa IA só pra dúvida boba, e sabe disso
+RETENÇêO (miolo): tarefa manual sua vs. já resolvida fácil por outros → degrau seguinte nêo avisa
 PROVA: mesma tarefa em dois caminhos — manual longo e caminho curto
 ENGAJAMENTO: qual tarefa manual você vai testar hoje
 CTA (fecho): comenta a tarefa aqui embaixo agora
@@ -25,12 +25,12 @@ A phone screen glowing with a single short typed question, dim room, close-up, p
 
 IMAGEM 2 — "A tarefa que você faz difícil"
 headline: DO JEITO DIFÍCIL | ALGUÉM JÁ FEZ FÁCIL
-hook: enquanto você ainda faz na {mão}
+hook: enquanto você ainda faz na {mêo}
 Split composition: a long pile of handwritten papers on the left side of a desk, contrasted with empty clean space on the right, photorealistic.
 
 IMAGEM 3 — "O degrau que vem depois"
-headline: O PRÓXIMO DEGRAU | NÃO AVISA
-hook: ele não pergunta se você tá {pronto}
+headline: O PRÓXIMO DEGRAU | NêO AVISA
+hook: ele nêo pergunta se você tá {pronto}
 A single unlit staircase step ahead in darkness, one step already lit behind, moody atmosphere, photorealistic.
 
 IMAGEM 4 — "Hoje mesmo, pega uma coisa"
@@ -43,8 +43,8 @@ headline: PERGUNTA UMA VEZ | JEITO DIFERENTE
 hook: só isso já {muda}
 Close-up of a phone with a chat message being typed, single finger on screen, soft light, photorealistic.
 
-IMAGEM 6 — "Não precisa saber nada técnico"
-headline: NÃO PRECISA | SABER NADA TÉCNICO
+IMAGEM 6 — "Nêo precisa saber nada técnico"
+headline: NêO PRECISA | SABER NADA TÉCNICO
 hook: só precisa {perguntar}
 An open notebook with a single simple question written by hand, pen resting beside it, natural light, photorealistic.
 
@@ -54,4 +54,4 @@ hook: escreve {agora}, antes de esquecer
 Close-up of a hand typing a comment on a phone screen, blurred background, photorealistic.
 
 ## ESTRUTURA
-Dor (usa IA de forma preguiçosa) → consequência (outros já resolvem fácil, próximo degrau não avisa) → primeiro passo concreto de hoje (perguntar uma vez pra IA sobre tarefa manual); engajamento por compromisso público (comentar a tarefa escolhida), sem CTA comercial.
+Dor (usa IA de forma preguiçosa) → consequência (outros já resolvem fácil, próximo degrau nêo avisa) → primeiro passo concreto de hoje (perguntar uma vez pra IA sobre tarefa manual); engajamento por compromisso público (comentar a tarefa escolhida), sem CTA comercial.

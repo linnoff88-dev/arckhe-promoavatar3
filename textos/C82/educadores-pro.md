@@ -1,13 +1,13 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo nomeado hoje
 
 ### FALA
-Se você continuar usando uma IA só, do jeito que ela vem pronta, seu aluno vai continuar te ensinando coisa que você deveria estar ensinando pra ele. Essa é a consequência de não mexer nisso: você vira o professor que corre atrás, não o que mostra o caminho. O primeiro passo não é comprar nada nem decorar comando nenhum. É hoje, agora, você abrir a IA que já usa e testar UMA tarefa diferente da que você sempre pede — só pra ver o quanto ela erra fora do que você já conhece. Isso te mostra o limite dela. E o limite dela é exatamente onde começa a próxima pergunta: por que continuar preso a uma só? Faz esse teste hoje e comenta aqui o que você descobriu.
+Se você continuar usando uma IA só, do jeito que ela vem pronta, seu aluno vai continuar te ensinando coisa que você deveria estar ensinando pra ele. Essa é a consequência de nêo mexer nisso: você vira o professor que corre atrás, nêo o que mostra o caminho. O primeiro passo nêo é comprar nada nem decorar comando nenhum. É hoje, agora, você abrir a IA que já usa e testar UMA tarefa diferente da que você sempre pede — só pra ver o quanto ela erra fora do que você já conhece. Isso te mostra o limite dela. E o limite dela é exatamente onde começa a próxima pergunta: por que continuar preso a uma só? Faz esse teste hoje e comenta aqui o que você descobriu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): seu aluno vai continuar te ensinando
-RETENÇÃO (miolo): o professor que corre atrás, não o que mostra o caminho
-PROVA: tela mostrando a mesma IA errando numa tarefa fora do padrão de uso
+ATENÇêO (0-2s): seu aluno vai continuar te ensinando
+RETENÇêO (miolo): o professor que corre atrás, nêo o que mostra o caminho
+PROVA: tela mostrando a mesma IA errando numa tarefa fora do padrêo de uso
 ENGAJAMENTO: faz esse teste hoje e comenta aqui o que você descobriu
 CTA (fecho): testa hoje e comenta o resultado
 
@@ -17,17 +17,17 @@ headline: SEU ALUNO CONTINUA | TE ENSINANDO
 hook: você deveria estar {no comando}
 Teacher sitting at a desk while a student's hand reaches over to point at the teacher's screen correcting something, teacher's posture slightly slumped, realistic photo, classroom setting
 
-IMAGEM 2 — "Consequência de não mexer" [consequência]
+IMAGEM 2 — "Consequência de nêo mexer" [consequência]
 headline: O PROFESSOR QUE | CORRE ATRÁS
-hook: não o que {mostra o caminho}
+hook: nêo o que {mostra o caminho}
 Two silhouettes walking down a school hallway, one clearly a step behind and out of focus, the other ahead in sharp focus, realistic photo
 
-IMAGEM 3 — "Primeiro passo não é comprar" [alívio]
-headline: NÃO PRECISA | COMPRAR NADA
+IMAGEM 3 — "Primeiro passo nêo é comprar" [alívio]
+headline: NêO PRECISA | COMPRAR NADA
 hook: o primeiro passo é {hoje}
 An empty wallet placed next to a laptop already open and ready, no money involved, clean desk, realistic photo
 
-IMAGEM 4 — "Teste uma tarefa diferente" [demonstração]
+IMAGEM 4 — "Teste uma tarefa diferente" [demonstraçêo]
 headline: TESTE UMA TAREFA | DIFERENTE HOJE
 hook: fora do que você {já conhece}
 Close-up of a hand typing an unusual, unexpected request into a chat screen, the usual saved prompts visible faded in the background, realistic photo

@@ -2,13 +2,13 @@ Tipo: autoridade
 Formato escolhido: exercício de três perguntas com o filho
 
 ### FALA
-Vou te mostrar um exercício de três perguntas que você pode fazer com seu filho hoje — sem precisar entender de tecnologia. Primeira: peça pra ele contar uma tarefa chata e repetitiva que ele viu alguém fazer, na escola, num trabalho de família, onde for. Segunda: pergunta "isso podia ser mais rápido, mais barato ou melhor, se alguém usasse tecnologia?" Terceira: "quem eu preciso conhecer, que entende disso, pra essa mudança acontecer?" Essas três perguntas treinam o mesmo raciocínio que está fechando e abrindo empresas agora: identificar o que trava, juntar conhecimento com tecnologia, transformar. Você não precisa saber IA pra ensinar isso. Precisa perguntar do jeito certo. A regra é essa: quem aprende cedo a perguntar "o que dá pra transformar aqui" nunca vai ser substituído por quem só sabe operar. Salva essas três perguntas e repete com ele toda semana.
+Vou te mostrar um exercício de três perguntas que você pode fazer com seu filho hoje — sem precisar entender de tecnologia. Primeira: peça pra ele contar uma tarefa chata e repetitiva que ele viu alguém fazer, na escola, num trabalho de família, onde for. Segunda: pergunta "isso podia ser mais rápido, mais barato ou melhor, se alguém usasse tecnologia?" Terceira: "quem eu preciso conhecer, que entende disso, pra essa mudança acontecer?" Essas três perguntas treinam o mesmo raciocínio que está fechando e abrindo empresas agora: identificar o que trava, juntar conhecimento com tecnologia, transformar. Você nêo precisa saber IA pra ensinar isso. Precisa perguntar do jeito certo. A regra é essa: quem aprende cedo a perguntar "o que dá pra transformar aqui" nunca vai ser substituído por quem só sabe operar. Salva essas três perguntas e repete com ele toda semana.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Um exercício de três perguntas pra fazer com seu filho hoje.
-RETENÇÃO (miolo): tarefa repetitiva, dá pra melhorar com tecnologia, quem conhece disso
+ATENÇêO (0–2s): Um exercício de três perguntas pra fazer com seu filho hoje.
+RETENÇêO (miolo): tarefa repetitiva, dá pra melhorar com tecnologia, quem conhece disso
 PROVA: treina o mesmo raciocínio que está fechando e abrindo empresas agora
-ENGAJAMENTO: você não precisa saber IA — precisa perguntar do jeito certo
+ENGAJAMENTO: você nêo precisa saber IA — precisa perguntar do jeito certo
 CTA (fecho): Salva essas três perguntas.
 
 ## IMAGENS
@@ -37,8 +37,8 @@ headline: O MESMO RACIOCÍNIO | QUE FECHA E ABRE EMPRESAS AGORA
 hook: identificar, juntar, {transformar}
 Two hands, one smaller and one larger, arranging wooden building blocks together on a table, warm collaborative light, no faces visible
 
-IMAGEM 6 — "você não precisa saber IA, precisa perguntar certo" [alívio]
-headline: VOCÊ NÃO PRECISA | SABER IA
+IMAGEM 6 — "você nêo precisa saber IA, precisa perguntar certo" [alívio]
+headline: VOCÊ NêO PRECISA | SABER IA
 hook: precisa {perguntar} do jeito certo
 A single open door letting soft light into a quiet study room, no people, no text
 
@@ -53,4 +53,4 @@ hook: e repete com ele {toda semana}
 A bookmark placed inside a family notebook marking a specific page, close up, warm reading light, no text
 
 ## ESTRUTURA
-Exercício de três perguntas demonstrável: autoridade construída ao ensinar um método replicável que o pai/mãe aplica direto com o filho, sem vender nada. Termina em regra fixa ("quem pergunta cedo nunca só opera") e CTA de salvar — diferente do -alc (que reenquadra a tensão sem ensinar mecânica) e do -pro (que nomeia a trilha do inema.club como solução comercial).
+Exercício de três perguntas demonstrável: autoridade construída ao ensinar um método replicável que o pai/mêe aplica direto com o filho, sem vender nada. Termina em regra fixa ("quem pergunta cedo nunca só opera") e CTA de salvar — diferente do -alc (que reenquadra a tensêo sem ensinar mecânica) e do -pro (que nomeia a trilha do inema.club como soluçêo comercial).

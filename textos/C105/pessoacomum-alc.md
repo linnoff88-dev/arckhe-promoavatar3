@@ -9,18 +9,18 @@ Isso tem nome. Chama-se usar IA no preguiçoso.
 
 Enquanto você aceita qualquer resposta, tem gente do seu lado checando cada dado antes de usar.
 
-A diferença não é quem sabe mais sobre tecnologia. É quem tem o hábito de duvidar primeiro.
+A diferença nêo é quem sabe mais sobre tecnologia. É quem tem o hábito de duvidar primeiro.
 
 Responde rápido: você lê a resposta da IA achando que é fato, ou você para pra checar?
 
-Se foi "acho que é fato", você é o motivo de boa parte da desinformação que circula por aí.
+Se foi "acho que é fato", você é o motivo de boa parte da desinformaçêo que circula por aí.
 
 Comenta aqui embaixo: você confere ou você confia cego?
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "VOCÊ CONFIA CEGO NA IA?"
-RETENÇÃO (miolo): a lacuna é "qual é o hábito que separa quem sai ganhando" — abre logo, fecha na pergunta direta sobre checar ou não.
+ATENÇêO (0–2s): "VOCÊ CONFIA CEGO NA IA?"
+RETENÇêO (miolo): a lacuna é "qual é o hábito que separa quem sai ganhando" — abre logo, fecha na pergunta direta sobre checar ou nêo.
 PROVA: contraste entre colar resposta sem olhar e parar pra conferir antes de usar.
 ENGAJAMENTO: "comenta: você confere ou você confia cego?"
 CTA (fecho): responde aqui embaixo agora
@@ -33,7 +33,7 @@ hook: a resposta que você nunca {conferiu}
 A hand hovering over a phone screen showing a wall of typed text, thumb already moving toward copy without the eyes even settling on the words, dim room, blue screen glow as the only light, cinematic shallow focus, no legible text in the image
 
 IMAGEM 2 — "cola a primeira frase sem olhar de novo" [vergonha]
-headline: COPIAR NÃO É | CONFERIR
+headline: COPIAR NêO É | CONFERIR
 hook: o clique que pula a {checagem}
 Close-up of a finger tapping a copy icon on a phone screen at high speed motion blur, the rest of the screen out of focus, dramatic side light, no readable words
 
@@ -52,8 +52,8 @@ headline: DUVIDAR PRIMEIRO | É A VANTAGEM
 hook: o pé atrás que vira {resultado}
 A single magnifying glass resting on top of a closed laptop under a warm spotlight, rest of the room in soft shadow, symbolic and minimal, no icons or text layered on top
 
-IMAGEM 6 — "você é o motivo de boa parte da desinformação" [confronto]
-headline: SE VOCÊ NÃO CHECA | VOCÊ ESPALHA
+IMAGEM 6 — "você é o motivo de boa parte da desinformaçêo" [confronto]
+headline: SE VOCÊ NêO CHECA | VOCÊ ESPALHA
 hook: o print que vira {boato}
 A crumpled piece of paper with a screenshot printed on it, dropped carelessly on a table next to a spilled coffee cup, warm but tense lighting, visual metaphor for careless sharing, no readable text on the paper
 

@@ -1,9 +1,9 @@
 Tipo: alcance
-Formato escolhido: consequência inesperada — a IA não vem pra roubar o vídeo, vem pra roubar a vaga depois do vídeo; provoca sem citar marca.
+Formato escolhido: consequência inesperada — a IA nêo vem pra roubar o vídeo, vem pra roubar a vaga depois do vídeo; provoca sem citar marca.
 
 ### FALA
 Todo canal pequeno crescendo rápido agora tem o mesmo segredo.
-Não é hashtag. Não é horário de postar.
+Nêo é hashtag. Nêo é horário de postar.
 É que a IA já escreve o roteiro, já corta o vídeo, já pensa a legenda.
 E enquanto você edita sozinho até de madrugada, esse canal já postou três vezes.
 Isso é só o primeiro degrau.
@@ -14,9 +14,9 @@ Você reconhece em qual desses três degraus o seu trabalho ainda está seguro?
 Comenta aqui: 1, 2 ou 3.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): O SEGREDO DO CANAL QUE CRESCE MAIS RÁPIDO
-RETENÇÃO (miolo): contagem 1 → 2 → 3, cada degrau some mais trabalho seu
-PROVA: 1 texto, 2 tarefa, 3 corpo físico — progressão real, não hipótese
+ATENÇêO (0-2s): O SEGREDO DO CANAL QUE CRESCE MAIS RÁPIDO
+RETENÇêO (miolo): contagem 1 → 2 → 3, cada degrau some mais trabalho seu
+PROVA: 1 texto, 2 tarefa, 3 corpo físico — progressêo real, nêo hipótese
 ENGAJAMENTO: comenta 1, 2 ou 3
 CTA (fecho): comenta 1, 2 ou 3 agora
 
@@ -27,9 +27,9 @@ headline: O CANAL MENOR | JÁ TE ULTRAPASSOU
 hook: enquanto você edita, ele já postou {três} vezes
 A cramped home desk at night, one exhausted creator hunched over a laptop timeline still mid-edit, while a second empty desk beside it shows a phone screen already displaying a published video with a rising view counter, both desks lit only by screen glow, wide shot, cinematic contrast
 
-IMAGEM 2 — "Não é hashtag, não é horário"
-headline: NÃO É HASHTAG | NÃO É HORÁRIO
-hook: o que muda não é {quando} você posta
+IMAGEM 2 — "Nêo é hashtag, nêo é horário"
+headline: NêO É HASHTAG | NêO É HORÁRIO
+hook: o que muda nêo é {quando} você posta
 Close-up of a hand scrolling past a phone screen full of generic posting-schedule and hashtag tip graphics, all slightly blurred and dismissed, cool desaturated tones
 
 IMAGEM 3 — "A IA já escreve o roteiro"
@@ -54,7 +54,7 @@ A glowing numeral "2" floating above a desk where a robotic arm-like cursor move
 
 IMAGEM 7 — "O terceiro já existe"
 headline: DEGRAU 3 | UM CORPO QUE TRABALHA
-hook: isso já é {presente}, não previsão
+hook: isso já é {presente}, nêo previsêo
 A glowing numeral "3" hovering beside a humanoid-shaped silhouette made of light standing in a small workshop doing manual assembly work, generic unbranded form, dramatic rim light, no face detail
 
 IMAGEM 8 — "Texto, tarefa, corpo"
@@ -73,4 +73,4 @@ hook: sua resposta vira o próximo {gancho}
 A comment input bar floating in a dark interface with three tappable options labeled only 1, 2, 3 glowing softly, minimal clean UI mockup, no logos
 
 ## ESTRUTURA
-Formato: consequência inesperada com contagem visual 1→2→3. Eixo emocional: medo de ficar pra trás (canal menor ultrapassando). Engajamento: auto-classificação via comentário numérico.
+Formato: consequência inesperada com contagem visual 1→2→3. Eixo emocional: medo de ficar pra trás (canal menor ultrapassando). Engajamento: auto-classificaçêo via comentário numérico.

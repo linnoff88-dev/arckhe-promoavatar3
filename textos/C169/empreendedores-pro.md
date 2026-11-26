@@ -1,12 +1,12 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
-Seu concorrente entrega mais rápido e mais barato usando IA, e você ainda tá preso na operação do dia a dia. Se continuar só apagando incêndio, vai continuar pagando terceiro pra resolver o que podia entender sozinho — e o concorrente vai ficando mais rápido a cada mês. O primeiro passo não é contratar mais uma ferramenta. É escolher UM processo do seu negócio essa semana e mapear ele em três passos simples, pra depois ver onde a IA entra de verdade. Escreve aqui embaixo qual processo você vai mapear.
+Seu concorrente entrega mais rápido e mais barato usando IA, e você ainda tá preso na operaçêo do dia a dia. Se continuar só apagando incêndio, vai continuar pagando terceiro pra resolver o que podia entender sozinho — e o concorrente vai ficando mais rápido a cada mês. O primeiro passo nêo é contratar mais uma ferramenta. É escolher UM processo do seu negócio essa semana e mapear ele em três passos simples, pra depois ver onde a IA entra de verdade. Escreve aqui embaixo qual processo você vai mapear.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "SEU CONCORRENTE | ENTREGA MAIS RÁPIDO"
-RETENÇÃO (miolo): a virada de "apagar incêndio" pra "mapear o processo" segura até o primeiro passo
+ATENÇêO (0-2s): "SEU CONCORRENTE | ENTREGA MAIS RÁPIDO"
+RETENÇêO (miolo): a virada de "apagar incêndio" pra "mapear o processo" segura até o primeiro passo
 PROVA: um processo do negócio mapeado em três passos num quadro simples
 ENGAJAMENTO: compromisso público — qual processo vai mapear
 CTA: "Escreve aqui embaixo qual processo você vai mapear"
@@ -14,12 +14,12 @@ CTA: "Escreve aqui embaixo qual processo você vai mapear"
 ### IMAGENS
 IMAGEM 1 — "Seu concorrente entrega mais rápido"
 headline: CONCORRENTE MAIS RÁPIDO | E MAIS BARATO?
-hook: {rápido e barato} ao mesmo tempo costuma vir de processo entendido, não sorte
+hook: {rápido e barato} ao mesmo tempo costuma vir de processo entendido, nêo sorte
 Two storefronts side by side, one busy with customers, the other quiet, realistic street photography contrast.
 
-IMAGEM 2 — "você ainda tá preso na operação"
-headline: PRESO NA | OPERAÇÃO DO DIA A DIA
-hook: quem só {apaga incêndio} não sobra tempo pra pensar no processo
+IMAGEM 2 — "você ainda tá preso na operaçêo"
+headline: PRESO NA | OPERAÇêO DO DIA A DIA
+hook: quem só {apaga incêndio} nêo sobra tempo pra pensar no processo
 A business owner juggling phone calls and paperwork simultaneously, overwhelmed but composed, realistic office chaos.
 
 IMAGEM 3 — "vai continuar pagando terceiro"
@@ -39,8 +39,8 @@ A simple whiteboard with three boxes and arrows drawn by hand, focused close-up,
 
 IMAGEM 6 — "escreve aqui embaixo qual processo"
 headline: ESCREVE AQUI | QUAL PROCESSO VOCÊ VAI MAPEAR
-hook: nomear o {processo} é o que transforma intenção em ação concreta
+hook: nomear o {processo} é o que transforma intençêo em açêo concreta
 Close-up of a hand writing a short note in a business planner, warm focused lighting, realistic.
 
 ### ESTRUTURA
-Dor (concorrente mais ágil, dono preso na operação) liga à consequência (gasto recorrente, distância crescente) e fecha no primeiro passo nomeado — mapear um processo — com compromisso público, sem marca nem CTA comercial.
+Dor (concorrente mais ágil, dono preso na operaçêo) liga à consequência (gasto recorrente, distância crescente) e fecha no primeiro passo nomeado — mapear um processo — com compromisso público, sem marca nem CTA comercial.

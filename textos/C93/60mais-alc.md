@@ -1,5 +1,5 @@
 Tipo: alcance
-Formato escolhido: comparação — "antes perguntava X, hoje pergunta Y"
+Formato escolhido: comparaçêo — "antes perguntava X, hoje pergunta Y"
 
 ## 5 GANCHOS CANDIDATOS
 1. Gente de 70 anos faz o que você evita.
@@ -7,11 +7,11 @@ Formato escolhido: comparação — "antes perguntava X, hoje pergunta Y"
 3. Seu neto já sabe mais do que você.
 4. Você ainda pergunta o errado sobre IA.
 5. Tem gente aposentada ganhando dinheiro com IA.
-(escolhido: nº 1 — motivo: é auto-dirigido, mistura vergonha e medo de ficar pra trás, e cria uma lacuna imediata: "o que exatamente eles fazem que eu não faço?" sem soar como ataque a ninguém.)
+(escolhido: nº 1 — motivo: é auto-dirigido, mistura vergonha e medo de ficar pra trás, e cria uma lacuna imediata: "o que exatamente eles fazem que eu nêo faço?" sem soar como ataque a ninguém.)
 
 ### FALA
 Gente de 70 anos faz o que você evita.
-Não é aprender sobre inteligência artificial.
+Nêo é aprender sobre inteligência artificial.
 É usar pra criar, pra trabalhar, pra ganhar dinheiro.
 Antes, a pergunta era "o que é isso?".
 Hoje a pergunta é outra.
@@ -22,13 +22,13 @@ Hoje a pergunta é outra.
 "Como faço um aplicativo sem programar?"
 Cinco perguntas diferentes.
 Nenhuma delas é sobre estudar.
-Todas são sobre fazer.
+Todas sêo sobre fazer.
 Você ainda está na primeira pergunta, ou já foi pra essas cinco?
 Comenta aqui: 1 se você ainda pergunta "o que é isso", 2 se já pergunta "como eu faço".
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): GENTE DE 70 ANOS | JÁ FAZ ISSO
-RETENÇÃO (miolo): as 5 perguntas reais aparecendo em contagem 1 a 5, uma de cada vez
+ATENÇêO (0–2s): GENTE DE 70 ANOS | JÁ FAZ ISSO
+RETENÇêO (miolo): as 5 perguntas reais aparecendo em contagem 1 a 5, uma de cada vez
 PROVA: lista das 5 perguntas na tela, lado a lado com a pergunta antiga riscada
 ENGAJAMENTO: "1 ou 2? Comenta." fixado no rodapé
 CTA (fecho): Comenta 1 ou 2 agora.
@@ -39,8 +39,8 @@ headline: GENTE DE 70 ANOS | JÁ FAZ ISSO
 hook: Enquanto você espera, alguém da sua idade já está usando a {inteligência artificial}
 Elderly hands, wrinkled and steady, typing on a laptop keyboard at a kitchen table, warm afternoon light through a window, everyday domestic setting, no screen text visible, photorealistic, shallow depth of field
 
-IMAGEM 2 — "Não é aprender sobre IA"
-headline: NÃO É ESTUDAR | É FAZER
+IMAGEM 2 — "Nêo é aprender sobre IA"
+headline: NêO É ESTUDAR | É FAZER
 hook: A diferença entre {aprender} e {usar} está em uma palavra só
 A stack of unopened textbooks pushed to the edge of a desk, next to an open laptop actively in use with hands on the keys, contrast between the two objects, natural light, photorealistic
 
@@ -85,4 +85,4 @@ hook: A resposta que você dá agora mostra onde você {está}
 A single wooden signpost with two blank arrow signs pointing opposite directions in an open field, golden hour light, no text on the signs, cinematic still life
 
 ## ESTRUTURA
-Formato de comparação "antes perguntava X, hoje pergunta Y", usando a contagem das 5 perguntas reais como prova concreta na tela. Eixo emocional: vergonha/orgulho ferido auto-dirigido combinado com medo de ficar pra trás — reforçado pela cena de "gente da sua idade já fazendo". Retenção pela contagem regressiva das 5 perguntas, cada uma abrindo uma lacuna nova. Engajamento por escolha binária numerada e nomeada, falada e escrita.
+Formato de comparaçêo "antes perguntava X, hoje pergunta Y", usando a contagem das 5 perguntas reais como prova concreta na tela. Eixo emocional: vergonha/orgulho ferido auto-dirigido combinado com medo de ficar pra trás — reforçado pela cena de "gente da sua idade já fazendo". Retençêo pela contagem regressiva das 5 perguntas, cada uma abrindo uma lacuna nova. Engajamento por escolha binária numerada e nomeada, falada e escrita.

@@ -2,11 +2,11 @@ Tipo: autoridade
 Formato escolhido: passo a passo curto
 
 ### FALA
-Se você tem pouco tempo, aqui vai um jeito prático de estudar IA sem comprar mais um curso parado. Primeiro: escolha um só tema por vez, nada de curso completo de uma vez. Segundo: separe quinze minutos, não uma tarde inteira — quinze minutos toda semana é mais sustentável que três horas uma vez só. Terceiro: teste na prática antes de estudar mais teoria, porque testar fixa mais rápido que assistir. O princípio que fica: constância pequena vence acúmulo grande. Melhor quinze minutos toda semana do que um curso inteiro guardado.
+Se você tem pouco tempo, aqui vai um jeito prático de estudar IA sem comprar mais um curso parado. Primeiro: escolha um só tema por vez, nada de curso completo de uma vez. Segundo: separe quinze minutos, nêo uma tarde inteira — quinze minutos toda semana é mais sustentável que três horas uma vez só. Terceiro: teste na prática antes de estudar mais teoria, porque testar fixa mais rápido que assistir. O princípio que fica: constância pequena vence acúmulo grande. Melhor quinze minutos toda semana do que um curso inteiro guardado.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "COMO ESTUDAR IA | COM POUCO TEMPO"
-RETENÇÃO (miolo): os três passos (tema único, 15min, testar antes) seguram até o princípio final
+ATENÇêO (0-2s): "COMO ESTUDAR IA | COM POUCO TEMPO"
+RETENÇêO (miolo): os três passos (tema único, 15min, testar antes) seguram até o princípio final
 PROVA: uma agenda com blocos curtos de 15 minutos marcados toda semana
 ENGAJAMENTO: pedir para salvar o método
 CTA: "Salva esse método pra usar essa semana"
@@ -14,16 +14,16 @@ CTA: "Salva esse método pra usar essa semana"
 ### IMAGENS
 IMAGEM 1 — "aqui vai um jeito prático de estudar"
 headline: COMO ESTUDAR IA | COM POUCO TEMPO
-hook: existe um jeito de estudar que não exige {tempo} que você não tem
+hook: existe um jeito de estudar que nêo exige {tempo} que você nêo tem
 A woman glancing at a simple three-step note stuck to her fridge between grocery lists, warm kitchen light.
 
 IMAGEM 2 — "escolha um só tema por vez"
 headline: UM TEMA | POR VEZ
-hook: {um tema} só evita a sensação de estar sempre atrasada em tudo
+hook: {um tema} só evita a sensaçêo de estar sempre atrasada em tudo
 A single sticky note with one topic written, placed on an otherwise empty desk, minimalist framing.
 
 IMAGEM 3 — "separe quinze minutos"
-headline: 15 MINUTOS | NÃO UMA TARDE
+headline: 15 MINUTOS | NêO UMA TARDE
 hook: {quinze minutos} toda semana é mais sustentável que uma tarde inteira rara
 A phone timer set to fifteen minutes on a kitchen counter beside a cup of coffee, warm brief-pause realism.
 

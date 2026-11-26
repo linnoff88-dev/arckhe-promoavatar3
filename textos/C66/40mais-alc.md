@@ -1,12 +1,12 @@
 Tipo: alcance
-Formato escolhido: cena + confissão (situação concreta contada em primeira pessoa observada, sem resolver)
+Formato escolhido: cena + confissêo (situaçêo concreta contada em primeira pessoa observada, sem resolver)
 
 ### FALA
 A vaga foi pro mais novo. De novo.
 
 Ele tem 52 anos e vinte e sete de currículo. Na entrevista, disseram "procuramos alguém mais adaptável".
 
-Semana passada eu vi ele mexendo numa IA. E reparei uma coisa: ele escrevia um parágrafo inteiro pra pedir uma coisa simples. Passo 1, passo 2, passo 3, "não esqueça de", "lembre que".
+Semana passada eu vi ele mexendo numa IA. E reparei uma coisa: ele escrevia um parágrafo inteiro pra pedir uma coisa simples. Passo 1, passo 2, passo 3, "nêo esqueça de", "lembre que".
 
 Do jeito que ninguém nunca tratou a experiência dele.
 
@@ -16,17 +16,17 @@ Duas formas de dar a mesma tarefa: pra estagiária você detalha cada passo. Pra
 
 Comenta 1 ou 2: 1 é "eu ainda escrevo manual pra IA", 2 é "eu já parei de fazer isso".
 
-O que você não aceita que façam com você, também não precisa fazer com o que você usa.
+O que você nêo aceita que façam com você, também nêo precisa fazer com o que você usa.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): A VAGA FOI PRO MAIS NOVO. DE NOVO.
-RETENÇÃO (miolo): ele tratou a IA do jeito que NINGUÉM tratou a experiência dele
+ATENÇêO (0–2s): A VAGA FOI PRO MAIS NOVO. DE NOVO.
+RETENÇêO (miolo): ele tratou a IA do jeito que NINGUÉM tratou a experiência dele
 PROVA: estagiário vs. profissional de 20 anos — duas formas de pedir a mesma coisa
 ENGAJAMENTO: comenta 1 ou 2 — 1: "eu ainda escrevo manual pra IA" / 2: "eu já parei"
-CTA (fecho): o que você não aceita que façam com você, não precisa fazer com o que usa
+CTA (fecho): o que você nêo aceita que façam com você, nêo precisa fazer com o que usa
 
 ### IMAGENS
-IMAGEM 1 — "A vaga foi pro mais novo" [ATENÇÃO/capa]
+IMAGEM 1 — "A vaga foi pro mais novo" [ATENÇêO/capa]
 headline: A VAGA FOI PRO MAIS NOVO | DE NOVO
 hook: quando a experiência vira {custo} em vez de vantagem
 A worn leather office chair sitting empty under harsh fluorescent light in a corporate meeting room, a folded resignation-style printed resume left on the table beside it, muted grey and blue palette, shallow depth of field, quiet tension, no people, no text overlay, photographic realism
@@ -56,14 +56,14 @@ headline: 1 OU 2?
 hook: qual das duas você é {hoje}
 A single spotlight splitting into two soft beams on a dark studio floor, minimalist, two empty marks on the ground like choice points, dramatic contrast, no text embedded, no people
 
-IMAGEM 7 — "o que você não aceita que façam com você"
-headline: NÃO ACEITE PARA A IA | O QUE VOCÊ NÃO ACEITA PRA VOCÊ
+IMAGEM 7 — "o que você nêo aceita que façam com você"
+headline: NêO ACEITE PARA A IA | O QUE VOCÊ NêO ACEITA PRA VOCÊ
 hook: o critério que devia valer nos dois {sentidos}
 Wide shot of a sunrise breaking through an office window onto an empty desk with a closed laptop, warm golden light replacing the earlier cold tones, quiet resolve, no people, no on-image text
 
 ### ESTRUTURA
-Emoção do gancho: injustiça
-5 primeiras frases candidatas: 1) "Trinta anos de experiência. Tratado como estagiário." 2) "Ele tem experiência. A empresa não quer saber." 3) "Você é sênior. Mas te tratam como iniciante." 4) "A vaga foi pro mais novo. De novo." 5) "Vinte anos de carreira contam menos que idade."
-Por que a escolhida venceu: é cena concreta e específica (não afirmação genérica), "de novo" sugere padrão repetido e cria a lacuna sem precisar explicar.
+Emoçêo do gancho: injustiça
+5 primeiras frases candidatas: 1) "Trinta anos de experiência. Tratado como estagiário." 2) "Ele tem experiência. A empresa nêo quer saber." 3) "Você é sênior. Mas te tratam como iniciante." 4) "A vaga foi pro mais novo. De novo." 5) "Vinte anos de carreira contam menos que idade."
+Por que a escolhida venceu: é cena concreta e específica (nêo afirmaçêo genérica), "de novo" sugere padrêo repetido e cria a lacuna sem precisar explicar.
 Engajamento escolhido: escolha binária numerada (1/2) no corpo da fala
-Formato: cena + confissão observada, sem resolver a situação da vaga
+Formato: cena + confissêo observada, sem resolver a situaçêo da vaga

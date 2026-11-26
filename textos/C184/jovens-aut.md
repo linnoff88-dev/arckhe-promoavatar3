@@ -12,21 +12,21 @@ Com o tempo, sua IA deixa de só propor. Passa a executar com você revisando. D
 
 Esse caminho é visível. Você tem as regras, os exemplos, o antes e o depois.
 
-A regra é esta: quem só usa a IA não acumula nada. Quem cultiva, acumula história.
+A regra é esta: quem só usa a IA nêo acumula nada. Quem cultiva, acumula história.
 
 Salva e começa o seu primeiro ciclo hoje.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "NÃO FALTA EXPERIÊNCIA. FALTA HISTÓRICO"
-RETENÇÃO (miolo): o ciclo em quatro passos → a autonomia em três degraus (propõe, executa com revisão, executa e reporta)
+ATENÇêO (0–2s): "NêO FALTA EXPERIÊNCIA. FALTA HISTÓRICO"
+RETENÇêO (miolo): o ciclo em quatro passos → a autonomia em três degraus (propõe, executa com revisêo, executa e reporta)
 PROVA: pasta com regras e exemplos acumulados, antes e depois lado a lado
 ENGAJAMENTO: "salva e começa seu primeiro ciclo"
 CTA (fecho): "salva este vídeo"
 
 ## IMAGENS
-IMAGEM 1 — "você acha que falta experiência." [tensão]
-headline: NÃO FALTA EXPERIÊNCIA | FALTA HISTÓRICO
-hook: a vaga pede o que você {ainda} não mostrou
+IMAGEM 1 — "você acha que falta experiência." [tensêo]
+headline: NêO FALTA EXPERIÊNCIA | FALTA HISTÓRICO
+hook: a vaga pede o que você {ainda} nêo mostrou
 a nearly blank resume on a desk next to an overflowing portfolio binder belonging to someone else, photographic, no text, no lettering
 
 IMAGEM 2 — "empresa pede experiência porque quer"

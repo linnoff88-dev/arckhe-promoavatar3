@@ -2,12 +2,12 @@ Tipo: autoridade
 Formato escolhido: teste do problema real
 
 ### FALA
-Aqui vai um jeito simples de sair do uso raso da IA e ir pro uso que resolve de verdade. Pense num problema chato que se repete na sua rotina — pode ser organizar contas, responder a mesma dúvida de gente diferente, montar algo do zero toda vez. Agora descreva esse problema em três frases: o que entra, o que você faz com isso, o que sai no final. Se você consegue descrever esse processo em três frases claras, ele é candidato a virar uma automação simples — não algo enorme, só uma primeira versão que já economiza seu tempo. A diferença entre quem usa IA superficialmente e quem constrói algo útil não é conhecimento técnico. É ter parado pra descrever o próprio problema com essa clareza. O princípio: se você consegue explicar o processo em três frases, alguém consegue ajudar a automatizar.
+Aqui vai um jeito simples de sair do uso raso da IA e ir pro uso que resolve de verdade. Pense num problema chato que se repete na sua rotina — pode ser organizar contas, responder a mesma dúvida de gente diferente, montar algo do zero toda vez. Agora descreva esse problema em três frases: o que entra, o que você faz com isso, o que sai no final. Se você consegue descrever esse processo em três frases claras, ele é candidato a virar uma automaçêo simples — nêo algo enorme, só uma primeira versêo que já economiza seu tempo. A diferença entre quem usa IA superficialmente e quem constrói algo útil nêo é conhecimento técnico. É ter parado pra descrever o próprio problema com essa clareza. O princípio: se você consegue explicar o processo em três frases, alguém consegue ajudar a automatizar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Um jeito simples de sair do uso raso da IA e ir pro uso que resolve de verdade.
-RETENÇÃO (miolo): descreva seu problema em três frases — entrada, processo, saída
-PROVA: processo descritível em três frases é candidato a automação
+ATENÇêO (0–2s): Um jeito simples de sair do uso raso da IA e ir pro uso que resolve de verdade.
+RETENÇêO (miolo): descreva seu problema em três frases — entrada, processo, saída
+PROVA: processo descritível em três frases é candidato a automaçêo
 ENGAJAMENTO: se você consegue explicar, alguém consegue ajudar a automatizar
 CTA (fecho): Salva esse vídeo e testa com um problema seu.
 
@@ -28,17 +28,17 @@ hook: três frases {claras}
 Three small index cards laid out in a row on a table, each with a single short mark, clean composition
 
 IMAGEM 4 — "se você consegue descrever" [conceito]
-headline: TRÊS FRASES CLARAS | = CANDIDATO A AUTOMAÇÃO
+headline: TRÊS FRASES CLARAS | = CANDIDATO A AUTOMAÇêO
 hook: a clareza que {revela o caminho}
 A single beam of light cutting through a foggy room, illuminating a clear path, cinematic
 
-IMAGEM 5 — "não algo enorme" [alívio]
-headline: NÃO ALGO ENORME | UMA PRIMEIRA VERSÃO
+IMAGEM 5 — "nêo algo enorme" [alívio]
+headline: NêO ALGO ENORME | UMA PRIMEIRA VERSêO
 hook: só o suficiente pra {economizar tempo}
 A small seed next to a fully grown tree in the distance, symbolic of starting small, soft light
 
 IMAGEM 6 — "a diferença entre quem usa" [reforço]
-headline: A DIFERENÇA | NÃO É CONHECIMENTO TÉCNICO
+headline: A DIFERENÇA | NêO É CONHECIMENTO TÉCNICO
 hook: é ter {parado pra descrever}
 An open journal with a single well-defined paragraph, neat handwriting, warm desk light
 

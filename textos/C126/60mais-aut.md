@@ -11,25 +11,25 @@ E isso está indo pra frente: a inteligência está ganhando corpo, entrando em 
 
 Aqui está o detalhe que muda tudo pra quem já viveu bastante: quando uma pessoa aprende algo, esse aprendizado morre com ela, ou fica só com ela. Quando um robô aprende uma tarefa, ela se copia pra mil robôs de uma vez.
 
-O que não se copia é justamente o que você tem de sobra: experiência de vida virando julgamento rápido, virando propósito, virando renda de novo.
+O que nêo se copia é justamente o que você tem de sobra: experiência de vida virando julgamento rápido, virando propósito, virando renda de novo.
 
 Guarda esse princípio: quanto mais barato fica fazer, mais caro fica quem sabe decidir o que vale a pena fazer.
 
-Salva esse vídeo se você quer treinar isso, não só assistir passar.
+Salva esse vídeo se você quer treinar isso, nêo só assistir passar.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "O MITO SOBRE VOCÊ DEPOIS DOS 60".
-RETENÇÃO (miolo): comparação "mito" riscado vs "realidade" em destaque.
+ATENÇêO (0–2s): "O MITO SOBRE VOCÊ DEPOIS DOS 60".
+RETENÇêO (miolo): comparaçêo "mito" riscado vs "realidade" em destaque.
 PROVA: linha do tempo "equipe e dias → uma pessoa, minutos → robô aprendendo".
-ENGAJAMENTO: "salva esse vídeo pra treinar, não só assistir".
+ENGAJAMENTO: "salva esse vídeo pra treinar, nêo só assistir".
 CTA (fecho): sem CTA comercial — convite a salvar reforçado na tela.
 
 ### IMAGENS
 
-IMAGEM 1 — "o mito dos 60" [ATENÇÃO]
+IMAGEM 1 — "o mito dos 60" [ATENÇêO]
 headline: O MITO | SOBRE VOCÊ
-hook: o que dizem sobre {idade} não é o que a curva mostra.
+hook: o que dizem sobre {idade} nêo é o que a curva mostra.
 A pair of reading glasses resting on an open notebook beside a glowing laptop, warm light, no text.
 
 IMAGEM 2 — "equipe e dias" [PROVA]
@@ -42,26 +42,26 @@ headline: AGORA: UMA | PESSOA, MINUTOS
 hook: o mesmo resultado cabe hoje num {intervalo} curto.
 A calm older adult typing on a laptop at a tidy home desk, soft daylight, no text.
 
-IMAGEM 4 — "IA ganhando corpo" [RETENÇÃO]
+IMAGEM 4 — "IA ganhando corpo" [RETENÇêO]
 headline: A PRÓXIMA | ETAPA JÁ COMEÇOU
 hook: depois da mente barata, vem o {corpo} barato.
 A robotic arm mid-motion on an industrial line, motion blur, cool lighting, no text.
 
-IMAGEM 5 — "o que não se copia" [PROVA]
-headline: SUA EXPERIÊNCIA | NÃO SE COPIA
-hook: {décadas} de decisão não cabem num arquivo pra clonar.
+IMAGEM 5 — "o que nêo se copia" [PROVA]
+headline: SUA EXPERIÊNCIA | NêO SE COPIA
+hook: {décadas} de decisêo nêo cabem num arquivo pra clonar.
 A weathered pair of hands holding an old photograph, warm golden light, no text.
 
-IMAGEM 6 — "quem sabe decidir fica mais caro" [RETENÇÃO]
+IMAGEM 6 — "quem sabe decidir fica mais caro" [RETENÇêO]
 headline: QUEM DECIDE | FICA MAIS CARO
 hook: quando fazer fica barato, {decidir} continua caro.
 A single chess piece standing alone on a wooden board, dramatic side light, no text.
 
 IMAGEM 7 — "salva esse vídeo" [ENGAJAMENTO]
 headline: SALVA ESSE | VÍDEO AGORA
-hook: guardar isso é o primeiro passo pra treinar, não só {assistir}.
+hook: guardar isso é o primeiro passo pra treinar, nêo só {assistir}.
 A hand tapping a save icon glowing on a phone screen, dark background, no other text.
 
 ## ESTRUTURA
 
-Formato: mito x realidade com prova histórica. Emoção: orgulho da experiência reafirmado. Engajamento: salvar o vídeo. Fecho repetível: "quanto mais barato fica fazer, mais caro fica quem sabe decidir".
+Formato: mito x realidade com prova histórica. Emoçêo: orgulho da experiência reafirmado. Engajamento: salvar o vídeo. Fecho repetível: "quanto mais barato fica fazer, mais caro fica quem sabe decidir".

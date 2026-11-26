@@ -1,11 +1,11 @@
 # 04-recetas.md — Tratamentos (identidade INEMA)
 
-Framework universal (não muda): **leia o vídeo → escolha/combine um tratamento → não repita molde fixo.** O esqueleto de 3 faixas (topo/meio/base) é fixo; o TRATAMENTO de cada faixa adapta ao conteúdo. Cores e framing sempre os de `estilo.md` (base `#0E1116`, acento `#F5A623`, texto `#F7F7F2`).
+Framework universal (nêo muda): **leia o vídeo → escolha/combine um tratamento → nêo repita molde fixo.** O esqueleto de 3 faixas (topo/meio/base) é fixo; o TRATAMENTO de cada faixa adapta ao conteúdo. Cores e framing sempre os de `estilo.md` (base `#0E1116`, acento `#F5A623`, texto `#F7F7F2`).
 
 Cada receita: **nome · quando usar · camadas · ritmo · beat sheet exemplo.**
 
 ## R1 · Headline-choque (default)
-- **Quando:** tese forte, opinião, "a verdade sobre X".
+- **Quando:** tese forte, opiniêo, "a verdade sobre X".
 - **Camadas:** TOPO = headline curto caixa-alta em âmbar, animado (entra palavra-chave por último). MEIO = avatar falando. BASE = explicativo apoiando o ponto.
 - **Ritmo:** punch alto; headline fecha em ~1.5s.
 - **Beat:** 0-2s gancho (headline aparece) → 2-Xs avatar desenvolve, explicativo ilustra → CTA.

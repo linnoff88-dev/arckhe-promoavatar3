@@ -11,7 +11,7 @@ A ferramenta que faz vídeo, imagem, texto pronto — você nem sabe que ela exi
 
 Enquanto isso, alguém do seu tamanho já está criando post, capa, roteiro inteiro em minutos.
 
-Não é sorte. É saber pedir direito.
+Nêo é sorte. É saber pedir direito.
 
 O mesmo aplicativo que você usa pra tirar dúvida boba também monta o conteúdo pronto, se você souber o comando certo.
 
@@ -21,8 +21,8 @@ Quem só pergunta, fica no básico. Quem pede pra criar, sai na frente.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "VOCÊ USA A IA ERRADO | E NEM SABE"
-RETENÇÃO (miolo): a lacuna é "qual é o erro mais comum" — abre na frase 2, fecha quando explica que é só perguntar em vez de mandar criar.
+ATENÇêO (0–2s): "VOCÊ USA A IA ERRADO | E NEM SABE"
+RETENÇêO (miolo): a lacuna é "qual é o erro mais comum" — abre na frase 2, fecha quando explica que é só perguntar em vez de mandar criar.
 PROVA: tela dividida — de um lado uma pergunta simples digitada, do outro um resultado pronto (post, capa, roteiro) saindo do mesmo aplicativo.
 ENGAJAMENTO: "responde 1 ou 2: 1 é só pergunta, 2 é já pediu pra criar"
 CTA (fecho): comenta 1 ou 2 aqui embaixo agora
@@ -49,8 +49,8 @@ headline: ENQUANTO VOCÊ HESITA | ALGUÉM JÁ TERMINOU
 hook: o vizinho comum que virou {produtor}
 Split composition: left side a person slouched on a couch scrolling passively in blue screen light, right side a similar ordinary person at a kitchen table surrounded by neatly printed finished visual pieces fanned out, same lighting style connecting both halves, no text in the image
 
-IMAGEM 5 — "Não é sorte. É saber pedir direito" [alívio]
-headline: NÃO É SORTE | É O JEITO DE PEDIR
+IMAGEM 5 — "Nêo é sorte. É saber pedir direito" [alívio]
+headline: NêO É SORTE | É O JEITO DE PEDIR
 hook: a frase certa muda o {resultado} inteiro
 A single wooden key resting on top of a closed laptop on a plain table, warm spotlight isolating the key, the rest of the room in soft darkness, symbolic simplicity, no text or icons layered on top
 
@@ -61,4 +61,4 @@ Wide shot of a small home desk at dusk, on the left a crumpled sticky note with 
 
 ### ESTRUTURA
 
-Emoção: vergonha de estar usando a ferramenta do jeito mais pobre possível sem saber. Retenção: abre "qual é o erro" na frase 2 e só fecha explicando o comando certo. Engajamento: escolha binária falada (1 pergunta / 2 cria). Não repete aut (medo, trabalho) nem pro (injustiça, venda) porque o gancho é sobre criar conteúdo, não sobre trabalho ou dinheiro.
+Emoçêo: vergonha de estar usando a ferramenta do jeito mais pobre possível sem saber. Retençêo: abre "qual é o erro" na frase 2 e só fecha explicando o comando certo. Engajamento: escolha binária falada (1 pergunta / 2 cria). Nêo repete aut (medo, trabalho) nem pro (injustiça, venda) porque o gancho é sobre criar conteúdo, nêo sobre trabalho ou dinheiro.

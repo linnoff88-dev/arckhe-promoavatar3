@@ -4,36 +4,36 @@ Formato escolhido: mito vs realidade
 ## Ganchos descartados
 1. "Você paga ferramenta pra fazer o que a IA já faz de graça." [descartado — soa comercial demais pra abertura]
 2. "Seu canal menor concorrente descobriu isso antes de você." [descartado — mira pessoa específica, foge do comportamento]
-3. "Tem gente achando que precisa de app caro pra postar todo dia." [descartado — fraco, não gera desconforto]
-4. "Quantas assinaturas você tem só pra não perder o ritmo?" [descartado — vira pergunta retórica sem virada]
-5. "Editor caro não é sinal de profissional. É sinal de atraso." [vencedor]
-Emoção-gatilho da vencedora: orgulho ferido (auto-dirigido)
+3. "Tem gente achando que precisa de app caro pra postar todo dia." [descartado — fraco, nêo gera desconforto]
+4. "Quantas assinaturas você tem só pra nêo perder o ritmo?" [descartado — vira pergunta retórica sem virada]
+5. "Editor caro nêo é sinal de profissional. É sinal de atraso." [vencedor]
+Emoçêo-gatilho da vencedora: orgulho ferido (auto-dirigido)
 Por que venceu: vira de cabeça pra baixo o símbolo de status do criador (a assinatura cara) e transforma em prova de atraso — isso incomoda e prende.
 
 ### FALA
-Editor caro não é sinal de profissional. É sinal de atraso.
+Editor caro nêo é sinal de profissional. É sinal de atraso.
 
 Pensa comigo: você paga mensalidade pra cortar vídeo, paga outra pra gerar thumbnail, paga outra pra escrever legenda. Três boletos pra fazer o que já dá pra fazer com uma coisa só, que aprende a manejar.
 
-O criador que tá te ultrapassando não tem mais talento que você. Ele só parou de empilhar assinatura e começou a empilhar conhecimento.
+O criador que tá te ultrapassando nêo tem mais talento que você. Ele só parou de empilhar assinatura e começou a empilhar conhecimento.
 
 Isso dói ouvir? Deveria.
 
 Comenta aqui: você tá pagando ferramenta ou aprendendo ferramenta? Escolhe uma.
 
-Editor caro não é sinal de profissional. É sinal de atraso.
+Editor caro nêo é sinal de profissional. É sinal de atraso.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "EDITOR CARO NÃO É SINAL DE PROFISSIONAL"
-RETENÇÃO: 3 boletos pra fazer o que 1 conhecimento resolve
-PROVA: talento não muda de canal pra canal — o que muda é quem aprendeu
+ATENÇêO (0–2s): "EDITOR CARO NêO É SINAL DE PROFISSIONAL"
+RETENÇêO: 3 boletos pra fazer o que 1 conhecimento resolve
+PROVA: talento nêo muda de canal pra canal — o que muda é quem aprendeu
 ENGAJAMENTO: comenta "pagando" ou "aprendendo"
 CTA (fecho): comenta "pagando" ou "aprendendo"
 
 ## IMAGENS
 
-IMAGEM 1 — "Editor caro não é sinal" [orgulho ferido]
-headline: EDITOR CARO NÃO É | SINAL DE PROFISSIONAL
+IMAGEM 1 — "Editor caro nêo é sinal" [orgulho ferido]
+headline: EDITOR CARO NêO É | SINAL DE PROFISSIONAL
 hook: é sinal de {atraso}
 Close-up of a hand slowly tearing a credit card statement in half on a dark desk, cold blue rim light, dramatic shallow depth of field, cinematic tension, no text overlay in image
 
@@ -48,7 +48,7 @@ hook: aprender em vez de {acumular}
 Split-screen style single frame showing cluttered app icons collapsing into one single glowing interface, dark background, minimalist tech aesthetic, no faces visible
 
 IMAGEM 4 — "O criador que tá te ultrapassando"
-headline: ELE NÃO TEM | MAIS TALENTO
+headline: ELE NêO TEM | MAIS TALENTO
 hook: só parou de {empilhar assinatura}
 Medium shot from behind of a young creator sitting at a small desk in a modest room, laptop glow on face, focused posture, authentic home studio, natural light contrast
 

@@ -1,14 +1,14 @@
 Tipo: promocional
-Formato escolhido: dor → consequência → solução → benefício → CTA
+Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Seu negócio ainda depende de processo manual que consome tempo de equipe todo santo dia. Isso significa custo fixo maior, atendimento mais lento e menos tempo pra pensar em crescer, porque a operação toma conta do dia inteiro. Contratar mais gente resolve por um tempo, mas não resolve a raiz — o processo continua manual, só que com mais gente presa nele. A alternativa que está disponível agora é diferente: usar IA pra construir uma primeira versão de automação sob medida pro seu negócio, unindo o que você sabe do seu processo com quem entende de tecnologia. Isso não é comprar um sistema genérico caro — é resolver um problema específico do seu negócio com uma solução que só existe porque você entende o processo por dentro. O benefício é direto: menos custo operacional, atendimento mais rápido, e tempo de volta pra você pensar estratégia. Se quiser começar, a trilha de IA do seu perfil no inema.club é o primeiro passo.
+Seu negócio ainda depende de processo manual que consome tempo de equipe todo santo dia. Isso significa custo fixo maior, atendimento mais lento e menos tempo pra pensar em crescer, porque a operaçêo toma conta do dia inteiro. Contratar mais gente resolve por um tempo, mas nêo resolve a raiz — o processo continua manual, só que com mais gente presa nele. A alternativa que está disponível agora é diferente: usar IA pra construir uma primeira versêo de automaçêo sob medida pro seu negócio, unindo o que você sabe do seu processo com quem entende de tecnologia. Isso nêo é comprar um sistema genérico caro — é resolver um problema específico do seu negócio com uma soluçêo que só existe porque você entende o processo por dentro. O benefício é direto: menos custo operacional, atendimento mais rápido, e tempo de volta pra você pensar estratégia. Se quiser começar, a trilha de IA do seu perfil no inema.club é o primeiro passo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Seu negócio ainda depende de processo manual que consome tempo de equipe todo dia.
-RETENÇÃO (miolo): contratar mais gente não resolve a raiz do processo manual
+ATENÇêO (0–2s): Seu negócio ainda depende de processo manual que consome tempo de equipe todo dia.
+RETENÇêO (miolo): contratar mais gente nêo resolve a raiz do processo manual
 PROVA: custo fixo maior, atendimento mais lento, menos tempo pra estratégia
-ENGAJAMENTO: uma primeira versão sob medida, unindo seu processo com quem entende de IA
+ENGAJAMENTO: uma primeira versêo sob medida, unindo seu processo com quem entende de IA
 CTA (fecho): Trilha de IA do seu perfil no inema.club.
 
 ## IMAGENS
@@ -19,12 +19,12 @@ An office clock showing late hours with a single lit desk still occupied, tired 
 
 IMAGEM 2 — "custo fixo maior, atendimento mais lento" [consequência]
 headline: CUSTO MAIOR | ATENDIMENTO MAIS LENTO
-hook: a operação toma conta do {dia inteiro}
+hook: a operaçêo toma conta do {dia inteiro}
 A queue of small paper tickets piling up in a tray faster than they're removed, subtle overflow visual
 
 IMAGEM 3 — "contratar mais gente resolve" [obstáculo]
 headline: MAIS GENTE RESOLVE | POR UM TEMPO
-hook: mas não resolve {a raiz}
+hook: mas nêo resolve {a raiz}
 A leaking pipe with a bucket underneath instead of the leak being fixed, symbolic temporary patch
 
 IMAGEM 4 — "a alternativa que está disponível" [virada]
@@ -32,14 +32,14 @@ headline: A ALTERNATIVA | ESTÁ DISPONÍVEL AGORA
 hook: usar IA pra construir {sob medida}
 A single door opening into a well-organized modern workshop, warm inviting light, contrast with previous cluttered image
 
-IMAGEM 5 — "não é comprar um sistema genérico" [solução nomeada]
-headline: NÃO UM SISTEMA GENÉRICO | UMA SOLUÇÃO SOB MEDIDA
+IMAGEM 5 — "nêo é comprar um sistema genérico" [soluçêo nomeada]
+headline: NêO UM SISTEMA GENÉRICO | UMA SOLUÇêO SOB MEDIDA
 hook: porque você entende {o processo por dentro}
 A custom-fitted gear built specifically for one machine, precise engineering close up, no generic parts visible
 
 IMAGEM 6 — "unindo o que você sabe" [mecânica]
 headline: SEU PROCESSO | + QUEM ENTENDE DE TECNOLOGIA
-hook: a combinação que {resolve de verdade}
+hook: a combinaçêo que {resolve de verdade}
 Two different colored threads being woven together into one strong cord, close up, symbolic combination
 
 IMAGEM 7 — "menos custo operacional" [benefício]
@@ -53,4 +53,4 @@ hook: o primeiro passo está em {inema.club}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 
 ## ESTRUTURA
-Dor → consequência → solução nomeada → benefício → CTA: nomeia explicitamente a construção de solução sob medida em vez de sistema genérico, fecha com benefício de custo e tempo e CTA pra trilha. Difere do -alc (fica no cálculo provocativo sem solução) e do -aut (ensina fórmula de cálculo sem vender).
+Dor → consequência → soluçêo nomeada → benefício → CTA: nomeia explicitamente a construçêo de soluçêo sob medida em vez de sistema genérico, fecha com benefício de custo e tempo e CTA pra trilha. Difere do -alc (fica no cálculo provocativo sem soluçêo) e do -aut (ensina fórmula de cálculo sem vender).

@@ -1,35 +1,35 @@
 Tipo: autoridade
-Formato escolhido: passo a passo — desmonta a crença de que currículo bom é só formatação, ensina a mecânica real do filtro automático.
+Formato escolhido: passo a passo — desmonta a crença de que currículo bom é só formataçêo, ensina a mecânica real do filtro automático.
 
 ### FALA
-Currículo bonito não é o que passa. Isso é o que todo mundo acha pela metade.
+Currículo bonito nêo é o que passa. Isso é o que todo mundo acha pela metade.
 
-Antes de qualquer humano ler, a vaga passa por um filtro automático. Ele busca palavra-chave — as mesmas palavras da descrição da vaga.
+Antes de qualquer humano ler, a vaga passa por um filtro automático. Ele busca palavra-chave — as mesmas palavras da descriçêo da vaga.
 
 Passo um: copie o texto da vaga inteira.
 
 Passo dois: peça pra uma IA comparar com seu currículo e listar o que está faltando.
 
-Passo três: reescreva só a seção de experiência usando essas palavras, sem inventar nada que você não fez.
+Passo três: reescreva só a seçêo de experiência usando essas palavras, sem inventar nada que você nêo fez.
 
-Isso não garante entrevista. Mas tira seu currículo da pilha que o filtro descarta sem ler.
+Isso nêo garante entrevista. Mas tira seu currículo da pilha que o filtro descarta sem ler.
 
 O princípio vale pra qualquer vaga: fale a língua do filtro antes de falar com a pessoa.
 
 Salva esse vídeo antes de mandar o próximo currículo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): currículo bonito não é o que passa
-RETENÇÃO (miolo): existe um filtro antes do humano — e ele lê palavra, não estética
+ATENÇêO (0-2s): currículo bonito nêo é o que passa
+RETENÇêO (miolo): existe um filtro antes do humano — e ele lê palavra, nêo estética
 PROVA: 3 passos — copiar vaga, comparar com IA, reescrever com as palavras certas
 ENGAJAMENTO: você já sabia desse filtro antes de ler isso?
 CTA (fecho): salva antes de mandar o próximo currículo
 
 ## IMAGENS
 
-IMAGEM 1 — "Currículo bonito não é o que passa" [gatilho: crença errada]
-headline: BONITO | NÃO PASSA
-hook: o que decide primeiro não é o {design}
+IMAGEM 1 — "Currículo bonito nêo é o que passa" [gatilho: crença errada]
+headline: BONITO | NêO PASSA
+hook: o que decide primeiro nêo é o {design}
 A neatly formatted resume with elegant typography sits under a faint scanning light beam sweeping across it, as if being read by an invisible machine, dark background, no visible device.
 
 IMAGEM 2 — "Filtro automático busca palavra-chave"
@@ -47,9 +47,9 @@ headline: PASSO 2 | COMPARAR
 hook: a IA aponta o que está {faltando}
 Split-screen style single image: left side shows resume text, right side shows job description text, with a faint highlighted overlap zone glowing between them, minimal dark UI aesthetic.
 
-IMAGEM 5 — "Passo três: reescrever a seção de experiência"
+IMAGEM 5 — "Passo três: reescrever a seçêo de experiência"
 headline: PASSO 3 | REESCREVER
-hook: só a seção de {experiência} muda
+hook: só a seçêo de {experiência} muda
 Close-up of a resume's experience section on screen with new keyword phrases appearing highlighted in place of old text, typing cursor visible.
 
 IMAGEM 6 — "Isso tira o currículo da pilha descartada sem leitura"
@@ -68,4 +68,4 @@ hook: guarda antes do próximo {envio}
 Close-up of a smartphone screen showing a video paused mid-play with a bookmark/save icon being tapped by a thumb, dark interface.
 
 ## ESTRUTURA
-Passo a passo técnico: começa desmontando a crença de que estética resolve, revela o filtro invisível, entrega 3 passos concretos e replicáveis. Eixo emocional: vergonha auto-dirigida por não saber a regra do jogo, aliviada pela instrução prática. Engajamento: convite a salvar (compromisso de uso futuro) espelhando a fala.
+Passo a passo técnico: começa desmontando a crença de que estética resolve, revela o filtro invisível, entrega 3 passos concretos e replicáveis. Eixo emocional: vergonha auto-dirigida por nêo saber a regra do jogo, aliviada pela instruçêo prática. Engajamento: convite a salvar (compromisso de uso futuro) espelhando a fala.

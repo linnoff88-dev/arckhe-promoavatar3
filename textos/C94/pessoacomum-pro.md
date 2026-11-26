@@ -1,21 +1,21 @@
 Tipo: pro
-Formato escolhido: dor → consequência de não agir → primeiro passo nomeado de hoje
+Formato escolhido: dor → consequência de nêo agir → primeiro passo nomeado de hoje
 
 ## Ganchos descartados
 1. "Enquanto você lê isso, alguém já testou." [descartado]
 2. "Daqui um ano você vai lembrar disso." [descartado]
 3. "Você vai sentir isso mais cedo do que pensa." [descartado]
-4. "Adiar parece seguro, mas não é." [descartado]
+4. "Adiar parece seguro, mas nêo é." [descartado]
 5. "Ficar só olhando cobra a conta depois." [vencedor]
-Emoção-gatilho da vencedora: medo de ficar pra trás
+Emoçêo-gatilho da vencedora: medo de ficar pra trás
 Por que venceu: nomeia a consequência de adiar sem inventar prazo, número ou urgência falsa.
 
 ### FALA
-Ficar só olhando cobra a conta depois. Você vê todo mundo comentando sobre IA e sente que devia estar fazendo alguma coisa, mas nunca é hoje. O problema é que "depois" nunca chega sozinho. Enquanto você adia, quem já começou vai ficando mais rápido, mais solto, mais confiante — e a distância entre vocês só cresce. O primeiro passo de hoje é simples: abre uma conversa com uma IA agora e pede pra ela te ensinar uma coisa que você não sabe fazer. Só isso. Comenta aqui embaixo "vou fazer" se você topa começar hoje.
+Ficar só olhando cobra a conta depois. Você vê todo mundo comentando sobre IA e sente que devia estar fazendo alguma coisa, mas nunca é hoje. O problema é que "depois" nunca chega sozinho. Enquanto você adia, quem já começou vai ficando mais rápido, mais solto, mais confiante — e a distância entre vocês só cresce. O primeiro passo de hoje é simples: abre uma conversa com uma IA agora e pede pra ela te ensinar uma coisa que você nêo sabe fazer. Só isso. Comenta aqui embaixo "vou fazer" se você topa começar hoje.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Ficar só olhando cobra a conta depois"
-RETENÇÃO: "depois" nunca chega sozinho
+ATENÇêO (0–2s): "Ficar só olhando cobra a conta depois"
+RETENÇêO: "depois" nunca chega sozinho
 PROVA: quem começa fica mais rápido e confiante
 ENGAJAMENTO: comenta "vou fazer" se topa começar hoje
 CTA (fecho): comenta "vou fazer" agora
@@ -34,7 +34,7 @@ Close-up of a smartphone screen glow reflected in someone's eyes in a dark room,
 
 IMAGEM 3 — "depois nunca chega sozinho" [medo]
 headline: DEPOIS | NUNCA CHEGA
-hook: o {depois} não existe
+hook: o {depois} nêo existe
 Macro shot of a calendar page curling and yellowing with age, dust settling on top, soft window light, photorealistic still life symbolizing time passing
 
 IMAGEM 4 — "quem já começou vai ficando" [orgulho ferido]

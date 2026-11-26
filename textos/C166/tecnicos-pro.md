@@ -1,39 +1,39 @@
-Tipo: direção
-Formato escolhido: dor → consequência → passo nomeado (direção prática sem produto)
+Tipo: direçêo
+Formato escolhido: dor → consequência → passo nomeado (direçêo prática sem produto)
 
 ### FALA
-Testar ferramenta nova todo mês e não virar referência em nada dói. Se você continuar só testando o que lança essa semana, daqui um tempo qualquer pessoa substitui o que você faz apertando três botões — porque o que você sabe fazer também é o que a ferramenta faz sozinha. A saída não é testar mais rápido, é parar de operar tarefa e passar a desenhar processo: escolher o que pode ser delegado por inteiro pra um agente, não só um passo solto. Hoje mesmo, antes de testar qualquer coisa nova, escreve num papel qual etapa do seu fluxo de trabalho você delegaria pra um agente de IA e por quê. Quem nomeia a etapa primeiro é quem continua no comando depois.
+Testar ferramenta nova todo mês e nêo virar referência em nada dói. Se você continuar só testando o que lança essa semana, daqui um tempo qualquer pessoa substitui o que você faz apertando três botões — porque o que você sabe fazer também é o que a ferramenta faz sozinha. A saída nêo é testar mais rápido, é parar de operar tarefa e passar a desenhar processo: escolher o que pode ser delegado por inteiro pra um agente, nêo só um passo solto. Hoje mesmo, antes de testar qualquer coisa nova, escreve num papel qual etapa do seu fluxo de trabalho você delegaria pra um agente de IA e por quê. Quem nomeia a etapa primeiro é quem continua no comando depois.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): TESTAR FERRAMENTA NÃO VIRA REFERÊNCIA
-RETENÇÃO (miolo): o que te substitui não é a IA, é continuar só operando
+ATENÇêO (0-2s): TESTAR FERRAMENTA NêO VIRA REFERÊNCIA
+RETENÇêO (miolo): o que te substitui nêo é a IA, é continuar só operando
 PROVA: cena do operador copiando resposta vs. cena do agente executando etapa inteira sozinho
 ENGAJAMENTO: compromisso público — nomear a etapa a delegar hoje
 CTA: escreve a etapa agora, antes de fechar o vídeo
 
 ### IMAGENS
-IMAGEM 1 — "Testar ferramenta nova todo mês" [gatilho ATENÇÃO - capa com tensão]
-headline: TESTAR NÃO VIRA | REFERÊNCIA EM NADA
+IMAGEM 1 — "Testar ferramenta nova todo mês" [gatilho ATENÇêO - capa com tensêo]
+headline: TESTAR NêO VIRA | REFERÊNCIA EM NADA
 hook: cada ferramenta nova apaga a {anterior} sem deixar {marca}
 Close shot of a desk drawer half-open revealing a pile of printed certificates and app login cards discarded and dusty, a single new smartphone glowing on top of the pile, harsh contrast lighting, sense of accumulation without progress, no embedded text
 
-IMAGEM 2 — "qualquer pessoa substitui o que você faz" [RETENÇÃO - consequência]
+IMAGEM 2 — "qualquer pessoa substitui o que você faz" [RETENÇêO - consequência]
 headline: TRÊS BOTÕES | SUBSTITUEM VOCÊ
 hook: se a tarefa é {repetível}, ela é {automatizável}
 Wide shot of an empty office chair in front of a screen displaying a simple three-step automated process completing on its own, harsh fluorescent lighting, sense of absence and replacement, documentary realism
 
 IMAGEM 3 — "o que você sabe fazer também é o que a ferramenta faz" [virada de entendimento]
 headline: MESMA TAREFA | MESMO RESULTADO
-hook: a ferramenta copia {passo}, não copia {decisão}
+hook: a ferramenta copia {passo}, nêo copia {decisêo}
 Split frame, left side showing a hand manually clicking through a repetitive task on a screen, right side showing the identical task completing without any hand present, stark side by side comparison, cold lighting, no text embedded
 
-IMAGEM 4 — "A saída não é testar mais rápido" [PROVA - contraste central]
-headline: NÃO É OPERAR MAIS RÁPIDO | É DESENHAR O PROCESSO
+IMAGEM 4 — "A saída nêo é testar mais rápido" [PROVA - contraste central]
+headline: NêO É OPERAR MAIS RÁPIDO | É DESENHAR O PROCESSO
 hook: quem desenha escolhe o que {delega} e o que {guarda}
 Overhead shot of a large sheet of paper on a desk with a hand-drawn flowchart, boxes labeled with generic task icons, one box circled in red marker indicating a decision point, pen resting beside it, natural daylight, tactile and concrete
 
 IMAGEM 5 — "escolher o que pode ser delegado por inteiro" [passo nomeado]
-headline: DELEGAR A ETAPA | INTEIRA, NÃO O PASSO
+headline: DELEGAR A ETAPA | INTEIRA, NêO O PASSO
 hook: etapa inteira precisa de {início}, {meio} e {fim} definidos
 Close-up of a whiteboard with three connected boxes forming a full stage of a workflow, arrows connecting them into one bracket labeled with a checkmark icon at the end, marker in hand mid-writing, clean well-lit studio setting
 
@@ -44,8 +44,8 @@ Close-up of a hand writing on a blank notepad with a pen, single line being writ
 
 IMAGEM 7 — "Quem nomeia a etapa primeiro" [CTA final / princípio repetível]
 headline: QUEM NOMEIA PRIMEIRO | CONTINUA NO COMANDO
-hook: o comando é de quem {decide o processo}, não de quem {aperta o botão}
+hook: o comando é de quem {decide o processo}, nêo de quem {aperta o botêo}
 Single hand placing a completed notepad page onto an organized desk beside a closed laptop, morning light, calm resolution after a decision made, no embedded text, quiet confident atmosphere
 
 ### ESTRUTURA
-Formato dor-consequência-passo: abre nomeando a dor específica do técnico (testar sem virar referência), escala pra consequência concreta (substituição por automação simples), e converge num passo nomeado e verificável (escrever a etapa a delegar hoje). A emoção é urgência interna sem prazo fabricado — o medo de virar commodity empurra a ação imediata, e o fecho vira princípio porque nomear antes de agir é regra que se aplica a qualquer ferramenta futura.
+Formato dor-consequência-passo: abre nomeando a dor específica do técnico (testar sem virar referência), escala pra consequência concreta (substituiçêo por automaçêo simples), e converge num passo nomeado e verificável (escrever a etapa a delegar hoje). A emoçêo é urgência interna sem prazo fabricado — o medo de virar commodity empurra a açêo imediata, e o fecho vira princípio porque nomear antes de agir é regra que se aplica a qualquer ferramenta futura.

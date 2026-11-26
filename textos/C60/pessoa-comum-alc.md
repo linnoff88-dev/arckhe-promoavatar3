@@ -2,19 +2,19 @@ Tipo: alcance
 Formato escolhido: cena do dia a dia que vira alerta
 
 ### FALA
-Tem empresa que vai fechar nos próximos anos. Não por falta de clientes. Por continuar trabalhando do jeito de sempre, enquanto outra empresa faz o mesmo serviço mais rápido, mais barato e melhor, usando um computador pra fazer a parte chata do trabalho sozinho. E isso não é história de filme, é o negócio ali da esquina, é o escritório onde você trabalha, talvez seja o seu. Mas presta atenção: isso também é uma porta aberta. Antes de ter medo, pergunta uma coisa simples: o que no seu trabalho toma mais tempo, custa mais caro, ou se repete todo santo dia? Quem descobrir essa resposta primeiro sai na frente. Na sua área, o que dá pra melhorar antes que outra pessoa melhore por você?
+Tem empresa que vai fechar nos próximos anos. Nêo por falta de clientes. Por continuar trabalhando do jeito de sempre, enquanto outra empresa faz o mesmo serviço mais rápido, mais barato e melhor, usando um computador pra fazer a parte chata do trabalho sozinho. E isso nêo é história de filme, é o negócio ali da esquina, é o escritório onde você trabalha, talvez seja o seu. Mas presta atençêo: isso também é uma porta aberta. Antes de ter medo, pergunta uma coisa simples: o que no seu trabalho toma mais tempo, custa mais caro, ou se repete todo santo dia? Quem descobrir essa resposta primeiro sai na frente. Na sua área, o que dá pra melhorar antes que outra pessoa melhore por você?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Tem empresa que vai fechar nos próximos anos. E não é por falta de cliente.
-RETENÇÃO (miolo): outra empresa faz o mesmo serviço mais rápido e mais barato, deixando o computador fazer a parte chata sozinho
+ATENÇêO (0–2s): Tem empresa que vai fechar nos próximos anos. E nêo é por falta de cliente.
+RETENÇêO (miolo): outra empresa faz o mesmo serviço mais rápido e mais barato, deixando o computador fazer a parte chata sozinho
 PROVA: pode ser o negócio da esquina, pode ser onde você trabalha
-ENGAJAMENTO: isso também é uma porta aberta, não só um risco
+ENGAJAMENTO: isso também é uma porta aberta, nêo só um risco
 CTA (fecho): Comenta: o que no seu trabalho mais repete todo dia?
 
 ## IMAGENS
 IMAGEM 1 — "tem empresa que vai fechar" [gatilho]
 headline: TEM EMPRESA QUE | VAI FECHAR
-hook: e não é por falta de {cliente}
+hook: e nêo é por falta de {cliente}
 A small shop with its metal shutter halfway down at dusk, empty sidewalk, quiet documentary light, no people, no text
 
 IMAGEM 2 — "por continuar trabalhando do jeito de sempre" [causa]
@@ -27,7 +27,7 @@ headline: MAIS RÁPIDO | MAIS BARATO | MELHOR
 hook: o mesmo serviço, {sem o esforço}
 Two identical trays side by side, one overflowing with papers and one nearly empty, contrast composition, even light
 
-IMAGEM 4 — "deixando o computador fazer a parte chata" [tradução simples]
+IMAGEM 4 — "deixando o computador fazer a parte chata" [traduçêo simples]
 headline: O COMPUTADOR FAZ | A PARTE CHATA SOZINHO
 hook: enquanto alguém cuida do {resto}
 A simple desktop computer screen glowing softly in an otherwise dim quiet office, no readable text on screen
@@ -53,4 +53,4 @@ hook: quem pergunta primeiro sai na {frente}
 A single footpath forking in a quiet field at early morning, one path more traveled, no text, no people
 
 ## ESTRUTURA
-Cena do dia a dia que vira alerta: começa afirmando um fato desconfortável (empresas vão fechar) sem citar curso ou marca, aproxima do cotidiano do espectador (o negócio da esquina, o próprio trabalho) e vira a chave pra oportunidade antes de fechar em pergunta. Sem CTA comercial, termina convidando comentário — diferente do -aut (que ensina um caminho concreto em passos) e do -pro (que nomeia a solução e chama pra trilha).
+Cena do dia a dia que vira alerta: começa afirmando um fato desconfortável (empresas vêo fechar) sem citar curso ou marca, aproxima do cotidiano do espectador (o negócio da esquina, o próprio trabalho) e vira a chave pra oportunidade antes de fechar em pergunta. Sem CTA comercial, termina convidando comentário — diferente do -aut (que ensina um caminho concreto em passos) e do -pro (que nomeia a soluçêo e chama pra trilha).

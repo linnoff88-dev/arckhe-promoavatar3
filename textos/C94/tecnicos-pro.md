@@ -1,34 +1,34 @@
 Tipo: pro
-Formato escolhido: dor → consequência de não agir → primeiro passo nomeado
+Formato escolhido: dor → consequência de nêo agir → primeiro passo nomeado
 
 ## Ganchos descartados
-1. "Você vai virar mão de obra descartável." [descartado]
+1. "Você vai virar mêo de obra descartável." [descartado]
 2. "Daqui um ano isso vai doer mais." [descartado]
 3. "Tem gente que só sabe pedir prompt." [descartado]
 4. "Se você só sabe pedir, alguém te substitui." [vencedor]
 5. "Ninguém contrata quem só testou tutorial." [descartado]
-Emoção-gatilho da vencedora: medo de ficar pra trás
+Emoçêo-gatilho da vencedora: medo de ficar pra trás
 Por que venceu: liga direto a dor (virar commodity) a uma consequência concreta e pessoal, sem inventar prazo nem número.
 
 ### FALA
 Se você só sabe pedir, alguém te substitui.
 
-Pedir prompt bonito qualquer um aprende num fim de semana. O que não dá pra copiar rápido é saber montar as peças pra que o sistema funcione sozinho, sem você repetindo o mesmo pedido todo dia.
+Pedir prompt bonito qualquer um aprende num fim de semana. O que nêo dá pra copiar rápido é saber montar as peças pra que o sistema funcione sozinho, sem você repetindo o mesmo pedido todo dia.
 
 Se você continuar só testando tutorial atrás de tutorial, daqui um tempo você vai estar competindo com quem também só sabe pedir — e vai perder, porque sempre vai existir alguém disposto a pedir mais barato que você.
 
-O primeiro passo não é aprender mais uma ferramenta. É pegar UMA tarefa repetitiva que você faz hoje e desenhar, no papel, as três partes dela: o que entra, o que decide, o que sai. Só isso. Antes de abrir qualquer ferramenta nova.
+O primeiro passo nêo é aprender mais uma ferramenta. É pegar UMA tarefa repetitiva que você faz hoje e desenhar, no papel, as três partes dela: o que entra, o que decide, o que sai. Só isso. Antes de abrir qualquer ferramenta nova.
 
 Comenta aqui: qual tarefa repetitiva sua vai virar esse primeiro desenho?
 
-Quem só sabe pedir, é substituível. Quem sabe montar, não.
+Quem só sabe pedir, é substituível. Quem sabe montar, nêo.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Se você só sabe pedir, alguém te substitui"
-RETENÇÃO: pedir é rápido de copiar, montar não
+ATENÇêO (0–2s): "Se você só sabe pedir, alguém te substitui"
+RETENÇêO: pedir é rápido de copiar, montar nêo
 PROVA: competir com quem pede mais barato
 ENGAJAMENTO: qual tarefa vira seu primeiro desenho?
-CTA (fecho): quem sabe montar, não é substituível
+CTA (fecho): quem sabe montar, nêo é substituível
 
 ## IMAGENS
 
@@ -42,7 +42,7 @@ headline: RÁPIDO DE | COPIAR
 hook: isso qualquer um {copia} em um fim de semana
 A single recipe card being photocopied rapidly, dozens of identical copies piling up on a tray, flat office lighting, photo realism
 
-IMAGEM 3 — "O que não dá pra" [virada]
+IMAGEM 3 — "O que nêo dá pra" [virada]
 headline: DIFÍCIL DE | COPIAR
 hook: o que ninguém consegue {copiar} rápido?
 A single hand-built wooden model on a workbench, intricate joints visible, surrounded by simple loose planks, warm workshop light, photo realism
@@ -78,9 +78,9 @@ hook: comenta qual {tarefa} você escolhe
 A single blank notebook page open on a desk with a pen placed diagonally across it, inviting and empty, warm light, photo realism
 
 IMAGEM 10 — "Quem só sabe pedir, é" [fecho]
-headline: MONTAR | NÃO PEDIR
-hook: quem monta, não é {substituível}
+headline: MONTAR | NêO PEDIR
+hook: quem monta, nêo é {substituível}
 A single hand-assembled mechanical structure standing alone on a table, complete and self-contained, dramatic warm spotlight, photo realism
 
 ## ESTRUTURA
-Dor (virar substituível por só pedir) → consequência concreta de não agir (competir com quem pede mais barato) → primeiro passo nomeado (desenhar entrada/decisão/saída de uma tarefa) → compromisso público no comentário.
+Dor (virar substituível por só pedir) → consequência concreta de nêo agir (competir com quem pede mais barato) → primeiro passo nomeado (desenhar entrada/decisêo/saída de uma tarefa) → compromisso público no comentário.

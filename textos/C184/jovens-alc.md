@@ -1,38 +1,38 @@
 Tipo: alc
-Formato escolhido: comparação
+Formato escolhido: comparaçêo
 
 ### FALA
 Vocês dois usam a mesma IA. Só um é contratado.
 
-Você e alguém da sua turma. Mesmo aplicativo, mesma versão, de graça.
+Você e alguém da sua turma. Mesmo aplicativo, mesma versêo, de graça.
 
 Você pergunta, copia, fecha. Toda vez do zero.
 
 A outra pessoa guarda. O que deu errado vira uma regra. O exemplo que ficou bom vira modelo. A IA dela sabe o jeito dela trabalhar.
 
-Dali a uns meses, a ferramenta é a mesma. O que ela construiu em volta, não.
+Dali a uns meses, a ferramenta é a mesma. O que ela construiu em volta, nêo.
 
 E é isso que aparece quando alguém pergunta: "mostra o que você já fez".
 
-A IA pode ser igual à de todo mundo. O jardim não.
+A IA pode ser igual à de todo mundo. O jardim nêo.
 
-Marca aquele amigo que vive trocando de IA e ainda não entendeu isso.
+Marca aquele amigo que vive trocando de IA e ainda nêo entendeu isso.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "MESMA IA. SÓ UM É CONTRATADO"
-RETENÇÃO (miolo): comparação lado a lado: quem copia e fecha x quem guarda e cultiva
+ATENÇêO (0–2s): "MESMA IA. SÓ UM É CONTRATADO"
+RETENÇêO (miolo): comparaçêo lado a lado: quem copia e fecha x quem guarda e cultiva
 PROVA: duas telas iguais; ao lado de uma, pasta com regras e exemplos guardados
 ENGAJAMENTO: "marca o amigo que vive trocando de IA"
 CTA (fecho): "marca alguém"
 
 ## IMAGENS
-IMAGEM 1 — "vocês dois usam a mesma" [tensão]
+IMAGEM 1 — "vocês dois usam a mesma" [tensêo]
 headline: MESMA IA | SÓ UM FICOU
-hook: a diferença {não está} na ferramenta
+hook: a diferença {nêo está} na ferramenta
 two young people's identical laptops on a table after an interview, one chair already empty and pushed back, the other person shaking hands off frame, photographic, no text, no lettering
 
 IMAGEM 2 — "você e alguém da sua"
-headline: MESMO APP | MESMA VERSÃO
+headline: MESMO APP | MESMA VERSêO
 hook: de graça, pra {todo mundo}
 two identical phones side by side on a classroom desk, same wallpaper, photographic, no text, no lettering
 
@@ -52,9 +52,9 @@ hook: é aqui que o jardim {aparece}
 a young person turning a laptop toward someone across a table, a well-organized folder structure on the screen, photographic, no text, no lettering
 
 IMAGEM 6 — "a ia pode ser igual" [engajamento]
-headline: A IA É IGUAL | O JARDIM NÃO
+headline: A IA É IGUAL | O JARDIM NêO
 hook: marca quem ainda vive {trocando} de IA
 two small balcony gardens side by side, one overgrown with weeds, the other carefully tended, photographic, no text, no lettering
 
 ## ESTRUTURA
-Comparação: gancho de injustiça aparente → mesmos recursos → cena de quem copia x quem cultiva → onde aparece a diferença → frase repetível → marcação com motivo.
+Comparaçêo: gancho de injustiça aparente → mesmos recursos → cena de quem copia x quem cultiva → onde aparece a diferença → frase repetível → marcaçêo com motivo.

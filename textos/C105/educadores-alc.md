@@ -8,14 +8,14 @@ Ele pergunta, copia, entrega. Rápido, sem esforço. Você corrige e sente aquil
 
 Mas repara numa coisa. Ele nunca pergunta por que a resposta é essa. Nunca confere se é verdade. Só aceita e entrega.
 
-E é exatamente aí que você entra. Porque checar a fonte, perguntar o porquê antes de aceitar — isso ninguém ensinou pra ele. Você sabe ensinar. A internet não ensina.
+E é exatamente aí que você entra. Porque checar a fonte, perguntar o porquê antes de aceitar — isso ninguém ensinou pra ele. Você sabe ensinar. A internet nêo ensina.
 
 Comenta aqui: seu aluno confere a resposta da IA, ou só copia?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Seu aluno usa IA melhor que você"
-RETENÇÃO (miolo): ele nunca pergunta o porquê — só aceita e entrega
-PROVA: checar fonte e entender o porquê é hábito, não prompt mágico
+ATENÇêO (0–2s): "Seu aluno usa IA melhor que você"
+RETENÇêO (miolo): ele nunca pergunta o porquê — só aceita e entrega
+PROVA: checar fonte e entender o porquê é hábito, nêo prompt mágico
 ENGAJAMENTO: comenta — seu aluno confere ou só copia?
 CTA (fecho): comenta aqui embaixo agora
 
@@ -42,7 +42,7 @@ Split visual: a glowing answer bubble on one side, an empty thought-question mar
 
 IMAGEM 5 — "Isso ninguém ensinou a ele"
 headline: ISSO NINGUÉM | ENSINOU A ELE
-hook: falta o hábito, não falta {tecnologia}
+hook: falta o hábito, nêo falta {tecnologia}
 Wide shot of an empty school library, one lonely book open under a spotlight, dust particles floating in the light beam, nostalgic warm tone
 
 IMAGEM 6 — "Você sabe ensinar isso"
@@ -56,7 +56,7 @@ hook: responde na tela do seu próprio {aluno}
 Smartphone screen mockup showing a comment section with a question bubble, soft blurred classroom background, inviting warm colors
 
 ## ESTRUTURA
-Abre com o gatilho de comparação (aluno melhor que professor), gera desconforto imediato.
+Abre com o gatilho de comparaçêo (aluno melhor que professor), gera desconforto imediato.
 Miolo mostra o hábito que falta — aceitar sem checar — sem atacar o aluno.
 Vira a chave: é justamente esse hábito que o professor sabe ensinar.
-Fecha com pergunta binária de engajamento, sem qualquer menção a marca ou curso.
+Fecha com pergunta binária de engajamento, sem qualquer mençêo a marca ou curso.

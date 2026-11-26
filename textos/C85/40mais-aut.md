@@ -6,25 +6,25 @@ Você acha que já entendeu IA. Entendeu metade.
 
 A metade que todo mundo aprendeu é: escreve um prompt melhor, ganha um resultado melhor. Isso é verdade, mas é a parte pequena.
 
-Presta atenção no que acontece quando dois profissionais usam o mesmo prompt, na mesma ferramenta. Um resolve o problema errado, rápido. O outro resolve o problema certo, porque antes de escrever qualquer prompt ele já sabia qual dor ia atacar, de quem, e em que ponto do processo ela nasce.
+Presta atençêo no que acontece quando dois profissionais usam o mesmo prompt, na mesma ferramenta. Um resolve o problema errado, rápido. O outro resolve o problema certo, porque antes de escrever qualquer prompt ele já sabia qual dor ia atacar, de quem, e em que ponto do processo ela nasce.
 
-O prompt não faz esse trabalho. Isso é leitura de gente. É a mesma leitura que você fez a vida inteira em reunião, em atendimento, em negociação difícil — só que agora ela decide se a IA vira solução ou vira só mais um texto bonito sem serventia.
+O prompt nêo faz esse trabalho. Isso é leitura de gente. É a mesma leitura que você fez a vida inteira em reuniêo, em atendimento, em negociaçêo difícil — só que agora ela decide se a IA vira soluçêo ou vira só mais um texto bonito sem serventia.
 
-Modelo troca. Prompt muda de moda. Quem entende problema, pessoa e processo continua sendo procurado — porque essa parte da equação não tem atualização que substitua.
+Modelo troca. Prompt muda de moda. Quem entende problema, pessoa e processo continua sendo procurado — porque essa parte da equaçêo nêo tem atualizaçêo que substitua.
 
-Guarda esse princípio: ferramenta você aprende em uma tarde, entender gente levou seus anos todos pra construir — e é isso que não expira.
+Guarda esse princípio: ferramenta você aprende em uma tarde, entender gente levou seus anos todos pra construir — e é isso que nêo expira.
 
 Salva esse vídeo antes de testar seu próximo prompt.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VOCÊ ENTENDEU SÓ METADE DA IA
-RETENÇÃO (miolo): dois profissionais, mesmo prompt, resultado bem diferente — por quê
-PROVA: split screen — tela de chat com prompt genérico repetido de um lado, esquema à mão com setas problema→pessoa→processo do outro
+ATENÇêO (0-2s): VOCÊ ENTENDEU SÓ METADE DA IA
+RETENÇêO (miolo): dois profissionais, mesmo prompt, resultado bem diferente — por quê
+PROVA: split screen — tela de chat com prompt genérico repetido de um lado, esquema à mêo com setas problema→pessoa→processo do outro
 ENGAJAMENTO: salva esse vídeo antes do seu próximo prompt
 CTA (fecho): salva agora
 
 ## IMAGENS
-IMAGEM 1 — "Você acha que já entendeu" [tensão]
+IMAGEM 1 — "Você acha que já entendeu" [tensêo]
 headline: METADE DO MAPA | NINGUÉM MOSTROU
 hook: você decorou a bússola e esqueceu de {olhar o terreno}
 A torn paper map showing only half the territory, the other half blank and unmarked, a compass resting on the visible half pointing confidently into the blank void, dramatic top-down lighting, no text visible
@@ -34,34 +34,34 @@ headline: PROMPT MELHOR | RESULTADO ERRADO
 hook: a chave gira suave, mas a porta é {a errada}
 A perfectly cut key sliding smoothly into an ornate lock, the door behind it opening onto a brick wall instead of a room, jarring visual contrast, cinematic lighting, no text visible
 
-IMAGEM 3 — "dois profissionais usam o mesmo prompt" [comparação]
+IMAGEM 3 — "dois profissionais usam o mesmo prompt" [comparaçêo]
 headline: MESMO PROMPT | RESULTADOS OPOSTOS
 hook: a ferramenta é igual, {a leitura} é que muda tudo
 Two identical desks side by side, same laptop model open on each showing the same glowing text prompt, one desk cluttered with dead ends and crossed-out notes, the other with a clean solved diagram, split composition, no readable text
 
 IMAGEM 4 — "resolve o problema errado, rápido" [erro]
-headline: RÁPIDO NÃO É | O MESMO QUE CERTO
-hook: correr {na direção errada} só chega mais rápido no lugar errado
+headline: RÁPIDO NêO É | O MESMO QUE CERTO
+hook: correr {na direçêo errada} só chega mais rápido no lugar errado
 A runner sprinting at full speed on a track that visibly forks, taking the wrong branch at full velocity while a signpost he passed lies fallen on the ground, motion blur, cinematic wide shot, no text visible
 
 IMAGEM 5 — "já sabia qual dor ia atacar" [método]
 headline: A DOR VEM ANTES | DO PROMPT
-hook: quem mapeia {a dor certa} escreve o comando depois, não antes
+hook: quem mapeia {a dor certa} escreve o comando depois, nêo antes
 A hand circling a specific tangled knot in a large rope with chalk, isolating just that one problem point among dozens of similar knots, focused spotlight, no readable text
 
 IMAGEM 6 — "leitura de gente" [ponte com experiência]
 headline: A LEITURA QUE VOCÊ | JÁ TEM
-hook: anos de reunião, atendimento e negociação viraram {essa vantagem}
+hook: anos de reuniêo, atendimento e negociaçêo viraram {essa vantagem}
 A worn wooden desk with decades-old handwritten meeting notes stacked beside a modern open laptop, the old notebook pages full of underlines and margin notes about people, warm contrasting light, no readable text
 
-IMAGEM 7 — "decide se vira solução" [consequência]
-headline: TEXTO BONITO | OU SOLUÇÃO DE VERDADE
+IMAGEM 7 — "decide se vira soluçêo" [consequência]
+headline: TEXTO BONITO | OU SOLUÇêO DE VERDADE
 hook: sem a leitura certa, a resposta é só {palavras organizadas}
 A beautifully bound book sitting on a pedestal, but when opened its pages are blank except for decorative flourishes, dramatic gallery lighting, no readable text
 
 IMAGEM 8 — "Modelo troca. Prompt muda" [efemeridade]
 headline: A FERRAMENTA MUDA | O PRINCÍPIO FICA
-hook: o que não tem atualização é entender {problema, pessoa, processo}
+hook: o que nêo tem atualizaçêo é entender {problema, pessoa, processo}
 A row of outdated tech devices fading into transparency toward one end while a solid stone tablet with an engraved diagram remains sharp and permanent at the other, conceptual still life, no readable text
 
 IMAGEM 9 — "Guarda esse princípio" [síntese]
@@ -76,5 +76,5 @@ A bookmark ribbon being placed precisely into an open notebook page mid-diagram,
 
 ## ESTRUTURA
 Formato escolhido: desmontagem de erro
-Emoção do gatilho: vergonha de já ter percebido e não ter feito nada
+Emoçêo do gatilho: vergonha de já ter percebido e nêo ter feito nada
 Convite de engajamento: compromisso público (salvar antes de testar o próximo prompt)

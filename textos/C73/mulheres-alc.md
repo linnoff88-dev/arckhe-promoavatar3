@@ -1,12 +1,12 @@
 Tipo: alc
-Formato escolhido: formato livre, fala com quem NÃO conhece a marca, uma ideia só, CTA de comentário/compartilhamento/continuação, elemento concreto (cena)
+Formato escolhido: formato livre, fala com quem NêO conhece a marca, uma ideia só, CTA de comentário/compartilhamento/continuaçêo, elemento concreto (cena)
 
 ### FALA
-Toda semana você resolve o problema de alguém de graça, e nem percebe. Vizinha sem saber marcar médico, colega sem saber organizar a agenda dos filhos, amiga perdida com a papelada da escola. Você resolve, ela agradece, e pronto — virou só mais um favor. Agora imagina isso escrito assim: "quero construir um app pra ajudar mães desorganizadas." Parece grande, parece caro, parece que precisa de IA pra existir. Mas para antes de construir qualquer coisa. Pergunta: esse problema é real, ou só parece real na sua cabeça? Pergunta pra três pessoas, sem prometer nada, só: "isso te incomoda de verdade?" Se elas disserem que sim com os olhos, não com educação, você achou algo. Se ficarem em silêncio, você economizou meses. Me conta nos comentários: qual problema você já resolve de graça pra alguém, toda semana, sem nunca ter pensado que aquilo vale alguma coisa?
+Toda semana você resolve o problema de alguém de graça, e nem percebe. Vizinha sem saber marcar médico, colega sem saber organizar a agenda dos filhos, amiga perdida com a papelada da escola. Você resolve, ela agradece, e pronto — virou só mais um favor. Agora imagina isso escrito assim: "quero construir um app pra ajudar mêes desorganizadas." Parece grande, parece caro, parece que precisa de IA pra existir. Mas para antes de construir qualquer coisa. Pergunta: esse problema é real, ou só parece real na sua cabeça? Pergunta pra três pessoas, sem prometer nada, só: "isso te incomoda de verdade?" Se elas disserem que sim com os olhos, nêo com educaçêo, você achou algo. Se ficarem em silêncio, você economizou meses. Me conta nos comentários: qual problema você já resolve de graça pra alguém, toda semana, sem nunca ter pensado que aquilo vale alguma coisa?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Você resolve isso de graça toda semana
-RETENÇÃO (miolo): "quero construir um app" vira "só perguntei pra três pessoas"
+ATENÇêO (0-2s): Você resolve isso de graça toda semana
+RETENÇêO (miolo): "quero construir um app" vira "só perguntei pra três pessoas"
 PROVA: ideia cheia de tecnologia riscada, ao lado a resposta real — pergunta, caderno, whatsapp
 ENGAJAMENTO: Me conta nos comentários: qual problema você já resolve de graça pra alguém, toda semana
 CTA (fecho): Comenta aqui embaixo
@@ -14,7 +14,7 @@ CTA (fecho): Comenta aqui embaixo
 ## IMAGENS
 IMAGEM 1 — "Toda semana você resolve" [perda do que já é seu]
 headline: VOCÊ JÁ RESOLVE ISSO | DE GRAÇA
-hook: painel doméstico com {favor} anotado à mão
+hook: painel doméstico com {favor} anotado à mêo
 A woman at a kitchen table jotting a quick note on a small paper pad, phone face-down beside her, morning light through a window, warm domestic tone, natural candid framing
 
 IMAGEM 2 — "Vizinha sem saber marcar médico" [pertencimento]
@@ -34,7 +34,7 @@ A hand drawing a large X with a pen across a messy sketch full of boxes and arro
 
 IMAGEM 5 — "Para antes de construir qualquer coisa" [alívio negado]
 headline: PARE ANTES | DE CONSTRUIR
-hook: mão suspensa sobre o papel, pausa de {decisão}
+hook: mêo suspensa sobre o papel, pausa de {decisêo}
 A hand hovering just above a sheet of paper, frozen mid-motion, soft focus background, tension of a pause captured in natural light
 
 IMAGEM 6 — "Pergunta pra três pessoas" [pertencimento]
@@ -49,8 +49,8 @@ A smartphone lying face-up on a table with a dark blank screen, no notifications
 
 IMAGEM 8 — "Qual problema você resolve de graça" [pertencimento]
 headline: E VOCÊ? | QUAL É O SEU
-hook: mão escrevendo uma pergunta em {post-it}
+hook: mêo escrevendo uma pergunta em {post-it}
 A hand writing on a small yellow sticky note with a pen, close crop, warm desk lamp light, handwriting motion mid-stroke, no legible text implied
 
 ## ESTRUTURA
-Formato livre de alcance falando direto com quem não conhece a marca. Gatilho emocional inicial: perda do que já é seu (o favor que ela já faz de graça). Retenção pela virada concreta "app" → "só perguntei". Engajamento por pergunta aberta nos comentários, falada e escrita igual.
+Formato livre de alcance falando direto com quem nêo conhece a marca. Gatilho emocional inicial: perda do que já é seu (o favor que ela já faz de graça). Retençêo pela virada concreta "app" → "só perguntei". Engajamento por pergunta aberta nos comentários, falada e escrita igual.

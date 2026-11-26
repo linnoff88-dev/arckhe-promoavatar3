@@ -1,33 +1,33 @@
-Tipo: direção
-Formato escolhido: previsão
+Tipo: direçêo
+Formato escolhido: previsêo
 
 ### FALA
 
-Canal pequeno vai crescer mais rápido que canal grande, e isso não é acidente.
+Canal pequeno vai crescer mais rápido que canal grande, e isso nêo é acidente.
 
 É porque o custo de produzir despencou: o que exigia equipe e dias, hoje uma pessoa sozinha resolve em minutos com IA — e quem começou depois entra já correndo com esse preço baixo.
 
-Isso não para na edição. Robô de gravação, de luz, de movimento de câmera está ganhando corpo agora.
+Isso nêo para na ediçêo. Robô de gravaçêo, de luz, de movimento de câmera está ganhando corpo agora.
 
 E o detalhe que decide quem sobrevive: quando você aprende um formato, ele fica só com você. Quando você transforma isso em sistema, ele se replica pra cada vídeo, sem gastar de novo a mesma energia.
 
 Se você continuar competindo com ferramenta cara e processo manual, o canal que nasceu ontem, mais barato e mais rápido, te alcança.
 
-Hoje mesmo, escolhe um processo do seu canal — roteiro, gravação ou edição — e desenha num papel como ele repetiria sozinho sem você em cada etapa.
+Hoje mesmo, escolhe um processo do seu canal — roteiro, gravaçêo ou ediçêo — e desenha num papel como ele repetiria sozinho sem você em cada etapa.
 
-Comenta aqui: "vou sistematizar" — e marca outro criador que ainda faz tudo na mão.
+Comenta aqui: "vou sistematizar" — e marca outro criador que ainda faz tudo na mêo.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "CANAL PEQUENO VAI CRESCER MAIS RÁPIDO".
-RETENÇÃO (miolo): "custo de produzir" caindo com seta, robô entrando em cena.
-PROVA: comparação equipe/dias vs pessoa/minutos, depois robô replicando em várias telas.
+ATENÇêO (0–2s): "CANAL PEQUENO VAI CRESCER MAIS RÁPIDO".
+RETENÇêO (miolo): "custo de produzir" caindo com seta, robô entrando em cena.
+PROVA: comparaçêo equipe/dias vs pessoa/minutos, depois robô replicando em várias telas.
 ENGAJAMENTO: "comenta VOU SISTEMATIZAR e marca outro criador".
-CTA (fecho): compromisso público — sem venda, sem produto, só a ação nomeada.
+CTA (fecho): compromisso público — sem venda, sem produto, só a açêo nomeada.
 
 ### IMAGENS
 
-IMAGEM 1 — "canal pequeno cresce mais rápido" [ATENÇÃO]
+IMAGEM 1 — "canal pequeno cresce mais rápido" [ATENÇêO]
 headline: O CANAL PEQUENO | VAI TE ALCANÇAR
 hook: o que parece {vantagem} de quem já está há anos pode virar peso.
 A small phone screen showing a modest subscriber count glowing in the dark, no text.
@@ -37,9 +37,9 @@ headline: DE EQUIPE E DIAS | PRA UMA PESSOA, MINUTOS
 hook: o mesmo vídeo que levava {dias} cabe agora num intervalo curto.
 Split image: a crowded editing bay fading into a single glowing laptop, cinematic transition, no text.
 
-IMAGEM 3 — "robô de gravação e luz" [RETENÇÃO]
+IMAGEM 3 — "robô de gravaçêo e luz" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO SET
-hook: depois da edição barata, vem a {gravação} barata entrando em cena.
+hook: depois da ediçêo barata, vem a {gravaçêo} barata entrando em cena.
 A robotic camera arm gliding on a rail inside a small studio set, cool lighting, no text.
 
 IMAGEM 4 — "sistema se replica" [PROVA]
@@ -49,7 +49,7 @@ A conveyor belt moving identical labeled boxes forward, industrial lighting, no 
 
 IMAGEM 5 — "escolha um processo pra desenhar" [ENGAJAMENTO]
 headline: QUAL PROCESSO | VOCÊ REPETE HOJE?
-hook: escolher {roteiro}, gravação ou edição é o primeiro passo concreto.
+hook: escolher {roteiro}, gravaçêo ou ediçêo é o primeiro passo concreto.
 A blank sheet of paper with a pen and a simple flowchart sketch beginning, warm light, no text.
 
 IMAGEM 6 — "desenha no papel hoje" [CTA]
@@ -64,4 +64,4 @@ A chalkboard with the words "VOU SISTEMATIZAR" being written by a hand, chalk du
 
 ## ESTRUTURA
 
-Formato: previsão com direção concreta. Emoção: urgência competitiva sóbria. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "quem sistematiza o processo compete com quem só faz mais rápido".
+Formato: previsêo com direçêo concreta. Emoçêo: urgência competitiva sóbria. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "quem sistematiza o processo compete com quem só faz mais rápido".

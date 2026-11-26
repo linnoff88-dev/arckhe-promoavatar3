@@ -5,15 +5,15 @@ Formato escolhido: conceito explicado + injustiça
 Você acha que precisa de experiência pra começar. Isso valia antes.
 Hoje existe um tipo de trabalho onde experiência de anos vale menos que uma coisa: começar cedo.
 Explica: quando uma área nasce agora, ninguém tem dez anos de bagagem nela. Ninguém.
-Então quem começa hoje, mesmo sem currículo, já está no mesmo ponto de largada que qualquer outro.
+Entêo quem começa hoje, mesmo sem currículo, já está no mesmo ponto de largada que qualquer outro.
 Isso é diferente de "vaga tradicional", onde quem tem mais tempo de casa sempre ganha.
 O princípio é esse: em área nova, tempo de início vale mais que tempo de currículo.
 Isso é IA e como pensar com ela — ainda nascendo, ainda sem donos.
 Segue esse perfil e testa uma ferramenta de IA essa semana.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): EXPERIÊNCIA NÃO É MAIS O QUE DECIDE
-RETENÇÃO (miolo): em área nova ninguém tem bagagem — o campo é igual pra todos
+ATENÇêO (0-2s): EXPERIÊNCIA NêO É MAIS O QUE DECIDE
+RETENÇêO (miolo): em área nova ninguém tem bagagem — o campo é igual pra todos
 PROVA: linha de largada igual numa área que ainda nasce
 ENGAJAMENTO: testa uma ferramenta de IA essa semana
 CTA (fecho): segue esse perfil e testa
@@ -21,7 +21,7 @@ CTA (fecho): segue esse perfil e testa
 ### IMAGENS
 IMAGEM 1 — "Você acha que precisa de experiência" [injustiça]
 headline: EXPERIÊNCIA. | ISSO VALIA ANTES.
-hook: o que decide agora não é {tempo de casa}
+hook: o que decide agora nêo é {tempo de casa}
 A stack of resumes on a desk, all with visibly different lengths of work history, but one thin single-page resume placed on top with a fresh coffee ring — signaling something new interrupting the old order.
 
 IMAGEM 2 — "Hoje existe um tipo de trabalho" [descoberta]
@@ -36,7 +36,7 @@ A running track at the starting line, all lanes empty and freshly painted, start
 
 IMAGEM 4 — "Quem começa hoje já está no mesmo ponto" [alívio]
 headline: MESMO PONTO | DE LARGADA
-hook: currículo curto não pesa numa {área nova}
+hook: currículo curto nêo pesa numa {área nova}
 Two identical unmarked doors side by side in a hallway, both slightly ajar with the same soft light coming through — no label distinguishing which belongs to the experienced or the beginner.
 
 IMAGEM 5 — "O princípio é esse" [orgulho]

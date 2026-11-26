@@ -2,11 +2,11 @@ Tipo: promocional
 Formato escolhido: tentar sozinho vs seguir um método
 
 ### FALA
-Você quer parar de só testar ferramenta e montar sistema de verdade — só que monta pipeline do zero, gasta semana debugando fila de jobs, autenticação, retry, e no fim ainda não publicou nada. Enquanto isso, o conteúdo que ia te posicionar como referência continua parado. Não precisa reconstruir isso sozinho: o Inemaccbot já é esse pipeline pronto, rodando, gerando vídeo e texto e publicando sozinho, todo dia. Você entra, aponta o assunto, e o sistema toca sozinho. Menos tempo debugando infra, mais tempo aparecendo. O Inemaccbot é grátis, tá no inema.club. Baixa e poupa as semanas que você ia gastar montando isso do zero.
+Você quer parar de só testar ferramenta e montar sistema de verdade — só que monta pipeline do zero, gasta semana debugando fila de jobs, autenticaçêo, retry, e no fim ainda nêo publicou nada. Enquanto isso, o conteúdo que ia te posicionar como referência continua parado. Nêo precisa reconstruir isso sozinho: o Inemaccbot já é esse pipeline pronto, rodando, gerando vídeo e texto e publicando sozinho, todo dia. Você entra, aponta o assunto, e o sistema toca sozinho. Menos tempo debugando infra, mais tempo aparecendo. O Inemaccbot é grátis, tá no inema.club. Baixa e poupa as semanas que você ia gastar montando isso do zero.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): PARAR DE TESTAR E MONTAR SISTEMA CUSTA SEMANAS
-RETENÇÃO (miolo): o tempo que some debugando fila de jobs
+ATENÇêO (0–2s): PARAR DE TESTAR E MONTAR SISTEMA CUSTA SEMANAS
+RETENÇêO (miolo): o tempo que some debugando fila de jobs
 PROVA: Inemaccbot já é o pipeline pronto, rodando sozinho
 ENGAJAMENTO: salva antes de começar a montar o seu do zero
 CTA (fecho): baixa o Inemaccbot grátis no inema.club
@@ -24,7 +24,7 @@ A single monitor glowing in a dark room displaying a long scrolling wall of dens
 
 IMAGEM 3 — "gasta semana debugando fila de" [consequência]
 headline: SEMANA DEBUGANDO | E NADA PUBLICADO
-hook: {tempo} gasto em infra é tempo que não virou conteúdo
+hook: {tempo} gasto em infra é tempo que nêo virou conteúdo
 A calendar with an entire week crossed out in red X marks, a single empty publish icon sitting untouched beside it, stark contrast
 
 IMAGEM 4 — "Enquanto isso, o conteúdo que" [oportunidade perdida]
@@ -32,8 +32,8 @@ headline: ENQUANTO ISSO | A REFERÊNCIA ESPERA
 hook: a {referência} que você ia construir fica parada
 A trophy on a pedestal covered by a thick layer of dust and a cobweb across it, dim lighting, sense of abandoned potential
 
-IMAGEM 5 — "Não precisa reconstruir isso sozinho" [virada, solução nomeada]
-headline: NÃO PRECISA | RECONSTRUIR SOZINHO
+IMAGEM 5 — "Nêo precisa reconstruir isso sozinho" [virada, soluçêo nomeada]
+headline: NêO PRECISA | RECONSTRUIR SOZINHO
 hook: o {Inemaccbot} já resolveu essa parte
 A single finished, polished machine sitting complete and running quietly next to the earlier scattered workbench parts, clear before-and-after in one frame
 
@@ -63,4 +63,4 @@ hook: o primeiro passo poupa as {semanas} do resto
 A single download arrow icon rendered as a physical carved stone object resting on a wooden table, warm spotlight, no other text or icons
 
 ## ESTRUTURA
-Tentar sozinho vs seguir um método: expõe o custo técnico de montar pipeline do zero, nomeia o Inemaccbot como pipeline já pronto, benefício de tempo antes da mecânica, fecha em CTA comercial direto — diferencia do alcance por vender abertamente e do autoridade por não ensinar conceito, e sim ligar a dor técnica de infra à solução pronta.
+Tentar sozinho vs seguir um método: expõe o custo técnico de montar pipeline do zero, nomeia o Inemaccbot como pipeline já pronto, benefício de tempo antes da mecânica, fecha em CTA comercial direto — diferencia do alcance por vender abertamente e do autoridade por nêo ensinar conceito, e sim ligar a dor técnica de infra à soluçêo pronta.

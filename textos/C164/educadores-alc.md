@@ -4,15 +4,15 @@ Formato escolhido: erro comum
 ### FALA
 O erro comum é o professor virar fiscal de cola em vez de virar guia.
 Enquanto isso o aluno usa IA melhor que muita gente formada.
-O problema não é o aluno usar. É ninguém ensinar a usar direito.
+O problema nêo é o aluno usar. É ninguém ensinar a usar direito.
 Em 2026 dá pra virar isso: pegar o que você ensina e transformar em processo.
 Em 2027 a IA mais forte executa, mas alguém precisa ter ensinado o caminho certo.
-Esse alguém pode ser você, não o aluno sozinho testando no escuro.
+Esse alguém pode ser você, nêo o aluno sozinho testando no escuro.
 Comenta: você já viu um aluno usando IA melhor que esperava?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): O ERRO: VIRAR FISCAL DE COLA
-RETENÇÃO (miolo): o problema nunca foi o aluno usar IA, foi ninguém ensinar a usar direito
+ATENÇêO (0-2s): O ERRO: VIRAR FISCAL DE COLA
+RETENÇêO (miolo): o problema nunca foi o aluno usar IA, foi ninguém ensinar a usar direito
 PROVA: um plano de aula virando um processo de uso de IA em etapas
 ENGAJAMENTO: comenta se você já viu um aluno usando IA melhor que esperava
 CTA (fecho): comenta sua experiência agora
@@ -34,6 +34,6 @@ hook: um {plano de aula} escrito em etapas é o que a IA mais forte executa
 A lesson plan sheet with numbered steps pinned to a corkboard, chalk dust visible on a nearby blackboard edge.
 
 ### ESTRUTURA
-Gatilho emocional: injustiça revertida — o educador não é substituído, é quem faltava pra guiar certo.
-Retenção: nomeia o erro comum cedo (fiscal vs guia) e resolve a tensão.
+Gatilho emocional: injustiça revertida — o educador nêo é substituído, é quem faltava pra guiar certo.
+Retençêo: nomeia o erro comum cedo (fiscal vs guia) e resolve a tensêo.
 Engajamento: pergunta de auto-relato sem confronto direto.

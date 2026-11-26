@@ -1,29 +1,29 @@
 Tipo: autoridade
-Formato escolhido: demonstração passo a passo
+Formato escolhido: demonstraçêo passo a passo
 
 ### FALA
 A maioria confunde "usar IA" com mensagem melhor.
-Imagina essa mulher: ela voltou ao mercado depois de uma pausa e não tinha tempo de reaprender tudo do zero.
+Imagina essa mulher: ela voltou ao mercado depois de uma pausa e nêo tinha tempo de reaprender tudo do zero.
 Em vez de aprender cada ferramenta nova, ela escreveu o processo de uma tarefa só — responder e organizar os mesmos pedidos que chegavam toda semana.
 Entregou esse processo pra um agente seguir, e passou a revisar só o que saía torto.
-O tempo que sobrou virou espaço pra aprender outra coisa, não pra fazer mais da mesma tarefa.
+O tempo que sobrou virou espaço pra aprender outra coisa, nêo pra fazer mais da mesma tarefa.
 O princípio: quem escreve o processo de uma vez só colhe o tempo de volta todo mês.
 Segue se você quer ver como escrever esse tipo de processo na prática.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): USAR IA NÃO É SÓ ESCREVER MENSAGEM MELHOR
-RETENÇÃO (miolo): ela escreveu o processo de uma tarefa e entregou pra um agente seguir sozinho
+ATENÇêO (0-2s): USAR IA NêO É SÓ ESCREVER MENSAGEM MELHOR
+RETENÇêO (miolo): ela escreveu o processo de uma tarefa e entregou pra um agente seguir sozinho
 PROVA: passou a revisar só o que saía torto, o resto rodava sem ela
 ENGAJAMENTO: quem escreve o processo de uma vez colhe o tempo de volta todo mês
 CTA (fecho): segue pra ver como escrever esse processo
 
 ### IMAGENS
 IMAGEM 1 — "confunde usar IA com mensagem melhor" [confronto]
-headline: NÃO É SÓ | MENSAGEM MELHOR
-hook: trocar palavra por palavra não muda o {volume} de trabalho
+headline: NêO É SÓ | MENSAGEM MELHOR
+hook: trocar palavra por palavra nêo muda o {volume} de trabalho
 A phone screen showing a chat app with a message being retyped multiple times, visible edit marks, tired hand resting beside it.
 
-IMAGEM 2 — "voltou ao mercado sem tempo de reaprender tudo" [tensão]
+IMAGEM 2 — "voltou ao mercado sem tempo de reaprender tudo" [tensêo]
 headline: VOLTOU AO MERCADO | SEM TEMPO DE REAPRENDER
 hook: recomeçar do zero pesa mais que voltar pro que já se {sabia}
 An open desk calendar with a large gap of blank weeks, one week circled in red marking a return-to-work date, no entries filled yet.
@@ -40,5 +40,5 @@ A closed laptop on a sunlit windowsill next to an open book with a bookmark half
 
 ### ESTRUTURA
 Gatilho emocional: reconhecimento da barreira real (voltar ao mercado sem tempo) virando prova de capacidade.
-Retenção: demonstra o passo a passo (escrever processo, entregar a agente, revisar exceções) antes do princípio final.
+Retençêo: demonstra o passo a passo (escrever processo, entregar a agente, revisar exceções) antes do princípio final.
 Engajamento: fecha com princípio repetível e convite a seguir, sem citar marca ou curso.

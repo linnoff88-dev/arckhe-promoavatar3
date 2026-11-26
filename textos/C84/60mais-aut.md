@@ -2,28 +2,28 @@ Tipo: autoridade
 Formato escolhido: passo a passo curto
 
 ### FALA
-Medo de tecnologia não é frescura. É falta de método.
-Presta atenção nesse passo a passo, que serve pra qualquer ferramenta nova, não só IA.
-Primeiro: você não precisa entender como ela funciona por dentro pra começar. Precisa saber uma coisa que ela resolve pra você.
+Medo de tecnologia nêo é frescura. É falta de método.
+Presta atençêo nesse passo a passo, que serve pra qualquer ferramenta nova, nêo só IA.
+Primeiro: você nêo precisa entender como ela funciona por dentro pra começar. Precisa saber uma coisa que ela resolve pra você.
 Segundo: você testa essa uma coisa, sozinho, sem pressa, sem ninguém olhando.
 Terceiro: só depois de acertar uma vez, você pergunta "o que mais isso resolve".
-Esse é o caminho contrário do que ensinam — não é "aprender tudo antes de usar". É usar uma coisa pequena, e deixar o entendimento vir depois.
+Esse é o caminho contrário do que ensinam — nêo é "aprender tudo antes de usar". É usar uma coisa pequena, e deixar o entendimento vir depois.
 Segue esse método com qualquer ferramenta nova que aparecer, que o medo perde a força.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): medo de tecnologia não é frescura
-RETENÇÃO (miolo): é falta de método, não de coragem
+ATENÇêO (0-2s): medo de tecnologia nêo é frescura
+RETENÇêO (miolo): é falta de método, nêo de coragem
 PROVA: 3 passos — uma coisa, sozinho, depois pergunta
 ENGAJAMENTO: segue o método com a próxima ferramenta que aparecer
 CTA (fecho): salva e segue esse método
 
 ## IMAGENS
-IMAGEM 1 — "Medo de tecnologia não é"
-headline: NÃO É FRESCURA
-hook: o problema não é medo, é {falta de método}
+IMAGEM 1 — "Medo de tecnologia nêo é"
+headline: NêO É FRESCURA
+hook: o problema nêo é medo, é {falta de método}
 An older person's hands resting calmly beside a simple tablet on a table, steady and composed, warm light, no text.
 
-IMAGEM 2 — "Primeiro: você não precisa entender"
+IMAGEM 2 — "Primeiro: você nêo precisa entender"
 headline: PASSO 1
 hook: você só precisa de {uma coisa que ela resolve}
 A single glowing app icon on an otherwise plain, dark phone screen, minimal and calm, no additional text.

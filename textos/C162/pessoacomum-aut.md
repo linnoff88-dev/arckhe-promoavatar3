@@ -5,13 +5,13 @@ Formato escolhido: mito x realidade
 
 Existe um mito de que usar IA bem é ter o prompt perfeito.
 
-Não é. É saber em que ordem fazer as perguntas.
+Nêo é. É saber em que ordem fazer as perguntas.
 
 Repara: primeiro você pede o contexto — quem você é, o que quer resolver. Depois pede o resultado. Só depois pede o ajuste fino.
 
-A maioria inverte isso. Pede o resultado direto, não gosta, desiste achando que "IA não serve pra mim".
+A maioria inverte isso. Pede o resultado direto, nêo gosta, desiste achando que "IA nêo serve pra mim".
 
-Não é a ferramenta. É a ordem.
+Nêo é a ferramenta. É a ordem.
 
 Guarda esse princípio: contexto antes de resultado, resultado antes de ajuste. Isso vale pra qualquer ferramenta nova que vier depois dessa.
 
@@ -19,8 +19,8 @@ Salva esse vídeo pra testar da próxima vez que abrir uma IA.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "O MITO DO | 'PROMPT PERFEITO'"
-RETENÇÃO (miolo): lacuna aberta em "em que ordem fazer as perguntas" — fecha no princípio contexto→resultado→ajuste
+ATENÇêO (0–2s): "O MITO DO | 'PROMPT PERFEITO'"
+RETENÇêO (miolo): lacuna aberta em "em que ordem fazer as perguntas" — fecha no princípio contexto→resultado→ajuste
 PROVA: tela mostrando os três passos numerados sendo digitados em sequência
 ENGAJAMENTO: "salva esse vídeo pra testar depois"
 CTA (fecho): "contexto antes de resultado, resultado antes de ajuste"
@@ -33,30 +33,30 @@ hook: o problema nunca foi a frase, foi a {ordem}
 A single ornate key floating uselessly next to a locked door with three separate locks, cinematic still life, no text
 
 IMAGEM 2 — "saber em que ordem" [prova]
-headline: NÃO É O QUÊ | É A ORDEM
+headline: NêO É O QUÊ | É A ORDEM
 hook: três perguntas na sequência certa valem mais que {uma perfeita}
 Three numbered stepping stones crossing a shallow stream in correct sequential order, natural daylight, no text overlay
 
-IMAGEM 3 — "primeiro o contexto" [demonstração]
+IMAGEM 3 — "primeiro o contexto" [demonstraçêo]
 headline: PRIMEIRO | O CONTEXTO
 hook: comece explicando {quem você é}
 Close-up of hands writing a short note before opening a laptop, warm desk light, notebook page mostly blank with few words, no readable text
 
-IMAGEM 4 — "a maioria inverte isso" [tensão]
+IMAGEM 4 — "a maioria inverte isso" [tensêo]
 headline: A MAIORIA | INVERTE
 hook: pedir o resultado direto é {pular a fila}
 A person cutting in front of a queue of people waiting, seen from behind, everyday street scene, documentary style
 
-IMAGEM 5 — "não é a ferramenta" [virada]
-headline: NÃO É A | FERRAMENTA
+IMAGEM 5 — "nêo é a ferramenta" [virada]
+headline: NêO É A | FERRAMENTA
 hook: troque de app, o princípio {continua valendo}
 Several different tools (hammer, wrench, brush) arranged neatly pointing toward the same single target on a wall, flat lay, no text
 
-IMAGEM 6 — "guarda esse princípio" [retenção/fecho]
+IMAGEM 6 — "guarda esse princípio" [retençêo/fecho]
 headline: CONTEXTO. RESULTADO. | AJUSTE.
 hook: o princípio que sobrevive à {próxima ferramenta}
 A single stone engraved with three simple marks in a row, weathered texture, soft natural light, no legible text
 
 ### ESTRUTURA
 
-Fórmula: mito x realidade → demonstração em 3 passos → princípio repetível nomeado → CTA de salvar. Emoção: alívio negado (a IA "não serve pra mim" é falso alívio) transformado em alívio real pelo princípio. Dor e gatilho de pessoacomum.
+Fórmula: mito x realidade → demonstraçêo em 3 passos → princípio repetível nomeado → CTA de salvar. Emoçêo: alívio negado (a IA "nêo serve pra mim" é falso alívio) transformado em alívio real pelo princípio. Dor e gatilho de pessoacomum.

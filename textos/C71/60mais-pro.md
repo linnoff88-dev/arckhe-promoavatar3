@@ -1,36 +1,36 @@
 Tipo: pro
-Formato escolhido: confissão / primeiro passo
+Formato escolhido: confissêo / primeiro passo
 
-## Versão única
+## Versêo única
 ### FALA (texto para o HeyGen — falar exatamente isto)
-Se você não usar o que sabe, alguém vai continuar achando que sua geração não tem nada a ensinar pra IA nenhuma.
+Se você nêo usar o que sabe, alguém vai continuar achando que sua geraçêo nêo tem nada a ensinar pra IA nenhuma.
 
-Não é sobre virar expert em tecnologia. É sobre não deixar sessenta, setenta anos de vida virarem só lembrança guardada. Cada história que você não registra, cada solução que você já encontrou e não compartilha, fica perdida com você.
+Nêo é sobre virar expert em tecnologia. É sobre nêo deixar sessenta, setenta anos de vida virarem só lembrança guardada. Cada história que você nêo registra, cada soluçêo que você já encontrou e nêo compartilha, fica perdida com você.
 
 O primeiro passo é pequeno: essa semana, escolhe uma experiência que você já viveu e conta ela em voz alta pra uma IA de conversa, só pra ver como ela organiza isso em texto.
 
 Escreve nos comentários qual experiência você vai contar essa semana.
 
-### SOBREPOSIÇÕES DE TELA (NÃO falar)
-ATENÇÃO (0-2s): sua geração não tem nada a ensinar pra IA?
-RETENÇÃO (miolo): cada história não registrada fica perdida com você
+### SOBREPOSIÇÕES DE TELA (NêO falar)
+ATENÇêO (0-2s): sua geraçêo nêo tem nada a ensinar pra IA?
+RETENÇêO (miolo): cada história nêo registrada fica perdida com você
 PROVA: primeiro passo — contar uma experiência em voz alta pra uma IA
 ENGAJAMENTO: escreve qual experiência você vai contar essa semana
 CTA (fecho): comenta agora
 
 ## IMAGENS
-IMAGEM 1 — "Se você não usar o que sabe" [ATENÇÃO]
-headline: SUA GERAÇÃO | NÃO TEM NADA?
+IMAGEM 1 — "Se você nêo usar o que sabe" [ATENÇêO]
+headline: SUA GERAÇêO | NêO TEM NADA?
 hook: a pergunta que {incomoda de propósito}
 A dusty old box of photographs sitting closed on a shelf, soft light falling on it from a window, quiet and slightly melancholic, no readable text.
 
-IMAGEM 2 — "alguém vai continuar achando que" [RETENÇÃO]
+IMAGEM 2 — "alguém vai continuar achando que" [RETENÇêO]
 headline: A CRENÇA | QUE PRECISA ACABAR
 hook: o preconceito silencioso sobre {idade e tecnologia}
 Two empty chairs facing each other in a softly lit room, one modern one older, symbolic of a conversation not yet happening, cinematic composition, no text.
 
-IMAGEM 3 — "Cada história que você não registra" [RETENÇÃO]
-headline: HISTÓRIA NÃO CONTADA | HISTÓRIA PERDIDA
+IMAGEM 3 — "Cada história que você nêo registra" [RETENÇêO]
+headline: HISTÓRIA NêO CONTADA | HISTÓRIA PERDIDA
 hook: o que fica quando {ninguém escreve}
 A single lit candle next to a blank open notebook on a wooden desk, warm intimate lighting, sense of time passing, no readable text.
 
@@ -50,4 +50,4 @@ hook: qual experiência você vai {contar}
 A phone screen with an empty comment field glowing warmly in a dim cozy room, simple direct composition, no readable text.
 
 ## ESTRUTURA
-Formato: confissão/alerta com primeiro passo nomeado, sem promessa de renda/emprego. Eixo emocional: vergonha auto-dirigida transformada em ação (não deixar a vida virar só lembrança). CTA de compromisso público. Fecho recompensa o gancho ao converter a acusação inicial em convite concreto.
+Formato: confissêo/alerta com primeiro passo nomeado, sem promessa de renda/emprego. Eixo emocional: vergonha auto-dirigida transformada em açêo (nêo deixar a vida virar só lembrança). CTA de compromisso público. Fecho recompensa o gancho ao converter a acusaçêo inicial em convite concreto.

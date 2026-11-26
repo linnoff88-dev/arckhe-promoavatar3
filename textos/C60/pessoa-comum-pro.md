@@ -1,12 +1,12 @@
 Tipo: promocional
-Formato escolhido: dor → consequência → solução → benefício → CTA
+Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Seu trabalho tem uma parte chata, repetitiva, que consome sua semana inteira sem trazer nada de novo. E enquanto você continua fazendo do jeito de sempre, tem gente usando o computador pra fazer essa mesma parte chata sozinho, entregando mais rápido e mais barato. A consequência não avisa antes de chegar: cliente que compara, serviço que perde espaço, e a sensação de estar correndo atrás de um jeito de trabalhar que já mudou. Isso não é falta de esforço seu — é que ninguém te mostrou como juntar o que você sabe da sua área com quem entende dessa tecnologia. É exatamente isso que a trilha de IA do seu perfil, no inema.club, resolve: você entra com o conhecimento que já tem, um especialista te acompanha na construção, com o Nei e a Tiza junto, e juntos vocês transformam a parte chata do seu trabalho em algo que roda sozinho. O resultado é tempo de volta, menos custo, e um serviço que continua sendo seu — só que mais rápido. Na sua área, o que você vai transformar antes que outra pessoa transforme por você? Começa pela trilha de IA do seu perfil no inema.club.
+Seu trabalho tem uma parte chata, repetitiva, que consome sua semana inteira sem trazer nada de novo. E enquanto você continua fazendo do jeito de sempre, tem gente usando o computador pra fazer essa mesma parte chata sozinho, entregando mais rápido e mais barato. A consequência nêo avisa antes de chegar: cliente que compara, serviço que perde espaço, e a sensaçêo de estar correndo atrás de um jeito de trabalhar que já mudou. Isso nêo é falta de esforço seu — é que ninguém te mostrou como juntar o que você sabe da sua área com quem entende dessa tecnologia. É exatamente isso que a trilha de IA do seu perfil, no inema.club, resolve: você entra com o conhecimento que já tem, um especialista te acompanha na construçêo, com o Nei e a Tiza junto, e juntos vocês transformam a parte chata do seu trabalho em algo que roda sozinho. O resultado é tempo de volta, menos custo, e um serviço que continua sendo seu — só que mais rápido. Na sua área, o que você vai transformar antes que outra pessoa transforme por você? Começa pela trilha de IA do seu perfil no inema.club.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Tem uma parte do seu trabalho que consome sua semana e não traz nada de novo.
-RETENÇÃO (miolo): cliente que compara, serviço que perde espaço, sensação de correr atrás
+ATENÇêO (0–2s): Tem uma parte do seu trabalho que consome sua semana e nêo traz nada de novo.
+RETENÇêO (miolo): cliente que compara, serviço que perde espaço, sensaçêo de correr atrás
 PROVA: ninguém te mostrou como juntar seu conhecimento com quem entende de tecnologia
 ENGAJAMENTO: tempo de volta, menos custo, o serviço continua seu
 CTA (fecho): A trilha de IA do seu perfil no inema.club.
@@ -14,7 +14,7 @@ CTA (fecho): A trilha de IA do seu perfil no inema.club.
 ## IMAGENS
 IMAGEM 1 — "seu trabalho tem uma parte chata" [gatilho]
 headline: A PARTE CHATA | DO SEU TRABALHO
-hook: a que consome a semana e não traz {nada novo}
+hook: a que consome a semana e nêo traz {nada novo}
 A stack of repetitive paperwork on a desk with a tired posture of light, dim late afternoon, no people, no text
 
 IMAGEM 2 — "tem gente usando o computador" [contraste]
@@ -24,22 +24,22 @@ Two identical desks side by side, one cluttered and one calm and empty, contrast
 
 IMAGEM 3 — "cliente que compara" [consequência]
 headline: CLIENTE QUE COMPARA | SERVIÇO QUE PERDE ESPAÇO
-hook: a mudança que {não avisa antes}
+hook: a mudança que {nêo avisa antes}
 An empty waiting chair beside a closed door, quiet and still, warm light suggesting absence, no people
 
-IMAGEM 4 — "não é falta de esforço seu" [alívio]
-headline: NÃO É FALTA | DE ESFORÇO SEU
-hook: é não ter tido {quem mostrasse o caminho}
+IMAGEM 4 — "nêo é falta de esforço seu" [alívio]
+headline: NêO É FALTA | DE ESFORÇO SEU
+hook: é nêo ter tido {quem mostrasse o caminho}
 A closed door with an unlit doorbell beside it, waiting to be pressed, minimal composition, no text
 
-IMAGEM 5 — "a trilha de IA do seu perfil resolve" [solução nomeada]
+IMAGEM 5 — "a trilha de IA do seu perfil resolve" [soluçêo nomeada]
 headline: SEU CONHECIMENTO | + UM ESPECIALISTA JUNTO
-hook: a combinação que {destrava} o resto
+hook: a combinaçêo que {destrava} o resto
 Two different tools, a worn hand tool and a simple tablet, placed side by side on a workbench, complementary contrast
 
 IMAGEM 6 — "com o Nei e a Tiza junto" [prova social]
 headline: COM ACOMPANHAMENTO | DENTRO DA COMUNIDADE
-hook: você não constrói {sozinho}
+hook: você nêo constrói {sozinho}
 Two chairs positioned side by side facing the same direction, warm collaborative light, no faces visible
 
 IMAGEM 7 — "o resultado é tempo de volta" [benefício]
@@ -53,4 +53,4 @@ hook: comece antes que {outra pessoa} comece
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text
 
 ## ESTRUTURA
-Dor → consequência → solução nomeada → benefício → CTA: estrutura comercial completa, com prova social explícita (Nei e Tiza) e CTA fixo pra trilha do inema.club. Difere do -alc (sem solução nomeada, sem CTA comercial, fecha em pergunta pra comentário) e do -aut (ensina os quatro passos como método replicável, sem vender nada).
+Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com prova social explícita (Nei e Tiza) e CTA fixo pra trilha do inema.club. Difere do -alc (sem soluçêo nomeada, sem CTA comercial, fecha em pergunta pra comentário) e do -aut (ensina os quatro passos como método replicável, sem vender nada).

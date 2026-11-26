@@ -2,7 +2,7 @@ Tipo: aut
 Formato escolhido: conceito explicado
 
 ### FALA
-Saber perguntar pra IA não é mais diferencial.
+Saber perguntar pra IA nêo é mais diferencial.
 
 Você acha que usar bem a IA é escrever o prompt certo. Isso é metade.
 
@@ -12,29 +12,29 @@ Um: um arquivo com o contexto — o seu projeto, o que já foi feito, o que falt
 
 Dois: as regras. Três: o passo a passo do que se repete. Quatro: o histórico, onde parou.
 
-Com isso, você passa a ter algo que mostra, e não só algo que usa.
+Com isso, você passa a ter algo que mostra, e nêo só algo que usa.
 
 A pergunta deixa de ser 'qual prompt eu uso' e vira 'onde a minha IA trabalha'. Salva pra montar as suas quatro peças.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "SABER PERGUNTAR PRA IA NÃO É MAIS DIFERENCIAL"
-RETENÇÃO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
+ATENÇêO (0–2s): "SABER PERGUNTAR PRA IA NêO É MAIS DIFERENCIAL"
+RETENÇêO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
 PROVA: as quatro peças aparecendo como pastas/arquivos na tela
 ENGAJAMENTO: "salva este vídeo pra montar as suas quatro peças"
 CTA (fecho): "salva"
 
 ## IMAGENS
-IMAGEM 1 — "saber perguntar pra ia não" [tensão]
+IMAGEM 1 — "saber perguntar pra ia nêo" [tensêo]
 headline: USANDO PELA | METADE
-hook: o que falta não é a {pergunta}
+hook: o que falta nêo é a {pergunta}
 a young person's nearly empty resume on a desk beside a single organized project folder, strong contrast, photographic, no text, no lettering
 
 IMAGEM 2 — "você acha que usar bem"
 headline: PROMPT É | SÓ METADE
-hook: acabou a conversa, acabou a {instrução}
+hook: acabou a conversa, acabou a {instruçêo}
 a sand timer running out next to a sheet of instructions that is fading away, photographic, no text, no lettering
 
-IMAGEM 3 — "prompt acaba junto com a" [retenção]
+IMAGEM 3 — "prompt acaba junto com a" [retençêo]
 headline: QUATRO PEÇAS | DO AMBIENTE
 hook: a outra metade é o {lugar} de trabalho
 four empty labeled drawers of a wooden cabinet, one slightly open, top view, photographic, no text, no lettering

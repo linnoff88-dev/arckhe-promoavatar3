@@ -2,17 +2,17 @@ Tipo: aut
 Formato escolhido: ensina algo concreto, termina com princípio repetível, CTA de salvar/seguir/testar
 
 ### FALA
-Você não precisa de currículo pra começar um negócio, precisa de um problema real. E tem uma pergunta que separa quem valida de quem só sonha: "quem sofre mais com isso?". Não é "todo mundo com esse problema" — é a pessoa específica que perde tempo ou dinheiro com ele toda semana. Depois disso, você pergunta onde a tecnologia realmente ajudaria — e onde ela é só enfeite. Tem parte do problema que se resolve com uma planilha, um caderno ou uma conversa no WhatsApp, sem nenhuma IA envolvida. E a parte que sobra, testa em quarenta e oito horas, do jeito mais simples possível, antes de programar qualquer coisa. Não é sobre ter a ferramenta certa. É sobre ter a pergunta certa antes da ferramenta. Quem começa pela tecnologia constrói pra um problema que não existe. Quem começa pelo problema, descobre que a solução era mais simples do que imaginava. Salva esse vídeo antes de começar o próximo projeto.
+Você nêo precisa de currículo pra começar um negócio, precisa de um problema real. E tem uma pergunta que separa quem valida de quem só sonha: "quem sofre mais com isso?". Nêo é "todo mundo com esse problema" — é a pessoa específica que perde tempo ou dinheiro com ele toda semana. Depois disso, você pergunta onde a tecnologia realmente ajudaria — e onde ela é só enfeite. Tem parte do problema que se resolve com uma planilha, um caderno ou uma conversa no WhatsApp, sem nenhuma IA envolvida. E a parte que sobra, testa em quarenta e oito horas, do jeito mais simples possível, antes de programar qualquer coisa. Nêo é sobre ter a ferramenta certa. É sobre ter a pergunta certa antes da ferramenta. Quem começa pela tecnologia constrói pra um problema que nêo existe. Quem começa pelo problema, descobre que a soluçêo era mais simples do que imaginava. Salva esse vídeo antes de começar o próximo projeto.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Currículo não valida negócio, problema real valida
-RETENÇÃO (miolo): quem sofre mais com isso, não "todo mundo"
+ATENÇêO (0-2s): Currículo nêo valida negócio, problema real valida
+RETENÇêO (miolo): quem sofre mais com isso, nêo "todo mundo"
 PROVA: risca "app com IA" e escreve "planilha, caderno, WhatsApp"
 ENGAJAMENTO: salva esse vídeo antes de começar o próximo projeto
 CTA (fecho): Salva antes de sair da tela
 
 ## IMAGENS
-IMAGEM 1 — "Você não precisa de currículo" [vergonha (auto)]
+IMAGEM 1 — "Você nêo precisa de currículo" [vergonha (auto)]
 headline: SEM CURRÍCULO | SÓ UM PROBLEMA REAL
 hook: painel simples com {currículo} riscado
 Close-up of a blank sheet of paper on a wooden desk, no pen or hands, soft natural light, minimal composition, realistic photography
@@ -42,15 +42,15 @@ headline: 48 HORAS | PRA TESTAR
 hook: contagem simples de dois dias marcada num calendário de parede
 A simple wall calendar with two days visibly marked, soft daylight, realistic indoor photography, no readable text on calendar
 
-IMAGEM 7 — "não é sobre ter a"
-headline: NÃO É A | FERRAMENTA CERTA
+IMAGEM 7 — "nêo é sobre ter a"
+headline: NêO É A | FERRAMENTA CERTA
 hook: caixa de ferramentas fechada em primeiro plano
 A closed toolbox sitting on a wooden floor, natural light from a window, realistic still life, nobody in frame
 
 IMAGEM 8 — "quem começa pela tecnologia constrói"
-headline: TECNOLOGIA PRIMEIRO | PROBLEMA QUE NÃO EXISTE
+headline: TECNOLOGIA PRIMEIRO | PROBLEMA QUE NêO EXISTE
 hook: prédio inacabado ao fundo, sem gente
 An unfinished building structure against an overcast sky, wide shot, documentary photography, muted colors, no people visible
 
 ## ESTRUTURA
-Formato de autoridade: ensina o critério de validação (quem sofre mais, onde a IA ajuda de verdade, o que não precisa dela, teste em 48h) sem inventar caso nem bastidor. Gatilho emocional: vergonha/orgulho ferido (auto) por achar que falta currículo. Retenção pela verdade cedo (currículo não é o que falta) e nomeação do que a pessoa sente mas não formula. Termina em princípio repetível — a tese central do assunto — e CTA de salvar.
+Formato de autoridade: ensina o critério de validaçêo (quem sofre mais, onde a IA ajuda de verdade, o que nêo precisa dela, teste em 48h) sem inventar caso nem bastidor. Gatilho emocional: vergonha/orgulho ferido (auto) por achar que falta currículo. Retençêo pela verdade cedo (currículo nêo é o que falta) e nomeaçêo do que a pessoa sente mas nêo formula. Termina em princípio repetível — a tese central do assunto — e CTA de salvar.

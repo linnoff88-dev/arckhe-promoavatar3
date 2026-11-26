@@ -17,24 +17,24 @@ Com isso, o que você sabe deixa de morar só na sua cabeça e passa a trabalhar
 A pergunta deixa de ser 'qual prompt eu uso' e vira 'onde a minha IA trabalha'. Salva pra montar as suas quatro peças.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "VOCÊ USA A IA COMO ESTAGIÁRIO SEM MEMÓRIA"
-RETENÇÃO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
+ATENÇêO (0–2s): "VOCÊ USA A IA COMO ESTAGIÁRIO SEM MEMÓRIA"
+RETENÇêO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
 PROVA: as quatro peças aparecendo como pastas/arquivos na tela
 ENGAJAMENTO: "salva este vídeo pra montar as suas quatro peças"
 CTA (fecho): "salva"
 
 ## IMAGENS
-IMAGEM 1 — "você usa a ia como" [tensão]
+IMAGEM 1 — "você usa a ia como" [tensêo]
 headline: USANDO PELA | METADE
-hook: o que falta não é a {pergunta}
+hook: o que falta nêo é a {pergunta}
 a worn leather work notebook full of handwritten notes, left closed beside a laptop showing an empty chat box, photographic, no text, no lettering
 
 IMAGEM 2 — "você acha que usar bem"
 headline: PROMPT É | SÓ METADE
-hook: acabou a conversa, acabou a {instrução}
+hook: acabou a conversa, acabou a {instruçêo}
 a sand timer running out next to a sheet of instructions that is fading away, photographic, no text, no lettering
 
-IMAGEM 3 — "prompt acaba junto com a" [retenção]
+IMAGEM 3 — "prompt acaba junto com a" [retençêo]
 headline: QUATRO PEÇAS | DO AMBIENTE
 hook: a outra metade é o {lugar} de trabalho
 four empty labeled drawers of a wooden cabinet, one slightly open, top view, photographic, no text, no lettering

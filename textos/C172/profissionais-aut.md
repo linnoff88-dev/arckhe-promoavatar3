@@ -1,40 +1,40 @@
 Tipo: aut
-Formato escolhido: demonstração
+Formato escolhido: demonstraçêo
 
 ## Ganchos descartados
 1. "Existem 5 níveis de autonomia pra uma IA, e quase ninguém usa isso." [descartado]
 2. "A diferença entre IA útil e IA arriscada é um número: o nível de autonomia dela." [descartado]
 3. "Isto aqui é o que ninguém te explica sobre organizar IA." [descartado]
-4. "Toda IA devia ter uma exigência: conquistar autonomia, não ganhar de graça." [descartado]
+4. "Toda IA devia ter uma exigência: conquistar autonomia, nêo ganhar de graça." [descartado]
 5. "Uma equipe de IA se organiza igual uma equipe de gente." [vencedor]
-Emoção-gatilho da vencedora: orgulho ferido
+Emoçêo-gatilho da vencedora: orgulho ferido
 Por que venceu: expõe os níveis de autonomia de forma concreta pra Bruno, sem soar como aula teórica.
 
 ### FALA
 Uma equipe de IA se organiza igual uma equipe de gente.
-Bruno viu a empresa dele criar cinco IAs diferentes pra tarefas parecidas, sem nenhum responsável humano por nenhuma — e o problema não era a ferramenta, era a falta de nível.
+Bruno viu a empresa dele criar cinco IAs diferentes pra tarefas parecidas, sem nenhum responsável humano por nenhuma — e o problema nêo era a ferramenta, era a falta de nível.
 Autonomia de IA tem grau: nível zero só consulta, nível um recomenda, nível dois prepara e um humano aprova, nível três executa sozinha, nível quatro gerencia processo inteiro.
-Você não dá nível três pra uma IA que nunca provou nível um. Autonomia se conquista com desempenho, igual promoção.
+Você nêo dá nível três pra uma IA que nunca provou nível um. Autonomia se conquista com desempenho, igual promoçêo.
 E se a IA errar? Caso normal ela resolve, caso duvidoso vai pra um supervisor de IA, caso crítico vai direto pro humano. Isso evita o erro que ninguém percebe até estourar.
 Salva esse vídeo e usa esses níveis na próxima IA que você colocar pra trabalhar.
 Quem organiza por nível ganha controle. Quem solta tudo no nível quatro de cara, ganha problema.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Uma equipe de IA se organiza igual uma equipe de gente."
-RETENÇÃO: os cinco níveis revelados em ordem, do consultar ao gerenciar
-PROVA: exceção roteada por criticidade — normal, duvidoso, crítico
+ATENÇêO (0–2s): "Uma equipe de IA se organiza igual uma equipe de gente."
+RETENÇêO: os cinco níveis revelados em ordem, do consultar ao gerenciar
+PROVA: exceçêo roteada por criticidade — normal, duvidoso, crítico
 ENGAJAMENTO: salvar o vídeo pra aplicar nos níveis da próxima IA
 CTA (fecho): salva agora
 
 ## IMAGENS
 
-IMAGEM 1 — "Uma equipe de IA se organiza igual uma equipe de gente." [identificação]
+IMAGEM 1 — "Uma equipe de IA se organiza igual uma equipe de gente." [identificaçêo]
 headline: 5 NÍVEIS | DE AUTONOMIA
 hook: quase ninguém usa essa {responsável}
 Five glowing platforms rising in height side by side, only the tallest one lit fully, cinematic wide shot, no embedded text
 
-IMAGEM 2 — "Bruno não era a ferramenta" [vergonha de já ter percebido e não ter feito nada]
-headline: NÃO ERA A FERRAMENTA
+IMAGEM 2 — "Bruno nêo era a ferramenta" [vergonha de já ter percebido e nêo ter feito nada]
+headline: NêO ERA A FERRAMENTA
 hook: era falta de {responsável}
 A tool lying broken on a table while an untouched instruction manual sits closed beside it, cinematic still life
 
@@ -55,18 +55,18 @@ A single staircase where each step lights up only after weight is placed on the 
 
 IMAGEM 6 — "normal, duvidoso, crítico" [orgulho ferido]
 headline: NORMAL | DUVIDOSO | CRÍTICO
-hook: cada exceção tem sua {responsável}
+hook: cada exceçêo tem sua {responsável}
 Three doors of different sizes, a small one for routine, a medium one guarded, a large reinforced one, cinematic composition
 
-IMAGEM 7 — "salva pra usar na próxima IA" [pertencimento ("os que entenderam já estão fazendo")]
+IMAGEM 7 — "salva pra usar na próxima IA" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SALVA PRA APLICAR
 hook: guarda a {responsável} pra próxima vez
 A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cinematic close-up, no embedded text
 
 IMAGEM 8 — "organizar por nível ganha controle" [fecho repetível]
 headline: POR NÍVEL | GANHA CONTROLE
-hook: a {responsável} bem dosada não vira problema
+hook: a {responsável} bem dosada nêo vira problema
 A calm control room with organized glowing dashboards versus a dark room with one overloaded flickering screen, cinematic wide shot
 
 ## ESTRUTURA
-Gancho de demonstração sobre os cinco níveis de autonomia, demonstra com o caso de Bruno, fecha com o princípio de que autonomia se conquista por nível.
+Gancho de demonstraçêo sobre os cinco níveis de autonomia, demonstra com o caso de Bruno, fecha com o princípio de que autonomia se conquista por nível.

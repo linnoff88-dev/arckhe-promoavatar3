@@ -1,30 +1,30 @@
 Tipo: promocional (pro)
-Formato escolhido: situação e transformação
+Formato escolhido: situaçêo e transformaçêo
 
 ### FALA
-Você entrega um trabalho bom, consistente, e mesmo assim sente que estacionou — os mesmos projetos, o mesmo ritmo, o reconhecimento que não vem na proporção do esforço. Isso não é falta de competência, é falta de diferenciação: hoje quem se destaca não é só quem trabalha bem, é quem produz mais rápido e mostra isso com clareza. E é exatamente aí que a inteligência artificial entra — não pra substituir sua experiência, mas pra multiplicar o que você já sabe fazer. No INEMA Club você entra na trilha de IA do seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, e aprende a aplicar isso direto na sua rotina profissional. Sua experiência já é a base. Falta só o multiplicador certo. Acessa a trilha de IA do seu perfil no inema.club.
+Você entrega um trabalho bom, consistente, e mesmo assim sente que estacionou — os mesmos projetos, o mesmo ritmo, o reconhecimento que nêo vem na proporçêo do esforço. Isso nêo é falta de competência, é falta de diferenciaçêo: hoje quem se destaca nêo é só quem trabalha bem, é quem produz mais rápido e mostra isso com clareza. E é exatamente aí que a inteligência artificial entra — nêo pra substituir sua experiência, mas pra multiplicar o que você já sabe fazer. No INEMA Club você entra na trilha de IA do seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, e aprende a aplicar isso direto na sua rotina profissional. Sua experiência já é a base. Falta só o multiplicador certo. Acessa a trilha de IA do seu perfil no inema.club.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Você entrega bem e mesmo assim sente que estacionou"
-RETENÇÃO: a diferença entre trabalhar bem e se destacar
+ATENÇêO (0–2s): "Você entrega bem e mesmo assim sente que estacionou"
+RETENÇêO: a diferença entre trabalhar bem e se destacar
 PROVA: acompanhamento do Nei e da Tiza, gestores da comunidade
 ENGAJAMENTO: sua experiência já é a base, falta o multiplicador
 CTA (fecho): acessa a trilha de IA do seu perfil no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Você entrega um trabalho bom" [ATENÇÃO]
+IMAGEM 1 — "Você entrega um trabalho bom" [ATENÇêO]
 headline: TRABALHO BOM | CARREIRA PARADA
-hook: entregar bem não é mais {suficiente}
+hook: entregar bem nêo é mais {suficiente}
 A well-organized desk with completed, neatly stacked project folders, but a wall calendar behind it showing the same repeated date circled month after month, subtle stagnation
 
 IMAGEM 2 — "sente que estacionou" [dor]
 headline: OS MESMOS PROJETOS | O MESMO RITMO
-hook: o esforço continua, o {avanço} não
+hook: o esforço continua, o {avanço} nêo
 A treadmill running at steady pace inside an otherwise completely still room, motion without displacement, symbolic and quiet, cool lighting
 
-IMAGEM 3 — "não é falta de competência" [reforço]
-headline: NÃO É COMPETÊNCIA | É DIFERENCIAÇÃO
-hook: o que falta não é {saber} mais
+IMAGEM 3 — "nêo é falta de competência" [reforço]
+headline: NêO É COMPETÊNCIA | É DIFERENCIAÇêO
+hook: o que falta nêo é {saber} mais
 Two craftsmen's finished pieces of identical quality side by side, but only one displayed under a spotlight, the other in shadow, same skill, different visibility
 
 IMAGEM 4 — "quem produz mais rápido e mostra" [conceito]
@@ -33,7 +33,7 @@ hook: velocidade e {clareza} juntas se destacam
 A single fast-moving trail of light captured in long exposure moving clearly through a dark frame, sharp and legible against the darkness, dynamic photography
 
 IMAGEM 5 — "a inteligência artificial entra" [virada]
-headline: NÃO SUBSTITUI | MULTIPLICA
+headline: NêO SUBSTITUI | MULTIPLICA
 hook: sua experiência ganha um {multiplicador}
 A single seed resting beside a fully grown plant sharing the same root pattern visible through transparent soil, continuity and growth in one frame, macro shot
 
@@ -58,4 +58,4 @@ hook: o próximo passo é {simples}
 A single door standing open with warm light spilling out onto a dark floor, inviting and clear, minimal composition, cinematic warmth
 
 ## ESTRUTURA
-Fórmula: situação e transformação — nomeia a dor de quem entrega bem mas não se destaca, reposiciona como falta de diferenciação (não de competência), introduz a IA como multiplicador da experiência e fecha com CTA único para a trilha do inema.club.
+Fórmula: situaçêo e transformaçêo — nomeia a dor de quem entrega bem mas nêo se destaca, reposiciona como falta de diferenciaçêo (nêo de competência), introduz a IA como multiplicador da experiência e fecha com CTA único para a trilha do inema.club.

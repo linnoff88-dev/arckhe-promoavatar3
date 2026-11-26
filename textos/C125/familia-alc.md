@@ -1,5 +1,5 @@
 Tipo: alcance
-Formato escolhido: confronto direto câmera (provocação + pergunta pro pai/mãe assistindo)
+Formato escolhido: confronto direto câmera (provocaçêo + pergunta pro pai/mêe assistindo)
 
 ### FALA
 Seu filho está treinando pra um mundo que já acabou.
@@ -17,20 +17,20 @@ Comenta aqui: seu filho sabe resolver um problema sem perguntar "como faz"?
 Ou só sabe seguir o passo a passo que alguém deu?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): SEU FILHO ESTÁ TREINANDO PRA UM MUNDO QUE JÁ ACABOU
-RETENÇÃO (miolo): escola ensina resposta certa / futuro cobra pergunta certa — a virada de decorar pra pensar
-PROVA: contraste visual entre sala de aula tradicional e uma criança resolvendo algo sozinha, sem instrução
+ATENÇêO (0–2s): SEU FILHO ESTÁ TREINANDO PRA UM MUNDO QUE JÁ ACABOU
+RETENÇêO (miolo): escola ensina resposta certa / futuro cobra pergunta certa — a virada de decorar pra pensar
+PROVA: contraste visual entre sala de aula tradicional e uma criança resolvendo algo sozinha, sem instruçêo
 ENGAJAMENTO: seu filho sabe resolver um problema sem perguntar "como faz"?
-CTA (fecho): comenta: sabe ou não sabe
+CTA (fecho): comenta: sabe ou nêo sabe
 
 ### IMAGENS
 IMAGEM 1 — "Seu filho está treinando" [medo de ficar pra trás]
 headline: TREINANDO PRA UM MUNDO | QUE JÁ ACABOU
-hook: a escola prepara pro ontem, e o {amanhã} não avisa
+hook: a escola prepara pro ontem, e o {amanhê} nêo avisa
 Empty classroom desks facing an old chalkboard, while outside the window a faint holographic grid of light overlays the sky, symbolic contrast between analog past and digital future, no text, cinematic, muted colors
 
 IMAGEM 2 — "Escola ensina resposta certa" [injustiça]
-headline: RESPOSTA CERTA | NÃO BASTA MAIS
+headline: RESPOSTA CERTA | NêO BASTA MAIS
 hook: decorar era a régua de ontem, hoje é só {ponto de partida}
 A single correct answer written repeatedly on a worksheet, but the paper is slowly dissolving into pixels at the edges, close-up, unsettling transition
 
@@ -46,18 +46,18 @@ Split image: left side a child copying text from a book verbatim, right side a c
 
 IMAGEM 5 — "Decorar a máquina já faz" [medo de ficar pra trás]
 headline: A MÁQUINA JÁ | DECORA MELHOR
-hook: o que sobra pra criança fazer é o que a IA não tem: {critério}
+hook: o que sobra pra criança fazer é o que a IA nêo tem: {critério}
 A robotic arm neatly filing thousands of identical index cards into a cabinet, cold and mechanical, contrasted with one card floating away untouched
 
 IMAGEM 6 — "Pensar sozinho, nenhuma IA" [pertencimento]
 headline: PENSAR SOZINHO | NINGUÉM ENTREGA DE GRAÇA
-hook: isso se planta em casa, não se baixa de {aplicativo}
+hook: isso se planta em casa, nêo se baixa de {aplicativo}
 A parent and child sitting at a kitchen table with no screens, just a notebook and a pencil between them, warm light, intimate framing
 
 IMAGEM 7 — "Comenta aqui: seu filho sabe" [confronto amistoso]
 headline: SABE RESOLVER | SEM PERGUNTAR "COMO FAZ"?
-hook: comenta: {sabe} ou {não sabe}
+hook: comenta: {sabe} ou {nêo sabe}
 Close-up of a smartphone screen showing a comments section filling up with typed responses, warm glow, inviting not clinical
 
 ### ESTRUTURA
-Gancho emocional: medo de ficar pra trás, mirado no filho, não em si mesmo — dói mais. Retenção: entrega a virada real (decorar vs pensar) antes de pedir engajamento. Engajamento: pergunta binária explícita "sabe ou não sabe" no comentário. Última frase repetível porque vira teste que qualquer pai aplica em casa hoje à noite.
+Gancho emocional: medo de ficar pra trás, mirado no filho, nêo em si mesmo — dói mais. Retençêo: entrega a virada real (decorar vs pensar) antes de pedir engajamento. Engajamento: pergunta binária explícita "sabe ou nêo sabe" no comentário. Última frase repetível porque vira teste que qualquer pai aplica em casa hoje à noite.

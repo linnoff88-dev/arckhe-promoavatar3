@@ -1,5 +1,5 @@
 Tipo: autoridade
-Formato escolhido: explicação prática — alívio negado
+Formato escolhido: explicaçêo prática — alívio negado
 
 ### FALA
 
@@ -7,38 +7,38 @@ Você acha que precisa de mais tempo pra começar sua renda extra. Talvez precis
 
 Deixa eu te mostrar o que realmente trava a maioria das mulheres nessa hora.
 
-Não é falta de capacidade. É tentar começar grande — curso completo, plano perfeito, negócio inteiro estruturado antes de testar qualquer coisa.
+Nêo é falta de capacidade. É tentar começar grande — curso completo, plano perfeito, negócio inteiro estruturado antes de testar qualquer coisa.
 
 Isso trava mais do que ajuda.
 
 O caminho mais realista é o oposto: pegar uma coisa pequena que você já sabe fazer, e testar ela com quem já confia em você — uma amiga, um grupo, uma vizinha.
 
-Não precisa de plano de negócio. Precisa de um primeiro teste, pequeno, real.
+Nêo precisa de plano de negócio. Precisa de um primeiro teste, pequeno, real.
 
 Isso importa mais agora porque o mundo está mais instável em várias frentes, e ter uma segunda fonte de renda, mesmo pequena, muda o tamanho do problema quando algo aperta.
 
-O princípio: você não precisa de tempo sobrando, precisa de um primeiro teste pequeno.
+O princípio: você nêo precisa de tempo sobrando, precisa de um primeiro teste pequeno.
 
 Salva esse vídeo e pensa numa coisa pequena que você já sabe fazer bem.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "VOCÊ ACHA QUE PRECISA DE MAIS TEMPO" — alívio direto.
-RETENÇÃO (miolo): "PLANO PERFEITO" riscado, "PRIMEIRO TESTE PEQUENO" entrando.
-PROVA: cena de teste pequeno — uma venda, uma aula, um serviço — pra uma pessoa só, não pra multidão.
+ATENÇêO (0–2s): "VOCÊ ACHA QUE PRECISA DE MAIS TEMPO" — alívio direto.
+RETENÇêO (miolo): "PLANO PERFEITO" riscado, "PRIMEIRO TESTE PEQUENO" entrando.
+PROVA: cena de teste pequeno — uma venda, uma aula, um serviço — pra uma pessoa só, nêo pra multidêo.
 ENGAJAMENTO: card "SALVA E PENSA NUMA COISA QUE VOCÊ JÁ SABE FAZER".
 CTA (fecho): princípio final destacado.
 
 ### IMAGENS
 
-IMAGEM 1 — "Você acha que precisa de mais tempo" [ATENÇÃO]
+IMAGEM 1 — "Você acha que precisa de mais tempo" [ATENÇêO]
 headline: VOCÊ ACHA | QUE PRECISA DE MAIS TEMPO
 hook: o {alívio} que ninguém te deu ainda é mais simples do que parece.
 A small kitchen table with a phone showing a simple handmade product photo, warm light, no text, photorealistic.
 
-IMAGEM 2 — "o que realmente trava não é capacidade" [RETENÇÃO]
-headline: NÃO É FALTA | DE CAPACIDADE
-hook: o que trava não é o que você {sabe}, é o tamanho do plano que você impôs.
+IMAGEM 2 — "o que realmente trava nêo é capacidade" [RETENÇêO]
+headline: NêO É FALTA | DE CAPACIDADE
+hook: o que trava nêo é o que você {sabe}, é o tamanho do plano que você impôs.
 A large blank business plan document sitting untouched on a desk, pen resting on the first empty line, no text.
 
 IMAGEM 3 — "tentar começar grande trava mais" [PROVA]
@@ -53,11 +53,11 @@ A single handmade item — a small jar of jam or a simple craft — sitting alon
 
 IMAGEM 5 — "testar com quem já confia em você" [PROVA]
 headline: TESTA | COM QUEM JÁ CONFIA EM VOCÊ
-hook: um {teste} pequeno com alguém próximo já é validação real.
+hook: um {teste} pequeno com alguém próximo já é validaçêo real.
 Two cups of coffee facing each other across a small table, casual conversation setting, no text.
 
-IMAGEM 6 — "não precisa de plano de negócio" [RETENÇÃO]
-headline: NÃO É PLANO | É UM PRIMEIRO TESTE
+IMAGEM 6 — "nêo precisa de plano de negócio" [RETENÇêO]
+headline: NêO É PLANO | É UM PRIMEIRO TESTE
 hook: o {primeiro} teste pequeno ensina mais que qualquer plano no papel.
 A single small transaction — coins and a handmade item — exchanged over a table, no text.
 
@@ -73,4 +73,4 @@ A save icon shaped like a folded bookmark resting on a phone showing a simple pr
 
 ### ESTRUTURA
 
-Formato explicação prática com gatilho de alívio negado (tira o peso de precisar de tempo ou plano perfeito). Retenção pela virada "não é capacidade, é tamanho do plano". Engajamento por salvar e pensar numa habilidade pequena. Fecho entrega princípio repetível, distinto do gancho de confissão do -alc.
+Formato explicaçêo prática com gatilho de alívio negado (tira o peso de precisar de tempo ou plano perfeito). Retençêo pela virada "nêo é capacidade, é tamanho do plano". Engajamento por salvar e pensar numa habilidade pequena. Fecho entrega princípio repetível, distinto do gancho de confissêo do -alc.

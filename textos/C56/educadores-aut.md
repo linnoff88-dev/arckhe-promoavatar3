@@ -8,19 +8,19 @@ Deixa eu te mostrar como isso vira rotina em três passos.
 Primeiro, você define o assunto da aula que quer transformar em conteúdo.
 Segundo, o Inemaccbot gera o roteiro e monta o vídeo sozinho, sem você editar nada.
 Terceiro, o vídeo sai pronto pra postar, e seu aluno te vê ensinando com a própria ferramenta que fala.
-Isso não é dar aula sobre IA. É demonstrar IA ensinando.
+Isso nêo é dar aula sobre IA. É demonstrar IA ensinando.
 Com o Nei e a Tiza acompanhando de perto quem já roda esse fluxo.
 O princípio fica assim: quem demonstra, ensina duas vezes.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): usar chatbot na aula é só metade do trabalho
-RETENÇÃO (miolo): os três passos pra virar rotina de conteúdo
+ATENÇêO (0–2s): usar chatbot na aula é só metade do trabalho
+RETENÇêO (miolo): os três passos pra virar rotina de conteúdo
 PROVA: Inemaccbot gerando roteiro e vídeo sozinho a partir do assunto
 ENGAJAMENTO: salva esse passo a passo pra aplicar na próxima aula
 CTA (fecho): o Inemaccbot tá grátis no inema.club, testa o fluxo
 
 ## IMAGENS
-IMAGEM 1 — "Você acha que ensinar com IA" [capa-provocação]
+IMAGEM 1 — "Você acha que ensinar com IA" [capa-provocaçêo]
 headline: USAR CHATBOT NA AULA | É SÓ METADE
 hook: falta a outra metade: {mostrar} o processo
 A textbook open to a page that is only half printed, the other half blank, dramatic desk lighting, no text on screen
@@ -45,8 +45,8 @@ headline: PASSO 3 | SAI PRONTO PRA POSTAR
 hook: o último passo é só {publicar}
 A finished parcel wrapped and labeled sitting on a shipping belt ready to go out, crisp lighting, no text
 
-IMAGEM 6 — "Não é dar aula sobre IA" [virada conceitual]
-headline: NÃO É FALAR DE IA | É DEMONSTRAR IA
+IMAGEM 6 — "Nêo é dar aula sobre IA" [virada conceitual]
+headline: NêO É FALAR DE IA | É DEMONSTRAR IA
 hook: {demonstrar} convence mais que explicar
 A teacher's pointer resting beside a screen mid-demonstration, freeze-frame feeling, focused warm spotlight, no text
 
@@ -61,4 +61,4 @@ hook: o {princípio} que fica depois do vídeo
 Two overlapping identical light beams crossing and reinforcing each other in a dark room, symbolic of doubled teaching impact, no text
 
 ## ESTRUTURA
-Passo a passo curto: os três passos concretos do fluxo (definir assunto → Inemaccbot gera → sai pronto), fecha num princípio e CTA leve pra testar — vs o -alc que só provoca opinião sem marca e o -pro que ataca a dor específica até o CTA comercial.
+Passo a passo curto: os três passos concretos do fluxo (definir assunto → Inemaccbot gera → sai pronto), fecha num princípio e CTA leve pra testar — vs o -alc que só provoca opiniêo sem marca e o -pro que ataca a dor específica até o CTA comercial.

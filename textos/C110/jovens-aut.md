@@ -1,5 +1,5 @@
 Tipo: autoridade (-aut)
-Formato escolhido: explicação prática
+Formato escolhido: explicaçêo prática
 
 ### FALA
 
@@ -11,29 +11,29 @@ Trabalhar com IA é entender como ela pensa por dentro: o que ela erra, onde ela
 
 Quem só usa vira mais um currículo igual. Quem entende por dentro vira a pessoa que sabe consertar o que a ferramenta erra — e isso é raro.
 
-Comece pequeno: da próxima vez que a IA te der uma resposta, não aceite de primeira. Pergunte "isso tá certo mesmo?" antes de usar.
+Comece pequeno: da próxima vez que a IA te der uma resposta, nêo aceite de primeira. Pergunte "isso tá certo mesmo?" antes de usar.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "USAR IA OU | TRABALHAR COM ELA"
-RETENÇÃO (miolo): distinção explicada e demonstrada com exemplo prático
+ATENÇêO (0–2s): "USAR IA OU | TRABALHAR COM ELA"
+RETENÇêO (miolo): distinçêo explicada e demonstrada com exemplo prático
 PROVA: uma resposta de IA sendo questionada e corrigida antes de usada
 ENGAJAMENTO: "testa isso na próxima resposta que a IA te der"
 CTA (fecho): "questiona antes de aceitar"
 
 ### IMAGENS
 
-IMAGEM 1 — "Quase ninguém da sua" [tensão/conceito]
+IMAGEM 1 — "Quase ninguém da sua" [tensêo/conceito]
 headline: USAR | OU TRABALHAR COM IA
 hook: a diferença decide quem consegue {oportunidade}
 Two identical laptops side by side, one screen showing a simple copied answer, the other showing corrections marked in red, no text
 
-IMAGEM 2 — "Usar IA é pedir" [comparação]
+IMAGEM 2 — "Usar IA é pedir" [comparaçêo]
 headline: PEDIR RESPOSTA | TODO MUNDO FAZ
-hook: isso não te {diferencia}
+hook: isso nêo te {diferencia}
 A crowded desk of identical printed papers, no text visible, flat lighting, no text
 
-IMAGEM 3 — "Trabalhar com IA é" [demonstração]
+IMAGEM 3 — "Trabalhar com IA é" [demonstraçêo]
 headline: ENTENDER | POR DENTRO
 hook: onde ela {erra}, onde alucina
 A student's hand circling a mistake on a printed page with a red pen, close crop, no text
@@ -43,7 +43,7 @@ headline: CURRÍCULO IGUAL | OU RARO
 hook: quem conserta o erro {vira raro}
 A single distinct puzzle piece standing out among identical ones, macro shot, no text
 
-IMAGEM 5 — "Comece pequeno da próxima" [ação nomeada]
+IMAGEM 5 — "Comece pequeno da próxima" [açêo nomeada]
 headline: "TÁ CERTO | MESMO?"
 hook: pergunte antes de {aceitar}
 A hand hovering over a keyboard, pausing before pressing enter, close crop, no text
@@ -55,4 +55,4 @@ An open notebook with a question mark drawn large on the page, warm desk light, 
 
 ### ESTRUTURA
 
-Fórmula: explicação prática (usar vs trabalhar com IA) → prova em cada exemplo → princípio (quem conserta o erro vira raro) → engajamento de testar a próxima resposta. Dor e gatilho do público jovens, sem venda direta.
+Fórmula: explicaçêo prática (usar vs trabalhar com IA) → prova em cada exemplo → princípio (quem conserta o erro vira raro) → engajamento de testar a próxima resposta. Dor e gatilho do público jovens, sem venda direta.

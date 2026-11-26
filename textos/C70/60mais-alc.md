@@ -5,13 +5,13 @@ Formato escolhido: mito vs realidade + medo de tecnologia
 Tem gente achando que IA é só pra jovem. É o contrário.
 Imagina sua avó, ou você mesmo daqui a pouco: 68 anos, uma vida inteira de histórias, ofício, causos, tudo isso guardado sem lugar pra ir.
 O mito é que IA é complicada, é pra jovem, é assunto de programador. A realidade é que ela foi feita pra conversar — você fala com ela como falaria com um neto paciente, sem pressa, sem julgamento.
-E o que você tem de mais valioso, essa vida inteira de experiência, é justamente o que a IA não tem. Ela sabe processar. Você sabe viver.
-Daqui a 2 anos, quem aprender a juntar as duas coisas vai olhar pra trás sem arrependimento. Quem não aprender vai sentir que perdeu um trem que nem precisava correr pra pegar.
+E o que você tem de mais valioso, essa vida inteira de experiência, é justamente o que a IA nêo tem. Ela sabe processar. Você sabe viver.
+Daqui a 2 anos, quem aprender a juntar as duas coisas vai olhar pra trás sem arrependimento. Quem nêo aprender vai sentir que perdeu um trem que nem precisava correr pra pegar.
 Responde 1 se você já abriu uma conversa com uma IA alguma vez, 2 se isso ainda assusta um pouco. Sem vergonha nenhuma nessa resposta.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): IA É COISA DE JOVEM?
-RETENÇÃO (miolo): O MITO E A REALIDADE SÃO OPOSTOS
+ATENÇêO (0-2s): IA É COISA DE JOVEM?
+RETENÇêO (miolo): O MITO E A REALIDADE SêO OPOSTOS
 PROVA: ELA PROCESSA. VOCÊ VIVEU.
 ENGAJAMENTO: 1 JÁ ABRI | 2 AINDA ASSUSTA
 CTA (fecho): RESPONDE SEM VERGONHA
@@ -28,7 +28,7 @@ hook: onde vai toda essa {história}
 An old wooden box full of handwritten letters and photographs on a table, slightly open, soft window light falling across the papers, no readable text visible, nostalgic realistic photography
 
 IMAGEM 3 — "ela foi feita pra conversar" [alívio negado]
-headline: NÃO É TÉCNICO | É CONVERSA
+headline: NêO É TÉCNICO | É CONVERSA
 hook: fala como falaria com um {neto}
 A comfortable armchair beside a small table with a tablet propped up showing a simple chat bubble interface glow, a cup of tea steaming nearby, cozy home light, no readable text, realistic photography
 
@@ -43,4 +43,4 @@ hook: qual dos dois é o seu {agora}
 A smartphone lying on a lace tablecloth showing a plain numeric interface glow, afternoon sunlight through a curtain, no readable text, realistic still life photography
 
 ### ESTRUTURA
-Mito vs realidade desfaz a ideia de que IA é "coisa de jovem", reposiciona a experiência de vida como o diferencial que a IA não tem, e fecha com auto-classificação binária sem julgamento.
+Mito vs realidade desfaz a ideia de que IA é "coisa de jovem", reposiciona a experiência de vida como o diferencial que a IA nêo tem, e fecha com auto-classificaçêo binária sem julgamento.

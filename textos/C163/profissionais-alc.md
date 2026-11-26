@@ -1,5 +1,5 @@
 Tipo: alc
-Formato escolhido: confissão + comparação — reconhece um hábito comum (só perguntar pra IA) e contrasta com o que já é possível, sem precisar do público conhecer nenhuma marca.
+Formato escolhido: confissêo + comparaçêo — reconhece um hábito comum (só perguntar pra IA) e contrasta com o que já é possível, sem precisar do público conhecer nenhuma marca.
 
 ### FALA
 Você pergunta pra IA. Tem gente mandando ela trabalhar sozinha.
@@ -10,14 +10,14 @@ Mesmo pedido, dois mundos: de um lado, um chat que devolve texto. Do outro, um a
 
 Responde aqui: 1, você só pergunta e recebe texto. 2, você já manda a IA agir sozinha. Comenta 1 ou 2 — sem julgamento, é só pra gente ver quem é quem por aqui.
 
-Porque em 2027 a distância entre esses dois grupos não vai ser sutil.
+Porque em 2027 a distância entre esses dois grupos nêo vai ser sutil.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Você pergunta. Tem gente que manda a IA trabalhar.
-RETENÇÃO (miolo): mesmo pedido, dois resultados diferentes
+ATENÇêO (0–2s): Você pergunta. Tem gente que manda a IA trabalhar.
+RETENÇêO (miolo): mesmo pedido, dois resultados diferentes
 PROVA: chat só devolve texto x agente entrega o arquivo pronto
 ENGAJAMENTO: comenta 1 (só pergunta) ou 2 (já manda agir)
-CTA (fecho): em 2027 essa distância não vai ser sutil
+CTA (fecho): em 2027 essa distância nêo vai ser sutil
 
 ### IMAGENS
 IMAGEM 1 — "Você pergunta pra IA" [gancho]
@@ -27,7 +27,7 @@ Split frame, same wooden desk shown twice side by side: left half shows a phone 
 
 IMAGEM 2 — "Tem gente mandando ela trabalhar" [contraste]
 headline: MESMO PEDIDO | RESULTADOS DIFERENTES
-hook: o pedido é igual, o {caminho} até o resultado não
+hook: o pedido é igual, o {caminho} até o resultado nêo
 Overhead shot of two identical desks side by side, one covered in scattered sticky notes and half-finished checklists, the other completely clear except for a single closed laptop with a green completion light glowing faintly, warm office lighting, no text overlays, realistic photography.
 
 IMAGEM 3 — "esperando a resposta certa" [prova]
@@ -46,4 +46,4 @@ hook: o intervalo entre os dois grupos vira um {abismo}
 Aerial view of a wooden bridge with a widening gap in the middle over a canyon, one side of the bridge well-lit and solid, the other side cracked and receding into shadow, dramatic but realistic landscape photography, no text embedded.
 
 ### ESTRUTURA
-Formato: confissão + comparação binária. Eixo emoção: vergonha/orgulho ferido auto-dirigido (gancho reconhece hábito comum sem atacar quem assiste). Eixo retenção: contraste mesmo pedido/dois resultados, revelado aos poucos. Eixo engajamento: escolha binária nomeada (1 pergunta / 2 manda agir) comentada. Essência preservada: fala de migrar de "IA que responde" pra "IA que age", com 2027 como horizonte citado no assunto, sem data extra nem promessa comercial.
+Formato: confissêo + comparaçêo binária. Eixo emoçêo: vergonha/orgulho ferido auto-dirigido (gancho reconhece hábito comum sem atacar quem assiste). Eixo retençêo: contraste mesmo pedido/dois resultados, revelado aos poucos. Eixo engajamento: escolha binária nomeada (1 pergunta / 2 manda agir) comentada. Essência preservada: fala de migrar de "IA que responde" pra "IA que age", com 2027 como horizonte citado no assunto, sem data extra nem promessa comercial.

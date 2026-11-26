@@ -2,27 +2,27 @@ Tipo: aut
 Formato escolhido: ensino com checklist demonstrado
 
 ## Ganchos descartados
-1. "Todo agente que trava sem instrução falha por um motivo só." [vencedor]
+1. "Todo agente que trava sem instruçêo falha por um motivo só." [vencedor]
 2. "Existe um formulário de sete campos que separa agente de brinquedo." [descartado]
-3. "Você não escreveu o contrato do seu agente. Por isso ele decide errado." [descartado]
-4. "Sete perguntas definem se seu agente funciona ou não." [descartado]
+3. "Você nêo escreveu o contrato do seu agente. Por isso ele decide errado." [descartado]
+4. "Sete perguntas definem se seu agente funciona ou nêo." [descartado]
 5. "Ninguém te ensinou a preencher o cargo de um agente. Vou mostrar." [descartado]
-Emoção-gatilho da vencedora: medo de ficar para trás
+Emoçêo-gatilho da vencedora: medo de ficar para trás
 Por que venceu: aponta uma causa técnica única e verificável (falta de contrato), o que prende quem já testou várias ferramentas e busca o próximo nível.
 
 ### FALA
-Todo agente que trava sem instrução falha por um motivo só: ninguém escreveu o contrato dele.
-Pega um caso real: um agente recebe um lead, pesquisa, consulta o CRM, classifica e recomenda a próxima ação.
-Sete campos formam esse contrato: função, entradas, regras, ferramentas, autonomia, saídas e metas.
-Função é o que ele faz. Entradas, o que ele recebe. Regras, o que ele nunca pode ultrapassar.
-Ferramentas, o que ele tem permissão de acionar. Autonomia, até onde decide sozinho antes de chamar um humano.
+Todo agente que trava sem instruçêo falha por um motivo só: ninguém escreveu o contrato dele.
+Pega um caso real: um agente recebe um lead, pesquisa, consulta o CRM, classifica e recomenda a próxima açêo.
+Sete campos formam esse contrato: funçêo, entradas, regras, ferramentas, autonomia, saídas e metas.
+Funçêo é o que ele faz. Entradas, o que ele recebe. Regras, o que ele nunca pode ultrapassar.
+Ferramentas, o que ele tem permissêo de acionar. Autonomia, até onde decide sozinho antes de chamar um humano.
 Saídas, o formato exato que ele entrega. Metas, o número que mede se ele está funcionando.
 Preenche os sete antes de rodar qualquer agente, e depois mede o resultado pra ajustar um campo de cada vez.
-Um agente sem esse contrato não é autônomo. É imprevisível.
+Um agente sem esse contrato nêo é autônomo. É imprevisível.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Todo agente que trava sem instrução falha por um motivo só."
-RETENÇÃO: caso real do agente de leads
+ATENÇêO (0–2s): "Todo agente que trava sem instruçêo falha por um motivo só."
+RETENÇêO: caso real do agente de leads
 PROVA: os sete campos preenchidos um a um
 ENGAJAMENTO: qual campo do seu agente ainda está em branco
 CTA (fecho): salva pra preencher o contrato do seu agente
@@ -31,7 +31,7 @@ CTA (fecho): salva pra preencher o contrato do seu agente
 
 IMAGEM 1 — "falha por um motivo só" [medo de ficar para trás]
 headline: SEU AGENTE FALHA | POR UM MOTIVO SÓ
-hook: sem {contrato}, decisão vira aposta
+hook: sem {contrato}, decisêo vira aposta
 A single blank contract form floating alone on a dark desk under a narrow spotlight, cinematic photo, no embedded text
 
 IMAGEM 2 — "recebe um lead, pesquisa, consulta o CRM" [prova concreta]
@@ -61,7 +61,7 @@ Two identical output trays, one filled with uniform sealed packages, the other w
 
 IMAGEM 7 — "metas medem se está funcionando" [medo de ficar para trás]
 headline: METAS | MEDEM O RESULTADO
-hook: o {contrato} sem meta não se corrige
+hook: o {contrato} sem meta nêo se corrige
 A single dial gauge with a needle pointing toward a marked target zone, warm dramatic light, cinematic close-up, no embedded text
 
 IMAGEM 8 — "agente sem contrato é imprevisível" [princípio repetível]

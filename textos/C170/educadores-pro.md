@@ -1,19 +1,19 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor específica → consequência → primeiro passo concreto sem compra
 
 ### FALA
-Toda noite que você perde procurando o prompt certo pra montar uma prova é uma noite que não volta. E se continuar assim, você vai sempre depender de achar a frase de outra pessoa, nunca vai construir a sua própria forma de trabalhar com isso. O primeiro passo é simples e você faz hoje, antes de escrever qualquer prompt de novo: escreve numa linha só o que você quer que a resposta faça — não o texto que quer receber, o critério que vai usar pra aceitar ou rejeitar. Só isso já muda a pergunta que você faz pra IA. Escreve nos comentários o critério que você vai testar essa semana.
+Toda noite que você perde procurando o prompt certo pra montar uma prova é uma noite que nêo volta. E se continuar assim, você vai sempre depender de achar a frase de outra pessoa, nunca vai construir a sua própria forma de trabalhar com isso. O primeiro passo é simples e você faz hoje, antes de escrever qualquer prompt de novo: escreve numa linha só o que você quer que a resposta faça — nêo o texto que quer receber, o critério que vai usar pra aceitar ou rejeitar. Só isso já muda a pergunta que você faz pra IA. Escreve nos comentários o critério que você vai testar essa semana.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Toda noite perdida" | "não volta"
-RETENÇÃO (miolo): a virada do "acumular mais prompts" pro "definir critério antes" segura porque é ação de um minuto, não um curso.
-PROVA: um relógio de parede com as horas 22h a 2h destacadas em vermelho, ao lado uma folha em branco ganhando, em animação de escrita, uma única linha de critério.
+ATENÇêO (0-2s): "Toda noite perdida" | "nêo volta"
+RETENÇêO (miolo): a virada do "acumular mais prompts" pro "definir critério antes" segura porque é açêo de um minuto, nêo um curso.
+PROVA: um relógio de parede com as horas 22h a 2h destacadas em vermelho, ao lado uma folha em branco ganhando, em animaçêo de escrita, uma única linha de critério.
 ENGAJAMENTO: compromisso público — "escreve o critério que vai testar" na tela.
 CTA: "Escreve seu critério aqui embaixo"
 
 ### IMAGENS
 IMAGEM 1 — "Toda noite que você perde"
-headline: A NOITE | NÃO VOLTA
+headline: A NOITE | NêO VOLTA
 hook: procurando o {prompt} certo
 A wall clock showing late night hours with the section between 10pm and 2am highlighted in red glowing paint, dark room, laptop screen glow reflected on the wall, tension of lost time
 
@@ -34,7 +34,7 @@ A blank sheet of paper on a clean desk, morning light, a pen resting diagonally 
 
 IMAGEM 5 — "escreve numa linha só"
 headline: UMA LINHA | SÓ
-hook: o {critério}, não o texto
+hook: o {critério}, nêo o texto
 Extreme close-up of a single handwritten line being written on lined paper, ink still wet, focused and deliberate, warm desk lamp
 
 IMAGEM 6 — "o que vai usar pra aceitar"
@@ -48,4 +48,4 @@ hook: escreve {aqui} embaixo
 An open notebook page facing the camera, empty except for a faint guiding line at the top, inviting the viewer to fill it in, soft natural light
 
 ### ESTRUTURA
-Formato de dor concreta (noite perdida) seguida de consequência (dependência eterna de prompt alheio) evita venda ao terminar num passo verificável e gratuito. A emoção é alívio negado transformado em ação possível — não promete resultado, só uma mudança de pergunta. Compromisso público encaixa porque professor responde bem a tarefa prática e mensurável, típica de sala de aula.
+Formato de dor concreta (noite perdida) seguida de consequência (dependência eterna de prompt alheio) evita venda ao terminar num passo verificável e gratuito. A emoçêo é alívio negado transformado em açêo possível — nêo promete resultado, só uma mudança de pergunta. Compromisso público encaixa porque professor responde bem a tarefa prática e mensurável, típica de sala de aula.

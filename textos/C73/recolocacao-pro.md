@@ -2,11 +2,11 @@ Tipo: pro
 Formato escolhido: dor específica → consequência → primeiro passo nomeado e concreto, CTA de compromisso público
 
 ### FALA
-Sua reserva está encolhendo enquanto você espera alguém te chamar pra entrevista. Se continuar assim, daqui a um mês você vai estar mandando currículo com ainda menos fôlego que hoje. O primeiro passo não é currículo novo, é escrever, hoje, uma frase: "eu ajudo [quem] a resolver [que problema], sem [o que elas fazem hoje]". Depois manda essa frase pra três pessoas que você conhece e pergunta se isso resolveria um problema real pra elas. Não promete emprego, não promete renda, só testa se a frase faz sentido, em 48 horas. Comenta "vou mandar" se você topa escrever essa frase ainda hoje. Testar custa uma frase e três mensagens; não testar custa mais um mês de espera.
+Sua reserva está encolhendo enquanto você espera alguém te chamar pra entrevista. Se continuar assim, daqui a um mês você vai estar mandando currículo com ainda menos fôlego que hoje. O primeiro passo nêo é currículo novo, é escrever, hoje, uma frase: "eu ajudo [quem] a resolver [que problema], sem [o que elas fazem hoje]". Depois manda essa frase pra três pessoas que você conhece e pergunta se isso resolveria um problema real pra elas. Nêo promete emprego, nêo promete renda, só testa se a frase faz sentido, em 48 horas. Comenta "vou mandar" se você topa escrever essa frase ainda hoje. Testar custa uma frase e três mensagens; nêo testar custa mais um mês de espera.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): SUA RESERVA ESTÁ ENCOLHENDO
-RETENÇÃO (miolo): O PRIMEIRO PASSO NÃO É CURRÍCULO NOVO
+ATENÇêO (0-2s): SUA RESERVA ESTÁ ENCOLHENDO
+RETENÇêO (miolo): O PRIMEIRO PASSO NêO É CURRÍCULO NOVO
 PROVA: escreve a frase → manda pra 3 pessoas → testa em 48h
 ENGAJAMENTO: Comenta "vou mandar" se você topa escrever essa frase hoje
 CTA (fecho): Comenta "vou mandar"
@@ -27,8 +27,8 @@ headline: DAQUI A UM MÊS | MENOS FÔLEGO
 hook: o custo de {esperar}
 Close-up of a calendar page with days quietly passing, soft blur on distant days, neutral lighting, no numbers emphasized
 
-IMAGEM 4 — "o primeiro passo não é currículo novo"
-headline: NÃO É | CURRÍCULO NOVO
+IMAGEM 4 — "o primeiro passo nêo é currículo novo"
+headline: NêO É | CURRÍCULO NOVO
 hook: o passo que ninguém {nomeia}
 A printed resume set aside on a desk next to a single blank index card, overhead angle, soft daylight
 
@@ -42,7 +42,7 @@ headline: TRÊS PESSOAS | QUE VOCÊ CONHECE
 hook: começar pelo {conhecido}
 Three plain phone screens face-down in a row on a table, each beside a small folded paper note, top-down angle, no visible text
 
-IMAGEM 7 — "não promete emprego, não promete renda"
+IMAGEM 7 — "nêo promete emprego, nêo promete renda"
 headline: SEM PROMESSA | SÓ TESTE
 hook: testar sem {prometer}
 A simple hourglass with sand mid-fall on a plain neutral background, soft even lighting, minimal composition
@@ -54,8 +54,8 @@ Close-up of a hand pressing send on a plain phone screen held at chest height, s
 
 IMAGEM 9 — "testar custa uma frase e três mensagens" [fecho/princípio]
 headline: TESTAR CUSTA | POUCO
-hook: o preço de não {tentar}
+hook: o preço de nêo {tentar}
 Wide shot of an open window with soft morning light entering a plain empty room, a single index card resting on the windowsill, calm and simple
 
 ## ESTRUTURA
-Formato de direção (pro): dor específica (reserva encolhendo) leva à consequência concreta (menos fôlego em um mês) e a um primeiro passo nomeado (escrever a frase de valor, mandar pra três pessoas, testar em 48h) — sem promessa de emprego ou renda garantida, sem marca citada na fala. Gatilho emocional único: perda do que já é seu (a reserva/tempo que se esgota). Engajamento por compromisso público ("vou mandar"), falado e escrito. Última frase é o princípio que se repete, não o CTA.
+Formato de direçêo (pro): dor específica (reserva encolhendo) leva à consequência concreta (menos fôlego em um mês) e a um primeiro passo nomeado (escrever a frase de valor, mandar pra três pessoas, testar em 48h) — sem promessa de emprego ou renda garantida, sem marca citada na fala. Gatilho emocional único: perda do que já é seu (a reserva/tempo que se esgota). Engajamento por compromisso público ("vou mandar"), falado e escrito. Última frase é o princípio que se repete, nêo o CTA.

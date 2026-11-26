@@ -1,20 +1,20 @@
 Tipo: alc
-Formato escolhido: confissão + confronto amistoso — abre reconhecendo um hábito comum em casa (não parece anúncio, é auto-crítica), e fecha cutucando o espectador com a mesma pergunta.
+Formato escolhido: confissêo + confronto amistoso — abre reconhecendo um hábito comum em casa (nêo parece anúncio, é auto-crítica), e fecha cutucando o espectador com a mesma pergunta.
 
 ### FALA
 Seu filho pergunta pra IA. Tem colega dele mandando ela trabalhar.
 
-Isso mesmo. Enquanto o seu tá ali digitando "me dá um resumo disso", tem criança da mesma idade pedindo pra IA pesquisar sozinha, decidir o melhor caminho e entregar o trabalho pronto. Não é sobre ser mais esperto. É sobre ter aprendido um jeito diferente de usar a mesma ferramenta.
+Isso mesmo. Enquanto o seu tá ali digitando "me dá um resumo disso", tem criança da mesma idade pedindo pra IA pesquisar sozinha, decidir o melhor caminho e entregar o trabalho pronto. Nêo é sobre ser mais esperto. É sobre ter aprendido um jeito diferente de usar a mesma ferramenta.
 
-Dá pra ver a diferença lado a lado: um chat que só devolve um textão bonito, e um agente que vai atrás da informação, escolhe o que importa e entrega o resultado sem alguém guiando frase por frase.
+Dá pra ver a diferença lado a lado: um chat que só devolve um textêo bonito, e um agente que vai atrás da informaçêo, escolhe o que importa e entrega o resultado sem alguém guiando frase por frase.
 
 Responde aqui: 1 se o seu filho hoje só pergunta pra IA, 2 se ele já manda ela agir sozinha.
 
 A escola de ontem ensinava a decorar resposta. O mundo que vem vai cobrar quem sabe mandar a IA trabalhar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): SEU FILHO SÓ PERGUNTA PRA IA?
-RETENÇÃO (miolo): tem criança da MESMA IDADE fazendo ela TRABALHAR sozinha
+ATENÇêO (0–2s): SEU FILHO SÓ PERGUNTA PRA IA?
+RETENÇêO (miolo): tem criança da MESMA IDADE fazendo ela TRABALHAR sozinha
 PROVA: chat que só responde texto x agente que pesquisa, decide e entrega pronto
 ENGAJAMENTO: responde 1 (só pergunta) ou 2 (já manda agir)
 CTA (fecho): decorar resposta é do passado. Mandar a IA trabalhar é o que vem.
@@ -31,7 +31,7 @@ hook: o mesmo tipo de mesa, mas o caderno já está {fechado e pronto}
 Same style kid's desk but the homework notebook is closed and stacked neatly with a printed finished report on top, tablet screen showing a checklist with checkmarks instead of a chat bubble, slightly brighter morning light, photorealistic, no on-screen text
 
 IMAGEM 3 — "digitando me dá um resumo disso" [dor]
-headline: SÓ PERGUNTAR | NÃO É USAR DE VERDADE
+headline: SÓ PERGUNTAR | NêO É USAR DE VERDADE
 hook: um adulto repete a mesma pergunta {de novo} pra tela
 Close-up over-the-shoulder shot of an adult's hands typing on a laptop at a kitchen table, visible frustration in posture, a stack of sticky notes with repeated similar questions scattered beside the keyboard, natural kitchen lighting, photorealistic, no readable text in frame
 
@@ -51,4 +51,4 @@ hook: uma porta entreaberta mostrando um {caminho} iluminado à frente
 A slightly open door in a home hallway with warm light spilling through from the other side, the foreground room dim and ordinary, symbolizing a path not yet taken, photorealistic, no text embedded in the image
 
 ### ESTRUTURA
-Formato: confissão + confronto amistoso. Emoção do gancho: vergonha/orgulho ferido auto-dirigido (o pai reconhece o próprio hábito antes de ser cutucado). Mecanismo de retenção: contraste direto "colega da mesma idade" que abre a lacuna do "como assim". Mecanismo de engajamento: escolha binária nomeada (1 pergunta / 2 age). Essência preservada: migração de IA-que-responde pra IA-que-age, com 2027 implícito na consequência ("mundo que vem"), sem data extra nem promessa.
+Formato: confissêo + confronto amistoso. Emoçêo do gancho: vergonha/orgulho ferido auto-dirigido (o pai reconhece o próprio hábito antes de ser cutucado). Mecanismo de retençêo: contraste direto "colega da mesma idade" que abre a lacuna do "como assim". Mecanismo de engajamento: escolha binária nomeada (1 pergunta / 2 age). Essência preservada: migraçêo de IA-que-responde pra IA-que-age, com 2027 implícito na consequência ("mundo que vem"), sem data extra nem promessa.

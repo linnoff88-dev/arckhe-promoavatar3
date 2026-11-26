@@ -3,16 +3,16 @@ Formato escolhido: mito vs realidade
 
 ### FALA
 Mito: usar IA todo dia já é estar preparado pro futuro.
-Realidade: prompt avulso não vira nada depois que você fecha a tela.
+Realidade: prompt avulso nêo vira nada depois que você fecha a tela.
 O que fica é o processo que você escreve uma vez e reaproveita sempre.
-Isso não exige curso caro nem tempo livre que você não tem.
+Isso nêo exige curso caro nem tempo livre que você nêo tem.
 Exige escolher uma coisa chata que você faz toda semana e escrever como faz.
 Em 2027, com IA mais capaz, quem tiver isso escrito sai na frente de quem só perguntou bem.
 Comenta: você usa IA todo dia ou só de vez em quando, sem processo nenhum?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): MITO: USAR IA TODO DIA JÁ BASTA
-RETENÇÃO (miolo): prompt avulso some quando você fecha a tela, processo escrito fica
+ATENÇêO (0-2s): MITO: USAR IA TODO DIA JÁ BASTA
+RETENÇêO (miolo): prompt avulso some quando você fecha a tela, processo escrito fica
 PROVA: uma tarefa chata semanal virando um processo reaproveitável
 ENGAJAMENTO: comenta se você usa IA todo dia ou só de vez em quando
 CTA (fecho): comenta sua resposta agora
@@ -28,12 +28,12 @@ headline: O QUE FICA | É O PROCESSO ESCRITO
 hook: {processo} escrito uma vez continua útil depois que a conversa acaba
 A single printed instruction card sitting untouched on a desk days later, still readable, dust-free, symbol of permanence.
 
-IMAGEM 3 — "escolher uma coisa chata que você faz" [demonstração]
+IMAGEM 3 — "escolher uma coisa chata que você faz" [demonstraçêo]
 headline: UMA TAREFA CHATA | VIRA PROCESSO
 hook: a tarefa mais chata da semana é a melhor candidata a virar {processo}
 A crumpled to-do list being smoothed out and rewritten neatly on a fresh sheet, transformation visible in one frame.
 
 ### ESTRUTURA
-Gatilho emocional: medo de ficar pra trás — desmonta a falsa sensação de segurança de "já uso IA".
-Retenção: contraste claro entre prompt avulso (efêmero) e processo (permanente).
-Engajamento: auto-classificação de frequência de uso.
+Gatilho emocional: medo de ficar pra trás — desmonta a falsa sensaçêo de segurança de "já uso IA".
+Retençêo: contraste claro entre prompt avulso (efêmero) e processo (permanente).
+Engajamento: auto-classificaçêo de frequência de uso.

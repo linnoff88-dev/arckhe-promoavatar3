@@ -1,12 +1,12 @@
 Tipo: aut
-Formato escolhido: demonstração passo a passo com princípio final, sem depoimento
+Formato escolhido: demonstraçêo passo a passo com princípio final, sem depoimento
 
 ### FALA
-A maioria usa inteligência artificial do jeito preguiçoso: pergunta uma coisa, recebe uma resposta, esquece. Só que dá pra ir muito além disso, e não precisa saber programar pra chegar lá. Repara nisso: em vez de um só pedido solto, você conecta várias tarefas em sequência — uma etapa termina e já entrega pra próxima, sozinha. Isso é um sistema de agentes. Aqui na tela você vê o primeiro bloco recebendo uma informação, passando pro segundo, que decide o que fazer, até chegar no resultado final — tudo montado visualmente, sem escrever código. O erro de quem usa IA do jeito preguiçoso não é falta de talento, é nunca ter conectado duas etapas antes. Guarda esse princípio: toda tarefa repetida pode virar uma corrente de passos automáticos. Salva esse vídeo antes de esquecer, porque na próxima vez que você for repetir uma tarefa, é disso que você vai precisar lembrar.
+A maioria usa inteligência artificial do jeito preguiçoso: pergunta uma coisa, recebe uma resposta, esquece. Só que dá pra ir muito além disso, e nêo precisa saber programar pra chegar lá. Repara nisso: em vez de um só pedido solto, você conecta várias tarefas em sequência — uma etapa termina e já entrega pra próxima, sozinha. Isso é um sistema de agentes. Aqui na tela você vê o primeiro bloco recebendo uma informaçêo, passando pro segundo, que decide o que fazer, até chegar no resultado final — tudo montado visualmente, sem escrever código. O erro de quem usa IA do jeito preguiçoso nêo é falta de talento, é nunca ter conectado duas etapas antes. Guarda esse princípio: toda tarefa repetida pode virar uma corrente de passos automáticos. Salva esse vídeo antes de esquecer, porque na próxima vez que você for repetir uma tarefa, é disso que você vai precisar lembrar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Você usa IA do jeito preguiçoso
-RETENÇÃO (miolo): de um pedido solto pra uma corrente de etapas conectadas
+ATENÇêO (0-2s): Você usa IA do jeito preguiçoso
+RETENÇêO (miolo): de um pedido solto pra uma corrente de etapas conectadas
 PROVA: bloco 1 entrega pro bloco 2, que decide e entrega o resultado
 ENGAJAMENTO: salva esse vídeo antes de esquecer
 CTA (fecho): salva agora, testa na próxima tarefa repetida
@@ -14,12 +14,12 @@ CTA (fecho): salva agora, testa na próxima tarefa repetida
 ## IMAGENS
 IMAGEM 1 — "A maioria usa inteligência artificial" [vergonha auto-dirigida]
 headline: VOCÊ USA IA | DO JEITO PREGUIÇOSO
-hook: um {pedido solto} não é nem metade do que dá pra fazer
+hook: um {pedido solto} nêo é nem metade do que dá pra fazer
 Close on a smartphone screen glowing in someone's hand at night, single chat bubble blurred and unreadable, moody lighting, no text, no logos.
 
 IMAGEM 2 — "Só que dá pra ir muito" [lacuna]
 headline: DÁ PRA IR | MUITO ALÉM DISSO
-hook: a diferença está em conectar, não em perguntar mais
+hook: a diferença está em conectar, nêo em perguntar mais
 Wide shot of a desk with a laptop, natural window light, calm focused atmosphere, no readable screen text, documentary style.
 
 IMAGEM 3 — "você conecta várias tarefas em" [prova]
@@ -38,17 +38,17 @@ hook: um {sistema de agentes} é só isso, etapas conectadas
 Close-up of interlocking gears turning smoothly, warm amber lighting, mechanical precision, no text, no screens.
 
 IMAGEM 6 — "o primeiro bloco recebendo uma" [prova]
-headline: PRIMEIRO BLOCO | RECEBE A INFORMAÇÃO
+headline: PRIMEIRO BLOCO | RECEBE A INFORMAÇêO
 hook: {a entrada} chega e já dispara o próximo passo
 Close shot of hands placing the first tile into a row of connected tiles, warm light, shallow depth of field, no text overlay.
 
 IMAGEM 7 — "passando pro segundo, que decide" [prova]
 headline: O SEGUNDO | DECIDE SOZINHO
-hook: {a decisão} acontece sem alguém clicando de novo
+hook: {a decisêo} acontece sem alguém clicando de novo
 Macro shot of a mechanical switch flipping between two paths, warm dramatic lighting, no text, symbolic imagery.
 
 IMAGEM 8 — "O erro de quem usa IA" [vergonha auto-dirigida]
-headline: O ERRO NÃO | É FALTA DE TALENTO
+headline: O ERRO NêO | É FALTA DE TALENTO
 hook: é nunca ter {conectado} duas etapas antes
 Portrait of a person pausing mid-thought at a desk, soft window light, reflective expression, no text, no screens visible.
 
@@ -63,4 +63,4 @@ hook: {a próxima tarefa repetida} vai pedir isso de você
 Close-up of a finger tapping a save icon area on a smartphone, warm indoor light, no visible app text, shallow focus.
 
 ## ESTRUTURA
-Demonstração progressiva em 2ª pessoa, gancho de vergonha auto-dirigida (uso preguiçoso); retenção por contraste entre pedido solto e corrente conectada; prova visual passo a passo (bloco 1 → bloco 2 → resultado); fecha em princípio repetível e convite único de salvar, sem repetir gancho ou estrutura do -alc.
+Demonstraçêo progressiva em 2ª pessoa, gancho de vergonha auto-dirigida (uso preguiçoso); retençêo por contraste entre pedido solto e corrente conectada; prova visual passo a passo (bloco 1 → bloco 2 → resultado); fecha em princípio repetível e convite único de salvar, sem repetir gancho ou estrutura do -alc.

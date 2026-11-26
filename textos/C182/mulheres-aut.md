@@ -2,7 +2,7 @@ Tipo: aut
 Formato escolhido: passo a passo
 
 ### FALA
-Você não precisa de uma hora livre pra aprender IA. Precisa de uma tarefa certa e cinco minutos.
+Você nêo precisa de uma hora livre pra aprender IA. Precisa de uma tarefa certa e cinco minutos.
 
 O erro comum é esperar um curso inteiro antes de testar qualquer coisa.
 
@@ -10,24 +10,24 @@ Passo um: escolha uma tarefa chata da sua semana — responder mensagem repetida
 
 Quem espera o curso completo nunca começa. Quem testa uma tarefa pequena já ganhou tempo essa semana.
 
-Guarda esse princípio: autonomia começa numa tarefa, não num curso.
+Guarda esse princípio: autonomia começa numa tarefa, nêo num curso.
 
 Marca uma amiga que também vive sem tempo pra nada.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "NÃO PRECISA DE UMA HORA LIVRE"
-RETENÇÃO (miolo): os três passos pra testar IA numa tarefa pequena
+ATENÇêO (0–2s): "NêO PRECISA DE UMA HORA LIVRE"
+RETENÇêO (miolo): os três passos pra testar IA numa tarefa pequena
 PROVA: rascunho feito pela IA ajustado em vez de refeito do zero
-ENGAJAMENTO: "autonomia começa numa tarefa, não num curso"
+ENGAJAMENTO: "autonomia começa numa tarefa, nêo num curso"
 CTA (fecho): "marca uma amiga"
 
 ## IMAGENS
-IMAGEM 1 — "você não precisa de uma" [tensão]
-headline: NÃO PRECISA | DE UMA HORA LIVRE
-hook: a {desculpa} do tempo não é o problema real
+IMAGEM 1 — "você nêo precisa de uma" [tensêo]
+headline: NêO PRECISA | DE UMA HORA LIVRE
+hook: a {desculpa} do tempo nêo é o problema real
 An hourglass with almost no sand left, a phone glowing faintly beside it, close-up
 
-IMAGEM 2 — "o erro comum é esperar" [retenção]
+IMAGEM 2 — "o erro comum é esperar" [retençêo]
 headline: O ERRO | ESPERAR O CURSO INTEIRO
 hook: esperar o {momento perfeito} trava tudo
 A course certificate sitting unopened in an envelope on a cluttered desk, dust visible, dim light
@@ -53,4 +53,4 @@ hook: quem mais precisa desse {atalho}
 A phone screen showing a contact list with one name highlighted, finger hovering to tap
 
 ## ESTRUTURA
-Formato: passo a passo (3 passos). Ensina a testar IA numa tarefa pequena sem precisar de curso completo. Termina com princípio repetível. CTA de marcação.
+Formato: passo a passo (3 passos). Ensina a testar IA numa tarefa pequena sem precisar de curso completo. Termina com princípio repetível. CTA de marcaçêo.

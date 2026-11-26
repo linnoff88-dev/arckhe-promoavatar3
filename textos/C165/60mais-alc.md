@@ -2,28 +2,28 @@ Tipo: alcance
 Formato escolhido: consequência inesperada
 
 ### FALA
-Décadas de experiência não viraram currículo vencido.
+Décadas de experiência nêo viraram currículo vencido.
 Viraram outra coisa: o que falta pra dirigir um time de IA.
-Não é aprender programação nem termo técnico novo.
+Nêo é aprender programaçêo nem termo técnico novo.
 É decidir, delegar, cobrar resultado — coisa que você já fez a vida toda.
-Só que agora quem executa pode ser um agente, não uma pessoa.
+Só que agora quem executa pode ser um agente, nêo uma pessoa.
 Comenta: o que você sabe fazer de olhos fechados no trabalho?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): CURRÍCULO VENCIDO? NÃO
-RETENÇÃO (miolo): o que muda não é a idade, é quem executa a tarefa
+ATENÇêO (0-2s): CURRÍCULO VENCIDO? NêO
+RETENÇêO (miolo): o que muda nêo é a idade, é quem executa a tarefa
 PROVA: decidir, delegar, cobrar resultado — décadas de prática
 ENGAJAMENTO: o que você sabe fazer de olhos fechados no trabalho?
 CTA (fecho): comenta aqui embaixo
 
 ### IMAGENS
 IMAGEM 1 — "currículo vencido" [virada]
-headline: EXPERIÊNCIA | NÃO VENCE
-hook: décadas de {decisão} não cabem numa folha de papel
+headline: EXPERIÊNCIA | NêO VENCE
+hook: décadas de {decisêo} nêo cabem numa folha de papel
 A single sheet of paper resting beside a thick worn leather notebook full of handwritten notes, on a wooden desk, soft afternoon light.
 
 IMAGEM 2 — "dirigir um time" [prova]
-headline: DIRIGIR TIME | NÃO PROGRAMAR
+headline: DIRIGIR TIME | NêO PROGRAMAR
 hook: quem já geriu gente sabe cobrar {resultado} de qualquer equipe
 An empty conference table with several chairs neatly arranged facing a blank whiteboard, morning light through blinds, no people.
 
@@ -39,5 +39,5 @@ An old wooden toolbox open beside a sleek modern tablet, both resting on the sam
 
 ### ESTRUTURA
 Gatilho emocional: sentir-se descartado vira, no meio do vídeo, prova de que a experiência é o ativo que falta.
-Retenção: adia a resposta de "o que muda" até a terceira frase.
+Retençêo: adia a resposta de "o que muda" até a terceira frase.
 Engajamento: pergunta pessoal sobre prática que a pessoa já domina.

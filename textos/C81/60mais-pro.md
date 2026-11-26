@@ -1,5 +1,5 @@
 Tipo: pro
-Formato escolhido: dor específica → consequência → primeiro passo nomeado — emoção do gancho: vergonha (auto-dirigida)
+Formato escolhido: dor específica → consequência → primeiro passo nomeado — emoçêo do gancho: vergonha (auto-dirigida)
 
 ### FALA
 Você evita usar essas IAs novas porque tem vergonha de perguntar errado.
@@ -8,28 +8,28 @@ Essa é a dor de verdade, e ela é mais comum do que parece. Você tenta uma vez
 
 Se você continuar evitando por vergonha, a consequência é ficar de fora de uma ferramenta que podia carregar o peso do raciocínio pra você — justo você, que já pensou fundo sobre a vida inteira antes de qualquer IA existir.
 
-O primeiro passo é pequeno e nomeado: escolha uma decisão real, mesmo pequena, tipo "devo mudar minha rotina de manhã". Peça pra IA, nessa ordem: verificar o que é fato nisso, achar o que está faltando pensar, atacar a ideia com força, comparar com outra opção, e só então recomendar. Você não precisa saber termo técnico nenhum — só pedir nessa ordem.
+O primeiro passo é pequeno e nomeado: escolha uma decisêo real, mesmo pequena, tipo "devo mudar minha rotina de manhê". Peça pra IA, nessa ordem: verificar o que é fato nisso, achar o que está faltando pensar, atacar a ideia com força, comparar com outra opçêo, e só entêo recomendar. Você nêo precisa saber termo técnico nenhum — só pedir nessa ordem.
 
-Escreve em público aqui embaixo: "vou testar essa semana, com essa decisão: ___". Preenche o espaço com a sua.
+Escreve em público aqui embaixo: "vou testar essa semana, com essa decisêo: ___". Preenche o espaço com a sua.
 
 Pedido vago recebe resposta vaga. Comando específico obriga o trabalho difícil que você evitaria sozinho.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VERGONHA DE PERGUNTAR ERRADO?
-RETENÇÃO (miolo): o problema nunca foi você, foi o formato do pedido
-PROVA: a ordem dos 5 comandos aplicada a uma decisão pequena e real
-ENGAJAMENTO: escrever em público a decisão que vai testar
+ATENÇêO (0-2s): VERGONHA DE PERGUNTAR ERRADO?
+RETENÇêO (miolo): o problema nunca foi você, foi o formato do pedido
+PROVA: a ordem dos 5 comandos aplicada a uma decisêo pequena e real
+ENGAJAMENTO: escrever em público a decisêo que vai testar
 CTA (fecho): preenche o espaço em branco nos comentários agora
 
 ### IMAGENS
 IMAGEM 1 — "Você evita usar essas IAs novas"
 headline: VERGONHA DE PERGUNTAR ERRADO?
-hook: a {vergonha} vem de um mal-entendido, não de um erro seu
+hook: a {vergonha} vem de um mal-entendido, nêo de um erro seu
 A closed laptop sitting untouched on a table by a window, a shadow of a person visible on the wall nearby but not at the desk, quiet avoidance, no text in scene
 
 IMAGEM 2 — "recebe uma resposta genérica, acha que é falta de jeito"
-headline: RESPOSTA GENÉRICA | NÃO É FALTA DE JEITO
-hook: o {pedido} solto é o motivo, não a sua capacidade
+headline: RESPOSTA GENÉRICA | NêO É FALTA DE JEITO
+hook: o {pedido} solto é o motivo, nêo a sua capacidade
 A single small seed sitting on dry, uncultivated soil, no water nearby, flat light, sense of unmet potential, no text in scene
 
 IMAGEM 3 — "o problema nunca foi você"
@@ -44,12 +44,12 @@ A heavy stone being carried alone up a hill path, versus a cart with wheels rest
 
 IMAGEM 5 — "você já pensou fundo sobre a vida"
 headline: VOCÊ JÁ PENSA FUNDO | A VIDA TODA
-hook: a experiência não precisa de {tradução}, precisa de comando
+hook: a experiência nêo precisa de {traduçêo}, precisa de comando
 A well-worn leather journal filled with decades of handwriting, open on a table under warm lamp light, texture of a lived life, no text in scene
 
 IMAGEM 6 — "O primeiro passo é pequeno e nomeado"
 headline: PRIMEIRO PASSO: PEQUENO
-hook: uma decisão {pequena} já serve pra testar
+hook: uma decisêo {pequena} já serve pra testar
 A single small key resting on a large wooden table, spotlighted, everything else in soft shadow, no text in scene
 
 IMAGEM 7 — "verificar, achar o que está faltando, atacar"
@@ -59,8 +59,8 @@ Five smooth river stones arranged in an ascending line on wet sand, each catchin
 
 IMAGEM 8 — "Escreve em público aqui embaixo"
 headline: "VOU TESTAR ESSA SEMANA: ___"
-hook: o {espaço em branco} é seu, preenche com a sua decisão
+hook: o {espaço em branco} é seu, preenche com a sua decisêo
 A blank line drawn on lined paper with a pen resting just above it, waiting to be filled, warm focused light, no text in scene
 
 ### ESTRUTURA
-Dor → consequência → primeiro passo: nomeia a vergonha como dor real, reformula a causa (pedido, não capacidade), mostra a consequência de continuar evitando, entrega o primeiro passo pequeno e nomeado e fecha com compromisso público preenchendo um espaço em branco.
+Dor → consequência → primeiro passo: nomeia a vergonha como dor real, reformula a causa (pedido, nêo capacidade), mostra a consequência de continuar evitando, entrega o primeiro passo pequeno e nomeado e fecha com compromisso público preenchendo um espaço em branco.

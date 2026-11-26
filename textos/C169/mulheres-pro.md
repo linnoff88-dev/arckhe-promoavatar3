@@ -1,12 +1,12 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
-Você já comprou curso pensando "vou estudar quando sobrar tempo", e o tempo nunca sobrou. Se continuar esperando o momento perfeito, vai continuar acumulando curso fechado e sentindo que tá sempre devendo pra si mesma. O primeiro passo não é comprar mais nada nem reservar um dia inteiro que não existe na sua semana. É escolher UM horário fixo de quinze minutos, num dia específico, e testar uma coisa só de IA nele. Escreve aqui embaixo qual dia e horário você vai separar essa semana.
+Você já comprou curso pensando "vou estudar quando sobrar tempo", e o tempo nunca sobrou. Se continuar esperando o momento perfeito, vai continuar acumulando curso fechado e sentindo que tá sempre devendo pra si mesma. O primeiro passo nêo é comprar mais nada nem reservar um dia inteiro que nêo existe na sua semana. É escolher UM horário fixo de quinze minutos, num dia específico, e testar uma coisa só de IA nele. Escreve aqui embaixo qual dia e horário você vai separar essa semana.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "VOCÊ ESPERA | O MOMENTO PERFEITO?"
-RETENÇÃO (miolo): a virada de "tempo nunca sobra" pra "um horário fixo de 15 minutos" segura até o primeiro passo
+ATENÇêO (0-2s): "VOCÊ ESPERA | O MOMENTO PERFEITO?"
+RETENÇêO (miolo): a virada de "tempo nunca sobra" pra "um horário fixo de 15 minutos" segura até o primeiro passo
 PROVA: uma agenda com um único horário de 15 minutos marcado e cumprido
 ENGAJAMENTO: compromisso público — qual dia e horário vai separar
 CTA: "Escreve aqui embaixo o dia e horário"
@@ -24,7 +24,7 @@ A clock surrounded by overlapping daily tasks written on sticky notes, cluttered
 
 IMAGEM 3 — "acumulando curso fechado"
 headline: ACUMULANDO | CURSO FECHADO
-hook: cada curso {fechado} é uma promessa feita a si mesma e não cumprida
+hook: cada curso {fechado} é uma promessa feita a si mesma e nêo cumprida
 A stack of unopened course certificates on a nightstand, warm but slightly heavy domestic light.
 
 IMAGEM 4 — "sentindo que tá sempre devendo"

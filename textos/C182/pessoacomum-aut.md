@@ -6,7 +6,7 @@ Você provavelmente só usa dez por cento do que uma IA consegue fazer por você
 
 O erro é tratar a IA como um mecanismo de busca chique.
 
-Passo um: em vez de fazer uma pergunta só, dê contexto — diga quem você é e o que quer resolver. Passo dois: peça pra ela reformular a resposta de um jeito diferente se a primeira não servir. Passo três: peça exemplos práticos, não só explicação teórica.
+Passo um: em vez de fazer uma pergunta só, dê contexto — diga quem você é e o que quer resolver. Passo dois: peça pra ela reformular a resposta de um jeito diferente se a primeira nêo servir. Passo três: peça exemplos práticos, nêo só explicaçêo teórica.
 
 Quem só pergunta rápido recebe resposta rasa. Quem dá contexto recebe resposta que resolve de verdade.
 
@@ -15,19 +15,19 @@ Guarda esse princípio: contexto muda a qualidade da resposta.
 Salva esse vídeo pra tentar da próxima vez que usar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "VOCÊ SÓ USA 10% DO QUE A IA FAZ"
-RETENÇÃO (miolo): os três passos pra tirar mais proveito de uma conversa com IA
+ATENÇêO (0–2s): "VOCÊ SÓ USA 10% DO QUE A IA FAZ"
+RETENÇêO (miolo): os três passos pra tirar mais proveito de uma conversa com IA
 PROVA: resposta rasa x resposta que resolve, dependendo do contexto dado
 ENGAJAMENTO: "contexto muda a qualidade da resposta"
 CTA (fecho): "salva esse vídeo"
 
 ## IMAGENS
-IMAGEM 1 — "você provavelmente só usa dez" [tensão]
+IMAGEM 1 — "você provavelmente só usa dez" [tensêo]
 headline: SÓ 10% | DO QUE A IA FAZ
 hook: usar {pouco} sem perceber
 A dimmer switch turned to a very low setting on a wall, most of the room in shadow, symbolic
 
-IMAGEM 2 — "o erro é tratar a" [retenção]
+IMAGEM 2 — "o erro é tratar a" [retençêo]
 headline: O ERRO | TRATAR COMO BUSCADOR
 hook: uma {ferramenta} usada do jeito errado
 An old search engine homepage faintly overlapping a modern AI chat interface, symbolic contrast, muted colors
@@ -38,7 +38,7 @@ hook: dizer {quem você é} antes de perguntar
 A hand typing a longer message on a phone with visible detail, focused close-up
 
 IMAGEM 4 — "passo dois peça pra ela" [prova]
-headline: PASSO DOIS | PEDIR OUTRA VERSÃO
+headline: PASSO DOIS | PEDIR OUTRA VERSêO
 hook: {reformular} até fazer sentido
 Two versions of the same text side by side on a screen, one highlighted as chosen, natural light
 

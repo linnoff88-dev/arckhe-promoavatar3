@@ -1,37 +1,37 @@
 Tipo: promocional (pro)
-Formato escolhido: problema e solução
+Formato escolhido: problema e soluçêo
 
 ### FALA
 Você já sentiu medo de dar acesso demais a uma ferramenta de IA no seu negócio?
-Esse medo é legítimo. E é exatamente o motivo pelo qual tanta empresa trava e não avança.
-A dor real não é falta de tecnologia. É dependência de gente-chave e falta de controle sobre o que a IA pode ou não fazer.
+Esse medo é legítimo. E é exatamente o motivo pelo qual tanta empresa trava e nêo avança.
+A dor real nêo é falta de tecnologia. É dependência de gente-chave e falta de controle sobre o que a IA pode ou nêo fazer.
 Se ninguém resolve isso, você continua refém: preso a quem sabe o processo, com medo de escalar o que usa.
-A solução tem nome: inteligência organizacional com política de acesso.
+A soluçêo tem nome: inteligência organizacional com política de acesso.
 Cada pessoa, cada agente, só entra onde a política autoriza — CEO, financeiro, estagiário, cliente, cada um vê o que deveria ver, nada além disso.
 O benefício é direto: você reduz custo, vende mais e abre novo negócio sem multiplicar risco.
 Com o Nei e a Tiza junto, você aprende a construir essa camada de inteligência no seu negócio.
 Vá até a trilha de IA do seu perfil no inema.club e comece agora.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "VOCÊ TEM MEDO DISSO"
-RETENÇÃO: promete revelar a solução com nome antes do fecho — segura até "a solução tem nome"
+ATENÇêO (0–2s): "VOCÊ TEM MEDO DISSO"
+RETENÇêO: promete revelar a soluçêo com nome antes do fecho — segura até "a soluçêo tem nome"
 PROVA: mesma pergunta feita por CEO, estagiário e cliente recebendo respostas diferentes por política de acesso
 ENGAJAMENTO: nenhum (foco no CTA comercial)
 CTA (fecho): vá até a trilha de IA do seu perfil no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Você já sentiu medo de" [ATENÇÃO]
+IMAGEM 1 — "Você já sentiu medo de" [ATENÇêO]
 headline: MEDO DE DAR | ACESSO DEMAIS
 hook: {a IA} pode fazer mais do que você autorizou
 A single unlocked door left ajar in a long hallway of closed identical doors, dim security lighting, unsettling openness, cinematic realism
 
-IMAGEM 2 — "tanta empresa trava e não"
+IMAGEM 2 — "tanta empresa trava e nêo"
 headline: O MEDO | TRAVA A EMPRESA
 hook: {o avanço} para porque ninguém confia no controle
 A car stopped mid-intersection with the engine still running, other traffic frozen around it, tense stillness, wide street shot, documentary lighting
 
-IMAGEM 3 — "A dor real não é falta"
-headline: NÃO É FALTA DE | TECNOLOGIA
+IMAGEM 3 — "A dor real nêo é falta"
+headline: NêO É FALTA DE | TECNOLOGIA
 hook: {a dependência} de uma pessoa é o verdadeiro risco
 A single key hanging on a hook, no spare copies anywhere on the empty keyring rack beside it, close focus, warm interior light
 
@@ -40,7 +40,7 @@ headline: VOCÊ CONTINUA | REFÉM
 hook: {o controle} nunca chega enquanto ninguém decide
 A ship anchored motionless in open water, chain taut, horizon empty in every direction, calm but stuck, wide cinematic shot
 
-IMAGEM 5 — "A solução tem nome"
+IMAGEM 5 — "A soluçêo tem nome"
 headline: POLÍTICA DE | ACESSO
 hook: {cada entrada} passa por uma regra clara antes de agir
 A security checkpoint gate arm lowered in front of a clear glass corridor, orderly and well lit, one path clearly authorized ahead, architectural photography
@@ -61,4 +61,4 @@ hook: {o próximo passo} está no seu perfil, pronto pra você
 An open path of illuminated stepping stones leading toward a lit doorway in the distance, inviting and clear, dusk lighting, sense of direction forward
 
 ## ESTRUTURA
-Fórmula: problema e solução — abre no medo real do empreendedor, nomeia a dor como dependência e falta de controle, apresenta a solução nomeada (política de acesso), prova com o exemplo de perfis diferentes, fecha com benefício e CTA único pro inema.club.
+Fórmula: problema e soluçêo — abre no medo real do empreendedor, nomeia a dor como dependência e falta de controle, apresenta a soluçêo nomeada (política de acesso), prova com o exemplo de perfis diferentes, fecha com benefício e CTA único pro inema.club.

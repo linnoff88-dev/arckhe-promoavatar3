@@ -6,14 +6,14 @@ Você acha que já "usa IA" no seu negócio. Mas usa só o degrau 1.
 Degrau 1 é texto: pedir pra IA escrever, resumir, responder. A maioria para aqui.
 Degrau 2 é agente: a IA executa a tarefa inteira sozinha, sem você clicar em nada.
 Degrau 3 é físico: a tarefa sai da tela e ocupa espaço no mundo real.
-O erro não é não usar IA. É achar que ficar no degrau 1 já é suficiente.
-Quem só usa texto hoje vai competir amanhã com quem já delega tarefa inteira.
+O erro nêo é nêo usar IA. É achar que ficar no degrau 1 já é suficiente.
+Quem só usa texto hoje vai competir amanhê com quem já delega tarefa inteira.
 Regra prática: toda semana, pergunte se dá pra subir um degrau numa tarefa do seu negócio.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Você acha que já usa IA. Usa só o degrau 1
-RETENÇÃO (miolo): os 3 degraus nomeados — texto, agente, físico — e onde a maioria trava
-PROVA: comparação lado a lado das 3 tarefas (escrever vs executar vs ocupar espaço)
+ATENÇêO (0-2s): Você acha que já usa IA. Usa só o degrau 1
+RETENÇêO (miolo): os 3 degraus nomeados — texto, agente, físico — e onde a maioria trava
+PROVA: comparaçêo lado a lado das 3 tarefas (escrever vs executar vs ocupar espaço)
 ENGAJAMENTO: se classifica: você tá no degrau 1, 2 ou 3?
 CTA (fecho): salva esse vídeo e testa subir um degrau essa semana
 
@@ -39,13 +39,13 @@ headline: DEGRAU 3 | OCUPAR ESPAÇO
 hook: a tela vira {presença} real
 A warehouse loading dock with a stack of boxes being moved along a conveyor with no visible worker, an empty forklift parked nearby with headlights on, industrial dusk lighting, no visible robot or brand.
 
-IMAGEM 5 — "O erro não é não usar IA"
+IMAGEM 5 — "O erro nêo é nêo usar IA"
 headline: O ERRO | É PARAR CEDO
 hook: ficar no degrau 1 parece {seguro}
 A staircase inside an office building where the first two steps are brightly lit and the rest fade into darkness above, symbolic photography, dramatic single light source, no text baked in.
 
 IMAGEM 6 — "Quem só usa texto hoje"
-headline: TEXTO HOJE | TAREFA AMANHÃ
+headline: TEXTO HOJE | TAREFA AMANHê
 hook: o concorrente já {delega} o resto
 Split composition of two identical office desks side by side, one desk with a single sheet of paper, the other desk empty and tidy as if tasks are already done, contrast lighting, no text overlays.
 
@@ -55,4 +55,4 @@ hook: pergunte: dá pra {subir}?
 A close-up of a wooden staircase step with a small potted plant placed exactly on the edge, symbolic of steady progress, soft natural light, minimal composition, no text baked in.
 
 ## ESTRUTURA
-Formato conceito explicado com os 3 degraus nomeados (texto/agente/físico), eixo emocional vergonha auto-dirigida de achar que já "usa IA" sem perceber o limite, engajamento por auto-classificação (degrau 1/2/3), fecha com princípio repetível (subir um degrau por semana).
+Formato conceito explicado com os 3 degraus nomeados (texto/agente/físico), eixo emocional vergonha auto-dirigida de achar que já "usa IA" sem perceber o limite, engajamento por auto-classificaçêo (degrau 1/2/3), fecha com princípio repetível (subir um degrau por semana).

@@ -1,24 +1,24 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo nomeado, com compromisso público como engajamento (regra do tipo pro).
 
 ### FALA
-Seu concorrente não é mais só o cara mais barato. É o que aprendeu IA primeiro.
+Seu concorrente nêo é mais só o cara mais barato. É o que aprendeu IA primeiro.
 Enquanto você paga agência pra escrever e freela pra executar, ele já testou os dois com IA.
 Se isso continuar, a margem que sobra pra você vai ser cada vez menor.
-O primeiro passo não é contratar nada. É separar hoje UMA tarefa que você paga terceiro pra fazer e testar ela com IA essa semana.
-Não é sobre trocar time. É sobre não ser o último a testar.
+O primeiro passo nêo é contratar nada. É separar hoje UMA tarefa que você paga terceiro pra fazer e testar ela com IA essa semana.
+Nêo é sobre trocar time. É sobre nêo ser o último a testar.
 Comenta aqui qual tarefa você vai testar essa semana. Só isso.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Seu concorrente não é mais só o mais barato
-RETENÇÃO (miolo): a margem que aperta enquanto ele testa e você paga terceiro
-PROVA: uma tarefa concreta (texto de agência, execução de freela) sendo testada com IA
+ATENÇêO (0-2s): Seu concorrente nêo é mais só o mais barato
+RETENÇêO (miolo): a margem que aperta enquanto ele testa e você paga terceiro
+PROVA: uma tarefa concreta (texto de agência, execuçêo de freela) sendo testada com IA
 ENGAJAMENTO: compromisso público — qual tarefa você vai testar essa semana
-CTA (fecho): comenta a tarefa. essa semana, não "algum dia"
+CTA (fecho): comenta a tarefa. essa semana, nêo "algum dia"
 
 ## IMAGENS
 
-IMAGEM 1 — "Seu concorrente não é mais" [gatilho: injustiça]
+IMAGEM 1 — "Seu concorrente nêo é mais" [gatilho: injustiça]
 headline: O CONCORRENTE MUDOU | DE ARMA
 hook: o mais barato virou o mais {rápido}
 Two small businesses across the street from each other at dusk, one storefront with a faint modern glow and organized window display, the other dim with a stack of unopened boxes visible through the glass, cinematic contrast, no signage text.
@@ -35,17 +35,17 @@ A stack of coins on a desk being measured by a shrinking shadow cast from a wind
 
 IMAGEM 4 — "O primeiro passo"
 headline: PASSO 1 | UMA TAREFA SÓ
-hook: escolha {uma}, não todas
+hook: escolha {uma}, nêo todas
 A single sticky note isolated in the center of an otherwise empty desk, spotlight on it, everything else out of focus, minimalist composition, no readable words on the note.
 
 IMAGEM 5 — "separar hoje uma tarefa"
-headline: HOJE | NÃO SEMANA QUE VEM
+headline: HOJE | NêO SEMANA QUE VEM
 hook: o teste começa em {agora}
 A desk calendar with today's date circled in red marker, the rest of the month faded and blurred, sharp focus only on the circle, warm desk lighting, no legible calendar text beyond the circle shape.
 
-IMAGEM 6 — "Não é sobre trocar time"
-headline: NÃO É TROCAR TIME | É NÃO FICAR PRA TRÁS
-hook: testar não é {demitir}
+IMAGEM 6 — "Nêo é sobre trocar time"
+headline: NêO É TROCAR TIME | É NêO FICAR PRA TRÁS
+hook: testar nêo é {demitir}
 An office desk where a human hand and a soft glowing outline work side by side on the same open folder, collaborative composition, warm balanced lighting, no robot or literal AI imagery, no logos.
 
 IMAGEM 7 — "Comenta aqui qual tarefa"

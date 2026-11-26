@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Gera 'beats' de legenda a partir de um transcript word-level (Groq/Whisper).
-Estilo retenção: 2-3 palavras por beat, sincronizadas com a voz, com uma palavra-chave
+Estilo retençêo: 2-3 palavras por beat, sincronizadas com a voz, com uma palavra-chave
 em destaque. Saída JSON: [{start, end, words:[{w, hi}]}].
 
 Uso: captions.py --transcript corte-final.json [--max-words 3] [--out captions.json]
      [--keywords "palavra1,palavra2,..."] [--windows "2.4-6.1,34-38"]
 
 O destaque: se uma palavra está na lista de --keywords, é marcada com hi=true (é pintada
-na sua COR DE ACENTO na composição). Se não houver match, destaca-se a palavra mais longa
-do beat. NÃO há lista de keywords fixa: passe as SUAS por --keywords conforme o conteúdo
+na sua COR DE ACENTO na composiçêo). Se nêo houver match, destaca-se a palavra mais longa
+do beat. NêO há lista de keywords fixa: passe as SUAS por --keywords conforme o conteúdo
 de cada vídeo (números, nomes de marca, conceitos fortes). É isto que evita que as
 legendas saiam iguais às de ninguém.
 """
@@ -46,7 +46,7 @@ def main():
         chunk = chunk[:cut]
         start = chunk[0]["start"]
         end = chunk[-1].get("end", chunk[-1]["start"]+0.3)
-        # escolher keyword: primeira que esteja em kw, senão a mais longa do beat
+        # escolher keyword: primeira que esteja em kw, senêo a mais longa do beat
         hi_idx = -1
         for j, w in enumerate(chunk):
             if norm(w["word"]) in kw: hi_idx = j; break

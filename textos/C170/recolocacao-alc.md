@@ -2,28 +2,28 @@ Tipo: alcance
 Formato escolhido: mito x realidade
 
 ### FALA
-Todo curso de recolocação te ensina os dez prompts que toda vaga pede. E é exatamente por isso que sua candidatura não sai do lugar. Vaga boa não quer quem decorou frase pronta. Quer quem entende como montar um processo com IA do início ao fim — que contexto usar, que regra seguir, o que a ferramenta pode fazer sozinha. Decorar prompt é o que todo mundo do outro lado da mesa já viu mil vezes. Entender o sistema é o que ainda separa alguém. Comenta 1 se você decorou prompt pronto, ou 2 se nunca nem te falaram que existia outra forma.
+Todo curso de recolocaçêo te ensina os dez prompts que toda vaga pede. E é exatamente por isso que sua candidatura nêo sai do lugar. Vaga boa nêo quer quem decorou frase pronta. Quer quem entende como montar um processo com IA do início ao fim — que contexto usar, que regra seguir, o que a ferramenta pode fazer sozinha. Decorar prompt é o que todo mundo do outro lado da mesa já viu mil vezes. Entender o sistema é o que ainda separa alguém. Comenta 1 se você decorou prompt pronto, ou 2 se nunca nem te falaram que existia outra forma.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "O curso te ensinou" | "o prompt errado"
-RETENÇÃO (miolo): a virada de "mito do prompt pronto" pra "o que a vaga boa realmente quer" segura porque contraria um conselho que o público já recebeu em outro lugar.
+ATENÇêO (0-2s): "O curso te ensinou" | "o prompt errado"
+RETENÇêO (miolo): a virada de "mito do prompt pronto" pra "o que a vaga boa realmente quer" segura porque contraria um conselho que o público já recebeu em outro lugar.
 PROVA: uma lista genérica de "10 prompts" sendo riscada, ao lado um fluxograma simples de etapas (contexto → regra → ferramenta → resultado).
-ENGAJAMENTO: auto-classificação — "Você é 1 ou 2?" escrito na tela
+ENGAJAMENTO: auto-classificaçêo — "Você é 1 ou 2?" escrito na tela
 CTA: "Comenta 1 ou 2 agora"
 
 ### IMAGENS
-IMAGEM 1 — "Todo curso de recolocação te"
+IMAGEM 1 — "Todo curso de recolocaçêo te"
 headline: O CURSO TE ENSINOU | O PROMPT ERRADO
-hook: decorar {prompt} não é o que separa quem consegue a vaga
+hook: decorar {prompt} nêo é o que separa quem consegue a vaga
 A printed sheet titled with a numbered list, half of it visibly crossed out with a thick red marker stroke, resting on a cluttered desk, harsh overhead light
 
-IMAGEM 2 — "sua candidatura não sai do"
-headline: E A CANDIDATURA | NÃO SAI DO LUGAR
+IMAGEM 2 — "sua candidatura nêo sai do"
+headline: E A CANDIDATURA | NêO SAI DO LUGAR
 hook: sem {sistema}, o currículo entra numa fila sem fim
 A stack of identical envelopes piling up unopened in an inbox tray, growing taller, dim office light, sense of stagnation
 
-IMAGEM 3 — "Vaga boa não quer quem"
-headline: A VAGA BOA | NÃO QUER PROMPT DECORADO
+IMAGEM 3 — "Vaga boa nêo quer quem"
+headline: A VAGA BOA | NêO QUER PROMPT DECORADO
 hook: quem entende {processo} passa na frente de quem só decorou
 Two hands reaching for the same door handle, one hand holding a crumpled single sheet of paper, the other hand empty and confident, close-up, dramatic lighting
 
@@ -58,4 +58,4 @@ hook: sua resposta mostra se você já viu esse {mito} cair
 Two identical job application forms side by side on a table, one stamped REJECTED in visible red ink, the other blank and untouched, symmetrical composition, cold lighting
 
 ### ESTRUTURA
-Mito x realidade encaixa bem porque desmonta um conselho que todo curso de recolocação repete, gerando surpresa útil sem soar arrogante. A dor trabalhada é currículo ignorado e a frustração da espera, com gatilho de injustiça ("todo mundo ensina a mesma coisa errada"). Auto-classificação funciona porque o público de recolocação costuma comentar quando se reconhece numa das duas categorias, sem precisar se expor mais que isso.
+Mito x realidade encaixa bem porque desmonta um conselho que todo curso de recolocaçêo repete, gerando surpresa útil sem soar arrogante. A dor trabalhada é currículo ignorado e a frustraçêo da espera, com gatilho de injustiça ("todo mundo ensina a mesma coisa errada"). Auto-classificaçêo funciona porque o público de recolocaçêo costuma comentar quando se reconhece numa das duas categorias, sem precisar se expor mais que isso.

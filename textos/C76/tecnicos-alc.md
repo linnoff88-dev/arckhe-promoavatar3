@@ -1,20 +1,20 @@
 Tipo: alcance
-Formato escolhido: opinião contrária
+Formato escolhido: opiniêo contrária
 
 ### FALA
-Você não é engenheiro de IA. Você virou testador de ferramenta da moda.
-Calma, essa provocação tem um motivo.
-Enquanto todo mundo corre pra aprender a ferramenta nova da semana, tem uma coisa mais importante passando batido: como a máquina aprende, não só o que ela faz.
-Olha o caso dos robôs físicos, tipo o Tesla Optimus. A promessa não é só um robô fazendo tarefa por 1 dólar a hora.
+Você nêo é engenheiro de IA. Você virou testador de ferramenta da moda.
+Calma, essa provocaçêo tem um motivo.
+Enquanto todo mundo corre pra aprender a ferramenta nova da semana, tem uma coisa mais importante passando batido: como a máquina aprende, nêo só o que ela faz.
+Olha o caso dos robôs físicos, tipo o Tesla Optimus. A promessa nêo é só um robô fazendo tarefa por 1 dólar a hora.
 É um robô aprendendo uma tarefa, e esse aprendizado sendo compartilhado com a frota inteira, quase ao mesmo tempo.
 Isso é o mecanismo. E quem entende o mecanismo entende pra onde a próxima onda vai, antes de ela virar notícia.
 Quem só testa ferramenta nova fica sempre um passo atrás, reagindo ao que já lançou.
 Quem entende como o aprendizado se espalha, entende o que vem antes de todo mundo saber que vem.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): VOCÊ VIROU TESTADOR DE FERRAMENTA DA MODA
-RETENÇÃO (miolo): a diferença entre testar ferramenta e entender como o aprendizado se espalha na frota
-PROVA: o mecanismo de aprendizado compartilhado do robô, não só a função dele
+ATENÇêO (0–2s): VOCÊ VIROU TESTADOR DE FERRAMENTA DA MODA
+RETENÇêO (miolo): a diferença entre testar ferramenta e entender como o aprendizado se espalha na frota
+PROVA: o mecanismo de aprendizado compartilhado do robô, nêo só a funçêo dele
 ENGAJAMENTO: você é do time que testa ferramenta nova, ou do time que entende o mecanismo por trás?
 CTA (fecho): comenta: testador ou quem entende o mecanismo?
 
@@ -24,9 +24,9 @@ headline: TESTADOR | DE FERRAMENTA DA MODA
 hook: o que você virou sem {perceber}
 A desk cluttered with several different branded gadget boxes half-opened and discarded, one still sealed in the corner, dim blue monitor glow lighting the scene, no logos visible, symbolic clutter of trend-chasing.
 
-IMAGEM 2 — "Essa provocação tem um motivo" [pausa]
+IMAGEM 2 — "Essa provocaçêo tem um motivo" [pausa]
 headline: CALMA | TEM UM MOTIVO
-hook: por que essa {provocação} importa
+hook: por que essa {provocaçêo} importa
 A single spotlight illuminating an empty stool in an otherwise dark room, as if someone is about to explain something important, minimal and theatrical framing.
 
 IMAGEM 3 — "O que passa batido: como a máquina aprende" [conceito]
@@ -61,8 +61,8 @@ A single figure's silhouette standing at the edge of a rooftop at dawn looking t
 
 ## ESTRUTURA
 - Ideia escolhida do assunto: o mecanismo de aprendizado compartilhado da frota de robôs é o que separa quem entende tecnologia de verdade de quem só testa a ferramenta da vez.
-- As 5 primeiras frases candidatas e por que a escolhida venceu: (1) "Você não é engenheiro de IA. Você virou testador de ferramenta da moda." — venceu por confrontar diretamente a autoimagem do público, criando desconforto produtivo e lacuna sobre o motivo; (2) "Tem uma diferença enorme entre usar IA e entender IA." — descartada por genérica; (3) "Ferramenta nova não é a mesma coisa que entender o mecanismo." — descartada por menos pessoal; (4) "Você testou dez ferramentas esse ano e não entendeu nenhuma de verdade." — descartada por mais longa e acusatória sem abertura; (5) "A maioria dos técnicos está olhando pro lugar errado." — descartada por vaga.
+- As 5 primeiras frases candidatas e por que a escolhida venceu: (1) "Você nêo é engenheiro de IA. Você virou testador de ferramenta da moda." — venceu por confrontar diretamente a autoimagem do público, criando desconforto produtivo e lacuna sobre o motivo; (2) "Tem uma diferença enorme entre usar IA e entender IA." — descartada por genérica; (3) "Ferramenta nova nêo é a mesma coisa que entender o mecanismo." — descartada por menos pessoal; (4) "Você testou dez ferramentas esse ano e nêo entendeu nenhuma de verdade." — descartada por mais longa e acusatória sem abertura; (5) "A maioria dos técnicos está olhando pro lugar errado." — descartada por vaga.
 - Gatilho emocional usado: orgulho ferido (auto-dirigido — a identidade técnica reduzida a "testador").
-- Retenção: reconhece a provocação e imediatamente entrega o motivo real (o mecanismo de aprendizado, não a ferramenta), validando que existe algo concreto por trás da afirmação forte.
+- Retençêo: reconhece a provocaçêo e imediatamente entrega o motivo real (o mecanismo de aprendizado, nêo a ferramenta), validando que existe algo concreto por trás da afirmaçêo forte.
 - Engajamento (qual dos 5 tipos): escolha binária com lado declarado (testador de ferramenta vs. quem entende o mecanismo).
-- Formato do tipo: opinião contrária — desafiar a ideia de que acompanhar ferramentas novas é o mesmo que entender tecnologia.
+- Formato do tipo: opiniêo contrária — desafiar a ideia de que acompanhar ferramentas novas é o mesmo que entender tecnologia.

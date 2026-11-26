@@ -1,12 +1,12 @@
 Tipo: aut
-Formato escolhido: conceito explicado — começa pelo que o público acha que entende (robô = força) e mostra a metade que falta (aprendizado compartilhado), com prova junto de cada afirmação.
+Formato escolhido: conceito explicado — começa pelo que o público acha que entende (robô = força) e mostra a metade que falta (aprendizado compartilhado), com prova junto de cada afirmaçêo.
 
 ### FALA
-Você acha que robô só serve pra carregar peso. Não é bem assim. O Tesla Optimus tem sensores na mão que decidem a força em tempo real: segura uma mala pesada, e segundos depois segura um ovo sem quebrar. Isso não é sorte, é cálculo acontecendo a cada toque. E o pulo do gato não está na mão, está no aprendizado. O robô aprende assistindo vídeo de gente trabalhando em casa — lavando prato, abrindo garrafa, organizando armário. E o que ele aprende, os outros robôs aprendem junto, ao mesmo tempo. É por isso que, em escala, isso deixa de ser um robô e vira uma força de trabalho invisível, aprendendo o tempo todo, por um custo cada vez menor. O princípio é esse: quando a máquina aprende observando, ela nunca para de melhorar. Marca aqui alguém que ainda acha que isso é coisa de filme, e guarda esse vídeo pra não perder o que vem depois.
+Você acha que robô só serve pra carregar peso. Nêo é bem assim. O Tesla Optimus tem sensores na mêo que decidem a força em tempo real: segura uma mala pesada, e segundos depois segura um ovo sem quebrar. Isso nêo é sorte, é cálculo acontecendo a cada toque. E o pulo do gato nêo está na mêo, está no aprendizado. O robô aprende assistindo vídeo de gente trabalhando em casa — lavando prato, abrindo garrafa, organizando armário. E o que ele aprende, os outros robôs aprendem junto, ao mesmo tempo. É por isso que, em escala, isso deixa de ser um robô e vira uma força de trabalho invisível, aprendendo o tempo todo, por um custo cada vez menor. O princípio é esse: quando a máquina aprende observando, ela nunca para de melhorar. Marca aqui alguém que ainda acha que isso é coisa de filme, e guarda esse vídeo pra nêo perder o que vem depois.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Você acha que é só força bruta"
-RETENÇÃO (miolo): "A mesma mão carrega peso e segura um ovo sem quebrar"
+ATENÇêO (0-2s): "Você acha que é só força bruta"
+RETENÇêO (miolo): "A mesma mêo carrega peso e segura um ovo sem quebrar"
 PROVA: "O robô aprende vendo gente trabalhar em casa — e o aprendizado é compartilhado"
 ENGAJAMENTO: "Marca alguém que ainda acha isso 'coisa de filme'"
 CTA (fecho): "Guarda esse vídeo antes que suma"
@@ -38,7 +38,7 @@ hook: o conhecimento se copia em {segundos}
 Photorealistic scene showing several humanoid robots in different simple household settings performing different tasks simultaneously, connected by subtle soft light threads suggesting shared learning, grounded realistic tone, no sci-fi HUD
 
 IMAGEM 6 — "vira uma força de trabalho" [consequência]
-headline: Não é mais | um robô só
+headline: Nêo é mais | um robô só
 hook: é uma {rede} trabalhando junto
 Wide photorealistic shot of a modest neighborhood street at dusk, several houses with faint warm light in the windows, subtle hint of robotic presence inside, calm grounded mood
 
@@ -53,4 +53,4 @@ hook: quem precisa ver {isso}
 Photorealistic portrait of a person looking at their phone with a curious surprised expression, warm home lighting, vertical composition, grounded realistic tone
 
 ## ESTRUTURA
-Começa desmontando a ideia rasa de que robô é só força, e usa a mesma mão pra provar o contraste força/delicadeza. O miolo explica o mecanismo real — aprendizado por observação compartilhado entre robôs — como prova da afirmação forte. Fecha entregando o princípio repetível (aprender observando nunca para de melhorar) e pede marcação + salvamento.
+Começa desmontando a ideia rasa de que robô é só força, e usa a mesma mêo pra provar o contraste força/delicadeza. O miolo explica o mecanismo real — aprendizado por observaçêo compartilhado entre robôs — como prova da afirmaçêo forte. Fecha entregando o princípio repetível (aprender observando nunca para de melhorar) e pede marcaçêo + salvamento.

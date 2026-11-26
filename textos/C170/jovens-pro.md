@@ -1,12 +1,12 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo concreto
 
 ### FALA
-Você já sabe que precisa se virar cedo, arrumar renda, escolher um caminho que não vai sumir daqui a três anos. E o que te falam pra fazer é "aprende a usar IA". Só que aprender a usar IA virou sinônimo de decorar frase pronta que você viu em vídeo. Isso não te tira na frente de ninguém, porque todo mundo da sua idade tá fazendo exatamente a mesma coisa, com a mesma frase, no mesmo mês. Se você continuar só copiando prompt, daqui a um ano você ainda vai estar competindo com quem também só copia. Não é isso que separa quem sai na frente. O primeiro passo é simples: da próxima vez que for pedir algo pra IA, escreve antes qual é o critério de sucesso, o que teria que aparecer na resposta pra você considerar que ficou bom. Antes do prompt em si. Isso muda a pergunta que você faz. Faz isso na próxima vez que abrir o chat, e escreve aqui embaixo o que você vai mudar.
+Você já sabe que precisa se virar cedo, arrumar renda, escolher um caminho que nêo vai sumir daqui a três anos. E o que te falam pra fazer é "aprende a usar IA". Só que aprender a usar IA virou sinônimo de decorar frase pronta que você viu em vídeo. Isso nêo te tira na frente de ninguém, porque todo mundo da sua idade tá fazendo exatamente a mesma coisa, com a mesma frase, no mesmo mês. Se você continuar só copiando prompt, daqui a um ano você ainda vai estar competindo com quem também só copia. Nêo é isso que separa quem sai na frente. O primeiro passo é simples: da próxima vez que for pedir algo pra IA, escreve antes qual é o critério de sucesso, o que teria que aparecer na resposta pra você considerar que ficou bom. Antes do prompt em si. Isso muda a pergunta que você faz. Faz isso na próxima vez que abrir o chat, e escreve aqui embaixo o que você vai mudar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Você já sabe" | "que precisa se virar cedo"
-RETENÇÃO (miolo): a virada de "aprender IA = decorar frase" pra "todo mundo faz igual" cria a lacuna que só o passo concreto resolve.
+ATENÇêO (0-2s): "Você já sabe" | "que precisa se virar cedo"
+RETENÇêO (miolo): a virada de "aprender IA = decorar frase" pra "todo mundo faz igual" cria a lacuna que só o passo concreto resolve.
 PROVA: uma fileira de telas idênticas mostrando o mesmo prompt copiado, e uma última tela diferente mostrando o critério de sucesso escrito antes do prompt.
 ENGAJAMENTO: compromisso público — "escreve aqui embaixo o que você vai mudar esta semana".
 CTA: "Escreve o que você vai mudar."
@@ -14,12 +14,12 @@ CTA: "Escreve o que você vai mudar."
 ### IMAGENS
 IMAGEM 1 — "Você já sabe que precisa"
 headline: VOCÊ JÁ SABE | O QUE TÁ EM JOGO
-hook: a pressa por {renda} não perdoa escolha errada
+hook: a pressa por {renda} nêo perdoa escolha errada
 A young person's backpack sitting alone on an empty bus stop bench at dusk, city lights blurred in the background, cinematic depth of field.
 
 IMAGEM 2 — "se virar cedo, arrumar renda"
 headline: SE VIRAR CEDO | ESCOLHER CERTO
-hook: o caminho que não some é o que exige {sistema}
+hook: o caminho que nêo some é o que exige {sistema}
 A single sapling growing through a crack in dry concrete, warm late afternoon light, shallow depth of field, hopeful but stark.
 
 IMAGEM 3 — "aprender a usar IA virou"
@@ -34,11 +34,11 @@ A crowded classroom desk arrangement seen from above, every laptop screen showin
 
 IMAGEM 5 — "Se você continuar só copiando"
 headline: SE CONTINUAR | COPIANDO
-hook: competir com quem também só copia é {estagnação}
+hook: competir com quem também só copia é {estagnaçêo}
 Two runners on a treadmill side by side, both stuck mid-stride, motion blur suggesting no forward progress, dim gym light.
 
-IMAGEM 6 — "Não é isso que separa quem"
-headline: NÃO É ISSO | QUE SEPARA
+IMAGEM 6 — "Nêo é isso que separa quem"
+headline: NêO É ISSO | QUE SEPARA
 hook: sair na frente exige mais que {atalho}
 A single runner stepping off the treadmill onto real open road at sunrise, clear contrast between artificial and real motion, cinematic wide shot.
 

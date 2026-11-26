@@ -1,12 +1,12 @@
 Tipo: promocional
-Formato escolhido: erro e correção
+Formato escolhido: erro e correçêo
 
 ### FALA
-Se você usa IA só pra pedir resposta pronta e copiar, você tá plantando defasagem, não evitando ela. O mundo muda rápido demais pra alguém ficar de fora sabendo só o básico, e a sensação de "não sei nem por onde começar" só cresce enquanto você adia. O erro não é usar IA. É usar ela do jeito preguiçoso. A correção é simples: aprender a usar IA pra multiplicar o que você já sabe fazer, não pra substituir o que você deveria estar aprendendo. Isso muda o jogo — de alguém que só recebe resposta pra alguém que constrói capacidade de verdade. Pra isso, existe a trilha de IA do seu perfil no inema.club: começa do seu nível, sem enrolação, com o caminho certo pra sair do zero sem se perder. Acessa agora a trilha de IA do seu perfil no inema.club.
+Se você usa IA só pra pedir resposta pronta e copiar, você tá plantando defasagem, nêo evitando ela. O mundo muda rápido demais pra alguém ficar de fora sabendo só o básico, e a sensaçêo de "nêo sei nem por onde começar" só cresce enquanto você adia. O erro nêo é usar IA. É usar ela do jeito preguiçoso. A correçêo é simples: aprender a usar IA pra multiplicar o que você já sabe fazer, nêo pra substituir o que você deveria estar aprendendo. Isso muda o jogo — de alguém que só recebe resposta pra alguém que constrói capacidade de verdade. Pra isso, existe a trilha de IA do seu perfil no inema.club: começa do seu nível, sem enrolaçêo, com o caminho certo pra sair do zero sem se perder. Acessa agora a trilha de IA do seu perfil no inema.club.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Usar IA errado tá te deixando pra trás
-RETENÇÃO (miolo): o erro não é usar IA, é usar do jeito preguiçoso
+ATENÇêO (0–2s): Usar IA errado tá te deixando pra trás
+RETENÇêO (miolo): o erro nêo é usar IA, é usar do jeito preguiçoso
 PROVA: pedir resposta pronta e copiar vs. usar a IA pra aprender e multiplicar capacidade
 ENGAJAMENTO: pensa: qual dos dois jeitos você usa hoje?
 CTA (fecho): acessa a trilha de IA do seu perfil no inema.club
@@ -22,19 +22,19 @@ headline: O MUNDO MUDA RÁPIDO | VOCÊ ADIA
 hook: quanto mais você adia, mais fundo fica o {buraco}
 A clock with visibly fast-blurred hands on a plain wall, dramatic lighting, photographic realism, no text on the clock face
 
-IMAGEM 3 — "não sei nem por onde começar"
-headline: NÃO SEI | POR ONDE COMEÇAR
-hook: a sensação de estar {perdido} cresce enquanto você espera
+IMAGEM 3 — "nêo sei nem por onde começar"
+headline: NêO SEI | POR ONDE COMEÇAR
+hook: a sensaçêo de estar {perdido} cresce enquanto você espera
 A person standing at a crossroads with multiple unmarked dirt paths, foggy morning, photographic realism, symbolic of confusion without being cliché
 
-IMAGEM 4 — "O erro não é usar IA"
-headline: O ERRO NÃO É | USAR IA
-hook: o problema é o {jeito}, não a {ferramenta}
+IMAGEM 4 — "O erro nêo é usar IA"
+headline: O ERRO NêO É | USAR IA
+hook: o problema é o {jeito}, nêo a {ferramenta}
 A hand holding a tool loosely, out of focus background, sharp focus on the tool itself, neutral lighting, photographic realism, no branding visible
 
 IMAGEM 5 — "usar ela do jeito preguiçoso"
 headline: JEITO PREGUIÇOSO | SÓ COPIA E COLA
-hook: copiar sem entender {parece} avanço, mas é {estagnação}
+hook: copiar sem entender {parece} avanço, mas é {estagnaçêo}
 A stack of identical printed papers on a desk, uniform and repetitive, flat lighting, photographic realism, metaphor for copy-paste thinking, no text visible on papers
 
 IMAGEM 6 — "aprender a usar IA pra multiplicar"
@@ -44,12 +44,12 @@ A single seed sprouting into a small plant on a windowsill, morning light, photo
 
 IMAGEM 7 — "de alguém que só recebe resposta"
 headline: DE QUEM SÓ RECEBE | PRA QUEM CONSTRÓI
-hook: a transformação está em {construir}, não em {receber}
+hook: a transformaçêo está em {construir}, nêo em {receber}
 Two hands, one open and empty facing up, the other holding a small wooden object being shaped, warm workshop light, photographic realism, close-up
 
 IMAGEM 8 — "existe a trilha de IA do seu perfil"
 headline: TRILHA DE IA | DO SEU PERFIL
-hook: começa do seu {nível}, sem {enrolação}
+hook: começa do seu {nível}, sem {enrolaçêo}
 A clear, well-lit staircase going upward in natural daylight, inviting and simple, photographic realism, no people, no text
 
 IMAGEM 9 — "Acessa agora a trilha de IA"
@@ -58,4 +58,4 @@ hook: o próximo passo é {simples}, é só {começar}
 A hand about to turn a doorknob on a bright open door leading to daylight, warm inviting tone, photographic realism, close-up
 
 ## ESTRUTURA
-Erro e correção: nomeia o erro específico (usar IA de forma preguiçosa/passiva), mostra a consequência de manter o erro (defasagem, sensação de estar perdido), apresenta a correção nomeada (a trilha de IA do perfil no inema.club) e fecha com CTA único e direto.
+Erro e correçêo: nomeia o erro específico (usar IA de forma preguiçosa/passiva), mostra a consequência de manter o erro (defasagem, sensaçêo de estar perdido), apresenta a correçêo nomeada (a trilha de IA do perfil no inema.club) e fecha com CTA único e direto.

@@ -1,9 +1,9 @@
 Tipo: autoridade
-Formato escolhido: explicação prática
+Formato escolhido: explicaçêo prática
 
 ### FALA
 
-Vou te explicar em três frases o que está acontecendo com a inteligência artificial, sem enrolação.
+Vou te explicar em três frases o que está acontecendo com a inteligência artificial, sem enrolaçêo.
 
 Primeiro: uma tarefa que exigia um profissional e um dia inteiro, hoje qualquer pessoa resolve sozinha, em minutos, com IA.
 
@@ -13,24 +13,24 @@ Terceiro, e esse é o pulo do gato: quando você aprende algo, isso fica com voc
 
 É por isso que ficou barato pensar primeiro, e agora está ficando barato fazer também.
 
-Isso não é sobre perder o emprego amanhã. É sobre entender a curva que está passando agora, pra você decidir onde entrar nela.
+Isso nêo é sobre perder o emprego amanhê. É sobre entender a curva que está passando agora, pra você decidir onde entrar nela.
 
 Guarda esse princípio: quem entende a curva escolhe onde entrar, quem ignora só é atravessado por ela.
 
-Salva esse vídeo pra explicar pra alguém que ainda não entendeu isso direito.
+Salva esse vídeo pra explicar pra alguém que ainda nêo entendeu isso direito.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "TRÊS FRASES SOBRE O QUE ESTÁ ACONTECENDO".
-RETENÇÃO (miolo): três cards numerados 1, 2, 3 aparecendo em sequência.
+ATENÇêO (0–2s): "TRÊS FRASES SOBRE O QUE ESTÁ ACONTECENDO".
+RETENÇêO (miolo): três cards numerados 1, 2, 3 aparecendo em sequência.
 PROVA: linha do tempo "profissional, um dia → qualquer pessoa, minutos → robô entrando em cena".
 ENGAJAMENTO: "salva esse vídeo pra explicar pra alguém".
 CTA (fecho): sem CTA comercial — convite a salvar reforçado na tela.
 
 ### IMAGENS
 
-IMAGEM 1 — "três frases sem enrolação" [ATENÇÃO]
-headline: TRÊS FRASES | SEM ENROLAÇÃO
+IMAGEM 1 — "três frases sem enrolaçêo" [ATENÇêO]
+headline: TRÊS FRASES | SEM ENROLAÇêO
 hook: entender isso em {três} frases evita mil explicações confusas depois.
 A simple notebook with the number "1, 2, 3" handwritten at the top, warm light, no text.
 
@@ -44,7 +44,7 @@ headline: AGORA É | QUALQUER PESSOA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de qualquer pessoa.
 A person sitting calmly at a simple desk with one glowing screen, cinematic contrast, no text.
 
-IMAGEM 4 — "IA ganhando corpo, entrando em robô" [RETENÇÃO]
+IMAGEM 4 — "IA ganhando corpo, entrando em robô" [RETENÇêO]
 headline: A PRÓXIMA | ETAPA JÁ COMEÇOU
 hook: a curva que baixou o preço de pensar vai baixar o preço de {fazer}.
 A robotic arm on a small factory line, cool lighting, no text.
@@ -61,4 +61,4 @@ A hand tapping a save icon glowing on a phone screen, dark background, no other 
 
 ## ESTRUTURA
 
-Formato: explicação prática em três frases. Emoção: clareza sem alarmismo. Engajamento: salvar o vídeo. Fecho repetível: "quem entende a curva escolhe onde entrar, quem ignora só é atravessado por ela".
+Formato: explicaçêo prática em três frases. Emoçêo: clareza sem alarmismo. Engajamento: salvar o vídeo. Fecho repetível: "quem entende a curva escolhe onde entrar, quem ignora só é atravessado por ela".

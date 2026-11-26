@@ -2,7 +2,7 @@ Tipo: aut
 Formato escolhido: passo a passo
 
 ### FALA
-Você não precisa de anos de experiência pra entrar numa área que também acabou de nascer.
+Você nêo precisa de anos de experiência pra entrar numa área que também acabou de nascer.
 
 O erro é procurar vaga pedindo cinco anos numa coisa que existe há dois.
 
@@ -15,21 +15,21 @@ Guarda esse princípio: em área nova, projeto vale mais que currículo.
 Marca um amigo que está travado esperando a vaga perfeita.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "SEM EXPERIÊNCIA EM ÁREA QUE ACABOU DE NASCER"
-RETENÇÃO (miolo): os três passos pra entrar numa profissão nova sem currículo longo
+ATENÇêO (0–2s): "SEM EXPERIÊNCIA EM ÁREA QUE ACABOU DE NASCER"
+RETENÇêO (miolo): os três passos pra entrar numa profissêo nova sem currículo longo
 PROVA: projeto pequeno como substituto de anos de experiência
 ENGAJAMENTO: "em área nova, projeto vale mais que currículo"
 CTA (fecho): "marca um amigo travado"
 
 ## IMAGENS
-IMAGEM 1 — "você não precisa de anos" [tensão]
+IMAGEM 1 — "você nêo precisa de anos" [tensêo]
 headline: SEM ANOS | EM ÁREA QUE ACABOU DE NASCER
-hook: a {experiência} exigida não bate com a idade da área
+hook: a {experiência} exigida nêo bate com a idade da área
 A job posting page requiring five years experience next to a calendar showing the field is only two years old, ironic contrast
 
-IMAGEM 2 — "o erro é procurar vaga" [retenção]
+IMAGEM 2 — "o erro é procurar vaga" [retençêo]
 headline: O ERRO | PEDIR 5 ANOS EM ALGO DE 2
-hook: {currículo} longo não existe ainda pra área nova
+hook: {currículo} longo nêo existe ainda pra área nova
 A blank resume template on a screen, cursor blinking in an empty experience field, minimal lighting
 
 IMAGEM 3 — "passo um procure profissões ligadas" [prova]
@@ -53,4 +53,4 @@ hook: quem precisa ver esse {caminho}
 A phone screen showing a contact list with one name highlighted, finger hovering to tap
 
 ## ESTRUTURA
-Formato: passo a passo (3 passos). Ensina a entrar em profissão nova via projeto em vez de currículo. Termina com princípio repetível. CTA de marcação.
+Formato: passo a passo (3 passos). Ensina a entrar em profissêo nova via projeto em vez de currículo. Termina com princípio repetível. CTA de marcaçêo.

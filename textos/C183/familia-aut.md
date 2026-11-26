@@ -17,24 +17,24 @@ Com isso, ele aprende a organizar o próprio trabalho — e isso vale pra qualqu
 A pergunta deixa de ser 'qual prompt eu uso' e vira 'onde a minha IA trabalha'. Salva pra montar as suas quatro peças.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "NINGUÉM ESTÁ ENSINANDO ISTO PRO SEU FILHO NA ESCOLA"
-RETENÇÃO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
+ATENÇêO (0–2s): "NINGUÉM ESTÁ ENSINANDO ISTO PRO SEU FILHO NA ESCOLA"
+RETENÇêO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
 PROVA: as quatro peças aparecendo como pastas/arquivos na tela
 ENGAJAMENTO: "salva este vídeo pra montar as suas quatro peças"
 CTA (fecho): "salva"
 
 ## IMAGENS
-IMAGEM 1 — "ninguém está ensinando isto pro" [tensão]
+IMAGEM 1 — "ninguém está ensinando isto pro" [tensêo]
 headline: USANDO PELA | METADE
-hook: o que falta não é a {pergunta}
+hook: o que falta nêo é a {pergunta}
 a child's school backpack spilling loose unnumbered pages across the floor, a parent's hand picking one up, photographic, no text, no lettering
 
 IMAGEM 2 — "você acha que usar bem"
 headline: PROMPT É | SÓ METADE
-hook: acabou a conversa, acabou a {instrução}
+hook: acabou a conversa, acabou a {instruçêo}
 a sand timer running out next to a sheet of instructions that is fading away, photographic, no text, no lettering
 
-IMAGEM 3 — "prompt acaba junto com a" [retenção]
+IMAGEM 3 — "prompt acaba junto com a" [retençêo]
 headline: QUATRO PEÇAS | DO AMBIENTE
 hook: a outra metade é o {lugar} de trabalho
 four empty labeled drawers of a wooden cabinet, one slightly open, top view, photographic, no text, no lettering

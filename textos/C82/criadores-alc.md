@@ -1,18 +1,18 @@
 Tipo: alcance
-Formato escolhido: comparação
+Formato escolhido: comparaçêo
 
 ### FALA
 Outro canal, metade do seu tamanho, posta todo dia. O seu? Trava.
 
-Não é talento. É ferramenta. Ele testa cinco IAs diferentes até achar a que resolve rápido e barato. Você fica preso numa só, pagando caro por coisa que ela nem faz bem.
+Nêo é talento. É ferramenta. Ele testa cinco IAs diferentes até achar a que resolve rápido e barato. Você fica preso numa só, pagando caro por coisa que ela nem faz bem.
 
 Pensa numa fábrica com uma máquina só, fazendo tudo devagar, enquanto o concorrente tem uma esteira: cada peça na máquina certa.
 
-Comenta aqui: você usa 1 IA ou várias? Quero ver quantos estão travados numa só.
+Comenta aqui: você usa 1 IA ou várias? Quero ver quantos estêo travados numa só.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Canal menor cresce mais rápido que o seu
-RETENÇÃO (miolo): a diferença não é talento, é ferramenta
+ATENÇêO (0-2s): Canal menor cresce mais rápido que o seu
+RETENÇêO (miolo): a diferença nêo é talento, é ferramenta
 PROVA: tela comparando resultado da mesma tarefa em ferramentas diferentes
 ENGAJAMENTO: comenta se você usa 1 IA ou várias
 CTA (fecho): comenta agora: 1 IA ou várias?
@@ -20,11 +20,11 @@ CTA (fecho): comenta agora: 1 IA ou várias?
 ## IMAGENS
 IMAGEM 1 — "Outro canal, metade do seu" [injustiça]
 headline: CANAL MENOR | CRESCE MAIS RÁPIDO
-hook: por que o {tamanho} não decide mais
+hook: por que o {tamanho} nêo decide mais
 Split screen: two identical desks, left one cluttered with a single glowing app window repeated five times in a loop, right one with five distinct small tool icons arranged like an assembly line feeding one output tray, no text on screen, moody desk lamp lighting, shallow depth of field
 
-IMAGEM 2 — "Não é talento. É ferramenta" [virada]
-headline: NÃO É TALENTO | É FERRAMENTA
+IMAGEM 2 — "Nêo é talento. É ferramenta" [virada]
+headline: NêO É TALENTO | É FERRAMENTA
 hook: o que muda quando você troca de {ferramenta}
 Close-up of a hand holding one single worn key trying different locks that don't fit, frustration implied by posture, warm practical light, no text overlay
 
@@ -49,4 +49,4 @@ hook: responde nos comentários com {número}
 Two empty chairs facing each other across a small table with a single spotlight on each, inviting a choice, minimal set, high contrast
 
 ## ESTRUTURA
-Gancho de injustiça (canal menor crescendo mais rápido) força a lacuna resolvida na frase seguinte. Retenção entrega a virada real (ferramenta, não talento) e reforça com metáfora da fábrica. Engajamento é escolha binária nomeada (1 IA ou várias), falada e escrita igual.
+Gancho de injustiça (canal menor crescendo mais rápido) força a lacuna resolvida na frase seguinte. Retençêo entrega a virada real (ferramenta, nêo talento) e reforça com metáfora da fábrica. Engajamento é escolha binária nomeada (1 IA ou várias), falada e escrita igual.

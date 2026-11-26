@@ -2,11 +2,11 @@ Tipo: autoridade
 Formato escolhido: ensinar as peças do sistema com exemplo aplicado à sala de aula
 
 ### FALA
-Se você já usa IA pra montar prova ou plano de aula, presta atenção nisso. Prompt é só uma peça. A frase que você digita. Mas o que decide se a resposta presta são cinco outras coisas: o contexto, que é o que você dá de material — a ementa, o nível da turma; a regra, que é o que você proíbe ou exige, tipo "sem responder a questão, só sugerir"; a ferramenta, que é o que a IA pode consultar além da própria cabeça; a memória, que é ela lembrar do que vocês já combinaram; e o critério de sucesso, que é como você mede se ficou bom antes mesmo de pedir. Junta essas cinco peças com um prompt simples e o resultado muda de nível — sem trocar de IA nenhuma. O princípio fica assim: prompt pergunta, sistema responde. Salva esse vídeo antes de testar na próxima prova.
+Se você já usa IA pra montar prova ou plano de aula, presta atençêo nisso. Prompt é só uma peça. A frase que você digita. Mas o que decide se a resposta presta sêo cinco outras coisas: o contexto, que é o que você dá de material — a ementa, o nível da turma; a regra, que é o que você proíbe ou exige, tipo "sem responder a questêo, só sugerir"; a ferramenta, que é o que a IA pode consultar além da própria cabeça; a memória, que é ela lembrar do que vocês já combinaram; e o critério de sucesso, que é como você mede se ficou bom antes mesmo de pedir. Junta essas cinco peças com um prompt simples e o resultado muda de nível — sem trocar de IA nenhuma. O princípio fica assim: prompt pergunta, sistema responde. Salva esse vídeo antes de testar na próxima prova.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Prompt é só uma peça" | "as outras cinco importam mais"
-RETENÇÃO (miolo): cada peça nomeada com exemplo de sala de aula real segura porque é aplicável na hora.
+ATENÇêO (0-2s): "Prompt é só uma peça" | "as outras cinco importam mais"
+RETENÇêO (miolo): cada peça nomeada com exemplo de sala de aula real segura porque é aplicável na hora.
 PROVA: uma mesa de professor onde uma folha pequena com uma frase é cercada, uma a uma, por cinco cartões físicos rotulados (contexto, regra, ferramenta, memória, critério).
 ENGAJAMENTO: salvar/seguir — texto na tela "salva antes de testar".
 CTA: "Salva esse vídeo agora"
@@ -53,4 +53,4 @@ hook: teste na próxima {prova}
 A phone resting on the desk showing a save icon reflected softly on its dark screen, desk lamp glow, quiet inviting composition
 
 ### ESTRUTURA
-Formato didático nomeando as cinco peças do sistema evita declarar autoridade — ela é demonstrada pela precisão dos exemplos escolares (ementa, questão, prova). A emoção trabalhada é alívio: o professor descobre que não precisa de mais tempo, só de mais estrutura. Salvar combina com este público porque professor revisita material antes de aplicar em aula, não decide na hora.
+Formato didático nomeando as cinco peças do sistema evita declarar autoridade — ela é demonstrada pela precisêo dos exemplos escolares (ementa, questêo, prova). A emoçêo trabalhada é alívio: o professor descobre que nêo precisa de mais tempo, só de mais estrutura. Salvar combina com este público porque professor revisita material antes de aplicar em aula, nêo decide na hora.

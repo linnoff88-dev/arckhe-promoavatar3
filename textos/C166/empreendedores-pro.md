@@ -1,12 +1,12 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo nomeado
 
 ### FALA
-Sua margem está sumindo e você nem viu. Imagina esse dono de agência fechando o mês e reparando que cobra o mesmo de sempre, mas sobra menos — porque o concorrente entrega mais rápido com metade da equipe, usando um time de agentes de IA pra tocar o operacional enquanto ele ainda faz tudo na mão. Se isso continuar do jeito que está, em pouco tempo o preço que você cobra deixa de fazer sentido no mercado — não porque seu trabalho piorou, mas porque o custo de produzir o mesmo resultado despencou pra quem já mudou de método. O primeiro passo não é contratar ninguém nem comprar ferramenta nova: é pegar papel e caneta hoje mesmo e escrever qual processo do seu negócio você delegaria pra um agente de IA se pudesse — atendimento inicial, organização de contrato, follow-up de cliente. Só isso. Quem nomeia o processo primeiro é quem sai na frente de quem só sente a pressão sem entender de onde ela vem.
+Sua margem está sumindo e você nem viu. Imagina esse dono de agência fechando o mês e reparando que cobra o mesmo de sempre, mas sobra menos — porque o concorrente entrega mais rápido com metade da equipe, usando um time de agentes de IA pra tocar o operacional enquanto ele ainda faz tudo na mêo. Se isso continuar do jeito que está, em pouco tempo o preço que você cobra deixa de fazer sentido no mercado — nêo porque seu trabalho piorou, mas porque o custo de produzir o mesmo resultado despencou pra quem já mudou de método. O primeiro passo nêo é contratar ninguém nem comprar ferramenta nova: é pegar papel e caneta hoje mesmo e escrever qual processo do seu negócio você delegaria pra um agente de IA se pudesse — atendimento inicial, organizaçêo de contrato, follow-up de cliente. Só isso. Quem nomeia o processo primeiro é quem sai na frente de quem só sente a pressêo sem entender de onde ela vem.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): SUA MARGEM ESTÁ SUMINDO E VOCÊ NEM VIU
-RETENÇÃO (miolo): a virada de por que o preço vai parar de fazer sentido — não por trabalho pior, por método mais lento
+ATENÇêO (0-2s): SUA MARGEM ESTÁ SUMINDO E VOCÊ NEM VIU
+RETENÇêO (miolo): a virada de por que o preço vai parar de fazer sentido — nêo por trabalho pior, por método mais lento
 PROVA: mesa de comando com agentes rodando em paralelo entregando resultado, ao lado de uma pessoa sozinha ainda fazendo tudo manual
 ENGAJAMENTO: compromisso público — comenta qual processo você vai escrever no papel hoje
 CTA: escreve agora, antes de fechar o vídeo
@@ -19,7 +19,7 @@ Close-up of a small business owner staring at a monthly spreadsheet on a laptop,
 
 IMAGEM 2 — "cobra o mesmo de sempre"
 headline: MESMO PREÇO | MENOS SOBRA
-hook: quando o {custo} do concorrente despenca e o seu não
+hook: quando o {custo} do concorrente despenca e o seu nêo
 Split composition showing two invoices side by side on a desk, one thick with visible extra costs, one thin and simple, natural window light, documentary realism
 
 IMAGEM 3 — "o concorrente entrega mais rápido"
@@ -29,11 +29,11 @@ Wide shot of a lean modern office with only a few people yet multiple task scree
 
 IMAGEM 4 — "se isso continuar do jeito que está"
 headline: O PREÇO | DEIXA DE FAZER SENTIDO
-hook: não é o trabalho que piora, é o {método} que fica pra trás
+hook: nêo é o trabalho que piora, é o {método} que fica pra trás
 Symbolic image of a price tag fading and cracking against a background of a fast-moving assembly-line-like grid of glowing task icons, high contrast, cinematic realism, no embedded text
 
-IMAGEM 5 — "o primeiro passo não é contratar"
-headline: NÃO É CONTRATAR | É NOMEAR
+IMAGEM 5 — "o primeiro passo nêo é contratar"
+headline: NêO É CONTRATAR | É NOMEAR
 hook: o {processo} que você já sabe que trava
 Close shot of a hand writing with pen on plain paper at a wooden desk, single sentence being written, warm intimate lighting, shallow depth of field, photorealistic
 
@@ -44,8 +44,8 @@ Overhead shot of a notepad with three handwritten bullet options visible as simp
 
 IMAGEM 7 — "quem nomeia o processo primeiro"
 headline: QUEM NOMEIA PRIMEIRO | SAI NA FRENTE
-hook: a diferença entre sentir a {pressão} e entender ela
+hook: a diferença entre sentir a {pressêo} e entender ela
 Confident figure walking away from a desk with a folded piece of paper in hand, morning light, sense of resolved determination, cinematic wide shot, photorealistic
 
 ### ESTRUTURA
-Formato dor-consequência-passo: a ATENÇÃO nomeia a dor específica (margem sumindo sem causa aparente), a RETENÇÃO revela a consequência lógica (preço perde sentido pelo método, não pelo trabalho), a PROVA contrasta visualmente agente-em-paralelo com operação manual, e o ENGAJAMENTO cobra compromisso público de ação imediata. Emoção de urgência real (não fabricada) combina com empreendedor que sente a concorrência sem conseguir nomear a causa — e o fecho entrega o passo mais simples possível, sem produto envolvido.
+Formato dor-consequência-passo: a ATENÇêO nomeia a dor específica (margem sumindo sem causa aparente), a RETENÇêO revela a consequência lógica (preço perde sentido pelo método, nêo pelo trabalho), a PROVA contrasta visualmente agente-em-paralelo com operaçêo manual, e o ENGAJAMENTO cobra compromisso público de açêo imediata. Emoçêo de urgência real (nêo fabricada) combina com empreendedor que sente a concorrência sem conseguir nomear a causa — e o fecho entrega o passo mais simples possível, sem produto envolvido.

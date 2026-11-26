@@ -1,4 +1,4 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: consequência inesperada
 
 ### FALA
@@ -9,7 +9,7 @@ Porque uma tarefa que exigia um profissional e um dia inteiro, hoje qualquer pes
 
 Quando você aprende algo, fica com você. Quando uma máquina aprende, se copia pra milhares de outras no mesmo instante.
 
-Se você continuar adiando pra "quando eu entender melhor", a curva passa e o básico de amanhã já não é o básico de hoje.
+Se você continuar adiando pra "quando eu entender melhor", a curva passa e o básico de amanhê já nêo é o básico de hoje.
 
 Hoje mesmo, abre uma dessas ferramentas de IA e resolve uma tarefa simples do seu dia com ela pela primeira vez, mesmo sem saber tudo.
 
@@ -17,17 +17,17 @@ Comenta aqui: "vou testar hoje" — e marca alguém que também vive adiando iss
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "VOCÊ VAI FICAR PRA TRÁS ATÉ NO BÁSICO".
-RETENÇÃO (miolo): "básico de hoje" com seta, robô entrando em cena.
-PROVA: comparação profissional/um dia vs pessoa/minutos, depois robô replicando em várias telas.
+ATENÇêO (0–2s): "VOCÊ VAI FICAR PRA TRÁS ATÉ NO BÁSICO".
+RETENÇêO (miolo): "básico de hoje" com seta, robô entrando em cena.
+PROVA: comparaçêo profissional/um dia vs pessoa/minutos, depois robô replicando em várias telas.
 ENGAJAMENTO: "comenta VOU TESTAR HOJE e marca alguém".
-CTA (fecho): compromisso público — sem venda, sem produto, só a ação nomeada.
+CTA (fecho): compromisso público — sem venda, sem produto, só a açêo nomeada.
 
 ### IMAGENS
 
-IMAGEM 1 — "ficar pra trás até no básico" [ATENÇÃO]
+IMAGEM 1 — "ficar pra trás até no básico" [ATENÇêO]
 headline: ATÉ O BÁSICO | VAI MUDAR
-hook: o que parece {simples} hoje pode não ser mais simples amanhã.
+hook: o que parece {simples} hoje pode nêo ser mais simples amanhê.
 A person looking at a phone screen with a confused expression, dim indoor light, no text.
 
 IMAGEM 2 — "profissional e um dia vira pessoa e minutos" [PROVA]
@@ -35,7 +35,7 @@ headline: DE UM DIA | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {tempo} cabe agora num intervalo curto.
 Split image: a cluttered professional desk fading into a single glowing laptop, cinematic transition, no text.
 
-IMAGEM 3 — "robô entrando em fábrica, loja, serviço" [RETENÇÃO]
+IMAGEM 3 — "robô entrando em fábrica, loja, serviço" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO DIA A DIA
 hook: depois da mente barata, vem o {corpo} barato entrando em cena.
 A robotic arm on a small factory line, industrial lighting, no text.
@@ -52,7 +52,7 @@ A hand holding a phone with a simple chat interface open, warm light, no text.
 
 IMAGEM 6 — "testa mesmo sem saber tudo" [CTA]
 headline: TESTA HOJE | MESMO SEM SABER TUDO
-hook: fazer isso pela {primeira} vez hoje muda o que você domina amanhã.
+hook: fazer isso pela {primeira} vez hoje muda o que você domina amanhê.
 A person's hands typing on a laptop keyboard, close-up, warm desk light, no text.
 
 IMAGEM 7 — "comenta vou testar hoje e marca alguém" [ENGAJAMENTO/CTA]
@@ -62,4 +62,4 @@ A chalkboard with the words "VOU TESTAR HOJE" being written by a hand, chalk dus
 
 ## ESTRUTURA
 
-Formato: consequência inesperada com direção concreta. Emoção: urgência sóbria, sem culpa. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o básico de amanhã já não é o básico de hoje".
+Formato: consequência inesperada com direçêo concreta. Emoçêo: urgência sóbria, sem culpa. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o básico de amanhê já nêo é o básico de hoje".

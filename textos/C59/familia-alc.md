@@ -2,11 +2,11 @@ Tipo: alcance
 Formato escolhido: pergunta incômoda
 
 ### FALA
-Você já parou pra pensar se a escola do seu filho está preparando ele pra um mundo que já não existe mais? A gente aprendeu que estudar é decorar conteúdo pra passar numa prova, seguir um caminho linear até um emprego fixo. Mas o mundo que está vindo não funciona mais assim. Ele vai premiar quem sabe juntar o que conhece com tecnologia e IA pra criar coisas próprias, não só quem decorou mais rápido. Isso não é sobre colocar seu filho num computador cedo. É sobre mostrar, ainda em casa, que existe um jeito diferente de pensar problema — curiosidade, tecnologia, e resolver algo de verdade. Nenhuma escola tradicional ensina isso hoje. Quem mostra é você.
+Você já parou pra pensar se a escola do seu filho está preparando ele pra um mundo que já nêo existe mais? A gente aprendeu que estudar é decorar conteúdo pra passar numa prova, seguir um caminho linear até um emprego fixo. Mas o mundo que está vindo nêo funciona mais assim. Ele vai premiar quem sabe juntar o que conhece com tecnologia e IA pra criar coisas próprias, nêo só quem decorou mais rápido. Isso nêo é sobre colocar seu filho num computador cedo. É sobre mostrar, ainda em casa, que existe um jeito diferente de pensar problema — curiosidade, tecnologia, e resolver algo de verdade. Nenhuma escola tradicional ensina isso hoje. Quem mostra é você.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Sua escola está preparando seu filho pra um mundo que já não existe mais?
-RETENÇÃO (miolo): estudar hoje ainda é decorar pra prova e seguir um caminho linear
+ATENÇêO (0–2s): Sua escola está preparando seu filho pra um mundo que já nêo existe mais?
+RETENÇêO (miolo): estudar hoje ainda é decorar pra prova e seguir um caminho linear
 PROVA: o mundo que vem premia quem junta conhecimento com tecnologia e IA
 ENGAJAMENTO: nenhuma escola tradicional ensina isso — quem mostra é você, em casa
 CTA (fecho): Comenta: sua escola prepara seu filho pra esse mundo novo?
@@ -22,18 +22,18 @@ headline: DECORAR PRA PROVA | SEGUIR UM CAMINHO SÓ
 hook: o modelo que {ainda domina}
 A single straight hallway with many identical closed doors, symbolic of one linear path, dim light
 
-IMAGEM 3 — "o mundo que está vindo não funciona assim" [virada]
-headline: O MUNDO QUE VEM | NÃO FUNCIONA MAIS ASSIM
+IMAGEM 3 — "o mundo que está vindo nêo funciona assim" [virada]
+headline: O MUNDO QUE VEM | NêO FUNCIONA MAIS ASSIM
 hook: o que muda {sem avisar}
 A worn paper map being replaced by a folded new one on the same table, close up, symbolic change
 
 IMAGEM 4 — "premia quem sabe juntar conhecimento com IA" [prova]
 headline: PREMIA QUEM JUNTA | CONHECIMENTO E TECNOLOGIA
-hook: não quem {decorou mais rápido}
+hook: nêo quem {decorou mais rápido}
 Two puzzle pieces from different sets fitting together unexpectedly, close up, symbolic combination
 
-IMAGEM 5 — "não é sobre computador cedo" [correção]
-headline: NÃO É SOBRE | COMPUTADOR CEDO
+IMAGEM 5 — "nêo é sobre computador cedo" [correçêo]
+headline: NêO É SOBRE | COMPUTADOR CEDO
 hook: é sobre {um jeito de pensar}
 A child's hands building a small cardboard invention on a kitchen table, warm home light
 

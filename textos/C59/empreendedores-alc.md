@@ -2,12 +2,12 @@ Tipo: alcance
 Formato escolhido: mito versus realidade
 
 ### FALA
-Muita gente ainda pensa que só quem sabe programar consegue automatizar o próprio negócio. Isso já foi verdade, não é mais. Hoje um dono de negócio que conhece o próprio processo consegue sentar com alguém que entende de IA e, juntos, construir uma automação sob medida em dias — não em meses, e sem contratar um time inteiro de desenvolvimento. O que faltava antes era caro e demorado: agora é rápido e do tamanho do problema real. O empreendedor não precisa virar programador. Ele entra com o que ninguém mais tem, que é o conhecimento do próprio negócio. Quem constrói o sistema é outra pessoa, especializada nisso. A dupla é que resolve.
+Muita gente ainda pensa que só quem sabe programar consegue automatizar o próprio negócio. Isso já foi verdade, nêo é mais. Hoje um dono de negócio que conhece o próprio processo consegue sentar com alguém que entende de IA e, juntos, construir uma automaçêo sob medida em dias — nêo em meses, e sem contratar um time inteiro de desenvolvimento. O que faltava antes era caro e demorado: agora é rápido e do tamanho do problema real. O empreendedor nêo precisa virar programador. Ele entra com o que ninguém mais tem, que é o conhecimento do próprio negócio. Quem constrói o sistema é outra pessoa, especializada nisso. A dupla é que resolve.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Muita gente ainda acha que só programador automatiza um negócio.
-RETENÇÃO (miolo): isso já foi verdade — hoje o caminho é outro, e mais rápido
-PROVA: automação sob medida em dias, sem contratar um time de desenvolvimento
+ATENÇêO (0–2s): Muita gente ainda acha que só programador automatiza um negócio.
+RETENÇêO (miolo): isso já foi verdade — hoje o caminho é outro, e mais rápido
+PROVA: automaçêo sob medida em dias, sem contratar um time de desenvolvimento
 ENGAJAMENTO: você entra com o que ninguém mais tem — o conhecimento do seu negócio
 CTA (fecho): Marca alguém que ainda acha que precisa aprender a programar pra isso.
 
@@ -17,8 +17,8 @@ headline: SÓ QUEM PROGRAMA | AUTOMATIZA O NEGÓCIO?
 hook: a ideia que já {ficou velha}
 An old dusty computer manual sitting closed on a modern clean desk, contrast between eras, warm light
 
-IMAGEM 2 — "isso já foi verdade, não é mais" [virada]
-headline: JÁ FOI VERDADE | NÃO É MAIS
+IMAGEM 2 — "isso já foi verdade, nêo é mais" [virada]
+headline: JÁ FOI VERDADE | NêO É MAIS
 hook: o que mudou {sem avisar}
 A calendar page being torn off to reveal a blank new one underneath, close up, symbolic change
 
@@ -27,8 +27,8 @@ headline: VOCÊ CONHECE O PROCESSO | ALGUÉM CONSTRÓI COM VOCÊ
 hook: a dupla que {resolve de verdade}
 Two hands from different people shaping the same piece of clay together, close up, collaborative
 
-IMAGEM 4 — "construir uma automação sob medida em dias" [prova]
-headline: EM DIAS | NÃO EM MESES
+IMAGEM 4 — "construir uma automaçêo sob medida em dias" [prova]
+headline: EM DIAS | NêO EM MESES
 hook: o tempo que {encolheu}
 A small hourglass with sand almost finished falling, close up, fast but not rushed, warm light
 
@@ -47,8 +47,8 @@ headline: AGORA É | DO TAMANHO DO PROBLEMA
 hook: nem mais, {nem menos}
 The same toolbox now open with only the exact tools needed laid out neatly, warm light
 
-IMAGEM 8 — "o empreendedor não precisa virar programador" [alívio]
-headline: VOCÊ NÃO PRECISA | VIRAR PROGRAMADOR
+IMAGEM 8 — "o empreendedor nêo precisa virar programador" [alívio]
+headline: VOCÊ NêO PRECISA | VIRAR PROGRAMADOR
 hook: você entra com {o que já sabe}
 A business owner's notebook full of handwritten notes sitting open next to a closed laptop, warm desk light
 

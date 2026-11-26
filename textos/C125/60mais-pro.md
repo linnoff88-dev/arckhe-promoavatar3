@@ -1,8 +1,8 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: consequência inesperada
 
 ### FALA
-Você tem 65 anos e já não sabe decidir nada sem perguntar pra tela primeiro.
+Você tem 65 anos e já nêo sabe decidir nada sem perguntar pra tela primeiro.
 
 Começou pequeno: uma receita, um trajeto, uma dúvida boba.
 
@@ -12,31 +12,31 @@ Devagar, sem perceber, quem decidia era você. Agora é a resposta que aparece p
 
 Isso tem uma consequência que ninguém te avisou: quando você para de decidir, você para de ser quem sempre foi.
 
-O primeiro passo não é parar de usar a tecnologia. É separar um momento do dia, sem tela nenhuma, só pra pensar sozinho, do seu jeito, como você sempre soube fazer.
+O primeiro passo nêo é parar de usar a tecnologia. É separar um momento do dia, sem tela nenhuma, só pra pensar sozinho, do seu jeito, como você sempre soube fazer.
 
 Faz um compromisso agora: escolhe um horário fixo, hoje, pra pensar sem ajuda de ninguém. E comenta aqui o horário que você escolheu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): 65 anos e não decide mais sem a tela
-RETENÇÃO (miolo): começou pequeno, virou remédio, dinheiro, família
+ATENÇêO (0–2s): 65 anos e nêo decide mais sem a tela
+RETENÇêO (miolo): começou pequeno, virou remédio, dinheiro, família
 PROVA: quando para de decidir, para de ser quem sempre foi
 ENGAJAMENTO: escolhe um horário fixo hoje pra pensar sozinho
 CTA (fecho): comenta o horário que você escolheu
 
 ### IMAGENS
 IMAGEM 1 — "Você tem 65 anos e" [medo de ficar pra trás]
-headline: 65 ANOS | E QUEM DECIDE JÁ NÃO É VOCÊ?
+headline: 65 ANOS | E QUEM DECIDE JÁ NêO É VOCÊ?
 hook: começou com uma {receita}, terminou decidindo tudo
 An elderly person's reflection in a dark phone screen instead of a mirror, bathroom setting, cold light, unsettling substitution
 
 IMAGEM 2 — "uma receita um trajeto uma" [pertencimento]
 headline: COMEÇOU PEQUENO | UMA PERGUNTA BOBA
-hook: ninguém percebe a {primeira} vez que entrega uma decisão
+hook: ninguém percebe a {primeira} vez que entrega uma decisêo
 A single footprint in wet sand starting to be erased by an incoming wave, early stage, warning tone
 
 IMAGEM 3 — "o remédio que você toma" [medo de ficar pra trás]
 headline: DEPOIS VEIO | O REMÉDIO, O DINHEIRO
-hook: a decisão que você terceirizou hoje pesa em {saúde}
+hook: a decisêo que você terceirizou hoje pesa em {saúde}
 A pill organizer box next to a glowing phone screen, the box's compartments half empty as if decisions were skipped, dim light
 
 IMAGEM 4 — "quem decidia era você agora" [orgulho ferido]
@@ -60,4 +60,4 @@ hook: qual {horário} vira o seu momento de pensar sozinho?
 A blank page of an open notebook on a table with a pen resting across it, soft morning light, ready to be filled, no text visible
 
 ### ESTRUTURA
-Gancho na perda do que já é seu (65 anos e já não decide sem a tela) expõe uma erosão silenciosa. Retenção reconhece o desconforto real — a escalada de pequenas decisões terceirizadas até remédio e família — e entrega a consequência nomeada. Engajamento é compromisso público (escolher e comentar um horário). Fecho repetível: a virada "parar de decidir é parar de ser quem você sempre foi" funciona como frase que se repete.
+Gancho na perda do que já é seu (65 anos e já nêo decide sem a tela) expõe uma erosêo silenciosa. Retençêo reconhece o desconforto real — a escalada de pequenas decisões terceirizadas até remédio e família — e entrega a consequência nomeada. Engajamento é compromisso público (escolher e comentar um horário). Fecho repetível: a virada "parar de decidir é parar de ser quem você sempre foi" funciona como frase que se repete.

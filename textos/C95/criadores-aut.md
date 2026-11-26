@@ -1,15 +1,15 @@
 Tipo: autoridade (-aut)
-Formato escolhido: opinião contrária
+Formato escolhido: opiniêo contrária
 
 ### FALA
 
-Parar de pagar a ferramenta cara não é economia. É sinal de que você amadureceu.
+Parar de pagar a ferramenta cara nêo é economia. É sinal de que você amadureceu.
 
-Todo criador começa comprando solução pronta pra cada etapa: uma pra roteiro, outra pra corte, outra pra thumbnail. Cada mês, mais uma assinatura.
+Todo criador começa comprando soluçêo pronta pra cada etapa: uma pra roteiro, outra pra corte, outra pra thumbnail. Cada mês, mais uma assinatura.
 
 Quem realmente entende o próprio processo faz diferente: monta um agente que puxa o roteiro, decide o corte e organiza a postagem — sozinho, no seu ritmo, sem depender de dez painéis separados.
 
-Isso não é sobre gastar menos. É sobre parar de alugar pedaços do seu trabalho e passar a ser dono da linha inteira.
+Isso nêo é sobre gastar menos. É sobre parar de alugar pedaços do seu trabalho e passar a ser dono da linha inteira.
 
 Se você ainda tem mais de três assinaturas rodando pra postar um vídeo, se classifica: dono do processo ou refém dele?
 
@@ -19,20 +19,20 @@ Ferramenta cara resolve um sintoma. Sistema próprio resolve a causa.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "PARAR DE PAGAR A FERRAMENTA | NÃO É ECONOMIA"
-RETENÇÃO (miolo): abre com a afirmação contrária (cancelar não é economia) e só fecha o sentido quando explica que é sobre virar dono do processo, não gastar menos.
+ATENÇêO (0–2s): "PARAR DE PAGAR A FERRAMENTA | NêO É ECONOMIA"
+RETENÇêO (miolo): abre com a afirmaçêo contrária (cancelar nêo é economia) e só fecha o sentido quando explica que é sobre virar dono do processo, nêo gastar menos.
 PROVA: um painel de várias assinaturas separadas encolhendo até virar um único fluxo automatizado, no mesmo quadro.
-ENGAJAMENTO: auto-classificação — comentar "dono" ou "refém" do próprio processo.
+ENGAJAMENTO: auto-classificaçêo — comentar "dono" ou "refém" do próprio processo.
 CTA (fecho): "Comenta dono ou refém aqui embaixo."
 
 ### IMAGENS
 
 IMAGEM 1 — "Parar de pagar a ferramenta cara" [orgulho]
-headline: PARAR DE PAGAR A FERRAMENTA | NÃO É ECONOMIA
-hook: cancelar a assinatura é sinal de {maturidade}, não de corte de custo
+headline: PARAR DE PAGAR A FERRAMENTA | NêO É ECONOMIA
+hook: cancelar a assinatura é sinal de {maturidade}, nêo de corte de custo
 prompt: a stack of subscription credit cards fanned out on a desk with one card being physically removed and set aside, the remaining cards neatly organized, moody directional light, photorealistic close-up, no visible logos or text, no dollar icons
 
-IMAGEM 2 — "Todo criador começa comprando solução pronta" [orgulho]
+IMAGEM 2 — "Todo criador começa comprando soluçêo pronta" [orgulho]
 headline: TODA ETAPA VIRA | UMA ASSINATURA NOVA
 hook: uma ferramenta pra roteiro, outra pro corte — {fragmentado}
 prompt: a cluttered desktop monitor showing many separate browser tabs open side by side represented as physical index cards pinned to a corkboard in a chaotic pattern, warm office lighting, photorealistic, no legible text on cards, no app logos
@@ -42,8 +42,8 @@ headline: UM SISTEMA PRÓPRIO | SUBSTITUI DEZ PAINÉIS
 hook: o roteiro, o corte e a postagem saem de {um só lugar}
 prompt: the same corkboard from before but now consolidated into a single clean flowchart drawn on one large sheet of paper with connected arrows, a hand pinning the final card into place, cinematic light, photorealistic, no readable text, no futuristic HUD
 
-IMAGEM 4 — "Não é sobre gastar menos" [orgulho]
-headline: NÃO É GASTAR MENOS | É SER DONO DA LINHA INTEIRA
+IMAGEM 4 — "Nêo é sobre gastar menos" [orgulho]
+headline: NêO É GASTAR MENOS | É SER DONO DA LINHA INTEIRA
 hook: alugar pedaços do trabalho custa mais que {construir o próprio}
 prompt: a rented storage unit door half open showing scattered boxes, contrasted with a small home workshop shelf fully organized with labeled tools, split composition, photorealistic, no text on boxes or labels, no glowing effects
 
@@ -59,4 +59,4 @@ prompt: a smartphone resting on a desk with a blank comment input field visible 
 
 ### ESTRUTURA
 
-Emoção: orgulho de assumir controle do próprio processo em vez de depender de ferramentas avulsas. Retenção: a afirmação contrária ("cancelar não é economia") só se explica depois, como virada de dono vs refém. Engajamento: auto-classificação comentando "dono" ou "refém" — diferente da escolha binária falada do -alc e da marcação do -pro.
+Emoçêo: orgulho de assumir controle do próprio processo em vez de depender de ferramentas avulsas. Retençêo: a afirmaçêo contrária ("cancelar nêo é economia") só se explica depois, como virada de dono vs refém. Engajamento: auto-classificaçêo comentando "dono" ou "refém" — diferente da escolha binária falada do -alc e da marcaçêo do -pro.

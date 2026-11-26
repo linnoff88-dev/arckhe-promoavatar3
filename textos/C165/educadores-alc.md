@@ -1,19 +1,19 @@
 Tipo: alcance
-Formato escolhido: revelação de identidade trocada
+Formato escolhido: revelaçêo de identidade trocada
 
 ### FALA
 Seu aluno usa IA melhor que você. Tudo bem.
-Só que a competência que importa agora não é essa.
-É dirigir sistemas de IA, não só saber pedir coisa pra ela.
+Só que a competência que importa agora nêo é essa.
+É dirigir sistemas de IA, nêo só saber pedir coisa pra ela.
 Isso quase ninguém tá ensinando ainda — nem quem usa bem.
 Imagina virar quem forma essa competência, em vez de quem fiscaliza cola.
-Comenta: seus alunos usam IA melhor que você, ou vocês ainda estão empatados?
+Comenta: seus alunos usam IA melhor que você, ou vocês ainda estêo empatados?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): SEU ALUNO USA IA MELHOR QUE VOCÊ
-RETENÇÃO (miolo): a competência que importa não é usar — é dirigir sistemas de IA
+ATENÇêO (0-2s): SEU ALUNO USA IA MELHOR QUE VOCÊ
+RETENÇêO (miolo): a competência que importa nêo é usar — é dirigir sistemas de IA
 PROVA: quase ninguém ensina isso ainda, nem quem usa bem
-ENGAJAMENTO: vocês estão empatados ou ele já passou você?
+ENGAJAMENTO: vocês estêo empatados ou ele já passou você?
 CTA (fecho): comenta aqui embaixo
 
 ### IMAGENS
@@ -23,12 +23,12 @@ hook: o {aluno} resolveu em segundos o que você levaria a noite inteira pra mon
 A cluttered teacher desk at night with an untouched stack of ungraded papers, a single desk lamp on, chair empty.
 
 IMAGEM 2 — "tudo bem" [alívio inesperado]
-headline: ISSO NÃO É | O PROBLEMA
-hook: o que separa quem usa do quem {dirige} não é velocidade, é outra coisa
+headline: ISSO NêO É | O PROBLEMA
+hook: o que separa quem usa do quem {dirige} nêo é velocidade, é outra coisa
 A calm empty classroom at dusk, chairs neatly stacked, soft light through windows, no tension in the frame.
 
-IMAGEM 3 — "dirigir sistemas, não usar" [virada de eixo]
-headline: DIRIGIR | NÃO É PEDIR
+IMAGEM 3 — "dirigir sistemas, nêo usar" [virada de eixo]
+headline: DIRIGIR | NêO É PEDIR
 hook: entre pedir uma resposta e montar um {processo} que responde sozinho tem um salto
 A large blank wall-mounted board with a few scattered sticky notes not yet organized into any diagram, empty office.
 
@@ -43,6 +43,6 @@ hook: trocar o papel de vigiar cola pelo de ensinar a {competência} nova
 A worn wooden desk with an open notebook and pen mid-page, handwriting visible only as texture, warm lamp light.
 
 ### ESTRUTURA
-Gatilho emocional: constrangimento revertido — ser ultrapassado pelo aluno vira ponto de partida pra nova função, não motivo de vergonha.
-Retenção: nomeia a competência nova (dirigir vs usar) mas não explica como ensinar isso, deixando a curiosidade aberta.
-Engajamento: pergunta de auto-avaliação sobre a corrida com o próprio aluno.
+Gatilho emocional: constrangimento revertido — ser ultrapassado pelo aluno vira ponto de partida pra nova funçêo, nêo motivo de vergonha.
+Retençêo: nomeia a competência nova (dirigir vs usar) mas nêo explica como ensinar isso, deixando a curiosidade aberta.
+Engajamento: pergunta de auto-avaliaçêo sobre a corrida com o próprio aluno.

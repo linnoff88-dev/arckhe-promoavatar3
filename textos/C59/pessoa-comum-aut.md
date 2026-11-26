@@ -2,12 +2,12 @@ Tipo: autoridade
 Formato escolhido: passo a passo curto
 
 ### FALA
-A maioria usa IA do jeito preguiçoso: pergunta besteira, pede piada, pede resumo de mensagem que já tinha lido. Dá pra fazer muito mais com um truque simples. Em vez de perguntar qualquer coisa solta, descreva um problema real da sua rotina em três partes: o que te incomoda, com que frequência acontece, e o que você gostaria que saísse pronto no final. Por exemplo: organizar recibo toda semana, responder a mesma pergunta de gente diferente, escrever a mesma mensagem trocando só o nome. Quando você descreve assim, a IA para de ser bicho de sete cabeças e vira ferramenta de verdade — e um especialista em tecnologia consegue transformar essa descrição numa automação, com você do lado dizendo o que serve e o que não serve. O princípio é este: pergunta vaga dá resposta vaga; problema descrito com clareza vira solução.
+A maioria usa IA do jeito preguiçoso: pergunta besteira, pede piada, pede resumo de mensagem que já tinha lido. Dá pra fazer muito mais com um truque simples. Em vez de perguntar qualquer coisa solta, descreva um problema real da sua rotina em três partes: o que te incomoda, com que frequência acontece, e o que você gostaria que saísse pronto no final. Por exemplo: organizar recibo toda semana, responder a mesma pergunta de gente diferente, escrever a mesma mensagem trocando só o nome. Quando você descreve assim, a IA para de ser bicho de sete cabeças e vira ferramenta de verdade — e um especialista em tecnologia consegue transformar essa descriçêo numa automaçêo, com você do lado dizendo o que serve e o que nêo serve. O princípio é este: pergunta vaga dá resposta vaga; problema descrito com clareza vira soluçêo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): A maioria usa IA do jeito preguiçoso — dá pra fazer muito mais.
-RETENÇÃO (miolo): descreva seu problema em três partes e veja a diferença
-PROVA: organizar recibo, responder a mesma pergunta, escrever a mesma mensagem — tudo vira automação
+ATENÇêO (0–2s): A maioria usa IA do jeito preguiçoso — dá pra fazer muito mais.
+RETENÇêO (miolo): descreva seu problema em três partes e veja a diferença
+PROVA: organizar recibo, responder a mesma pergunta, escrever a mesma mensagem — tudo vira automaçêo
 ENGAJAMENTO: qual desses três você faz toda semana sem perceber?
 CTA (fecho): Salva esse vídeo e testa hoje.
 
@@ -34,7 +34,7 @@ A small pile of paper receipts spilling out of a half-open drawer, everyday clut
 
 IMAGEM 5 — "responder a mesma pergunta de gente diferente" [exemplo]
 headline: A MESMA PERGUNTA | DE GENTE DIFERENTE
-hook: o {padrão} escondido
+hook: o {padrêo} escondido
 Several identical folded notes scattered across a table, same shape repeated, top-down shot
 
 IMAGEM 6 — "a IA para de ser bicho de sete cabeças" [virada]
@@ -44,7 +44,7 @@ A tangled ball of string beside the same string neatly wound into a spool, befor
 
 IMAGEM 7 — "o princípio" [síntese]
 headline: PERGUNTA VAGA | RESPOSTA VAGA
-hook: problema claro {vira solução}
+hook: problema claro {vira soluçêo}
 A single key resting exactly inside its matching lock, close up, warm light
 
 ## ESTRUTURA

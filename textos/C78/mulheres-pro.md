@@ -1,12 +1,12 @@
 Tipo: pro
-Formato escolhido: consequência de não agir → primeiro passo
+Formato escolhido: consequência de nêo agir → primeiro passo
 
 ### FALA
-Se você não decidir agora o que fazer com o tempo que a tecnologia promete devolver, outra tarefa vai ocupar esse espaço sozinha. O Tesla Optimus está aprendendo a fazer exatamente a tarefa que sobrecarrega a jornada dupla — vendo vídeo, e essa lição se espalha pra outros robôs em escala. Mas se ninguém escolher conscientemente o que fazer com o tempo liberado, ele desaparece do mesmo jeito, só que sem culpa nenhuma pra colocar em cima. Então hoje, escolha uma coisa pequena que só você faria se tivesse uma hora livre, e escreva ela agora, antes que a rotina preencha o espaço de novo. Não é sobre esperar o robô chegar. É sobre praticar escolher, já, o que fazer com o tempo que aparecer. Comenta aqui: qual foi a coisa que você escreveu?
+Se você nêo decidir agora o que fazer com o tempo que a tecnologia promete devolver, outra tarefa vai ocupar esse espaço sozinha. O Tesla Optimus está aprendendo a fazer exatamente a tarefa que sobrecarrega a jornada dupla — vendo vídeo, e essa liçêo se espalha pra outros robôs em escala. Mas se ninguém escolher conscientemente o que fazer com o tempo liberado, ele desaparece do mesmo jeito, só que sem culpa nenhuma pra colocar em cima. Entêo hoje, escolha uma coisa pequena que só você faria se tivesse uma hora livre, e escreva ela agora, antes que a rotina preencha o espaço de novo. Nêo é sobre esperar o robô chegar. É sobre praticar escolher, já, o que fazer com o tempo que aparecer. Comenta aqui: qual foi a coisa que você escreveu?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Se você não decidir agora, outra tarefa ocupa o tempo livre sozinha.
-RETENÇÃO (miolo): consequência de não escolher conscientemente o uso do tempo devolvido
+ATENÇêO (0-2s): Se você nêo decidir agora, outra tarefa ocupa o tempo livre sozinha.
+RETENÇêO (miolo): consequência de nêo escolher conscientemente o uso do tempo devolvido
 PROVA: aprendizado por vídeo compartilhado entre robôs tornando a tarefa dispensável em escala
 ENGAJAMENTO: compromisso público — comentar a coisa escrita
 CTA (fecho): Hoje, escreva uma coisa que só você faria com uma hora livre, antes que a rotina a ocupe.
@@ -22,7 +22,7 @@ headline: A TAREFA | QUE SOBRECARREGA
 hook: o peso que {some} com o robô
 Household objects arranged neatly — dishes, laundry — no person present
 
-IMAGEM 3 — "lição se espalha em escala" [prova]
+IMAGEM 3 — "liçêo se espalha em escala" [prova]
 headline: ESPALHA | EM ESCALA
 hook: o aprendizado que {chega} em todo lugar junto
 Illustration of one glowing node connecting simultaneously to several identical nodes
@@ -53,9 +53,9 @@ hook: a resposta que {só você} tem
 An empty warm-lit table with a blank card, inviting an answer
 
 ## ESTRUTURA
-5 primeiras frases candidatas: 1) Se você não decidir agora, outra tarefa ocupa o tempo livre sozinha. 2) O tempo que a tecnologia promete devolver pode sumir do mesmo jeito. 3) Existe uma consequência real de não escolher o que fazer com o tempo liberado. 4) Antes que a rotina preencha o espaço de novo, escolha uma coisa pequena. 5) Praticar escolher agora é o primeiro passo pra autonomia de verdade.
-Frase escolhida e por quê: a primeira — nomeia diretamente o risco de inação (tempo devolvido sumindo do mesmo jeito), ligando ao CTA de escrever a escolha.
-Emoção-gatilho: alívio negado / jornada dupla
+5 primeiras frases candidatas: 1) Se você nêo decidir agora, outra tarefa ocupa o tempo livre sozinha. 2) O tempo que a tecnologia promete devolver pode sumir do mesmo jeito. 3) Existe uma consequência real de nêo escolher o que fazer com o tempo liberado. 4) Antes que a rotina preencha o espaço de novo, escolha uma coisa pequena. 5) Praticar escolher agora é o primeiro passo pra autonomia de verdade.
+Frase escolhida e por quê: a primeira — nomeia diretamente o risco de inaçêo (tempo devolvido sumindo do mesmo jeito), ligando ao CTA de escrever a escolha.
+Emoçêo-gatilho: alívio negado / jornada dupla
 Pessoa concreta / cena: mulher escrevendo uma coisa pequena que faria com uma hora livre, antes que a rotina ocupe o espaço
 Engajamento escolhido: compromisso público (comentar a coisa escrita)
-Frase final repetível: não é esperar o robô chegar, é praticar escolher, já, o que fazer com o tempo que aparecer.
+Frase final repetível: nêo é esperar o robô chegar, é praticar escolher, já, o que fazer com o tempo que aparecer.

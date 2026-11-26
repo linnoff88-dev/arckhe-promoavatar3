@@ -8,12 +8,12 @@ Dois: ajuda ele a escrever isso em ordem, do começo ao resultado.
 Três: mostra pra IA esse passo a passo, e vê o que ela faz com ele.
 Quatro: os dois juntos avaliam se o resultado ficou bom de verdade.
 Cinco: repetem isso com uma matéria nova a cada semana.
-O princípio: não é sobre saber mexer na ferramenta, é sobre saber organizar o pensamento.
+O princípio: nêo é sobre saber mexer na ferramenta, é sobre saber organizar o pensamento.
 Segue esse perfil pra ver mais formas de aplicar isso em casa.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): ORIENTAR SEU FILHO SEM ENTENDER DE TECNOLOGIA
-RETENÇÃO (miolo): o pai não precisa saber a ferramenta, precisa ajudar a organizar o pensamento
+ATENÇêO (0-2s): ORIENTAR SEU FILHO SEM ENTENDER DE TECNOLOGIA
+RETENÇêO (miolo): o pai nêo precisa saber a ferramenta, precisa ajudar a organizar o pensamento
 PROVA: uma tarefa escolar virando 5 passos feitos junto com o filho
 ENGAJAMENTO: comenta com qual matéria você faria esse exercício primeiro
 CTA (fecho): segue esse perfil pra ver mais formas
@@ -21,10 +21,10 @@ CTA (fecho): segue esse perfil pra ver mais formas
 ### IMAGENS
 IMAGEM 1 — "passo a passo pra orientar seu filho" [autoridade]
 headline: ORIENTAR SEM ENTENDER DE TELA
-hook: não é sobre {ferramenta}, é sobre organizar o pensamento
+hook: nêo é sobre {ferramenta}, é sobre organizar o pensamento
 A parent and child sitting together at a kitchen table, both looking at the same notebook, tablet closed beside them.
 
-IMAGEM 2 — "ajuda ele a escrever isso em ordem" [demonstração]
+IMAGEM 2 — "ajuda ele a escrever isso em ordem" [demonstraçêo]
 headline: PASSO 2 | DO COMEÇO AO RESULTADO
 hook: {conhecimento} de criança organizado em ordem vira processo de verdade
 A child's handwriting listing numbered steps to solve a simple problem, crayon nearby, warm light.
@@ -36,5 +36,5 @@ A parent's hand and a child's hand each holding a pencil, both pointing to the s
 
 ### ESTRUTURA
 Gatilho emocional: alívio negado — tira o peso de "precisar entender de tecnologia" dos pais.
-Retenção: passos aplicáveis literalmente em casa, sem jargão técnico.
-Engajamento: convite pra continuar aplicando (seguir perfil) mais auto-classificação da matéria.
+Retençêo: passos aplicáveis literalmente em casa, sem jargêo técnico.
+Engajamento: convite pra continuar aplicando (seguir perfil) mais auto-classificaçêo da matéria.

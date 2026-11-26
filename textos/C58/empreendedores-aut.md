@@ -2,13 +2,13 @@ Tipo: autoridade
 Formato escolhido: cálculo prático
 
 ### FALA
-Aqui vai uma conta rápida pra qualquer dono de negócio fazer antes de contratar mais uma ferramenta pronta. Pegue um processo manual do seu negócio — atendimento, orçamento, cadastro, o que for — e multiplique o tempo que ele consome por semana pelo custo da hora de quem faz. Esse número é o que o processo custa hoje, sem contar erro e retrabalho. Agora pergunte: esse processo segue sempre a mesma lógica, com pequenas variações? Se sim, ele é candidato direto a virar uma automação simples, construída com quem entende de IA a partir do que você já sabe do seu negócio. Você não precisa comprar um sistema genérico que resolve mais do que você precisa e custa mais do que devia. Precisa de uma primeira versão, sob medida, resolvendo esse processo específico. A regra: automatize o que se repete com lógica fixa, não o que exige julgamento seu.
+Aqui vai uma conta rápida pra qualquer dono de negócio fazer antes de contratar mais uma ferramenta pronta. Pegue um processo manual do seu negócio — atendimento, orçamento, cadastro, o que for — e multiplique o tempo que ele consome por semana pelo custo da hora de quem faz. Esse número é o que o processo custa hoje, sem contar erro e retrabalho. Agora pergunte: esse processo segue sempre a mesma lógica, com pequenas variações? Se sim, ele é candidato direto a virar uma automaçêo simples, construída com quem entende de IA a partir do que você já sabe do seu negócio. Você nêo precisa comprar um sistema genérico que resolve mais do que você precisa e custa mais do que devia. Precisa de uma primeira versêo, sob medida, resolvendo esse processo específico. A regra: automatize o que se repete com lógica fixa, nêo o que exige julgamento seu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Uma conta rápida antes de contratar mais uma ferramenta pronta.
-RETENÇÃO (miolo): tempo do processo x custo da hora revela o gasto real
-PROVA: processo com lógica fixa e repetida é candidato direto a automação
-ENGAJAMENTO: automatize o que se repete com lógica fixa, não o que exige julgamento
+ATENÇêO (0–2s): Uma conta rápida antes de contratar mais uma ferramenta pronta.
+RETENÇêO (miolo): tempo do processo x custo da hora revela o gasto real
+PROVA: processo com lógica fixa e repetida é candidato direto a automaçêo
+ENGAJAMENTO: automatize o que se repete com lógica fixa, nêo o que exige julgamento
 CTA (fecho): Salva esse vídeo e faz a conta com seu processo mais chato.
 
 ## IMAGENS
@@ -33,17 +33,17 @@ hook: pequenas variações, {mesma estrutura}
 Several nearly identical order forms fanned out on a table, subtle differences only, close up
 
 IMAGEM 5 — "candidato direto a virar" [mecânica]
-headline: CANDIDATO DIRETO | A UMA AUTOMAÇÃO SIMPLES
+headline: CANDIDATO DIRETO | A UMA AUTOMAÇêO SIMPLES
 hook: construída a partir do que {você já sabe}
 A small gear being fitted precisely into a simple mechanism, macro shot, satisfying engineering visual
 
-IMAGEM 6 — "você não precisa comprar um sistema genérico" [alívio]
-headline: NÃO UM SISTEMA GENÉRICO | QUE CUSTA MAIS DO QUE DEVIA
-hook: precisa de {uma primeira versão} sob medida
+IMAGEM 6 — "você nêo precisa comprar um sistema genérico" [alívio]
+headline: NêO UM SISTEMA GENÉRICO | QUE CUSTA MAIS DO QUE DEVIA
+hook: precisa de {uma primeira versêo} sob medida
 A tailored suit jacket on a mannequin next to an oversized generic one, size contrast, clean studio light
 
 IMAGEM 7 — "a regra" [síntese]
-headline: AUTOMATIZE A LÓGICA FIXA | NÃO O JULGAMENTO
+headline: AUTOMATIZE A LÓGICA FIXA | NêO O JULGAMENTO
 hook: a linha que separa {o que automatizar}
 A single ruler drawing a clean straight line on paper, precise and deliberate, no text
 
@@ -53,4 +53,4 @@ hook: o primeiro número que vale {calcular}
 A bookmark placed inside an open notebook at a specific page, warm reading light, close up
 
 ## ESTRUTURA
-Cálculo prático: autoridade construída por uma fórmula simples e replicável (tempo x custo da hora, mais teste de lógica fixa) que qualquer dono de negócio pode aplicar sozinho. Fecha em regra memorável e CTA de salvar — diferente do -alc (fica na provocação do custo escondido, sem ensinar o cálculo) e do -pro (nomeia a trilha como solução comercial).
+Cálculo prático: autoridade construída por uma fórmula simples e replicável (tempo x custo da hora, mais teste de lógica fixa) que qualquer dono de negócio pode aplicar sozinho. Fecha em regra memorável e CTA de salvar — diferente do -alc (fica na provocaçêo do custo escondido, sem ensinar o cálculo) e do -pro (nomeia a trilha como soluçêo comercial).

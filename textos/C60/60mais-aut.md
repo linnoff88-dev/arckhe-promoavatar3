@@ -2,11 +2,11 @@ Tipo: autoridade
 Formato escolhido: passo a passo demonstrável
 
 ### FALA
-Vou te mostrar o caminho que separa quem vai perder espaço pra IA de quem vai usar a IA a favor — mesmo depois dos sessenta. Primeiro passo: identifique o que mais toma tempo, custa caro ou se repete no seu trabalho. Você sabe disso de cor, porque viveu isso por décadas. Segundo passo: junte esse conhecimento com alguém que entende de tecnologia — você não precisa aprender a programar, precisa saber explicar o problema. Terceiro passo: essas tarefas repetitivas viram automação, viram sistema. Quarto passo: use essa tecnologia dentro do que você já faz — não pra vender pra outros, pra melhorar o seu próprio serviço. O resultado: o mesmo trabalho, ou melhor, com muito menos esforço. A regra é essa: quem conhece o problema de dentro sempre vai valer mais que quem só conhece a ferramenta. Guarda esse caminho.
+Vou te mostrar o caminho que separa quem vai perder espaço pra IA de quem vai usar a IA a favor — mesmo depois dos sessenta. Primeiro passo: identifique o que mais toma tempo, custa caro ou se repete no seu trabalho. Você sabe disso de cor, porque viveu isso por décadas. Segundo passo: junte esse conhecimento com alguém que entende de tecnologia — você nêo precisa aprender a programar, precisa saber explicar o problema. Terceiro passo: essas tarefas repetitivas viram automaçêo, viram sistema. Quarto passo: use essa tecnologia dentro do que você já faz — nêo pra vender pra outros, pra melhorar o seu próprio serviço. O resultado: o mesmo trabalho, ou melhor, com muito menos esforço. A regra é essa: quem conhece o problema de dentro sempre vai valer mais que quem só conhece a ferramenta. Guarda esse caminho.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): O caminho que separa quem perde espaço pra IA de quem usa a IA a favor.
-RETENÇÃO (miolo): identificar, juntar conhecimento, automatizar, usar por dentro
+ATENÇêO (0–2s): O caminho que separa quem perde espaço pra IA de quem usa a IA a favor.
+RETENÇêO (miolo): identificar, juntar conhecimento, automatizar, usar por dentro
 PROVA: você sabe de cor o que toma tempo — viveu isso por décadas
 ENGAJAMENTO: o mesmo trabalho, ou melhor, com muito menos esforço
 CTA (fecho): Guarda esse caminho.
@@ -24,17 +24,17 @@ A wall calendar showing the same task circled in the same time slot across sever
 
 IMAGEM 3 — "junte esse conhecimento com alguém" [ensino 2]
 headline: PASSO 2 | JUNTE COM QUEM ENTENDE DE TECNOLOGIA
-hook: você não programa, você {explica o problema}
+hook: você nêo programa, você {explica o problema}
 Two hands assembling puzzle pieces together on a wooden table, collaborative framing, soft light, no faces visible
 
-IMAGEM 4 — "essas tarefas repetitivas viram automação" [ensino 3]
+IMAGEM 4 — "essas tarefas repetitivas viram automaçêo" [ensino 3]
 headline: PASSO 3 | A TAREFA REPETITIVA | VIRA SISTEMA
-hook: o que se repete pode {virar automação}
+hook: o que se repete pode {virar automaçêo}
 A single gear mechanism connected to a simple lever on a wooden workbench, mid motion, no readable text
 
 IMAGEM 5 — "use essa tecnologia dentro do que já faz" [ensino 4]
 headline: PASSO 4 | USE POR DENTRO | DO SEU PRÓPRIO SERVIÇO
-hook: não pra vender, pra {melhorar}
+hook: nêo pra vender, pra {melhorar}
 An open window with warm daylight over a tidy workbench where old and new tools sit side by side, no people
 
 IMAGEM 6 — "o resultado: o mesmo trabalho" [mecânica]
@@ -53,4 +53,4 @@ hook: o próximo passo é {o primeiro}
 A bookmark placed inside an open notebook marking a specific page, close up, warm reading light
 
 ## ESTRUTURA
-Passo a passo demonstrável: autoridade construída ao ensinar os cinco passos do caminho (identificar, juntar, transformar, usar por dentro, entregar melhor), sem declarar experiência — o método é a prova. Termina em regra fixa e CTA de guardar, diferente do -alc (que reenquadra crença sem ensinar mecânica) e do -pro (que nomeia a trilha como solução comercial).
+Passo a passo demonstrável: autoridade construída ao ensinar os cinco passos do caminho (identificar, juntar, transformar, usar por dentro, entregar melhor), sem declarar experiência — o método é a prova. Termina em regra fixa e CTA de guardar, diferente do -alc (que reenquadra crença sem ensinar mecânica) e do -pro (que nomeia a trilha como soluçêo comercial).

@@ -1,18 +1,18 @@
-Tipo: direção
-Formato escolhido: consequência de não agir + medo de ficar pra trás
+Tipo: direçêo
+Formato escolhido: consequência de nêo agir + medo de ficar pra trás
 
 ### FALA
 Você, daqui a 2 anos, travado numa tarefa simples.
 E você ainda travado na primeira pergunta.
-A dor não é não saber IA. É continuar usando do jeito preguiçoso enquanto isso vira o básico de todo mundo.
+A dor nêo é nêo saber IA. É continuar usando do jeito preguiçoso enquanto isso vira o básico de todo mundo.
 Aí quando perceber, o buraco vai estar maior do que parece hoje.
-O primeiro passo não é curso, não é ferramenta nova. É hoje mesmo abrir um chat de IA e pedir pra ela te explicar um problema real seu — não um teste, um problema de verdade.
+O primeiro passo nêo é curso, nêo é ferramenta nova. É hoje mesmo abrir um chat de IA e pedir pra ela te explicar um problema real seu — nêo um teste, um problema de verdade.
 Faz isso e comenta aqui "feito" quando terminar.
 Quem fizer isso hoje, em 2 anos vai olhar pra trás diferente de quem adiou.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): DAQUI A 2 ANOS, TODO MUNDO NA SUA FRENTE
-RETENÇÃO (miolo): a dor não é não saber, é continuar preguiçoso
+ATENÇêO (0-2s): DAQUI A 2 ANOS, TODO MUNDO NA SUA FRENTE
+RETENÇêO (miolo): a dor nêo é nêo saber, é continuar preguiçoso
 PROVA: a cena do buraco crescendo com o tempo
 ENGAJAMENTO: abre um chat de IA agora com um problema real seu
 CTA (fecho): comenta "feito" quando terminar
@@ -28,8 +28,8 @@ headline: OS OUTROS JÁ RESOLVERAM
 hook: o tempo que sobra vira {vantagem} de alguém
 A stopwatch on a table showing a very short elapsed time next to a finished, neatly stacked set of papers — contrasted with an identical stopwatch further away still running with an empty desk.
 
-IMAGEM 3 — "A dor não é não saber" [orgulho ferido auto-dirigido]
-headline: O PROBLEMA NÃO É NÃO SABER
+IMAGEM 3 — "A dor nêo é nêo saber" [orgulho ferido auto-dirigido]
+headline: O PROBLEMA NêO É NêO SABER
 hook: é continuar no {jeito fácil}
 A well-worn path of footprints in dirt that loops in a tight small circle instead of moving forward — visual of repeated shallow effort going nowhere.
 
@@ -49,4 +49,4 @@ hook: e vai ver quem começou {hoje}
 Two identical rearview mirrors mounted side by side, one reflecting a clear open road, the other reflecting a road full of obstacles — same vehicle, same moment, different path taken.
 
 ### ESTRUTURA
-Projeta a consequência concreta de adiar (cena do buraco crescendo), nomeia o primeiro passo real e pequeno, fecha com compromisso público via comentário — sem produto, só ação imediata.
+Projeta a consequência concreta de adiar (cena do buraco crescendo), nomeia o primeiro passo real e pequeno, fecha com compromisso público via comentário — sem produto, só açêo imediata.

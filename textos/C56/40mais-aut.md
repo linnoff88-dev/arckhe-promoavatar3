@@ -2,18 +2,18 @@ Tipo: autoridade
 Formato escolhido: bastidor de sistema
 
 ### FALA
-Você acha que constância é acordar cedo e ter disciplina. Não é. Constância é ter um sistema que produz mesmo quando você não tem tempo. Deixa eu te mostrar um: o Inemaccbot. Ele é um robô que gera vídeo e postagem sozinho, rodando por trás, sem você abrir editor nenhum. Eu deixo ele funcionando e ele entrega o conteúdo pronto pra postar, dia após dia. É isso que separa quem posta uma vez por semana de quem aparece todo dia: não é força de vontade, é ter a máquina fazendo a parte repetitiva enquanto você só entra com a experiência que você já tem. O Inemaccbot está grátis lá no inema.club, é só baixar. Salva esse vídeo pra não perder o link depois. O princípio fica: quem terceiriza a repetição pra um sistema é quem sobra energia pra pensar. Quem faz tudo na mão é quem some primeiro.
+Você acha que constância é acordar cedo e ter disciplina. Nêo é. Constância é ter um sistema que produz mesmo quando você nêo tem tempo. Deixa eu te mostrar um: o Inemaccbot. Ele é um robô que gera vídeo e postagem sozinho, rodando por trás, sem você abrir editor nenhum. Eu deixo ele funcionando e ele entrega o conteúdo pronto pra postar, dia após dia. É isso que separa quem posta uma vez por semana de quem aparece todo dia: nêo é força de vontade, é ter a máquina fazendo a parte repetitiva enquanto você só entra com a experiência que você já tem. O Inemaccbot está grátis lá no inema.club, é só baixar. Salva esse vídeo pra nêo perder o link depois. O princípio fica: quem terceiriza a repetiçêo pra um sistema é quem sobra energia pra pensar. Quem faz tudo na mêo é quem some primeiro.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Você acha que constância é disciplina. Não é.
-RETENÇÃO (miolo): existe um robô rodando por trás que produz o conteúdo sozinho
-PROVA: Inemaccbot gerando vídeo/postagem sem intervenção manual
-ENGAJAMENTO: Salva esse vídeo pra não perder o link.
+ATENÇêO (0–2s): Você acha que constância é disciplina. Nêo é.
+RETENÇêO (miolo): existe um robô rodando por trás que produz o conteúdo sozinho
+PROVA: Inemaccbot gerando vídeo/postagem sem intervençêo manual
+ENGAJAMENTO: Salva esse vídeo pra nêo perder o link.
 CTA (fecho): O Inemaccbot está grátis no inema.club.
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que constância é" [gancho de crença errada]
-headline: CONSTÂNCIA NÃO É | DISCIPLINA
+headline: CONSTÂNCIA NêO É | DISCIPLINA
 hook: o que realmente sustenta é o {sistema}
 An alarm clock buried under a pile of unfinished handwritten to-do lists, warm desk lighting, no visible text on the lists, slightly chaotic
 
@@ -22,12 +22,12 @@ headline: CONSTÂNCIA É TER | UM SISTEMA
 hook: o que produz mesmo sem {tempo}
 A conveyor belt running smoothly in a quiet workshop with no operator present, industrial warm light, automation visual metaphor
 
-IMAGEM 3 — "o Inemaccbot. Ele é um robô" [nomeação da prova]
+IMAGEM 3 — "o Inemaccbot. Ele é um robô" [nomeaçêo da prova]
 headline: O INEMACCBOT | RODA SOZINHO
 hook: a peça que faltava era o {automático}
 A single mechanical gear turning by itself inside an otherwise still machine, macro shot, dramatic backlight
 
-IMAGEM 4 — "gera vídeo e postagem sozinho" [demonstração]
+IMAGEM 4 — "gera vídeo e postagem sozinho" [demonstraçêo]
 headline: GERA VÍDEO E POSTAGEM | SEM VOCÊ ABRIR EDITOR
 hook: o trabalho que desaparece é o {manual}
 A film reel unspooling automatically onto a stack of finished labeled boxes, no person in frame, factory lighting
@@ -42,8 +42,8 @@ headline: UMA VEZ POR SEMANA | OU TODO DIA
 hook: a distância entre {sumir} e {aparecer}
 Two identical plants side by side, one wilted from neglect and one thriving from daily watering, split natural lighting, no text overlay implied by image itself
 
-IMAGEM 7 — "não é força de vontade" [reforço do princípio]
-headline: NÃO É FORÇA DE VONTADE | É TER A MÁQUINA CERTA
+IMAGEM 7 — "nêo é força de vontade" [reforço do princípio]
+headline: NêO É FORÇA DE VONTADE | É TER A MÁQUINA CERTA
 hook: o que sobra quando o sistema trabalha é {energia}
 A pair of hands resting open and relaxed on a table while a machine in the background continues operating, warm contrast light
 

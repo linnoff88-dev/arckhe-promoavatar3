@@ -1,22 +1,22 @@
 Tipo: autoridade
-Formato escolhido: conceito explicado em três perguntas simples — ensina a diferenciar "IA que já existe" de "IA geral" sem jargão, terminando num princípio prático.
+Formato escolhido: conceito explicado em três perguntas simples — ensina a diferenciar "IA que já existe" de "IA geral" sem jargêo, terminando num princípio prático.
 
 ### FALA
 Tem uma pergunta que separa quem entende essa notícia de quem só se assusta com ela.
 A pergunta é: essa IA faz uma coisa, ou faz qualquer coisa?
 A IA que você já vê por aí, hoje, faz uma coisa de cada vez — responde, escreve, organiza.
 "IA geral" é o nome pra quando ela consegue aprender e fazer qualquer coisa, como uma pessoa faria.
-Se confirmarem isso este mês, a diferença não é "mais uma ferramenta". É outro tipo de coisa.
-E o tempo pra entender essa diferença não começa quando a notícia for confirmada.
+Se confirmarem isso este mês, a diferença nêo é "mais uma ferramenta". É outro tipo de coisa.
+E o tempo pra entender essa diferença nêo começa quando a notícia for confirmada.
 Já está passando agora, enquanto ainda dá pra perguntar com calma, sem pressa de decidir nada.
-O princípio fica assim: quem sabe separar "uma coisa" de "qualquer coisa" não se assusta com manchete.
+O princípio fica assim: quem sabe separar "uma coisa" de "qualquer coisa" nêo se assusta com manchete.
 Só se informa com ela.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Uma pergunta separa quem entende de quem só se assusta
-RETENÇÃO (miolo): IA que faz uma coisa vs IA geral que faz qualquer coisa
+ATENÇêO (0-2s): Uma pergunta separa quem entende de quem só se assusta
+RETENÇêO (miolo): IA que faz uma coisa vs IA geral que faz qualquer coisa
 PROVA: exemplos concretos do que a IA de hoje já faz, isolados
-ENGAJAMENTO: auto-classificação — você já sabia diferenciar os dois antes de ouvir isso?
+ENGAJAMENTO: auto-classificaçêo — você já sabia diferenciar os dois antes de ouvir isso?
 CTA (fecho): salva esse vídeo pra explicar a diferença quando alguém perguntar
 
 ## IMAGENS
@@ -42,8 +42,8 @@ hook: o {salto} de uma tarefa pra qualquer tarefa
 A single key that visibly opens several different locks lined up in a row, photorealistic, dramatic side light, sense of unusual capability.
 
 IMAGEM 5 — "Se confirmarem isso"
-headline: SE CONFIRMAREM ESTE MÊS | NÃO É SÓ MAIS UMA FERRAMENTA
-hook: a {categoria} nova que não cabe nas antigas
+headline: SE CONFIRMAREM ESTE MÊS | NêO É SÓ MAIS UMA FERRAMENTA
+hook: a {categoria} nova que nêo cabe nas antigas
 An empty pedestal in a museum room, spotlight already on but nothing placed yet, other pedestals around it filled with familiar objects, photorealistic.
 
 IMAGEM 6 — "E o tempo pra entender"
@@ -52,9 +52,9 @@ hook: o {tempo} que rende mais devagar do que depressa
 A cup of tea steaming gently on a table beside an open notebook with a few calm handwritten notes, photorealistic, soft afternoon light.
 
 IMAGEM 7 — "O princípio fica assim"
-headline: SEPARAR OS DOIS | E NÃO SE ASSUSTAR COM MANCHETE
+headline: SEPARAR OS DOIS | E NêO SE ASSUSTAR COM MANCHETE
 hook: a {calma} de quem já sabe o que está lendo
 A folded newspaper resting calmly on a table next to a cup of coffee, sunlight streaming in, photorealistic, peaceful morning scene, no urgency.
 
 ## ESTRUTURA
-Conceito explicado por meio de uma pergunta binária (uma coisa vs qualquer coisa), eixo emocional é alívio negado transformado em alívio real pelo entendimento; engajamento pede auto-classificação e fecho de salvar o conteúdo.
+Conceito explicado por meio de uma pergunta binária (uma coisa vs qualquer coisa), eixo emocional é alívio negado transformado em alívio real pelo entendimento; engajamento pede auto-classificaçêo e fecho de salvar o conteúdo.

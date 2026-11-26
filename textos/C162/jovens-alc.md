@@ -3,9 +3,9 @@ Formato escolhido: cena hipotética
 
 ### FALA
 
-Imagina você, com dezenove anos, escolhendo uma faculdade pra uma profissão que já existe há trinta anos.
+Imagina você, com dezenove anos, escolhendo uma faculdade pra uma profissêo que já existe há trinta anos.
 
-Enquanto isso, tem gente da sua idade aprendendo uma profissão que nasceu esse ano.
+Enquanto isso, tem gente da sua idade aprendendo uma profissêo que nasceu esse ano.
 
 Ninguém te avisou que dava pra escolher isso.
 
@@ -13,12 +13,12 @@ A escola te prepara pra disputar vaga com quem já tem experiência. Ninguém te
 
 Marca aqui alguém que ainda tá decidindo o que vai ser "quando crescer".
 
-Quem chega cedo num jogo novo, não compete com veterano — vira um.
+Quem chega cedo num jogo novo, nêo compete com veterano — vira um.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "PROFISSÃO DE | 30 ANOS ATRÁS"
-RETENÇÃO (miolo): lacuna aberta em "profissão que nasceu esse ano" — fecha em "jogo novo"
+ATENÇêO (0–2s): "PROFISSêO DE | 30 ANOS ATRÁS"
+RETENÇêO (miolo): lacuna aberta em "profissêo que nasceu esse ano" — fecha em "jogo novo"
 PROVA: tela dividida entre uma sala de aula tradicional e uma tela de projeto sendo criado do zero
 ENGAJAMENTO: "marca alguém que ainda tá decidindo o futuro"
 CTA (fecho): "quem chega cedo num jogo novo vira veterano dele"
@@ -26,13 +26,13 @@ CTA (fecho): "quem chega cedo num jogo novo vira veterano dele"
 ### IMAGENS
 
 IMAGEM 1 — "escolhendo uma faculdade de 30 anos atrás" [perda de oportunidade]
-headline: PROFISSÃO DE | 30 ANOS ATRÁS
+headline: PROFISSêO DE | 30 ANOS ATRÁS
 hook: escolher cedo também é escolher {tarde demais}
 A young person standing at a fork in an empty road at dawn, one path old and cracked, one path freshly paved, wide shot, no text
 
 IMAGEM 2 — "nasceu esse ano" [gatilho]
 headline: NASCEU | ESSE ANO
-hook: tem profissão que ainda {não tem nome}
+hook: tem profissêo que ainda {nêo tem nome}
 A single seedling breaking through dry cracked soil, macro shot, soft morning light, no text
 
 IMAGEM 3 — "ninguém te avisou" [injustiça]
@@ -57,4 +57,4 @@ Two young people looking together at a horizon from a rooftop, backs to camera, 
 
 ### ESTRUTURA
 
-Fórmula: cena hipotética em 2ª pessoa → injustiça (ninguém avisou) → virada (jogo sem veteranos) → engajamento por marcação → fecho repetível. Emoção: medo de ficar pra trás transformado em pertencimento antecipado. Dor e gatilho de jovens.
+Fórmula: cena hipotética em 2ª pessoa → injustiça (ninguém avisou) → virada (jogo sem veteranos) → engajamento por marcaçêo → fecho repetível. Emoçêo: medo de ficar pra trás transformado em pertencimento antecipado. Dor e gatilho de jovens.

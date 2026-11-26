@@ -9,19 +9,19 @@ Calma. Isso é o nível zero.
 
 Existe gente, dentro de empresa grande tipo Goldman Sachs, usando um checklist de cinco letras pra decidir se pode confiar numa resposta de IA. Chama VAULT.
 
-V de verificar. A não ser que o dado venha de outro lugar confiável, IA pode inventar com a maior cara de pau — e ninguém verifica.
+V de verificar. A nêo ser que o dado venha de outro lugar confiável, IA pode inventar com a maior cara de pau — e ninguém verifica.
 
-A de aumentar, não substituir. A de entender o porquê. L de manter humano no controle. T de deixar rastro, tudo auditável.
+A de aumentar, nêo substituir. A de entender o porquê. L de manter humano no controle. T de deixar rastro, tudo auditável.
 
-Enquanto a galera fica postando print de "olha o que a IA fez", tem gente aprendendo a verificar, questionar, auditar. Isso não é hype. É a habilidade que fica.
+Enquanto a galera fica postando print de "olha o que a IA fez", tem gente aprendendo a verificar, questionar, auditar. Isso nêo é hype. É a habilidade que fica.
 
 Agora responde rápido, sem pensar: você tá no time "testa e posta" ou no time "verifica antes de confiar"?
 
 Comenta 1 ou 2. Sem enrolar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "já se acha especialista em IA?"
-RETENÇÃO (miolo): checklist de 5 letras usado em empresa grande — V.A.U.L.T
+ATENÇêO (0–2s): "já se acha especialista em IA?"
+RETENÇêO (miolo): checklist de 5 letras usado em empresa grande — V.A.U.L.T
 PROVA: sigla VAULT aparece letra por letra, com a palavra-chave de cada uma
 ENGAJAMENTO: escolha binária — comenta 1 (testa e posta) ou 2 (verifica antes)
 CTA (fecho): "comenta 1 ou 2. sem enrolar."
@@ -52,8 +52,8 @@ headline: A IA PODE | INVENTAR
 hook: frase com {inventar}
 split image concept: a confident robot hand pointing forward on one side, a red warning triangle icon forming from static/glitch texture on the other, high contrast
 
-IMAGEM 6 — "aumentar, não substituir" [reformulação]
-headline: AUMENTAR | NÃO SUBSTITUIR
+IMAGEM 6 — "aumentar, nêo substituir" [reformulaçêo]
+headline: AUMENTAR | NêO SUBSTITUIR
 hook: frase com {substituir}
 two silhouettes back to back, one human one geometric-abstract light figure, both reaching toward the same glowing point between them, symbolic collaboration, dark backdrop
 
@@ -72,12 +72,12 @@ headline: TIME 1 | OU TIME 2
 hook: frase com {escolha}
 two illuminated numbered doors, "1" and "2", in a dark corridor, dramatic spotlight on each, person's shadow stepping toward the center undecided
 
-IMAGEM 10 — "comenta e não enrola" [fecho]
+IMAGEM 10 — "comenta e nêo enrola" [fecho]
 headline: COMENTA | AGORA
 hook: frase com {comenta}
 close-up of a finger about to tap a glowing comment icon on a dark phone interface, shallow focus, warm accent light, sense of immediate action
 
 ## ESTRUTURA
 Abre provocando quem só "testa prompt e posta" — vergonha auto-dirigida no gancho.
-Miolo apresenta VAULT como corte real: o que empresa séria já usa como padrão.
+Miolo apresenta VAULT como corte real: o que empresa séria já usa como padrêo.
 Fecha com confronto binário nomeado (time 1 x time 2), forçando comentário imediato.

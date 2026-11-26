@@ -1,5 +1,5 @@
-Tipo: direção
-Formato escolhido: dor específica → consequência de não agir → primeiro passo nomeado
+Tipo: direçêo
+Formato escolhido: dor específica → consequência de nêo agir → primeiro passo nomeado
 
 ## 5 GANCHOS CANDIDATOS
 1. Você continua pagando por trabalho que a IA já faz sozinha.
@@ -13,7 +13,7 @@ Formato escolhido: dor específica → consequência de não agir → primeiro p
 ### FALA
 Você continua pagando por trabalho que a IA já faz sozinha.
 
-Não é sobre cortar gente.
+Nêo é sobre cortar gente.
 É sobre parar de pagar por velocidade que você mesmo poderia ter.
 
 Enquanto isso, o concorrente menor que você
@@ -22,23 +22,23 @@ Já entrega mais rápido.
 Já vende enquanto você ainda aprova orçamento.
 
 Se continuar assim, o próximo trimestre
-não é sobre crescer.
+nêo é sobre crescer.
 É sobre segurar margem que já era sua.
 
-O primeiro passo não é trocar de fornecedor.
+O primeiro passo nêo é trocar de fornecedor.
 É pegar UMA entrega que você paga hoje —
 post, roteiro, orçamento, proposta —
 e perguntar: "isso, a IA monta o rascunho?"
 
 Testa numa entrega essa semana.
-Não em todas.
+Nêo em todas.
 
 Escreve aqui embaixo: qual entrega você vai testar primeiro?
 Se comprometer em público muda o que você faz depois.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Você continua pagando por trabalho que a IA já faz sozinha"
-RETENÇÃO (miolo): a diferença entre cortar gente e parar de pagar por demora
+ATENÇêO (0–2s): "Você continua pagando por trabalho que a IA já faz sozinha"
+RETENÇêO (miolo): a diferença entre cortar gente e parar de pagar por demora
 PROVA: cena do concorrente menor entregando mais rápido
 ENGAJAMENTO: compromisso público — qual entrega vai testar primeiro
 CTA (fecho): escreve aqui embaixo qual vai testar essa semana — sem CTA comercial
@@ -46,11 +46,11 @@ CTA (fecho): escreve aqui embaixo qual vai testar essa semana — sem CTA comerc
 ## IMAGENS
 IMAGEM 1 — "boleto de agência sobre calculadora" [gatilho]
 headline: VOCÊ AINDA PAGA | POR ISSO
-hook: o custo que sobra é {seu, não dele}
+hook: o custo que sobra é {seu, nêo dele}
 Photo of an invoice from a marketing agency lying on top of a calculator on a cluttered desk, hard directional light, red ink circle absent, no legible text, tense still life composition
 
-IMAGEM 2 — "mesa de reunião vazia, cadeira do freela" [tensão]
-headline: NÃO É SOBRE | CORTAR GENTE
+IMAGEM 2 — "mesa de reuniêo vazia, cadeira do freela" [tensêo]
+headline: NêO É SOBRE | CORTAR GENTE
 hook: é sobre parar de pagar {demora}
 Photo of an empty chair at a small meeting table, laptop closed on the table, soft office light, documentary mood, no text visible
 
@@ -69,14 +69,14 @@ headline: PRIMEIRO PASSO | UMA ENTREGA SÓ
 hook: escolhe {post, roteiro ou orçamento}
 Photo of a sticky note with one item circled in red pen, resting on an open notebook, warm desk light, macro close-up, no legible text
 
-IMAGEM 6 — "rascunho impresso ao lado do celular" [demonstração]
+IMAGEM 6 — "rascunho impresso ao lado do celular" [demonstraçêo]
 headline: A IA MONTA | O RASCUNHO
 hook: você decide, ela {resolve o repetitivo}
 Photo of a printed rough draft document next to a smartphone on a desk, natural window light, hand adjusting the paper, no legible readable text
 
-IMAGEM 7 — "calendário com uma semana marcada" [ação concreta]
+IMAGEM 7 — "calendário com uma semana marcada" [açêo concreta]
 headline: TESTA UMA VEZ | NESSA SEMANA
-hook: não em todas, {só numa}
+hook: nêo em todas, {só numa}
 Photo of a wall calendar with one week circled in pen, soft indoor light, desk visible below out of focus, no legible text, calm composition
 
 IMAGEM 8 — "celular com comentário sendo digitado" [compromisso público]

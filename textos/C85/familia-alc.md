@@ -4,7 +4,7 @@ Formato escolhido: erro comum
 ### FALA
 Tem uma coisa que você já percebeu e ignorou.
 
-Todo mundo corrigindo o filho no jeito de pedir pra IA. "Escreve assim, usa essa palavra, pede desse jeito." Só que o prompt que funciona hoje não existe mais amanhã. Os modelos estão ficando tão bons que daqui a pouco quase não vão precisar de prompt nenhum.
+Todo mundo corrigindo o filho no jeito de pedir pra IA. "Escreve assim, usa essa palavra, pede desse jeito." Só que o prompt que funciona hoje nêo existe mais amanhê. Os modelos estêo ficando têo bons que daqui a pouco quase nêo vêo precisar de prompt nenhum.
 
 Aí sobra o quê pro seu filho?
 
@@ -15,9 +15,9 @@ Seu filho usa IA pra copiar resposta pronta, ou pra entender o problema antes? C
 Quem entende o problema continua relevante. Quem só decora o comando expira com ele.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Tem algo que você já percebeu e ignorou
-RETENÇÃO (miolo): o prompt certo de hoje não existe mais amanhã — e aí?
-PROVA: tela de chat com texto genérico repetido vs. esquema rabiscado à mão com setas ligando pessoa → dor → processo
+ATENÇêO (0-2s): Tem algo que você já percebeu e ignorou
+RETENÇêO (miolo): o prompt certo de hoje nêo existe mais amanhê — e aí?
+PROVA: tela de chat com texto genérico repetido vs. esquema rabiscado à mêo com setas ligando pessoa → dor → processo
 ENGAJAMENTO: comenta 1 se seu filho copia resposta, 2 se ele entende o problema
 CTA (fecho): comenta 1 ou 2
 
@@ -28,16 +28,16 @@ hook: você corrige o {prompt} do seu filho, mas ele nunca aprendeu a olhar pro 
 Close-up on a school notebook page filled with copied AI chat commands in a child's handwriting, the ink smudged, a parent's shadow falling over the page, tense muted lighting, no visible text legible, cinematic realism
 
 IMAGEM 2 — "Todo mundo corrigindo o filho"
-headline: CORRIGIR O PROMPT | NÃO ENSINA NADA
+headline: CORRIGIR O PROMPT | NêO ENSINA NADA
 hook: repetir o comando certo prende seu filho no {ontem}
 A hand hovering over a tablet showing a chat interface, the screen glow reflecting on a worried parent's face in a dim kitchen at night, shallow depth of field, documentary style
 
 IMAGEM 3 — "prompt que funciona hoje"
-headline: O QUE FUNCIONA HOJE | SOME AMANHÃ
+headline: O QUE FUNCIONA HOJE | SOME AMANHê
 hook: a fórmula perfeita de ontem virou {lixo} de hoje
 A single sheet of paper with a perfectly written formula being crumpled slowly by an unseen hand, dramatic side light, dust particles in the air, symbolic and concrete
 
-IMAGEM 4 — "modelos ficando tão bons"
+IMAGEM 4 — "modelos ficando têo bons"
 headline: A IA ESTÁ | FICANDO INDEPENDENTE
 hook: quanto menos ela precisa de comando, menos vale saber {comandar}
 An empty chair in front of a glowing laptop that types on its own, cursor blinking without any hands on the keyboard, eerie quiet office at dusk
@@ -49,7 +49,7 @@ A child's backpack open on a desk, school supplies spilling out next to a smartp
 
 IMAGEM 6 — "criança que aprende a olhar"
 headline: OLHAR PRO PROBLEMA | É O QUE FICA
-hook: entender a {dor} de alguém não sai de moda
+hook: entender a {dor} de alguém nêo sai de moda
 A child sketching a simple diagram by hand on paper — a stick figure, an arrow, a question mark — sunlight from a window, warm and grounded, no screens in frame
 
 IMAGEM 7 — "só decorou o comando certo"
@@ -69,5 +69,5 @@ A phone screen on a wooden table showing a comment box with cursor blinking, sof
 
 ## ESTRUTURA
 Formato escolhido: erro comum
-Emoção do gatilho: vergonha de já ter percebido e não ter feito nada
+Emoçêo do gatilho: vergonha de já ter percebido e nêo ter feito nada
 Convite de engajamento: escolha binária (1 copiar / 2 entender)

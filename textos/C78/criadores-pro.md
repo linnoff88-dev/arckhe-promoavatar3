@@ -1,15 +1,15 @@
 Tipo: pro
-Formato escolhido: consequência de não agir → primeiro passo
+Formato escolhido: consequência de nêo agir → primeiro passo
 
 ### FALA
-Se você continuar testando fórmula atrás de fórmula, vai ficar pra trás de quem constrói sistema. O Tesla Optimus aprende uma tarefa vendo vídeo, e essa lição se replica pra outros robôs sem repetir o treino — capacidade que se propaga, não sorte. Se o seu conteúdo depende de acertar a próxima tentativa, você está competindo no jogo errado. A consequência de não mudar isso é continuar correndo atrás de um algoritmo que muda toda hora, sem nunca acumular vantagem de verdade. Então hoje, escolha um formato ou processo seu que já funcionou uma vez, e documente o porquê ele funcionou — não o resultado, o porquê. Isso é o primeiro passo pra transformar tentativa em sistema replicável. Comenta aqui: qual processo seu você vai documentar hoje?
+Se você continuar testando fórmula atrás de fórmula, vai ficar pra trás de quem constrói sistema. O Tesla Optimus aprende uma tarefa vendo vídeo, e essa liçêo se replica pra outros robôs sem repetir o treino — capacidade que se propaga, nêo sorte. Se o seu conteúdo depende de acertar a próxima tentativa, você está competindo no jogo errado. A consequência de nêo mudar isso é continuar correndo atrás de um algoritmo que muda toda hora, sem nunca acumular vantagem de verdade. Entêo hoje, escolha um formato ou processo seu que já funcionou uma vez, e documente o porquê ele funcionou — nêo o resultado, o porquê. Isso é o primeiro passo pra transformar tentativa em sistema replicável. Comenta aqui: qual processo seu você vai documentar hoje?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Continuar testando fórmula te deixa pra trás de quem constrói sistema.
-RETENÇÃO (miolo): consequência de seguir no ciclo de tentativa em vez de estrutura
+ATENÇêO (0-2s): Continuar testando fórmula te deixa pra trás de quem constrói sistema.
+RETENÇêO (miolo): consequência de seguir no ciclo de tentativa em vez de estrutura
 PROVA: aprendizado por vídeo compartilhado sem repetir treino, capacidade que se propaga
 ENGAJAMENTO: compromisso público — comentar o processo a documentar
-CTA (fecho): Hoje, documente o porquê algo seu funcionou, não só o resultado.
+CTA (fecho): Hoje, documente o porquê algo seu funcionou, nêo só o resultado.
 
 ## IMAGENS
 IMAGEM 1 — "testar fórmula te deixa pra trás" [consequência]
@@ -19,7 +19,7 @@ A desk with many crossed-out sticky notes, tired late-night lighting, cluttered 
 
 IMAGEM 2 — "aprende uma tarefa vendo vídeo" [contexto]
 headline: APRENDE | VENDO VÍDEO
-hook: a lição que {não repete} o treino
+hook: a liçêo que {nêo repete} o treino
 A paused video frame of hands doing a task, a still robotic arm positioned in front
 
 IMAGEM 3 — "replica sem repetir o treino" [prova/escala]
@@ -34,7 +34,7 @@ A hamster-wheel-like treadmill illustration made of stacked video thumbnails, ci
 
 IMAGEM 5 — "algoritmo que muda toda hora" [dor nomeada]
 headline: O ALGORITMO | MUDA SEMPRE
-hook: o chão que {nunca} para de se mover
+hook: o chêo que {nunca} para de se mover
 A shifting sand dune illustration under a spotlight, unstable ground metaphor
 
 IMAGEM 6 — "documente o porquê funcionou" [primeiro passo]
@@ -53,9 +53,9 @@ hook: a resposta que {só você} tem
 Empty desk with a blank notebook open, single pen resting
 
 ## ESTRUTURA
-5 primeiras frases candidatas: 1) Continuar testando fórmula te deixa pra trás de quem constrói sistema. 2) Existe um jeito de aprender que não depende de sorte. 3) Se seu conteúdo depende da próxima tentativa, você está no jogo errado. 4) Um robô aprende uma vez e replica sem perder qualidade. 5) O que separa quem cresce rápido de quem tenta de novo sempre.
-Frase escolhida e por quê: a primeira — nomeia diretamente a consequência de não agir, ligando à dor do criador (ritmo que esgota, ver outro crescer mais rápido).
-Emoção-gatilho: injustiça / ritmo que esgota
+5 primeiras frases candidatas: 1) Continuar testando fórmula te deixa pra trás de quem constrói sistema. 2) Existe um jeito de aprender que nêo depende de sorte. 3) Se seu conteúdo depende da próxima tentativa, você está no jogo errado. 4) Um robô aprende uma vez e replica sem perder qualidade. 5) O que separa quem cresce rápido de quem tenta de novo sempre.
+Frase escolhida e por quê: a primeira — nomeia diretamente a consequência de nêo agir, ligando à dor do criador (ritmo que esgota, ver outro crescer mais rápido).
+Emoçêo-gatilho: injustiça / ritmo que esgota
 Pessoa concreta / cena: criador decidindo documentar por que um formato seu funcionou, em vez de testar mais um
 Engajamento escolhido: compromisso público (comentar o processo a documentar)
-Frase final repetível: capacidade que se propaga não é sorte, é sistema — e sistema se documenta, não se testa de novo.
+Frase final repetível: capacidade que se propaga nêo é sorte, é sistema — e sistema se documenta, nêo se testa de novo.

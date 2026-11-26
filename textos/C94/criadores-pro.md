@@ -2,30 +2,30 @@ Tipo: pro
 Formato escolhido: dor → consequência → primeiro passo nomeado
 
 ## Ganchos descartados
-1. "Se você não aprender a usar IA de verdade, alguém vai fazer seu trabalho mais rápido." [descartado — soa ameaça vaga de emprego, foge da regra]
-2. "Seu canal vai ficar pequeno enquanto você fica só assistindo vídeo sobre IA." [descartado — mira previsão de resultado, perto demais de promessa negativa]
+1. "Se você nêo aprender a usar IA de verdade, alguém vai fazer seu trabalho mais rápido." [descartado — soa ameaça vaga de emprego, foge da regra]
+2. "Seu canal vai ficar pequeno enquanto você fica só assistindo vídeo sobre IA." [descartado — mira previsêo de resultado, perto demais de promessa negativa]
 3. "Cansado de postar todo dia sem ver o canal crescer?" [descartado — pergunta genérica demais, sem virada]
-4. "Você já sabe que precisa aprender IA. Só não abriu nada ainda." [vencedor]
-5. "Ferramenta cara não resolve o problema que é seu, não da ferramenta." [descartado — bom mas menos pessoal que a vencedora]
-Emoção-gatilho da vencedora: vergonha auto-dirigida (reconhecer que já sabe e não agiu)
-Por que venceu: nomeia o desconforto exato de quem já sentiu isso — sabe, mas não fez nada — sem culpar nem prometer resultado, só nomeando o adiamento.
+4. "Você já sabe que precisa aprender IA. Só nêo abriu nada ainda." [vencedor]
+5. "Ferramenta cara nêo resolve o problema que é seu, nêo da ferramenta." [descartado — bom mas menos pessoal que a vencedora]
+Emoçêo-gatilho da vencedora: vergonha auto-dirigida (reconhecer que já sabe e nêo agiu)
+Por que venceu: nomeia o desconforto exato de quem já sentiu isso — sabe, mas nêo fez nada — sem culpar nem prometer resultado, só nomeando o adiamento.
 
 ### FALA
-Você já sabe que precisa aprender IA. Só não abriu nada ainda.
+Você já sabe que precisa aprender IA. Só nêo abriu nada ainda.
 
-Não é falta de informação. Você já viu dez vídeos sobre isso. É falta de ter aberto uma vez e testado com as próprias mãos.
+Nêo é falta de informaçêo. Você já viu dez vídeos sobre isso. É falta de ter aberto uma vez e testado com as próprias mêos.
 
 Enquanto você adia, o ritmo de postar continua o mesmo, cansativo, e a ferramenta que você paga continua fazendo só metade do que podia fazer, porque você nunca aprendeu o resto dela.
 
-O primeiro passo não é comprar nada nem se cadastrar em lugar nenhum. É abrir uma tela agora, hoje, e testar um comando que você nunca testou antes.
+O primeiro passo nêo é comprar nada nem se cadastrar em lugar nenhum. É abrir uma tela agora, hoje, e testar um comando que você nunca testou antes.
 
 Escreve aqui embaixo: "vou abrir hoje" — e depois volta pra dizer se abriu.
 
 Você já sabe que precisa. Só falta ter aberto.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "VOCÊ JÁ SABE. SÓ NÃO ABRIU"
-RETENÇÃO: não é falta de informação, é falta de ter testado
+ATENÇêO (0–2s): "VOCÊ JÁ SABE. SÓ NêO ABRIU"
+RETENÇêO: nêo é falta de informaçêo, é falta de ter testado
 PROVA: ferramenta paga fazendo só metade do que podia
 ENGAJAMENTO: comenta "vou abrir hoje"
 CTA (fecho): comenta "vou abrir hoje" e volta pra confirmar
@@ -33,18 +33,18 @@ CTA (fecho): comenta "vou abrir hoje" e volta pra confirmar
 ## IMAGENS
 
 IMAGEM 1 — "Você já sabe que precisa" [vergonha auto-dirigida]
-headline: VOCÊ JÁ SABE | SÓ NÃO ABRIU
+headline: VOCÊ JÁ SABE | SÓ NêO ABRIU
 hook: falta {ter testado}
 Close-up of a laptop screen left untouched on a desk overnight, cursor blinking on an empty new tab, warm lamp light fading into darkness, quiet tension, no text embedded in image
 
-IMAGEM 2 — "Não é falta de informação"
-headline: NÃO É FALTA | DE INFORMAÇÃO
+IMAGEM 2 — "Nêo é falta de informaçêo"
+headline: NêO É FALTA | DE INFORMAÇêO
 hook: você já viu {dez vídeos}
 Frame showing a phone with a video feed scrolling past, reflected in tired eyes in low light, cinematic close framing, sense of passive consumption
 
 IMAGEM 3 — "É falta de ter aberto"
 headline: É FALTA DE | TER ABERTO UMA VEZ
-hook: testar com as {próprias mãos}
+hook: testar com as {próprias mêos}
 Hands hovering just above a keyboard, not typing, frozen in hesitation, dramatic side lighting, shallow depth of field, tension in stillness
 
 IMAGEM 4 — "Enquanto você adia"
@@ -73,4 +73,4 @@ hook: e depois {volta pra confirmar}
 Flat lay of a phone screen with a comment field open and a partially typed sentence, single warm spotlight, minimal dark background, focused composition
 
 ## ESTRUTURA
-Nomeia a vergonha de saber e não ter agido, mostra a consequência concreta (ferramenta paga subutilizada, ritmo cansativo), nomeia o primeiro passo de hoje (abrir e testar, sem cadastro), fecha com compromisso público no comentário.
+Nomeia a vergonha de saber e nêo ter agido, mostra a consequência concreta (ferramenta paga subutilizada, ritmo cansativo), nomeia o primeiro passo de hoje (abrir e testar, sem cadastro), fecha com compromisso público no comentário.

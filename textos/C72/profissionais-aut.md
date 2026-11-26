@@ -10,26 +10,26 @@ Existem três níveis. A maioria trava no primeiro.
 
 Nível um: usa a IA pra corrigir texto. Ortografia, gramática, um resumo rápido.
 
-Nível dois: usa pra gerar rascunho. Um e-mail, uma apresentação, um contrato simples.
+Nível dois: usa pra gerar rascunho. Um e-mail, uma apresentaçêo, um contrato simples.
 
 Nível três é diferente. É pedir pra IA questionar seu raciocínio antes de você decidir.
 
 Um advogado usa nível três pra achar o furo no próprio argumento antes do cliente achar.
 
-Um gerente usa nível três pra simular a objeção do diretor antes da reunião.
+Um gerente usa nível três pra simular a objeçêo do diretor antes da reuniêo.
 
-Um professor usa nível três pra entender por que o aluno não está entendendo, não só pra corrigir a prova.
+Um professor usa nível três pra entender por que o aluno nêo está entendendo, nêo só pra corrigir a prova.
 
 A ferramenta é a mesma nos três níveis. O que muda é a pergunta que você faz depois da primeira resposta.
 
-A IA não substitui quem pensa fundo. Substitui quem sempre pensou raso.
+A IA nêo substitui quem pensa fundo. Substitui quem sempre pensou raso.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VOCÊ ESTÁ USANDO | ERRADO
-RETENÇÃO (miolo): os três níveis — e a maioria nunca sai do primeiro
-PROVA: a mesma tarefa profissional (documento, decisão, argumento) resolvida no nível 1 vs no nível 3
-ENGAJAMENTO: se você usa IA só pra corrigir texto, você tá no nível 1. se já usou pra pensar uma decisão inteira, nível 3. qual é o seu?
-CTA (fecho): a IA não substitui quem pensa fundo. substitui quem sempre pensou raso
+ATENÇêO (0-2s): VOCÊ ESTÁ USANDO | ERRADO
+RETENÇêO (miolo): os três níveis — e a maioria nunca sai do primeiro
+PROVA: a mesma tarefa profissional (documento, decisêo, argumento) resolvida no nível 1 vs no nível 3
+ENGAJAMENTO: se você usa IA só pra corrigir texto, você tá no nível 1. se já usou pra pensar uma decisêo inteira, nível 3. qual é o seu?
+CTA (fecho): a IA nêo substitui quem pensa fundo. substitui quem sempre pensou raso
 
 ## IMAGENS
 
@@ -46,15 +46,15 @@ até você ver o que passa longe dele
 A staircase photographed from a low angle, most footprints in dust visible only on the first step, the higher steps clean and untouched, moody directional light
 
 IMAGEM 3 — "Nível um: corrigir texto, ortografia"
-headline: NÍVEL 1 | SÓ CORREÇÃO
+headline: NÍVEL 1 | SÓ CORREÇêO
 hook: pedir pra {arrumar} é o mínimo
-não é o suficiente
+nêo é o suficiente
 Close-up of a red pen correcting small grammar marks on a printed page, minimal edits visible, shallow depth of field, realistic photo
 
 IMAGEM 4 — "Nível dois: gerar rascunho, e-mail"
 headline: NÍVEL 2 | RASCUNHO PRONTO
 hook: um rascunho rápido resolve o {hoje}
-não resolve o próximo ano
+nêo resolve o próximo ano
 A hand holding a printed draft document with visible edits in pen, laptop open beside it showing a blank new document, office desk, natural window light
 
 IMAGEM 5 — "Nível três: questionar seu raciocínio"
@@ -68,28 +68,28 @@ hook: todo argumento tem um ponto {fraco}
 melhor achar primeiro
 A stack of legal documents with one page highlighted and circled in red ink, magnifying glass resting nearby, dramatic desk lamp lighting
 
-IMAGEM 7 — "Gerente simula a objeção do diretor"
-headline: SIMULAR A OBJEÇÃO | ANTES DA REUNIÃO
-hook: quem já ouviu o {não} treinado
+IMAGEM 7 — "Gerente simula a objeçêo do diretor"
+headline: SIMULAR A OBJEÇêO | ANTES DA REUNIêO
+hook: quem já ouviu o {nêo} treinado
 chega mais pronto pro sim
 An empty conference room with chairs pulled out and a single laptop open at the head of the table, morning light through blinds, anticipatory mood
 
-IMAGEM 8 — "Professor entende por que o aluno não entende"
-headline: NÃO SÓ CORRIGIR | ENTENDER A CAUSA
+IMAGEM 8 — "Professor entende por que o aluno nêo entende"
+headline: NêO SÓ CORRIGIR | ENTENDER A CAUSA
 hook: a nota mostra o {erro}
-não mostra a origem dele
+nêo mostra a origem dele
 A teacher's desk with a stack of graded papers, one paper set apart with handwritten question marks in the margin instead of just a grade, warm classroom light
 
 IMAGEM 9 — "A ferramenta é a mesma nos três níveis"
 headline: MESMA FERRAMENTA | PERGUNTA DIFERENTE
-hook: o que muda não é o {app}
+hook: o que muda nêo é o {app}
 é o que você pede depois da primeira resposta
 Two identical smartphones on a table, one screen dark and idle, the other screen glowing with an active long conversation visible as scrolling light, symbolic contrast, clean studio shot
 
-IMAGEM 10 — "A IA não substitui quem pensa fundo"
-headline: NÃO SUBSTITUI | QUEM PENSA FUNDO
+IMAGEM 10 — "A IA nêo substitui quem pensa fundo"
+headline: NêO SUBSTITUI | QUEM PENSA FUNDO
 hook: substitui quem sempre pensou {raso}
 A single chess piece standing alone on a board mid-game, several fallen pieces blurred in the foreground, dramatic contrast lighting, symbolic depth
 
 ## ESTRUTURA
-Gatilho emocional: orgulho ferido (afirmação direta de que o espectador está fazendo errado, seguida de explicação que resgata). Mecanismo de retenção: estrutura em níveis numerados que obriga a pessoa a se posicionar mentalmente em qual nível está, com exemplos profissionais concretos (advogado, gerente, professor) provando o nível 3. Engajamento: auto-classificação nomeada (nível 1 ou nível 3).
+Gatilho emocional: orgulho ferido (afirmaçêo direta de que o espectador está fazendo errado, seguida de explicaçêo que resgata). Mecanismo de retençêo: estrutura em níveis numerados que obriga a pessoa a se posicionar mentalmente em qual nível está, com exemplos profissionais concretos (advogado, gerente, professor) provando o nível 3. Engajamento: auto-classificaçêo nomeada (nível 1 ou nível 3).

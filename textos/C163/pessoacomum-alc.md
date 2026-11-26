@@ -1,12 +1,12 @@
 Tipo: alc
-Formato escolhido: comparação (lado a lado, chat que só responde vs. agente que age) — porque é o formato mais direto pra fazer alguém sem contexto sentir a diferença sem precisar explicar teoria.
+Formato escolhido: comparaçêo (lado a lado, chat que só responde vs. agente que age) — porque é o formato mais direto pra fazer alguém sem contexto sentir a diferença sem precisar explicar teoria.
 
 ### FALA
-Você pergunta. Tem gente que manda a IA trabalhar. Olha a diferença: duas pessoas pedem a mesma coisa pra IA. Uma faz uma pergunta, recebe um texto, e ainda tem que copiar, organizar e decidir o que fazer com aquilo. A outra dá o mesmo pedido pra um agente — e ele pesquisa sozinho, decide o caminho e entrega o resultado pronto, sem ninguém guiando passo a passo. Mesma ferramenta. Duas formas de usar. Responde 1 ou 2 aqui embaixo: 1 é você só pergunta e copia, 2 é você já manda a IA agir sozinha. A diferença não tá na IA que você usa — tá em quem manda ela trabalhar.
+Você pergunta. Tem gente que manda a IA trabalhar. Olha a diferença: duas pessoas pedem a mesma coisa pra IA. Uma faz uma pergunta, recebe um texto, e ainda tem que copiar, organizar e decidir o que fazer com aquilo. A outra dá o mesmo pedido pra um agente — e ele pesquisa sozinho, decide o caminho e entrega o resultado pronto, sem ninguém guiando passo a passo. Mesma ferramenta. Duas formas de usar. Responde 1 ou 2 aqui embaixo: 1 é você só pergunta e copia, 2 é você já manda a IA agir sozinha. A diferença nêo tá na IA que você usa — tá em quem manda ela trabalhar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): VOCÊ SÓ PERGUNTA | ALGUÉM JÁ MANDA TRABALHAR
-RETENÇÃO (miolo): MESMO PEDIDO, 2 RESULTADOS DIFERENTES
+ATENÇêO (0–2s): VOCÊ SÓ PERGUNTA | ALGUÉM JÁ MANDA TRABALHAR
+RETENÇêO (miolo): MESMO PEDIDO, 2 RESULTADOS DIFERENTES
 PROVA: CHAT SÓ RESPONDE x AGENTE ENTREGA PRONTO
 ENGAJAMENTO: RESPONDE 1 OU 2 NOS COMENTÁRIOS
 CTA (fecho): 1: SÓ PERGUNTA · 2: MANDA TRABALHAR
@@ -42,10 +42,10 @@ headline: RESPONDE 1 OU 2 | AQUI NOS COMENTÁRIOS
 hook: Qual dos dois é {você} hoje?
 Two handwritten paper number tags, a big "1" and a big "2", pinned with clothespins to a string of twine stretched across a plain wall, soft daylight, minimal still life, one tag slightly more worn than the other.
 
-IMAGEM 7 — "a diferença não tá na IA, tá em quem manda"
+IMAGEM 7 — "a diferença nêo tá na IA, tá em quem manda"
 headline: QUEM MANDA ELA TRABALHAR | SAI NA FRENTE
-hook: A diferença não é a ferramenta, é {quem manda}.
+hook: A diferença nêo é a ferramenta, é {quem manda}.
 A single set of footprints in wet sand continuing forward while a second set stops abruptly mid-beach, tide line separating the two paths, overcast dramatic sky, wide shot, metaphor for who kept moving.
 
 ### ESTRUTURA
-Formato comparação lado a lado (chat vs agente), sem marca, 25-40s. Eixos: emoção do gancho = vergonha/orgulho ferido auto-dirigido ("você pergunta" vs "tem gente que manda trabalhar"); mecanismo de retenção = lacuna aberta pela comparação (a pessoa quer saber qual dos dois resultados é o dela); mecanismo de engajamento = escolha binária nomeada (1 pergunta/copia, 2 manda agir). Essência preservada: migração de IA-que-responde pra IA-que-age, sem citar data além do contexto geral, sem venda.
+Formato comparaçêo lado a lado (chat vs agente), sem marca, 25-40s. Eixos: emoçêo do gancho = vergonha/orgulho ferido auto-dirigido ("você pergunta" vs "tem gente que manda trabalhar"); mecanismo de retençêo = lacuna aberta pela comparaçêo (a pessoa quer saber qual dos dois resultados é o dela); mecanismo de engajamento = escolha binária nomeada (1 pergunta/copia, 2 manda agir). Essência preservada: migraçêo de IA-que-responde pra IA-que-age, sem citar data além do contexto geral, sem venda.

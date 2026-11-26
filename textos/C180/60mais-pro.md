@@ -1,5 +1,5 @@
-Tipo: direção
-Formato escolhido: dor específica → consequência de não agir → primeiro passo nomeado
+Tipo: direçêo
+Formato escolhido: dor específica → consequência de nêo agir → primeiro passo nomeado
 
 ### FALA
 Enquanto você só usa, alguém já está cultivando.
@@ -10,19 +10,19 @@ Comenta aqui a regra que você escreveu.
 Quem cuida do ambiente chega mais longe do que quem só espera o modelo melhorar sozinho.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO: "Enquanto você só usa, alguém já está cultivando."
-RETENÇÃO: consequência de adiar o cuidado com o agente, sem prazo inventado
+ATENÇêO: "Enquanto você só usa, alguém já está cultivando."
+RETENÇêO: consequência de adiar o cuidado com o agente, sem prazo inventado
 PROVA: distância crescente entre quem só usa e quem cultiva
 ENGAJAMENTO: compromisso público — comenta a regra que escreveu
 CTA: comenta agora o compromisso
 
 ### IMAGENS
-IMAGEM 1 — "Enquanto você só usa, alguém já está cultivando." [pertencimento ("os que entenderam já estão fazendo")]
+IMAGEM 1 — "Enquanto você só usa, alguém já está cultivando." [pertencimento ("os que entenderam já estêo fazendo")]
 headline: ADIAR | TEM UM PREÇO
 hook: ninguém te mostra essa {propósito}
 An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cinematic photo, no embedded text
 
-IMAGEM 2 — "imagina você, aposentado, sentindo que IA" [identificação]
+IMAGEM 2 — "imagina você, aposentado, sentindo que IA" [identificaçêo]
 headline: UMA CENA REAL
 hook: a {propósito} que falta pesa todo dia
 A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cinematic photo
@@ -32,8 +32,8 @@ headline: A DISTÂNCIA | SÓ AUMENTA
 hook: toda semana sem {propósito} custa mais
 Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cinematic wide shot
 
-IMAGEM 4 — "não é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
-headline: NÃO É VIRAR EXPERT | É NÃO ADIAR
+IMAGEM 4 — "nêo é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
+headline: NêO É VIRAR EXPERT | É NêO ADIAR
 hook: o primeiro passo cabe na {propósito} de hoje
 A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cinematic composition
 
@@ -54,8 +54,8 @@ A hand writing a short commitment note on paper under warm desk light, cinematic
 
 IMAGEM 8 — "cuidar do ambiente chega mais longe" [fecho repetível]
 headline: CUIDAR DO AMBIENTE | CHEGA MAIS LONGE
-hook: a {propósito} cultivada não se perde
+hook: a {propósito} cultivada nêo se perde
 A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot, no embedded text
 
 ### ESTRUTURA
-Gancho (pertencimento ("os que entenderam já estão fazendo")) nomeia o custo de adiar o cuidado com o agente; mostra a consequência concreta pra 60mais ligada à dor "sentir-se fora do jogo, sem propósito no dia a dia"; fecha com passo nomeado de hoje (escrever regras do agente) e compromisso público no comentário.
+Gancho (pertencimento ("os que entenderam já estêo fazendo")) nomeia o custo de adiar o cuidado com o agente; mostra a consequência concreta pra 60mais ligada à dor "sentir-se fora do jogo, sem propósito no dia a dia"; fecha com passo nomeado de hoje (escrever regras do agente) e compromisso público no comentário.

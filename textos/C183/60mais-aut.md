@@ -2,13 +2,13 @@ Tipo: aut
 Formato escolhido: conceito explicado
 
 ### FALA
-O segredo não está na pergunta que você faz.
+O segredo nêo está na pergunta que você faz.
 
 Você acha que usar bem a IA é escrever o prompt certo. Isso é metade.
 
 Prompt acaba junto com a conversa. A outra metade é o ambiente, e ele tem quatro peças.
 
-Um: um arquivo com o contexto — quem você é, quais são as suas contas, como você gosta que explique.
+Um: um arquivo com o contexto — quem você é, quais sêo as suas contas, como você gosta que explique.
 
 Dois: as regras. Três: o passo a passo do que se repete. Quatro: o histórico, onde parou.
 
@@ -17,24 +17,24 @@ Com isso, a IA deixa de ser uma novidade confusa e vira uma ajudante que já te 
 A pergunta deixa de ser 'qual prompt eu uso' e vira 'onde a minha IA trabalha'. Salva pra montar as suas quatro peças.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "O SEGREDO NÃO ESTÁ NA PERGUNTA QUE VOCÊ FAZ"
-RETENÇÃO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
+ATENÇêO (0–2s): "O SEGREDO NêO ESTÁ NA PERGUNTA QUE VOCÊ FAZ"
+RETENÇêO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
 PROVA: as quatro peças aparecendo como pastas/arquivos na tela
 ENGAJAMENTO: "salva este vídeo pra montar as suas quatro peças"
 CTA (fecho): "salva"
 
 ## IMAGENS
-IMAGEM 1 — "o segredo não está na" [tensão]
+IMAGEM 1 — "o segredo nêo está na" [tensêo]
 headline: USANDO PELA | METADE
-hook: o que falta não é a {pergunta}
+hook: o que falta nêo é a {pergunta}
 an elderly person's reading glasses resting on a neatly organized household folder of bills, kitchen table, morning light, photographic, no text, no lettering
 
 IMAGEM 2 — "você acha que usar bem"
 headline: PROMPT É | SÓ METADE
-hook: acabou a conversa, acabou a {instrução}
+hook: acabou a conversa, acabou a {instruçêo}
 a sand timer running out next to a sheet of instructions that is fading away, photographic, no text, no lettering
 
-IMAGEM 3 — "prompt acaba junto com a" [retenção]
+IMAGEM 3 — "prompt acaba junto com a" [retençêo]
 headline: QUATRO PEÇAS | DO AMBIENTE
 hook: a outra metade é o {lugar} de trabalho
 four empty labeled drawers of a wooden cabinet, one slightly open, top view, photographic, no text, no lettering

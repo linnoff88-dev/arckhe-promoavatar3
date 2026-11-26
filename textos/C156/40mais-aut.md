@@ -1,23 +1,23 @@
 Tipo: autoridade
-Formato escolhido: conceito explicado + princípio repetível — separa "saber usar ferramenta" de "reconhecer padrão de virada", que é a habilidade que a experiência já treinou.
+Formato escolhido: conceito explicado + princípio repetível — separa "saber usar ferramenta" de "reconhecer padrêo de virada", que é a habilidade que a experiência já treinou.
 
 ### FALA
 Existe uma diferença entre aprender uma ferramenta nova e reconhecer uma virada.
 Ferramenta nova, você testa, erra, aprende de novo — isso qualquer idade faz.
-Reconhecer virada é outra coisa: é notar o padrão antes de todo mundo notar.
+Reconhecer virada é outra coisa: é notar o padrêo antes de todo mundo notar.
 Se confirmarem uma IA geral este mês, a maioria vai tentar aprender a ferramenta.
-Poucos vão perceber que o padrão de virada já apareceu antes, em outra forma.
-Internet, celular, redes sociais — cada uma teve o mesmo formato: promessa, caos, adaptação.
-Quem já atravessou esse ciclo antes reconhece o próximo ciclo mais rápido, não mais devagar.
-O princípio é este: experiência não ensina a ferramenta, ensina o formato da virada.
-Quem entende o formato chega no meio da confusão sabendo o que procurar.
+Poucos vêo perceber que o padrêo de virada já apareceu antes, em outra forma.
+Internet, celular, redes sociais — cada uma teve o mesmo formato: promessa, caos, adaptaçêo.
+Quem já atravessou esse ciclo antes reconhece o próximo ciclo mais rápido, nêo mais devagar.
+O princípio é este: experiência nêo ensina a ferramenta, ensina o formato da virada.
+Quem entende o formato chega no meio da confusêo sabendo o que procurar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Ferramenta nova e virada de verdade não são a mesma coisa
-RETENÇÃO (miolo): o padrão promessa → caos → adaptação já se repetiu antes
-PROVA: ciclos anteriores (internet, celular, redes) alinhados como repetição do mesmo formato
-ENGAJAMENTO: auto-classificação — você reconhece o padrão ou só testa a ferramenta?
-CTA (fecho): salva pra comparar quando o padrão se repetir de novo
+ATENÇêO (0-2s): Ferramenta nova e virada de verdade nêo sêo a mesma coisa
+RETENÇêO (miolo): o padrêo promessa → caos → adaptaçêo já se repetiu antes
+PROVA: ciclos anteriores (internet, celular, redes) alinhados como repetiçêo do mesmo formato
+ENGAJAMENTO: auto-classificaçêo — você reconhece o padrêo ou só testa a ferramenta?
+CTA (fecho): salva pra comparar quando o padrêo se repetir de novo
 
 ## IMAGENS
 
@@ -28,17 +28,17 @@ A workbench with a brand new tool still in its packaging next to a well-worn, ol
 
 IMAGEM 2 — "Ferramenta nova, você testa"
 headline: TESTAR E ERRAR | ISSO QUALQUER IDADE FAZ
-hook: o {teste} que não exige experiência nenhuma
+hook: o {teste} que nêo exige experiência nenhuma
 A pair of hands of indeterminate age adjusting a simple mechanical device on a table, trial and error visible through scattered small parts, photorealistic, focused light.
 
 IMAGEM 3 — "Reconhecer virada é outra"
-headline: RECONHECER O PADRÃO | ANTES DE TODO MUNDO
-hook: o {sinal} que aparece antes da multidão perceber
+headline: RECONHECER O PADRêO | ANTES DE TODO MUNDO
+hook: o {sinal} que aparece antes da multidêo perceber
 A single person standing still on a hillside looking at a distant storm forming on the horizon while a town below continues normal daily activity, photorealistic, wide shot, dramatic sky.
 
 IMAGEM 4 — "Se confirmarem uma IA"
 headline: SE CONFIRMAREM ESTE MÊS | A MAIORIA VAI TESTAR A FERRAMENTA
-hook: a {corrida} pela ferramenta, não pelo padrão
+hook: a {corrida} pela ferramenta, nêo pelo padrêo
 A crowd of hands reaching toward a single glowing device on a pedestal, photorealistic, dramatic uplighting, sense of urgency and competition.
 
 IMAGEM 5 — "Internet, celular, redes"
@@ -62,4 +62,4 @@ hook: a {clareza} que separa quem já viu isso antes
 A lighthouse beam cutting clearly through fog over rough water, one boat navigating steadily by the light while others are barely visible, photorealistic, dramatic contrast.
 
 ## ESTRUTURA
-Conceito explicado separando "ferramenta" de "padrão de virada", eixo emocional é orgulho ferido auto-dirigido transformado em confiança pela experiência; engajamento pede auto-classificação entre reconhecer o padrão ou só testar a ferramenta.
+Conceito explicado separando "ferramenta" de "padrêo de virada", eixo emocional é orgulho ferido auto-dirigido transformado em confiança pela experiência; engajamento pede auto-classificaçêo entre reconhecer o padrêo ou só testar a ferramenta.

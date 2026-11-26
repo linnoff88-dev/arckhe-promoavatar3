@@ -1,31 +1,31 @@
 Tipo: aut
-Formato escolhido: passo a passo curto (demonstração)
+Formato escolhido: passo a passo curto (demonstraçêo)
 
 ## Ganchos descartados
 1. "Vou te mostrar como cortar sua fábrica de conteúdo pela metade." [descartado — promessa vaga demais sem o passo]
 2. "Isso aqui substitui três ferramentas suas." [descartado — soa comercial, foco errado]
-3. "Seu roteiro, sua thumbnail e seu corte podem sair do mesmo lugar." [descartado — fraco como abertura, sem tensão]
+3. "Seu roteiro, sua thumbnail e seu corte podem sair do mesmo lugar." [descartado — fraco como abertura, sem tensêo]
 4. "A maioria posta mais rápido só quando aprende a pedir certo." [descartado — bom, mas menos concreto que a vencedora]
 5. "Tem uma ordem certa pra gerar conteúdo com IA. Quase ninguém segue." [vencedor]
-Emoção-gatilho da vencedora: alívio negado (mostra que existe ordem, mas a maioria não usa)
-Por que venceu: promete um princípio prático e verificável — "ordem certa" é concreto, gera curiosidade sem ser vago, e a demonstração confirma no corpo do vídeo.
+Emoçêo-gatilho da vencedora: alívio negado (mostra que existe ordem, mas a maioria nêo usa)
+Por que venceu: promete um princípio prático e verificável — "ordem certa" é concreto, gera curiosidade sem ser vago, e a demonstraçêo confirma no corpo do vídeo.
 
 ### FALA
 Tem uma ordem certa pra gerar conteúdo com IA. Quase ninguém segue.
 
 Passo um: você define o roteiro antes de qualquer imagem. Sem roteiro fechado, toda imagem gerada é desperdício, porque vai mudar de novo.
 
-Passo dois: só depois do roteiro fechado você gera a thumbnail. Ela tem que nascer da ideia central, não de "um jeito de chamar atenção" solto.
+Passo dois: só depois do roteiro fechado você gera a thumbnail. Ela tem que nascer da ideia central, nêo de "um jeito de chamar atençêo" solto.
 
-Passo três: o corte final vem por último, encaixado no roteiro e na thumbnail que já existem. Não o contrário.
+Passo três: o corte final vem por último, encaixado no roteiro e na thumbnail que já existem. Nêo o contrário.
 
 A maioria inverte essa ordem. Gera imagem bonita primeiro, thumbnail chamativa, e só depois tenta encaixar um roteiro nisso. Resultado: refaz tudo três vezes.
 
 Roteiro define, imagem ilustra, corte finaliza. Nessa ordem, e só nessa ordem.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "A ORDEM CERTA. QUASE NINGUÉM SEGUE"
-RETENÇÃO: passo 1, passo 2, passo 3 — cada um trava o anterior
+ATENÇêO (0–2s): "A ORDEM CERTA. QUASE NINGUÉM SEGUE"
+RETENÇêO: passo 1, passo 2, passo 3 — cada um trava o anterior
 PROVA: quem inverte refaz três vezes o mesmo conteúdo
 ENGAJAMENTO: comenta em qual passo você trava hoje
 CTA (fecho): comenta em qual passo você trava hoje
@@ -49,7 +49,7 @@ Frame showing a pile of discarded printed images crumpled on a desk next to a cl
 
 IMAGEM 4 — "Passo dois: a thumbnail"
 headline: PASSO 2 | THUMBNAIL NASCE DA IDEIA
-hook: não de um {chamativo solto}
+hook: nêo de um {chamativo solto}
 Medium shot of a designer's monitor displaying a thumbnail draft aligned next to a printed script page, cool blue screen glow on face, focused studio environment
 
 IMAGEM 5 — "Passo três: o corte final"
@@ -73,4 +73,4 @@ hook: nessa ordem, e só {nessa}
 Clean top-down shot of three elements arranged in perfect sequence on a desk: script, thumbnail print, and edited timeline on screen, symmetrical composition, crisp studio lighting
 
 ## ESTRUTURA
-Demonstração em três passos numerados que travam entre si (roteiro → thumbnail → corte), contrasta com o erro comum de inverter a ordem, fecha com o princípio repetível "roteiro define, imagem ilustra, corte finaliza".
+Demonstraçêo em três passos numerados que travam entre si (roteiro → thumbnail → corte), contrasta com o erro comum de inverter a ordem, fecha com o princípio repetível "roteiro define, imagem ilustra, corte finaliza".

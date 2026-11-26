@@ -6,7 +6,7 @@ Seu currículo passou por IA. O da vaga também. E os dois viraram farinha do me
 
 Recrutador abre 40 currículos. Todos "proativo", "orientado a resultados", "apaixonado por desafios". Ninguém escreveu isso. A IA escreveu.
 
-Copiar e colar não é usar IA. É terceirizar sua identidade pra um algoritmo que também terceirizou a dele.
+Copiar e colar nêo é usar IA. É terceirizar sua identidade pra um algoritmo que também terceirizou a dele.
 
 Tem uma sigla que separa quem usa IA com cabeça de quem só copia: VAULT. O V é de Verify — verificar antes de mandar.
 
@@ -15,8 +15,8 @@ Você verificou o que a IA escreveu sobre você? Ou confiou cegamente e mandou?
 Responde aqui embaixo: você editou seu currículo depois que a IA escreveu, ou mandou do jeito que veio?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Seu currículo é igual ao de mais 40"
-RETENÇÃO (miolo): recrutador abrindo currículo atrás de currículo idênticos
+ATENÇêO (0–2s): "Seu currículo é igual ao de mais 40"
+RETENÇêO (miolo): recrutador abrindo currículo atrás de currículo idênticos
 PROVA: sigla VAULT, letra V (Verify) em destaque
 ENGAJAMENTO: pergunta binária nos comentários — editou ou mandou cru?
 CTA (fecho): "comenta: editou ou mandou cru?"
@@ -27,9 +27,9 @@ headline: MESMO CURRÍCULO | QUE OS OUTROS 40
 hook: a palavra "proativo" repetida em telas diferentes de currículo, {proativo}
 Extreme close-up of a laptop screen showing a resume document, cursor blinking over generic buzzword text, cold blue office lighting, shallow depth of field, tension in framing
 
-IMAGEM 2 — "Recrutador abre 40 currículos" [tédio, repetição]
+IMAGEM 2 — "Recrutador abre 40 currículos" [tédio, repetiçêo]
 headline: 40 CURRÍCULOS | 1 FRASE IGUAL
-hook: mão passando o dedo rápido na tela rolando currículos, {igual}
+hook: mêo passando o dedo rápido na tela rolando currículos, {igual}
 Overhead shot of a person's hand scrolling rapidly through a stack of resume PDFs on a tablet, motion blur on scroll, neutral office desk, muted colors
 
 IMAGEM 3 — "Todos apaixonado por desafios" [ironia]
@@ -37,9 +37,9 @@ headline: NINGUÉM ESCREVEU ISSO | A IA ESCREVEU
 hook: texto genérico destacado em vermelho sutil na tela, {genérico}
 Split screen of two identical laptop screens side by side showing the same resume phrase highlighted, symmetrical composition, cool desaturated palette
 
-IMAGEM 4 — "Copiar e colar não é usar IA" [confronto]
-headline: COPIAR NÃO É | USAR COM CABEÇA
-hook: mão parada sobre o teclado, hesitando antes de colar, {hesitar}
+IMAGEM 4 — "Copiar e colar nêo é usar IA" [confronto]
+headline: COPIAR NêO É | USAR COM CABEÇA
+hook: mêo parada sobre o teclado, hesitando antes de colar, {hesitar}
 Close-up of a hand hovering over a keyboard above a paste icon on screen, tense pause, dramatic side lighting, dark background
 
 IMAGEM 5 — "Terceirizar sua identidade" [perda do que é seu]
@@ -59,7 +59,7 @@ Macro shot of a magnifying glass hovering over a printed resume, single letter V
 
 IMAGEM 8 — "Você verificou o que a IA escreveu" [confronto direto]
 headline: VOCÊ CONFERIU? | OU SÓ MANDOU?
-hook: pessoa olhando pra câmera com expressão questionadora, {conferiu}
+hook: pessoa olhando pra câmera com expressêo questionadora, {conferiu}
 Medium shot of a person looking directly at camera with a questioning expression, arms crossed, neutral background, sharp focus, direct eye contact
 
 IMAGEM 9 — "Comenta aqui embaixo" [engajamento]
@@ -68,4 +68,4 @@ hook: seta apontando pra caixa de comentário estilizada, {comenta}
 Stylized graphic of a comment box icon with a pointing arrow, bold flat design, dark background with amber accent, social media aesthetic
 
 ## ESTRUTURA
-Abre confrontando a igualdade forçada pela cópia sem edição. Mostra a cena do recrutador entediado. Nomeia o problema (terceirizar identidade), apresenta a letra V da sigla como prova concreta, e fecha com pergunta binária que obriga resposta no comentário — sem prometer emprego, só provocando reflexão sobre o hábito.
+Abre confrontando a igualdade forçada pela cópia sem ediçêo. Mostra a cena do recrutador entediado. Nomeia o problema (terceirizar identidade), apresenta a letra V da sigla como prova concreta, e fecha com pergunta binária que obriga resposta no comentário — sem prometer emprego, só provocando reflexêo sobre o hábito.

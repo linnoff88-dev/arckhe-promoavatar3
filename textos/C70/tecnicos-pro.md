@@ -1,18 +1,18 @@
-Tipo: direção
-Formato escolhido: dor específica → consequência → primeiro passo + vergonha de já ter percebido e não ter feito nada
+Tipo: direçêo
+Formato escolhido: dor específica → consequência → primeiro passo + vergonha de já ter percebido e nêo ter feito nada
 
 ### FALA
-Você já sabe que virou testador de ferramenta. Só não parou pra admitir.
+Você já sabe que virou testador de ferramenta. Só nêo parou pra admitir.
 Se continuar assim, daqui a 2 anos o que você vai ter é uma lista enorme de nomes de ferramenta e nenhum sistema seu.
-Isso não é sobre estudar mais. É sobre parar de estudar ferramenta e começar a construir com ela.
-O primeiro passo não é abrir mais uma aba de tutorial hoje à noite.
+Isso nêo é sobre estudar mais. É sobre parar de estudar ferramenta e começar a construir com ela.
+O primeiro passo nêo é abrir mais uma aba de tutorial hoje à noite.
 É pegar uma tarefa chata que você já sabe fazer de olhos fechados e escrever, uma única vez, o processo inteiro pra IA repetir por você.
-Não precisa ser perfeito na primeira vez. Precisa existir.
+Nêo precisa ser perfeito na primeira vez. Precisa existir.
 Comenta aqui: "vou montar meu primeiro sistema essa semana" — e volta aqui pra contar se funcionou.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VOCÊ VIROU TESTADOR DE FERRAMENTA
-RETENÇÃO (miolo): a lista de nomes de ferramenta sem sistema nenhum daqui a 2 anos
+ATENÇêO (0-2s): VOCÊ VIROU TESTADOR DE FERRAMENTA
+RETENÇêO (miolo): a lista de nomes de ferramenta sem sistema nenhum daqui a 2 anos
 PROVA: cena da tarefa chata virando processo escrito uma vez
 ENGAJAMENTO: comenta "vou montar meu primeiro sistema essa semana"
 CTA (fecho): comenta o compromisso e volta pra contar se funcionou
@@ -25,7 +25,7 @@ A name badge lying face-down on a desk next to a laptop covered in dozens of sma
 
 IMAGEM 2 — "uma lista enorme de nomes" [medo de virar commodity]
 headline: LISTA DE NOMES | NENHUM SISTEMA
-hook: coleção que cresce {sem virar nada}
+hook: coleçêo que cresce {sem virar nada}
 A long unrolled receipt covered in small printed logos trailing off a desk onto the floor, no visible product or output anywhere in the frame, single desk lamp light
 
 IMAGEM 3 — "parar de estudar ferramenta" [orgulho ferido auto-dirigido]
@@ -33,8 +33,8 @@ headline: PARE DE ESTUDAR | COMECE A CONSTRUIR
 hook: o manual fechado {ao lado da obra começada}
 An instruction manual closed and set aside on a workbench, next to a half-assembled wooden shelf actively being built, sawdust and tools mid-use, natural light
 
-IMAGEM 4 — "não é abrir mais uma aba" [alívio negado]
-headline: HOJE À NOITE | NÃO É MAIS TUTORIAL
+IMAGEM 4 — "nêo é abrir mais uma aba" [alívio negado]
+headline: HOJE À NOITE | NêO É MAIS TUTORIAL
 hook: a tela que {podia ficar desligada}
 A laptop screen glowing in a dark room, cursor hovering over a video thumbnail queue, the room clock visible showing late hour, single hand reaching toward the power button instead
 

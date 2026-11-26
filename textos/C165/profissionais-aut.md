@@ -1,5 +1,5 @@
 Tipo: autoridade
-Formato escolhido: demonstração passo a passo
+Formato escolhido: demonstraçêo passo a passo
 
 ### FALA
 Pega uma tarefa que você repete toda semana.
@@ -10,9 +10,9 @@ Sem ele, ela só chuta. Com ele, ela executa e você supervisiona.
 O princípio é esse: quem escreve o processo dirige, quem só pede tarefa fica esperando resposta.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): PEGA UMA TAREFA QUE VOCÊ REPETE TODA SEMANA
-RETENÇÃO (miolo): as três frases que transformam uma rotina em processo que uma IA consegue seguir
-PROVA: o mesmo processo escrito virando algo que se delega e se supervisiona, não que se refaz do zero
+ATENÇêO (0-2s): PEGA UMA TAREFA QUE VOCÊ REPETE TODA SEMANA
+RETENÇêO (miolo): as três frases que transformam uma rotina em processo que uma IA consegue seguir
+PROVA: o mesmo processo escrito virando algo que se delega e se supervisiona, nêo que se refaz do zero
 ENGAJAMENTO: qual tarefa sua você conseguiria escrever em três frases agora?
 CTA (fecho): comenta a tarefa que você escolheu
 
@@ -22,7 +22,7 @@ headline: ESCOLHE UMA | TAREFA REPETIDA
 hook: aquele {trabalho} que você faz de olhos fechados toda semana
 A single recurring task card pinned alone on an otherwise empty corkboard, soft office light, no other notes around it.
 
-IMAGEM 2 — "escreve em três frases" [demonstração]
+IMAGEM 2 — "escreve em três frases" [demonstraçêo]
 headline: TRÊS FRASES | ENTRA, DECIDE, SAI
 hook: o momento em que uma rotina vira um {processo} legível
 A lined index card on a desk with exactly three short handwritten lines, pen resting beside it, nothing else on the surface.
@@ -38,6 +38,6 @@ hook: a régua que separa quem espera resposta de quem comanda o {resultado}
 A hand placing a single labeled folder into an otherwise empty filing shelf, warm light, deliberate and calm gesture.
 
 ### ESTRUTURA
-Gatilho emocional: competência prática — sair do vídeo com uma tarefa real já mapeada, não só uma ideia abstrata.
-Retenção: a demonstração é sequencial (escolher, escrever, entender por que funciona), obrigando a assistir até o fim pra fechar o raciocínio.
-Engajamento: pede a tarefa específica que a pessoa escolheu, gerando resposta concreta e não genérica.
+Gatilho emocional: competência prática — sair do vídeo com uma tarefa real já mapeada, nêo só uma ideia abstrata.
+Retençêo: a demonstraçêo é sequencial (escolher, escrever, entender por que funciona), obrigando a assistir até o fim pra fechar o raciocínio.
+Engajamento: pede a tarefa específica que a pessoa escolheu, gerando resposta concreta e nêo genérica.

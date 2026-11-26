@@ -1,5 +1,5 @@
 Tipo: promocional
-Formato escolhido: situação atual e transformação
+Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
 Você quer mais autonomia, mais produtividade, mais oportunidade — mas o dia continua tendo só vinte e quatro horas, e editar vídeo toma uma parte grande delas.
@@ -8,23 +8,23 @@ O resultado é esse: você adia postar, adia se mostrar, e as oportunidades pass
 
 Agora existe outro caminho: o Inemaccbot produz seus vídeos e postagens sozinho, todos os dias, sem você abrir editor nenhum.
 
-Você ganha de volta o tempo que ia pra edição, e ainda mantém a presença que atrai oportunidade — com o acompanhamento do Nei e da Tiza na comunidade, se você precisar de apoio no caminho.
+Você ganha de volta o tempo que ia pra ediçêo, e ainda mantém a presença que atrai oportunidade — com o acompanhamento do Nei e da Tiza na comunidade, se você precisar de apoio no caminho.
 
-É essa transformação: sair de "eu queria postar mais" para "meu conteúdo roda sozinho".
+É essa transformaçêo: sair de "eu queria postar mais" para "meu conteúdo roda sozinho".
 
 Baixa o Inemaccbot agora no inema.club.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): você quer mais autonomia, mas o dia continua tendo só 24 horas
-RETENÇÃO (miolo): editar toma o tempo que devia ir pra oportunidade
+ATENÇêO (0–2s): você quer mais autonomia, mas o dia continua tendo só 24 horas
+RETENÇêO (miolo): editar toma o tempo que devia ir pra oportunidade
 PROVA: antes/depois — tempo perdido editando vs conteúdo rodando sozinho
 ENGAJAMENTO: marca uma amiga que também adia postar
 CTA (fecho): baixa o Inemaccbot no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Você quer mais autonomia" [capa-tensão]
-headline: 24 HORAS NO DIA | E A EDIÇÃO COME METADE
-hook: o tempo que falta não é {sonho}, é edição
+IMAGEM 1 — "Você quer mais autonomia" [capa-tensêo]
+headline: 24 HORAS NO DIA | E A EDIÇêO COME METADE
+hook: o tempo que falta nêo é {sonho}, é ediçêo
 A clock on the wall with half of its face physically cracked and missing, gears visible spilling out from the broken half, dramatic lighting, no text
 
 IMAGEM 2 — "O resultado é esse" [consequência]
@@ -32,7 +32,7 @@ headline: QUEM ADIA POSTAR | FICA INVISÍVEL
 hook: a oportunidade passa pra quem já está {visível}
 A revolving door with one figure silhouette stepping out into the light on the other side, while another silhouette remains stuck mid-turn in the shadow, no text
 
-IMAGEM 3 — "Agora existe outro caminho" [solução nomeada]
+IMAGEM 3 — "Agora existe outro caminho" [soluçêo nomeada]
 headline: O INEMACCBOT | PRODUZ SOZINHO, TODO DIA
 hook: o sistema assume a parte que {rouba} seu tempo
 A small automated loom weaving fabric steadily on its own, no hands operating it, threads moving in perfect rhythm, no text
@@ -53,4 +53,4 @@ hook: sai do "eu queria postar" pro {roda sozinho}
 An open door with warm light spilling into a quiet room, inviting and simple composition, no text visible
 
 ## ESTRUTURA
-Situação atual e transformação — tempo consumido pela edição, consequência de ficar invisível, solução nomeada (Inemaccbot) com prova social leve dos gestores, benefício de tempo recuperado, fecho comercial único; diferencia dos outros dois deste público por partir da rotina esgotada e fechar em transformação declarada, o que -alc não tem (fica só no mito/engajamento) e -aut não tem (fica no princípio de autoridade).
+Situaçêo atual e transformaçêo — tempo consumido pela ediçêo, consequência de ficar invisível, soluçêo nomeada (Inemaccbot) com prova social leve dos gestores, benefício de tempo recuperado, fecho comercial único; diferencia dos outros dois deste público por partir da rotina esgotada e fechar em transformaçêo declarada, o que -alc nêo tem (fica só no mito/engajamento) e -aut nêo tem (fica no princípio de autoridade).

@@ -1,25 +1,25 @@
 Tipo: pro
-Formato escolhido: dor → consequência de não agir → primeiro passo nomeado de hoje
+Formato escolhido: dor → consequência de nêo agir → primeiro passo nomeado de hoje
 
 ## Ganchos descartados
 1. "Sua margem está sumindo e você nem viu." [descartado — bom, mas menos específico que o vencedor]
 2. "Enquanto você decide se vale a pena, alguém já decidiu." [descartado — mira comportamento alheio antes da própria dor]
-3. "O orçamento que você aprovou esse mês, o concorrente não pagou." [descartado — soa comparação vazia sem prova]
-4. "Cada mês que passa sem aprender, a operação te prende mais." [vencedor]
+3. "O orçamento que você aprovou esse mês, o concorrente nêo pagou." [descartado — soa comparaçêo vazia sem prova]
+4. "Cada mês que passa sem aprender, a operaçêo te prende mais." [vencedor]
 5. "Você tá gerenciando urgência em vez de crescer o negócio." [descartado — repete ideia do vencedor sem a virada de tempo]
-Emoção-gatilho da vencedora: medo de ficar pra trás
-Por que venceu: nomeia consequência concreta (ficar mais preso na operação) sem inventar prazo, e abre espaço pro passo de hoje.
+Emoçêo-gatilho da vencedora: medo de ficar pra trás
+Por que venceu: nomeia consequência concreta (ficar mais preso na operaçêo) sem inventar prazo, e abre espaço pro passo de hoje.
 
 ### FALA
-Cada mês que passa sem aprender, a operação te prende mais.
+Cada mês que passa sem aprender, a operaçêo te prende mais.
 Você contrata pra resolver o que devia entender, e no fim continua refém de agenda de terceiro, prazo de terceiro, preço de terceiro.
 Se isso continuar, daqui a um tempo o seu negócio inteiro depende de gente que você nem escolheu com cuidado.
 O primeiro passo de hoje é simples: separa uma tarefa que você paga toda semana e aprende a fazer ela sozinho, só essa, até dominar.
-Não é sobre abandonar quem te ajuda. É sobre parar de depender do que você podia aprender.
+Nêo é sobre abandonar quem te ajuda. É sobre parar de depender do que você podia aprender.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Cada mês te prende mais na operação"
-RETENÇÃO: a consequência de continuar refém de terceiro
+ATENÇêO (0–2s): "Cada mês te prende mais na operaçêo"
+RETENÇêO: a consequência de continuar refém de terceiro
 PROVA: aprender de verdade, sem cadastro, sem senha, direto no conteúdo
 ENGAJAMENTO: comenta qual tarefa você vai assumir essa semana
 CTA (fecho): compromete em comentário qual tarefa você assume primeiro
@@ -28,17 +28,17 @@ CTA (fecho): compromete em comentário qual tarefa você assume primeiro
 
 IMAGEM 1 — "Cada mês que passa sem" [medo de ficar pra trás]
 headline: CADA MÊS | TE PRENDE MAIS
-hook: a operação que engole o {tempo} de crescer
+hook: a operaçêo que engole o {tempo} de crescer
 Wide shot of an entrepreneur surrounded by tangled cables and stacked folders in a cramped office, feeling of being boxed in, dramatic low-key lighting, cinematic realism
 
 IMAGEM 2 — "você contrata pra resolver o" [orgulho ferido]
-headline: CONTRATA | PRA NÃO ENTENDER
+headline: CONTRATA | PRA NêO ENTENDER
 hook: o custo de nunca ter aprendido {isso}
 Close-up of a hand signing a contract on a cluttered desk, invoice papers underneath, cold blue lighting, documentary photography style
 
 IMAGEM 3 — "e no fim continua refém de" [perda]
 headline: AGENDA DE OUTRO | PRAZO DE OUTRO
-hook: quem decide por {você} não é você
+hook: quem decide por {você} nêo é você
 Entrepreneur waiting alone in an empty office, checking a phone with a blurred calendar notification, tense posture, cinematic wide shot, dim ambient light
 
 IMAGEM 4 — "agenda de terceiro, prazo de" [injustiça]
@@ -66,8 +66,8 @@ headline: UMA TAREFA | ATÉ DOMINAR
 hook: começar pequeno é o que sustenta {o resto}
 Entrepreneur focused at a laptop late at night, single task highlighted on screen glow, calm determined expression implied, cinematic low light
 
-IMAGEM 9 — "não é sobre abandonar quem" [alívio]
-headline: NÃO É ABANDONAR | É PARAR DE DEPENDER
+IMAGEM 9 — "nêo é sobre abandonar quem" [alívio]
+headline: NêO É ABANDONAR | É PARAR DE DEPENDER
 hook: o equilíbrio entre {ajuda} e {autonomia}
 Wide shot of an entrepreneur shaking hands with a partner in soft daylight, both figures equally lit, sense of balance, cinematic realism
 

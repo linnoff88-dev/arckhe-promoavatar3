@@ -1,19 +1,19 @@
 Tipo: aut
-Formato escolhido: passo a passo curto — explica em ordem como o robô transforma percepção em ação, e usa isso como espelho pro passo a passo de quem está buscando recolocação
-Emoção do gancho: alívio negado
+Formato escolhido: passo a passo curto — explica em ordem como o robô transforma percepçêo em açêo, e usa isso como espelho pro passo a passo de quem está buscando recolocaçêo
+Emoçêo do gancho: alívio negado
 
 ### FALA
-Você manda currículo, ninguém responde, e parece que falta alguma peça que nem você sabe qual é. Olha como o Optimus resolve isso: primeiro, ele percebe o ambiente com câmeras e sensores. Segundo, um chip decide rápido o que fazer com essa informação. Terceiro, ele age, com uma mão que ajusta a força pra cada tarefa, aprendendo com quem já faz aquilo bem. Percebeu, decidiu, agiu. Repara que essa ordem não muda: primeiro entender o ambiente, depois decidir, só então agir. Quem manda currículo sem entender o ambiente, que é o mercado que está contratando isso agora, está pulando direto pra ação sem as duas primeiras etapas. Guarda esse princípio: entender antes de decidir, decidir antes de agir. Vale pra robô e vale pra busca de recolocação.
+Você manda currículo, ninguém responde, e parece que falta alguma peça que nem você sabe qual é. Olha como o Optimus resolve isso: primeiro, ele percebe o ambiente com câmeras e sensores. Segundo, um chip decide rápido o que fazer com essa informaçêo. Terceiro, ele age, com uma mêo que ajusta a força pra cada tarefa, aprendendo com quem já faz aquilo bem. Percebeu, decidiu, agiu. Repara que essa ordem nêo muda: primeiro entender o ambiente, depois decidir, só entêo agir. Quem manda currículo sem entender o ambiente, que é o mercado que está contratando isso agora, está pulando direto pra açêo sem as duas primeiras etapas. Guarda esse princípio: entender antes de decidir, decidir antes de agir. Vale pra robô e vale pra busca de recolocaçêo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Currículo sem resposta, falta uma peça
-RETENÇÃO: a ordem certa que o robô segue e ninguém te contou
-PROVA: a sequência câmera, chip, mão em ação
+ATENÇêO (0-2s): Currículo sem resposta, falta uma peça
+RETENÇêO: a ordem certa que o robô segue e ninguém te contou
+PROVA: a sequência câmera, chip, mêo em açêo
 ENGAJAMENTO: marca quem também está pulando etapa na busca
 CTA (fecho): manda pra quem precisa reordenar os passos
 
 ### IMAGENS
-IMAGEM 1 — "Você manda currículo, ninguém responde" [gatilho ATENÇÃO]
+IMAGEM 1 — "Você manda currículo, ninguém responde" [gatilho ATENÇêO]
 headline: FALTA UMA | PEÇA
 hook: e nem você sabe {qual}
 Close-up of a hand clicking "send" on a laptop, resume document visible, quiet frustrated mood, home lighting, no text overlay
@@ -34,18 +34,18 @@ hook: processa em {milissegundos}
 Macro shot of exposed processor chip inside robotic torso panel, cool lighting, no text overlay
 
 IMAGEM 5 — "Terceiro, ele age" [segmento 3]
-headline: 3. AGIR | COM PRECISÃO
+headline: 3. AGIR | COM PRECISêO
 hook: força certa pra cada {tarefa}
 Cutaway of robotic forearm with tendon-like cables leading to fingers, precise mechanical detail, no text overlay
 
 IMAGEM 6 — "Percebeu, decidiu, agiu" [síntese]
-headline: A SEQUÊNCIA | NÃO MUDA
+headline: A SEQUÊNCIA | NêO MUDA
 hook: as três etapas, em {ordem}
 Three-panel composite: sensor, chip, hand, arranged left to right in clear sequence, no text overlay
 
 IMAGEM 7 — "Quem manda currículo sem entender" [espelho]
-headline: PULAR ETAPA | NÃO FUNCIONA
-hook: {ambiente} primeiro, ação depois
+headline: PULAR ETAPA | NêO FUNCIONA
+hook: {ambiente} primeiro, açêo depois
 Split image, one side a person mailing resumes rapidly without research, other side a person reading about a company before applying, contrasting calm/rushed lighting, no text overlay
 
 IMAGEM 8 — "Guarda esse princípio" [fecho]
@@ -54,4 +54,4 @@ hook: nessa {ordem}, sempre
 Person sitting calmly at a desk, laptop open, notebook with three numbered steps visible, warm lighting, no text overlay
 
 ### ESTRUTURA
-Gancho nomeia o alívio negado de currículo sem resposta -> retenção revela a ordem oculta (perceber-decidir-agir) -> os três segmentos técnicos entregam a prova -> fecha espelhando o princípio pra busca de recolocação, sem promessa de resultado.
+Gancho nomeia o alívio negado de currículo sem resposta -> retençêo revela a ordem oculta (perceber-decidir-agir) -> os três segmentos técnicos entregam a prova -> fecha espelhando o princípio pra busca de recolocaçêo, sem promessa de resultado.

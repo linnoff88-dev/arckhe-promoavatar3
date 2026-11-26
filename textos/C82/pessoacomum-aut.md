@@ -1,17 +1,17 @@
 Tipo: autoridade
-Formato escolhido: explicação prática
+Formato escolhido: explicaçêo prática
 
 ### FALA
 Você já reparou que a mesma pergunta, feita em lugares diferentes, dá respostas bem diferentes?
 Isso acontece porque cada inteligência artificial entende de um jeito de coisa. Uma é boa com imagem, outra com texto longo, outra é mais rápida, outra é mais barata.
 O truque que pouca gente sabe: dá pra montar um sistema que testa isso pra você. Você diz o que quer, ele escolhe sozinho qual inteligência faz melhor aquele trabalho — e ainda reescreve o seu pedido do jeitinho que aquela IA entende melhor.
 O mesmo pedido seu vira um texto diferente dependendo de pra quem ele é enviado. Por isso o resultado muda tanto.
-Guarda esse princípio: a pergunta certa não é "qual IA é a melhor". É "qual IA é a melhor PRA ISSO".
+Guarda esse princípio: a pergunta certa nêo é "qual IA é a melhor". É "qual IA é a melhor PRA ISSO".
 Salva esse vídeo pra lembrar da próxima vez que for pedir alguma coisa pra uma IA.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): a mesma pergunta dá respostas diferentes — e não é sorte
-RETENÇÃO (miolo): cada IA entende de um jeito; existe um sistema que testa isso por você
+ATENÇêO (0-2s): a mesma pergunta dá respostas diferentes — e nêo é sorte
+RETENÇêO (miolo): cada IA entende de um jeito; existe um sistema que testa isso por você
 PROVA: tela reescrevendo o mesmo pedido em versões diferentes pra cada IA
 ENGAJAMENTO: salva esse vídeo pra lembrar da próxima vez
 CTA (fecho): salva agora antes de esquecer
@@ -38,7 +38,7 @@ hook: a mesma ideia sai reescrita de {formas distintas}
 Close-up of a single handwritten note being copied through a mechanical printing press, coming out the other side as several different printed versions with different fonts and layouts, no text visible in the versions, no legible words in scene.
 
 IMAGEM 5 — "Guarda esse princípio: a pergunta" [princípio]
-headline: NÃO É QUAL É | MELHOR — É PRA QUÊ
+headline: NêO É QUAL É | MELHOR — É PRA QUÊ
 hook: a pergunta certa muda o {resultado} inteiro
 A single wooden signpost at a crossroads in an open field, multiple arrows pointing to different directions, golden hour lighting, no text in scene.
 
@@ -48,4 +48,4 @@ hook: da próxima vez que for {pedir algo}, lembra disso
 Close-up of a hand placing a bookmark ribbon into a thick open book at a specific page, warm reading light, cozy atmosphere, no text in scene.
 
 ## ESTRUTURA
-Retenção por reconhecimento (a pessoa já notou a inconsistência sem entender o motivo), explicação prática progressiva até o princípio repetível ("qual é melhor PRA ISSO"). Engajamento por salvar, coerente com conteúdo de referência futura.
+Retençêo por reconhecimento (a pessoa já notou a inconsistência sem entender o motivo), explicaçêo prática progressiva até o princípio repetível ("qual é melhor PRA ISSO"). Engajamento por salvar, coerente com conteúdo de referência futura.

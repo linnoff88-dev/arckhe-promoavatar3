@@ -1,33 +1,33 @@
 Tipo: autoridade
-Formato escolhido: explicação prática
+Formato escolhido: explicaçêo prática
 
 ### FALA
-Você acha que "acompanhar tecnologia" é ficar lendo notícia. Não é. É entender uma coisa específica: como o aprendizado se espalha.
+Você acha que "acompanhar tecnologia" é ficar lendo notícia. Nêo é. É entender uma coisa específica: como o aprendizado se espalha.
 
 Deixa eu explicar rápido. Um robô como o Tesla Optimus aprende uma tarefa nova sozinho, testando.
 
-Só que o que ele aprende não fica só com ele. Isso é passado pra toda a frota, praticamente ao mesmo tempo.
+Só que o que ele aprende nêo fica só com ele. Isso é passado pra toda a frota, praticamente ao mesmo tempo.
 
-Isso é diferente de qualquer treinamento humano. Você aprende uma habilidade nova, leva tempo, prática, repetição.
+Isso é diferente de qualquer treinamento humano. Você aprende uma habilidade nova, leva tempo, prática, repetiçêo.
 
 Um robô aprende uma vez, e milhares replicam na mesma hora — sem cansar, sem esquecer, custando cerca de 1 dólar a hora.
 
-Isso não significa que você precisa virar especialista em robótica. Significa uma coisa prática: o tempo que separa "aprender algo novo" de "essa habilidade virar comum" ficou muito mais curto.
+Isso nêo significa que você precisa virar especialista em robótica. Significa uma coisa prática: o tempo que separa "aprender algo novo" de "essa habilidade virar comum" ficou muito mais curto.
 
-Então o hábito que protege sua autonomia não é acompanhar toda notícia. É perguntar, de tempos em tempos: essa tarefa que eu faço hoje, ela é fácil de replicar em escala, ou depende de mim de verdade?
+Entêo o hábito que protege sua autonomia nêo é acompanhar toda notícia. É perguntar, de tempos em tempos: essa tarefa que eu faço hoje, ela é fácil de replicar em escala, ou depende de mim de verdade?
 
-Guarda esse princípio: quanto mais fácil de replicar em massa, mais rápido ela muda de mãos.
+Guarda esse princípio: quanto mais fácil de replicar em massa, mais rápido ela muda de mêos.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): ACOMPANHAR TECNOLOGIA NÃO É LER NOTÍCIA
-RETENÇÃO (miolo): como o aprendizado da frota é diferente do aprendizado humano
+ATENÇêO (0–2s): ACOMPANHAR TECNOLOGIA NêO É LER NOTÍCIA
+RETENÇêO (miolo): como o aprendizado da frota é diferente do aprendizado humano
 PROVA: 1 dólar/hora + aprendizado replicado em massa, quase instantâneo
 ENGAJAMENTO: salva pra reaplicar a pergunta na sua própria rotina
-CTA (fecho): segue pra não perder a próxima explicação
+CTA (fecho): segue pra nêo perder a próxima explicaçêo
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que acompanhar tecnologia" [quebra de crença]
-headline: NÃO É | LER NOTÍCIA
+headline: NêO É | LER NOTÍCIA
 hook: acompanhar de verdade é entender {como isso se espalha}
 Close-up of a smartphone screen with a news feed scrolling past, out of focus, in the foreground a sharp focused robotic hand joint, contrast concept, photorealistic
 
@@ -61,15 +61,15 @@ headline: DEPENDE DE MIM | OU É REPLICÁVEL?
 hook: a pergunta pra fazer de tempos em tempos
 A woman's hand writing a question mark on a notepad at a desk, thoughtful atmosphere, natural window light, photorealistic, face not shown
 
-IMAGEM 8 — "quanto mais fácil replicar, mais rápido muda de mãos"
+IMAGEM 8 — "quanto mais fácil replicar, mais rápido muda de mêos"
 headline: GUARDA O PRINCÍPIO
 hook: fácil de replicar, {rápido de mudar}
 A single object — a stamp — pressed repeatedly across a long sheet of paper, each impression identical, symbolic of replication, studio photorealistic
 
 ## ESTRUTURA
 - Ideia escolhida do assunto: a diferença entre aprendizado humano individual e aprendizado compartilhado de frota, e o critério prático que isso gera.
-- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Você acha que 'acompanhar tecnologia' é ficar lendo notícia." (venceu — expõe crença comum e específica desse público, abre lacuna clara); 2) "Tem um jeito errado de tentar se atualizar." (descartada — vago, não nomeia o quê); 3) "Você não precisa ler notícia pra entender essa mudança." (descartada — mais fraca, menos tensão); 4) "A forma como você tenta se atualizar tá errada." (descartada — agressivo sem necessidade); 5) "Isso aqui explica robôs em um minuto, sem enrolação." (descartada — soa promessa vazia).
-- Gatilho emocional usado: vergonha de já ter percebido e não ter feito nada (achar que "ler notícia" já é suficiente).
-- Retenção: entrega a explicação real (como a frota aprende) antes de dar o critério prático, sem prometer nada vazio.
+- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Você acha que 'acompanhar tecnologia' é ficar lendo notícia." (venceu — expõe crença comum e específica desse público, abre lacuna clara); 2) "Tem um jeito errado de tentar se atualizar." (descartada — vago, nêo nomeia o quê); 3) "Você nêo precisa ler notícia pra entender essa mudança." (descartada — mais fraca, menos tensêo); 4) "A forma como você tenta se atualizar tá errada." (descartada — agressivo sem necessidade); 5) "Isso aqui explica robôs em um minuto, sem enrolaçêo." (descartada — soa promessa vazia).
+- Gatilho emocional usado: vergonha de já ter percebido e nêo ter feito nada (achar que "ler notícia" já é suficiente).
+- Retençêo: entrega a explicaçêo real (como a frota aprende) antes de dar o critério prático, sem prometer nada vazio.
 - Engajamento: convite de salvar para reaplicar a pergunta na própria rotina.
-- Formato do tipo: explicação prática.
+- Formato do tipo: explicaçêo prática.

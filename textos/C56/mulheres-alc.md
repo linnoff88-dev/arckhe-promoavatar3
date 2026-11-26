@@ -6,24 +6,24 @@ Todo mundo fala que autonomia é largar tudo e começar do zero sozinha. Isso é
 
 A realidade é outra: autonomia hoje é ter uma ferramenta que trabalha enquanto você faz o resto da sua vida.
 
-Enquanto uma mulher grava, edita e posta um vídeo à mão, gastando a noite inteira nisso, outra já entendeu que dá pra automatizar essa parte toda.
+Enquanto uma mulher grava, edita e posta um vídeo à mêo, gastando a noite inteira nisso, outra já entendeu que dá pra automatizar essa parte toda.
 
-Não é sobre ter mais tempo livre no papel. É sobre parar de trocar sua noite por uma tarefa que já pode rodar sozinha.
+Nêo é sobre ter mais tempo livre no papel. É sobre parar de trocar sua noite por uma tarefa que já pode rodar sozinha.
 
-A diferença entre quem cresce e quem trava não é disposição. É saber o que vale a pena fazer com a própria mão e o que pode ser automatizado.
+A diferença entre quem cresce e quem trava nêo é disposiçêo. É saber o que vale a pena fazer com a própria mêo e o que pode ser automatizado.
 
 Você já sentiu que gasta tempo demais em tarefa repetitiva? Comenta aqui embaixo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): autonomia não é largar tudo e começar sozinha — isso é mito
-RETENÇÃO (miolo): a diferença real entre quem cresce e quem trava
-PROVA: comparação visual — noite gasta editando vs tempo livre com automação
+ATENÇêO (0–2s): autonomia nêo é largar tudo e começar sozinha — isso é mito
+RETENÇêO (miolo): a diferença real entre quem cresce e quem trava
+PROVA: comparaçêo visual — noite gasta editando vs tempo livre com automaçêo
 ENGAJAMENTO: pergunta pra comentar sobre tarefa repetitiva
 CTA (fecho): comenta aqui embaixo
 
 ## IMAGENS
 IMAGEM 1 — "Todo mundo fala que autonomia" [capa-mito]
-headline: AUTONOMIA NÃO É | LARGAR TUDO SOZINHA
+headline: AUTONOMIA NêO É | LARGAR TUDO SOZINHA
 hook: o mito mais repetido sobre {independência}
 A pair of hands mid-motion trying to physically hold together too many spinning plates on thin sticks, one plate already falling and shattering on the ground, dramatic tension, no text
 
@@ -37,13 +37,13 @@ headline: A NOITE INTEIRA | GASTA EDITANDO UM VÍDEO
 hook: a hora que some é a hora do {descanso}
 A cup of coffee gone cold next to a laptop still open at midnight, clock on the wall showing very late hours, tired atmosphere, no readable text
 
-IMAGEM 4 — "Não é sobre ter mais tempo livre" [reframe]
-headline: NÃO É TER MAIS TEMPO | É PARAR DE TROCAR SUA NOITE
+IMAGEM 4 — "Nêo é sobre ter mais tempo livre" [reframe]
+headline: NêO É TER MAIS TEMPO | É PARAR DE TROCAR SUA NOITE
 hook: {trocar} tempo por tarefa repetitiva tem limite
 An hourglass with sand pouring not down but sideways, spilling out onto the table instead of measuring time properly, surreal and symbolic, no text
 
 IMAGEM 5 — "A diferença entre quem cresce" [princípio visual]
-headline: NÃO É DISPOSIÇÃO | É O QUE VOCÊ AUTOMATIZA
+headline: NêO É DISPOSIÇêO | É O QUE VOCÊ AUTOMATIZA
 hook: quem escolhe certo o que {automatizar} cresce mais rápido
 Two identical potted plants side by side, one thriving with new leaves under a small automated watering drip, the other wilting dry beside an empty watering can, no text
 
@@ -53,4 +53,4 @@ hook: comenta: qual tarefa {repetitiva} mais rouba seu tempo
 A close-up of a wall calendar with the same task circled in red across every single day of the month, no readable text on the calendar itself
 
 ## ESTRUTURA
-Mito vs realidade abrindo com a crença errada sobre autonomia, reframe sobre automação de tarefa repetitiva, fecho de engajamento puro sem citar marca; diferencia dos outros dois deste público por não nomear o Inemaccbot nem citar inema.club, enquanto -aut demonstra o sistema e -pro vende a solução.
+Mito vs realidade abrindo com a crença errada sobre autonomia, reframe sobre automaçêo de tarefa repetitiva, fecho de engajamento puro sem citar marca; diferencia dos outros dois deste público por nêo nomear o Inemaccbot nem citar inema.club, enquanto -aut demonstra o sistema e -pro vende a soluçêo.

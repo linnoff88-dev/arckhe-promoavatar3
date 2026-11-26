@@ -1,20 +1,20 @@
 Tipo: aut
-Formato escolhido: demonstração de princípio, autoridade mostrada na construção passo a passo
+Formato escolhido: demonstraçêo de princípio, autoridade mostrada na construçêo passo a passo
 
 ### FALA
-Você acha que montar um sistema de agentes de IA exige saber programar? Presta atenção no que muda essa conta. Um sistema de agentes é, no fundo, uma corrente de tarefas: um agente lê a redação, outro compara com o gabarito, um terceiro escreve o retorno pro aluno. Cada peça dessa corrente pode ser montada arrastando um bloco atrás do outro, sem escrever uma linha de código — o difícil nunca foi a sintaxe, foi ninguém ter desenhado esse fluxo antes pra você. Eu vou construir agora, na sua frente, os três blocos dessa corrente, só pra você ver que cabe numa tarde, não num curso de programação inteiro. Repara: bloco que lê, bloco que compara, bloco que responde. É esse o princípio — quebrar a tarefa repetitiva em passos pequenos e deixar cada agente cuidar de um passo só. Se você quer testar isso com sua própria correção, comenta QUERO que eu te mando o caminho pra começar do zero, sem programação nenhuma. Guarda esse princípio: todo trabalho repetitivo pode virar corrente de agentes — o seu, especificamente, também pode.
+Você acha que montar um sistema de agentes de IA exige saber programar? Presta atençêo no que muda essa conta. Um sistema de agentes é, no fundo, uma corrente de tarefas: um agente lê a redaçêo, outro compara com o gabarito, um terceiro escreve o retorno pro aluno. Cada peça dessa corrente pode ser montada arrastando um bloco atrás do outro, sem escrever uma linha de código — o difícil nunca foi a sintaxe, foi ninguém ter desenhado esse fluxo antes pra você. Eu vou construir agora, na sua frente, os três blocos dessa corrente, só pra você ver que cabe numa tarde, nêo num curso de programaçêo inteiro. Repara: bloco que lê, bloco que compara, bloco que responde. É esse o princípio — quebrar a tarefa repetitiva em passos pequenos e deixar cada agente cuidar de um passo só. Se você quer testar isso com sua própria correçêo, comenta QUERO que eu te mando o caminho pra começar do zero, sem programaçêo nenhuma. Guarda esse princípio: todo trabalho repetitivo pode virar corrente de agentes — o seu, especificamente, também pode.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Você acha que isso exige saber programar?
-RETENÇÃO (miolo): três blocos montados na tela, um por um
+ATENÇêO (0-2s): Você acha que isso exige saber programar?
+RETENÇêO (miolo): três blocos montados na tela, um por um
 PROVA: bloco lê / bloco compara / bloco responde, sem código
-ENGAJAMENTO: comenta QUERO pra testar com sua própria correção
+ENGAJAMENTO: comenta QUERO pra testar com sua própria correçêo
 CTA (fecho): comenta QUERO e guarda o princípio
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que isso exige" [lacuna]
 headline: PRECISA SABER | PROGRAMAR PRA ISSO?
-hook: a resposta não é o que você {imagina}
+hook: a resposta nêo é o que você {imagina}
 Close on a person's hands hovering over a laptop trackpad, screen glow reflected, thoughtful pause, documentary style lighting, no text, no visible code.
 
 IMAGEM 2 — "Um sistema de agentes é" [prova]
@@ -22,7 +22,7 @@ headline: É UMA CORRENTE | DE TAREFAS SIMPLES
 hook: cada {tarefa} vira um elo separado
 Abstract visual of three connected geometric nodes linked by clean lines, minimal flat illustration style, amber and dark blue tones, no text, no logos.
 
-IMAGEM 3 — "Um agente lê a redação" [prova]
+IMAGEM 3 — "Um agente lê a redaçêo" [prova]
 headline: UM LÊ | O TEXTO
 hook: o primeiro {agente} só faz uma coisa
 Overhead shot of a handwritten essay page beside an open laptop, soft natural light, minimal desk setup, documentary style, no legible text, no code visible.
@@ -42,9 +42,9 @@ headline: LÊ | COMPARA | RESPONDE
 hook: três passos, três {blocos}, um resultado
 Three simple labeled-shape icons in sequence connected by arrows, flat minimal design, dark background with amber accents, purely iconographic, no legible words.
 
-IMAGEM 7 — "Cabe numa tarde, não num" [alívio negado]
+IMAGEM 7 — "Cabe numa tarde, nêo num" [alívio negado]
 headline: CABE NUMA | TARDE SÓ
-hook: não precisa de {meses} de curso técnico
+hook: nêo precisa de {meses} de curso técnico
 Close-up of a clock on a wall beside a sunlit window, afternoon light, calm focused mood, documentary photography style, no text.
 
 IMAGEM 8 — "Quebrar a tarefa repetitiva em" [princípio]
@@ -63,4 +63,4 @@ hook: o seu trabalho também {cabe} nessa lógica
 Wide documentary shot of a teacher's desk transitioning from paper stacks to a single open laptop, morning light, hopeful composition, no text, no screens content visible.
 
 ## ESTRUTURA
-Formato demonstração-de-princípio; autoridade mostrada construindo os blocos, não declarada; retenção por revelação técnica progressiva (lê/compara/responde); engajamento único via comentário para testar; fecho entrega princípio repetível aplicável a qualquer tarefa do educador.
+Formato demonstraçêo-de-princípio; autoridade mostrada construindo os blocos, nêo declarada; retençêo por revelaçêo técnica progressiva (lê/compara/responde); engajamento único via comentário para testar; fecho entrega princípio repetível aplicável a qualquer tarefa do educador.

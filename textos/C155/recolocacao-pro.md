@@ -3,12 +3,12 @@ Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
 
-A vaga pede uma habilidade que você não tem, e o silêncio depois da entrevista dói mais do que admitem. Presta atenção nisso: a IA de hoje não é AGI, ela não aprende a habilidade por você — mas ela reduz muito o tempo que leva pra você aprender, se for bem comandada. Se você continuar achando que precisa "esperar o mercado melhorar" em vez de fechar essa lacuna, a consequência é clara: a próxima vaga vai pedir a mesma coisa, e você vai estar no mesmo lugar. O primeiro passo é esse: hoje você identifica UMA habilidade específica que apareceu repetida nas últimas vagas que você tentou, e busca uma forma de aprender o básico dela nesta semana. Comenta aqui embaixo qual habilidade é essa.
+A vaga pede uma habilidade que você nêo tem, e o silêncio depois da entrevista dói mais do que admitem. Presta atençêo nisso: a IA de hoje nêo é AGI, ela nêo aprende a habilidade por você — mas ela reduz muito o tempo que leva pra você aprender, se for bem comandada. Se você continuar achando que precisa "esperar o mercado melhorar" em vez de fechar essa lacuna, a consequência é clara: a próxima vaga vai pedir a mesma coisa, e você vai estar no mesmo lugar. O primeiro passo é esse: hoje você identifica UMA habilidade específica que apareceu repetida nas últimas vagas que você tentou, e busca uma forma de aprender o básico dela nesta semana. Comenta aqui embaixo qual habilidade é essa.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0-2s): A vaga pede habilidade que você não tem, o silêncio dói
-RETENÇÃO (miolo): a IA não aprende por você, mas acelera o aprendizado se bem comandada
+ATENÇêO (0-2s): A vaga pede habilidade que você nêo tem, o silêncio dói
+RETENÇêO (miolo): a IA nêo aprende por você, mas acelera o aprendizado se bem comandada
 PROVA: fechar a lacuna com ajuda de IA vs esperar o mercado "melhorar"
 ENGAJAMENTO: comenta qual habilidade apareceu repetida nas vagas que você tentou
 CTA (fecho): comenta agora, com a habilidade identificada
@@ -16,13 +16,13 @@ CTA (fecho): comenta agora, com a habilidade identificada
 ### IMAGENS
 
 IMAGEM 1 — "A vaga pede uma habilidade" [injustiça]
-headline: A VAGA PEDE | O QUE VOCÊ AINDA NÃO TEM
+headline: A VAGA PEDE | O QUE VOCÊ AINDA NêO TEM
 hook: e o silêncio depois {dói mais do que admitem}
 Photo of a phone screen showing no new notifications after a job application, dim room, quiet waiting, evening light.
 
-IMAGEM 2 — "Presta atenção nisso: a IA" [alívio]
-headline: NÃO APRENDE POR VOCÊ | MAS ACELERA SE FOR BEM COMANDADA
-hook: o atalho existe, mas {não é mágico}
+IMAGEM 2 — "Presta atençêo nisso: a IA" [alívio]
+headline: NêO APRENDE POR VOCÊ | MAS ACELERA SE FOR BEM COMANDADA
+hook: o atalho existe, mas {nêo é mágico}
 Photo of a shortcut path worn into grass beside a longer paved sidewalk, daylight, practical and grounded image.
 
 IMAGEM 3 — "Se você continuar achando que" [medo]
@@ -37,4 +37,4 @@ Photo of a handwritten list of job requirements with one item circled in red, no
 
 ### ESTRUTURA
 
-Formato dor-consequência-primeiro passo, gatilho de injustiça (rejeição silenciosa) revertido em orgulho ao identificar e agir sobre a lacuna real. CTA de compromisso público. Sem marca. IMAGEM 1 passa nos testes: a tela sem notificações comunica o silêncio doloroso sem texto, é reconhecível por qualquer pessoa em busca de recolocação, gera tensão imediata.
+Formato dor-consequência-primeiro passo, gatilho de injustiça (rejeiçêo silenciosa) revertido em orgulho ao identificar e agir sobre a lacuna real. CTA de compromisso público. Sem marca. IMAGEM 1 passa nos testes: a tela sem notificações comunica o silêncio doloroso sem texto, é reconhecível por qualquer pessoa em busca de recolocaçêo, gera tensêo imediata.

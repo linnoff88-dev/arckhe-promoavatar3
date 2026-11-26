@@ -5,8 +5,8 @@ Formato escolhido: bastidor de sistema
 Nos bastidores de quem constrói sistema com IA em vez de só testar ferramenta, o hábito é o mesmo: nunca depender de um único fornecedor de modelo. O sistema é montado em camadas — entrada, processamento, saída — e cada camada pode trocar de ferramenta sem quebrar o resto. Quem só decorou uma interface específica perde tudo quando ela muda. Quem entende a arquitetura por trás troca a peça e o sistema continua rodando. O princípio: construa em camadas trocáveis, nunca em torno de uma ferramenta única — porque ferramenta única é ponto único de falha.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "NOS BASTIDORES | DE QUEM CONSTRÓI SISTEMA"
-RETENÇÃO (miolo): a arquitetura em camadas trocáveis segura até o princípio final
+ATENÇêO (0-2s): "NOS BASTIDORES | DE QUEM CONSTRÓI SISTEMA"
+RETENÇêO (miolo): a arquitetura em camadas trocáveis segura até o princípio final
 PROVA: um diagrama de sistema em camadas, com uma camada sendo trocada sem quebrar o resto
 ENGAJAMENTO: pedir para salvar como referência de arquitetura
 CTA: "Salva essa referência de arquitetura"
@@ -43,4 +43,4 @@ hook: {ponto único} de falha é o erro de arquitetura mais caro que existe
 A single support beam holding up an entire structure, visibly strained, symbolic architectural metaphor.
 
 ### ESTRUTURA
-Bastidor de sistema revela o hábito real de quem constrói (camadas trocáveis, sem fornecedor único), prova com o diagrama de arquitetura, fecha em princípio sobre ponto único de falha — autoridade pela demonstração técnica concreta.
+Bastidor de sistema revela o hábito real de quem constrói (camadas trocáveis, sem fornecedor único), prova com o diagrama de arquitetura, fecha em princípio sobre ponto único de falha — autoridade pela demonstraçêo técnica concreta.

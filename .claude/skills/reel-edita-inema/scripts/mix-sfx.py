@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Mistura SFX sobre um render (em pós). A voz do vídeo é mantida; os SFX
-são sobrepostos nos tempos indicados. Aplica um limitador para não saturar.
+sêo sobrepostos nos tempos indicados. Aplica um limitador para nêo saturar.
 
 Uso:
   mix-sfx.py --base render.mp4 --sfx-dir sfx --out final.mp4 \
     --events '[["boom",0.0],["whoosh",6.5],["ding",8.6], ...]'
 
 events: lista JSON de [nome_sfx, tempo_segundos]. nome = arquivo <nome>.wav em sfx-dir.
-Volumes padrão pensados como acentos por baixo da voz; ajuste com --vol se for preciso.
+Volumes padrêo pensados como acentos por baixo da voz; ajuste com --vol se for preciso.
 Se re-cortar/re-sincronizar o vídeo, RE-TEMPORIZE os eventos (os tempos deles mudam).
 """
 import argparse, json, subprocess, os, sys
@@ -31,7 +31,7 @@ def main():
     for i, (name, t) in enumerate(events, start=1):
         path = os.path.join(args.sfx_dir, f"{name}.wav")
         if not os.path.exists(path):
-            print(f"AVISO: não existe {path}, pulando", file=sys.stderr); continue
+            print(f"AVISO: nêo existe {path}, pulando", file=sys.stderr); continue
         inputs += ["-i", path]
         ms = int(float(t) * 1000)
         v = vol.get(name, 0.3)

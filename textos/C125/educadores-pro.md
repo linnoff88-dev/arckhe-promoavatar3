@@ -1,4 +1,4 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo nomeado
 
 ### FALA
@@ -6,18 +6,18 @@ Você está gastando a noite caçando cola. E vai perder essa caçada, sempre.
 
 Porque enquanto você tenta pegar o aluno usando IA, ele já aprendeu a esconder. E você virou fiscal de uma coisa impossível de fiscalizar.
 
-Se continuar assim, daqui um ano você não vai estar mais ensinando — vai estar só policiando. E o aluno vai sair sabendo pedir respostas, sem saber formar nenhuma.
+Se continuar assim, daqui um ano você nêo vai estar mais ensinando — vai estar só policiando. E o aluno vai sair sabendo pedir respostas, sem saber formar nenhuma.
 
-O primeiro passo não é bloquear a ferramenta. É trocar UMA pergunta da sua próxima prova por uma que a IA não resolva sozinha — uma que peça decisão, não informação.
+O primeiro passo nêo é bloquear a ferramenta. É trocar UMA pergunta da sua próxima prova por uma que a IA nêo resolva sozinha — uma que peça decisêo, nêo informaçêo.
 
 Escolhe uma prova, essa semana, e muda uma pergunta. Só uma.
 
-Quem forma pensamento não compete com a máquina. Ensina o aluno a não depender dela.
+Quem forma pensamento nêo compete com a máquina. Ensina o aluno a nêo depender dela.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Você está gastando a noite caçando cola"
-RETENÇÃO (miolo): a consequência de um ano de fiscalização sem mudança de método
-PROVA: a distinção entre pergunta de informação e pergunta de decisão
+ATENÇêO (0–2s): "Você está gastando a noite caçando cola"
+RETENÇêO (miolo): a consequência de um ano de fiscalizaçêo sem mudança de método
+PROVA: a distinçêo entre pergunta de informaçêo e pergunta de decisêo
 ENGAJAMENTO: compromisso público — trocar uma pergunta de uma prova, essa semana
 CTA (fecho): escolhe uma prova, essa semana, e muda uma pergunta
 
@@ -39,16 +39,16 @@ A teacher's silhouette holding a magnifying glass over a desk, badge-like framin
 
 IMAGEM 4 — "Daqui um ano"
 headline: DAQUI 1 ANO | SÓ POLICIANDO
-hook: essa é a sua {profissão} em um ano?
+hook: essa é a sua {profissêo} em um ano?
 A calendar page flipping forward rapidly, blurred motion, the final page landing on a scene of exhausted surveillance
 
-IMAGEM 5 — "O primeiro passo não é bloquear"
-headline: NÃO É BLOQUEAR | É TROCAR A PERGUNTA
+IMAGEM 5 — "O primeiro passo nêo é bloquear"
+headline: NêO É BLOQUEAR | É TROCAR A PERGUNTA
 hook: o primeiro passo cabe numa {prova}
 A hand crossing out one question on an exam sheet and writing a new one beside it, decisive and clear, warm light
 
-IMAGEM 6 — "Uma que peça decisão"
-headline: INFORMAÇÃO | VERSUS DECISÃO
+IMAGEM 6 — "Uma que peça decisêo"
+headline: INFORMAÇêO | VERSUS DECISêO
 hook: o que sua prova está {pedindo}?
 Two paths diverging on a printed page, one leading to a printer icon, the other to a thinking silhouette, symbolic and clean
 
@@ -58,9 +58,9 @@ hook: qual prova você vai {mudar}?
 A single exam paper highlighted on a cluttered desk, everything else out of focus, spotlight on the chosen page
 
 IMAGEM 8 — "Quem forma pensamento"
-headline: NÃO COMPETE COM A MÁQUINA | ENSINA A NÃO DEPENDER
+headline: NêO COMPETE COM A MÁQUINA | ENSINA A NêO DEPENDER
 hook: o que fica quando a máquina {desliga}?
 An empty classroom at dawn, chairs still up, first light entering through windows, quiet and full of possibility
 
 ### ESTRUTURA
-Gatilho: medo de ficar pra trás (caçada que se perde). Retenção: nomeia a consequência concreta de um ano sem mudar (virar só fiscal) antes de oferecer saída. Engajamento: compromisso público de trocar uma pergunta de uma prova nesta semana. Última frase funciona como princípio isolado, repetível fora do contexto do vídeo.
+Gatilho: medo de ficar pra trás (caçada que se perde). Retençêo: nomeia a consequência concreta de um ano sem mudar (virar só fiscal) antes de oferecer saída. Engajamento: compromisso público de trocar uma pergunta de uma prova nesta semana. Última frase funciona como princípio isolado, repetível fora do contexto do vídeo.

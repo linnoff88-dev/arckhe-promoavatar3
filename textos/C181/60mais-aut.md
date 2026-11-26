@@ -12,16 +12,16 @@ Três passos. Sem curso, sem senha nova pra decorar.
 Quem ensina do próprio jeito nunca mais volta a receber resposta genérica.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO: "Ninguém nasce sabendo usar IA."
-RETENÇÃO: três passos sem termo técnico — contar, pedir, corrigir
-PROVA: correção vira regra fixa daquele momento em diante
+ATENÇêO: "Ninguém nasce sabendo usar IA."
+RETENÇêO: três passos sem termo técnico — contar, pedir, corrigir
+PROVA: correçêo vira regra fixa daquele momento em diante
 ENGAJAMENTO: compromisso público — comenta "vou tentar hoje" se topa o passo 1
 CTA: comenta "vou tentar hoje"
 
 ## IMAGENS
 IMAGEM 1 — "Ninguém nasce sabendo usar IA" [alívio negado]
 headline: NINGUÉM NASCE | SABENDO USAR IA
-hook: o {jeito} se aprende tentando, não decorando
+hook: o {jeito} se aprende tentando, nêo decorando
 A blank notebook page next to a pencil, soft morning light, cinematic still life, no embedded text
 
 IMAGEM 2 — "conte pra IA, num texto simples" [pertencimento]
@@ -31,12 +31,12 @@ A handwritten numbered list on a kitchen table, only the numbers 1 2 3 legible a
 
 IMAGEM 3 — "peça pra ela seguir esse mesmo" [medo de ficar para trás]
 headline: PASSO 2 | PEÇA PRA SEGUIR O JEITO
-hook: o {jeito} vira instrução pra próxima resposta
+hook: o {jeito} vira instruçêo pra próxima resposta
 A recipe card propped against a tablet showing a simple chat screen, cinematic kitchen light, no embedded text
 
 IMAGEM 4 — "quando ela errar, corrija com suas" [orgulho ferido]
 headline: PASSO 3 | CORRIJA, ISSO FICA
-hook: cada correção do {jeito} vira regra nova
+hook: cada correçêo do {jeito} vira regra nova
 A single red pen mark correcting one line on an otherwise clean page, cinematic macro, no embedded text
 
 ## ESTRUTURA

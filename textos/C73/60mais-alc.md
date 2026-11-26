@@ -8,17 +8,17 @@ Pensa numa coisa: quantas vezes um vizinho, um neto, um ex-colega chegou com um 
 
 Isso tem nome. É um problema real, que alguém sente na pele, e que você já sabe resolver de olhos fechados.
 
-A diferença entre você e quem "empreende" não é idade. É que ninguém nunca te perguntou: "isso aqui, você resolveria de novo, pra mais gente?"
+A diferença entre você e quem "empreende" nêo é idade. É que ninguém nunca te perguntou: "isso aqui, você resolveria de novo, pra mais gente?"
 
-Então eu pergunto: você prefere primeiro perguntar pra três pessoas se elas têm esse mesmo perrengue, ou prefere já sair construindo alguma coisa?
+Entêo eu pergunto: você prefere primeiro perguntar pra três pessoas se elas têm esse mesmo perrengue, ou prefere já sair construindo alguma coisa?
 
 Comenta 1 se você perguntaria primeiro. Comenta 2 se você já sairia fazendo.
 
 E me conta nos comentários: qual foi o último perrengue que resolveram te chamando?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Você já resolveu um problema de negócio sem saber
-RETENÇÃO (miolo): a pergunta que ninguém te fez até hoje
+ATENÇêO (0-2s): Você já resolveu um problema de negócio sem saber
+RETENÇêO (miolo): a pergunta que ninguém te fez até hoje
 PROVA: risca ideia cheia de tecnologia / fica só a pergunta feita a 3 pessoas
 ENGAJAMENTO: 1 = eu perguntaria primeiro | 2 = eu já sairia fazendo
 CTA (fecho): comenta 1 ou 2 e conta seu perrengue
@@ -40,7 +40,7 @@ hook: o problema some e ninguém escreve o {como}
 Close-up of two hands sorting through a small stack of papers and a checkbook on a table, one hand pointing to a line, a pair of reading glasses resting beside them, natural window light, calm and unhurried mood.
 
 IMAGEM 4 — "Isso tem nome"
-headline: TEM NOME | SÓ NÃO SABIA
+headline: TEM NOME | SÓ NêO SABIA
 hook: o que parecia favor guardava uma {palavra} escondida
 A single spiral notebook open on a table with a pencil resting across the page, the page mostly blank except for a small handwritten list, morning light, shallow focus, no legible text emphasized.
 
@@ -70,4 +70,4 @@ hook: alguém já bateu à sua porta com um {perrengue}
 An open front door at dusk with warm interior light glowing behind it, porch steps leading up, a welcoming but unremarkable home entrance, inviting and grounded mood.
 
 ## ESTRUTURA
-Formato cena concreta em segunda pessoa; gatilho emocional orgulho ferido auto-dirigido (reconhecer competência nunca nomeada); retenção por reconhecimento (nomeia o que a pessoa sente mas não formulou) seguido de pergunta em aberto; engajamento por escolha binária numerada e nomeada (1 perguntar / 2 construir), falado e escrito; CTA de comentário/continuação, sem marca.
+Formato cena concreta em segunda pessoa; gatilho emocional orgulho ferido auto-dirigido (reconhecer competência nunca nomeada); retençêo por reconhecimento (nomeia o que a pessoa sente mas nêo formulou) seguido de pergunta em aberto; engajamento por escolha binária numerada e nomeada (1 perguntar / 2 construir), falado e escrito; CTA de comentário/continuaçêo, sem marca.

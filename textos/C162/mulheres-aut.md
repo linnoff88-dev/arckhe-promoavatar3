@@ -3,7 +3,7 @@ Formato escolhido: técnica nomeada pra rotina real
 
 ### FALA
 
-Existe uma forma de aprender algo novo que funciona melhor pra quem tem a agenda cheia: aprender por "micro-blocos" — uma ideia por vez, aplicada na hora, não guardada pra depois.
+Existe uma forma de aprender algo novo que funciona melhor pra quem tem a agenda cheia: aprender por "micro-blocos" — uma ideia por vez, aplicada na hora, nêo guardada pra depois.
 
 Em vez de assistir uma aula inteira e esquecer no dia seguinte, você aprende uma coisa pequena e já usa ela na mesma tarde, numa tarefa real sua.
 
@@ -17,8 +17,8 @@ Salva esse vídeo pra lembrar da próxima vez que for aprender algo.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "PRA QUEM TEM | A AGENDA CHEIA"
-RETENÇÃO (miolo): lacuna aberta em "micro-blocos" — fecha no princípio aprender-e-aplicar
+ATENÇêO (0–2s): "PRA QUEM TEM | A AGENDA CHEIA"
+RETENÇêO (miolo): lacuna aberta em "micro-blocos" — fecha no princípio aprender-e-aplicar
 PROVA: tela mostrando uma ideia pequena sendo aplicada na mesma tarde numa tarefa real
 ENGAJAMENTO: "salva esse vídeo pra lembrar depois"
 CTA (fecho): "uma ideia pequena usada vale mais que dez guardadas"
@@ -30,14 +30,14 @@ headline: PRA QUEM TEM | A AGENDA CHEIA
 hook: aprender também se adapta a {rotina real}
 A weekly planner completely filled with appointments, one small empty gap highlighted by a beam of light, close-up, no text
 
-IMAGEM 2 — "micro-blocos" [nomeação da técnica]
+IMAGEM 2 — "micro-blocos" [nomeaçêo da técnica]
 headline: APRENDER EM | MICRO-BLOCOS
 hook: uma ideia de cada vez, {aplicada na hora}
 Small individual building blocks being placed one at a time into a larger structure, macro shot, warm light, no text
 
-IMAGEM 3 — "usa na mesma tarde" [demonstração]
+IMAGEM 3 — "usa na mesma tarde" [demonstraçêo]
 headline: USA NA | MESMA TARDE
-hook: o que se aplica na hora {não se esquece}
+hook: o que se aplica na hora {nêo se esquece}
 A hand applying a small sticky note reminder directly onto an open laptop screen, close crop, no readable text
 
 IMAGEM 4 — "guardado pra quando tiver tempo" [mito]
@@ -57,4 +57,4 @@ A single coin dropped into a jar, catching light, contrasted with an overflowing
 
 ### ESTRUTURA
 
-Fórmula: técnica nomeada (micro-blocos) adaptada à rotina real → demonstração → princípio repetível → CTA de salvar. Emoção: alívio (finalmente algo que cabe na agenda). Dor e gatilho de mulheres.
+Fórmula: técnica nomeada (micro-blocos) adaptada à rotina real → demonstraçêo → princípio repetível → CTA de salvar. Emoçêo: alívio (finalmente algo que cabe na agenda). Dor e gatilho de mulheres.

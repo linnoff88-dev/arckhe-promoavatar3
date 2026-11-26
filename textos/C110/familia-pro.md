@@ -1,4 +1,4 @@
-Tipo: direção (-pro, adaptado)
+Tipo: direçêo (-pro, adaptado)
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
@@ -7,7 +7,7 @@ Você vê seu filho crescendo numa escola que ensina pro mundo de ontem, e sente
 
 Se você esperar a escola resolver isso sozinha, seu filho aprende a IA do jeito mais raso possível: só como atalho pra tarefa, nunca como ferramenta de pensar.
 
-Você não precisa entender de tecnologia pra mudar isso. Precisa de uma conversa.
+Você nêo precisa entender de tecnologia pra mudar isso. Precisa de uma conversa.
 
 O primeiro passo é hoje: pergunte pro seu filho qual foi a última coisa que ele pediu pronta pra uma IA, e pergunte junto "como você faria isso sozinho?".
 
@@ -15,15 +15,15 @@ Escreve aqui embaixo se você vai puxar essa conversa hoje.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "A ESCOLA ENSINA | PRO MUNDO DE ONTEM"
-RETENÇÃO (miolo): consequência de não agir (IA aprendida só como atalho raso) → vira virada com o primeiro passo
+ATENÇêO (0–2s): "A ESCOLA ENSINA | PRO MUNDO DE ONTEM"
+RETENÇêO (miolo): consequência de nêo agir (IA aprendida só como atalho raso) → vira virada com o primeiro passo
 PROVA: um pai puxando conversa com o filho sobre uma tarefa recente feita com IA
 ENGAJAMENTO: "escreve se você vai puxar essa conversa hoje"
 CTA (fecho): "compromisso público, agora"
 
 ### IMAGENS
 
-IMAGEM 1 — "Você vê seu filho" [cena/tensão]
+IMAGEM 1 — "Você vê seu filho" [cena/tensêo]
 headline: O MUNDO | DE ONTEM
 hook: e ninguém avisa quando é {tarde demais}
 An old school desk with a modern tablet resting on top of it, contrast of eras, warm light, no text
@@ -33,12 +33,12 @@ headline: SÓ COMO | ATALHO
 hook: nunca como ferramenta de {pensar}
 A shortcut path cutting across a garden instead of the paved walkway, worn grass, no text
 
-IMAGEM 3 — "Você não precisa entender" [virada]
-headline: NÃO PRECISA | ENTENDER DE TECNOLOGIA
+IMAGEM 3 — "Você nêo precisa entender" [virada]
+headline: NêO PRECISA | ENTENDER DE TECNOLOGIA
 hook: precisa de {uma conversa}
 Two chairs facing each other at a kitchen table, warm evening light, no text
 
-IMAGEM 4 — "O primeiro passo é" [ação nomeada]
+IMAGEM 4 — "O primeiro passo é" [açêo nomeada]
 headline: UMA PERGUNTA | HOJE
 hook: "como você {faria sozinho}?"
 A parent's hand resting gently on a child's shoulder, both looking at an open notebook, warm light, no text
@@ -55,4 +55,4 @@ An open notebook with a blank line waiting to be filled, warm desk lamp light, n
 
 ### ESTRUTURA
 
-Fórmula (direção, sem marca/CTA comercial): dor específica (escola formando pro mundo de ontem) → consequência de não agir (IA aprendida só como atalho raso) → primeiro passo nomeado (uma conversa hoje sobre pensar antes de perguntar) → CTA de compromisso público.
+Fórmula (direçêo, sem marca/CTA comercial): dor específica (escola formando pro mundo de ontem) → consequência de nêo agir (IA aprendida só como atalho raso) → primeiro passo nomeado (uma conversa hoje sobre pensar antes de perguntar) → CTA de compromisso público.

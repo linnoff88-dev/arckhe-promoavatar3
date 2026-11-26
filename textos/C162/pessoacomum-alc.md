@@ -7,7 +7,7 @@ Todo mundo ao seu redor já usa IA. Você também usa.
 
 Só que tem gente fazendo em três minutos o que você leva a tarde inteira tentando.
 
-A diferença não é o app. É que ninguém nunca te mostrou o caminho, do primeiro passo até o último, em ordem.
+A diferença nêo é o app. É que ninguém nunca te mostrou o caminho, do primeiro passo até o último, em ordem.
 
 Você foi aprendendo sozinho, um vídeo aqui, um print ali, sem saber o que vem antes do quê.
 
@@ -19,8 +19,8 @@ Quem começa do zero, mas em ordem, alcança quem começou antes andando sem rum
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "TODO MUNDO JÁ USA | VOCÊ TAMBÉM"
-RETENÇÃO (miolo): lacuna aberta em "ninguém te mostrou o caminho" — fecha em "do zero, mas em ordem"
+ATENÇêO (0–2s): "TODO MUNDO JÁ USA | VOCÊ TAMBÉM"
+RETENÇêO (miolo): lacuna aberta em "ninguém te mostrou o caminho" — fecha em "do zero, mas em ordem"
 PROVA: tela dividida com um relógio marcando "3 min" de um lado e "a tarde inteira" do outro
 ENGAJAMENTO: "responde 1 ou 2 aqui embaixo"
 CTA (fecho): "começar em ordem alcança quem começou sem rumo"
@@ -29,12 +29,12 @@ CTA (fecho): "começar em ordem alcança quem começou sem rumo"
 
 IMAGEM 1 — "Todo mundo ao seu redor" [injustiça]
 headline: TODO MUNDO USA | VOCÊ TAMBÉM
-hook: a diferença não é o app, é {ter um caminho}
+hook: a diferença nêo é o app, é {ter um caminho}
 A person alone at a kitchen table at night, phone screen glow on their face, other lit windows visible blurred in the background outside, quiet isolation, documentary realism, no text
 
-IMAGEM 2 — "gente fazendo em três minutos" [tensão]
+IMAGEM 2 — "gente fazendo em três minutos" [tensêo]
 headline: TRÊS MINUTOS | A TARDE INTEIRA
-hook: o tempo perdido não é falta de {esforço}
+hook: o tempo perdido nêo é falta de {esforço}
 Close-up split composition: a stopwatch showing few minutes on one side, a sun moving across a window frame on the other side, symmetrical, no text
 
 IMAGEM 3 — "ninguém nunca te mostrou" [vergonha auto-dirigida]
@@ -42,7 +42,7 @@ headline: NINGUÉM MOSTROU | O CAMINHO
 hook: você tentou sozinho, um {pedaço} de cada vez
 Scattered sticky notes and printed screenshots pinned messily on a corkboard, no coherent order, warm desk lamp light, shallow focus
 
-IMAGEM 4 — "um vídeo aqui, um print ali" [retenção]
+IMAGEM 4 — "um vídeo aqui, um print ali" [retençêo]
 headline: PEDAÇOS SOLTOS | SEM ORDEM
 hook: aprender sozinho vira colecionar {fragmentos}
 A jigsaw puzzle half assembled with pieces from different images mixed together, overhead shot, natural light, no text
@@ -59,4 +59,4 @@ A single footprint at the start of a long straight path stretching into soft mor
 
 ### ESTRUTURA
 
-Fórmula: confissão coletiva → pergunta incômoda → lacuna (falta de ordem, não de esforço) → engajamento binário → fecho repetível. Emoção: injustiça/vergonha auto-dirigida. Dor e gatilho de pessoacomum.
+Fórmula: confissêo coletiva → pergunta incômoda → lacuna (falta de ordem, nêo de esforço) → engajamento binário → fecho repetível. Emoçêo: injustiça/vergonha auto-dirigida. Dor e gatilho de pessoacomum.

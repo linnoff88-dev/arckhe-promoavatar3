@@ -4,24 +4,24 @@ Gatilho emocional: pertencimento
 Engajamento escolhido: compromisso público
 
 ### FALA
-Quem já entendeu isso não perde mais o que funcionou numa conversa com IA.
+Quem já entendeu isso nêo perde mais o que funcionou numa conversa com IA.
 Passo um: quando um resultado sair bom, copia e guarda num arquivo simples, com uma linha dizendo o que você pediu.
 Passo dois: da próxima vez que for pedir algo parecido, cola esse trecho antes.
 Passo três: a cada resposta melhor que a anterior, atualiza o arquivo.
 Em pouco tempo você tem um arquivo pessoal que nenhum curso genérico te dá, porque é feito do seu próprio uso.
 Comenta "vou começar meu arquivo" se topa fazer isso hoje.
-Quem guarda constrói vantagem. Quem não guarda, recomeça pra sempre.
+Quem guarda constrói vantagem. Quem nêo guarda, recomeça pra sempre.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO: "Quem já entendeu isso não perde mais nada."
-RETENÇÃO: três passos — guardar, reusar, atualizar
-PROVA: arquivo pessoal feito do próprio uso, não de curso genérico
+ATENÇêO: "Quem já entendeu isso nêo perde mais nada."
+RETENÇêO: três passos — guardar, reusar, atualizar
+PROVA: arquivo pessoal feito do próprio uso, nêo de curso genérico
 ENGAJAMENTO: compromisso público — comenta "vou começar meu arquivo"
 CTA: começa seu arquivo hoje
 
 ## IMAGENS
-IMAGEM 1 — "Quem já entendeu isso não perde" [pertencimento]
-headline: QUEM ENTENDE | NÃO PERDE MAIS NADA
+IMAGEM 1 — "Quem já entendeu isso nêo perde" [pertencimento]
+headline: QUEM ENTENDE | NêO PERDE MAIS NADA
 hook: {arquivo} pessoal é o que ninguém mais tem igual
 A single labeled folder glowing slightly brighter than the unlabeled stack around it, cinematic spotlight, no embedded text
 

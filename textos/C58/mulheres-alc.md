@@ -2,11 +2,11 @@ Tipo: alcance
 Formato escolhido: autonomia redefinida
 
 ### FALA
-Autonomia sempre foi vendida como "trabalhar de qualquer lugar" ou "ser sua própria chefe". Mas existe um nível de autonomia que quase ninguém fala: ser dona da própria tecnologia, não só usuária dela. É diferente de comprar um curso pronto ou assinar mais um aplicativo que promete facilitar sua rotina. É pegar o que você já sabe fazer bem — na profissão, no negócio, na experiência que ninguém mais tem igual — e transformar isso, com apoio de quem entende de IA, numa ferramenta que é sua. Não depende de aprovação de chefe, não depende de horário fixo, não depende de aprender a programar sozinha. Depende de saber exatamente onde está o problema que você resolve melhor que ninguém. Qual seria a primeira coisa que você automatizaria se pudesse?
+Autonomia sempre foi vendida como "trabalhar de qualquer lugar" ou "ser sua própria chefe". Mas existe um nível de autonomia que quase ninguém fala: ser dona da própria tecnologia, nêo só usuária dela. É diferente de comprar um curso pronto ou assinar mais um aplicativo que promete facilitar sua rotina. É pegar o que você já sabe fazer bem — na profissêo, no negócio, na experiência que ninguém mais tem igual — e transformar isso, com apoio de quem entende de IA, numa ferramenta que é sua. Nêo depende de aprovaçêo de chefe, nêo depende de horário fixo, nêo depende de aprender a programar sozinha. Depende de saber exatamente onde está o problema que você resolve melhor que ninguém. Qual seria a primeira coisa que você automatizaria se pudesse?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Autonomia sempre foi vendida como "trabalhar de qualquer lugar".
-RETENÇÃO (miolo): existe um nível de autonomia que é ser dona da própria tecnologia
+ATENÇêO (0–2s): Autonomia sempre foi vendida como "trabalhar de qualquer lugar".
+RETENÇêO (miolo): existe um nível de autonomia que é ser dona da própria tecnologia
 PROVA: diferente de comprar curso ou assinar app pronto
 ENGAJAMENTO: qual seria a primeira coisa que você automatizaria se pudesse?
 CTA (fecho): Comenta a resposta aqui embaixo.
@@ -14,7 +14,7 @@ CTA (fecho): Comenta a resposta aqui embaixo.
 ## IMAGENS
 IMAGEM 1 — "Autonomia sempre foi vendida" [gatilho]
 headline: AUTONOMIA SEMPRE FOI | "TRABALHAR DE QUALQUER LUGAR"
-hook: a definição {incompleta}
+hook: a definiçêo {incompleta}
 A laptop open on a park bench, unattended, symbolic of the common promise, soft daylight
 
 IMAGEM 2 — "existe um nível de autonomia" [virada]
@@ -34,11 +34,11 @@ A single fingerprint highlighted under warm light, unique pattern visible, macro
 
 IMAGEM 5 — "com apoio de quem entende de IA" [mecânica]
 headline: COM APOIO | DE QUEM ENTENDE DE IA
-hook: você não constrói {sozinha}
+hook: você nêo constrói {sozinha}
 Two hands shaping clay together on a pottery wheel, collaborative craft, warm studio light
 
-IMAGEM 6 — "não depende de aprovação de chefe" [benefício]
-headline: SEM APROVAÇÃO DE CHEFE | SEM HORÁRIO FIXO
+IMAGEM 6 — "nêo depende de aprovaçêo de chefe" [benefício]
+headline: SEM APROVAÇêO DE CHEFE | SEM HORÁRIO FIXO
 hook: sem precisar {programar sozinha}
 An open office door with an empty chair behind a desk, symbolic of stepping away from hierarchy, calm light
 

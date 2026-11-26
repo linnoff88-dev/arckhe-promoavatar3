@@ -1,18 +1,18 @@
 Tipo: autoridade
-Formato escolhido: desmontagem de erro + vergonha de já ter percebido e não ter feito nada
+Formato escolhido: desmontagem de erro + vergonha de já ter percebido e nêo ter feito nada
 
 ### FALA
 Você provavelmente já usou uma IA errado. E nem percebeu.
 A maioria de quem tem mais de 40 anos abre um chat de IA e pede uma resposta pronta. Igual quem pede um resumo pra um estagiário.
-Só que quem entende disso não pede resposta. Pede raciocínio. Você mostra o problema real, mostra o contexto que só quem tem sua experiência sabe, e deixa a IA pensar junto contigo, não no seu lugar.
+Só que quem entende disso nêo pede resposta. Pede raciocínio. Você mostra o problema real, mostra o contexto que só quem tem sua experiência sabe, e deixa a IA pensar junto contigo, nêo no seu lugar.
 É a diferença entre perguntar "faz isso pra mim" e perguntar "olha esse problema comigo, onde você acha que eu estou errando".
-A segunda pergunta usa exatamente o que você tem de sobra: 20 anos vendo padrão que ninguém mais viu.
+A segunda pergunta usa exatamente o que você tem de sobra: 20 anos vendo padrêo que ninguém mais viu.
 Daqui a 2 anos isso vai ser básico, tipo saber escrever um e-mail. Quem aprender agora entra na frente com vantagem dupla: experiência mais esse hábito novo.
 Salva esse vídeo e testa hoje: pega um problema real do seu trabalho e pergunta pra uma IA "onde você acha que eu erro nisso".
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VOCÊ JÁ USOU IA ERRADO
-RETENÇÃO (miolo): PEDIR RESPOSTA X PEDIR RACIOCÍNIO JUNTO
+ATENÇêO (0-2s): VOCÊ JÁ USOU IA ERRADO
+RETENÇêO (miolo): PEDIR RESPOSTA X PEDIR RACIOCÍNIO JUNTO
 PROVA: A PERGUNTA CERTA USA SUA EXPERIÊNCIA
 ENGAJAMENTO: TESTA HOJE COM UM PROBLEMA REAL
 CTA (fecho): SALVA ESSE VÍDEO
@@ -28,13 +28,13 @@ headline: RESPOSTA PRONTA | É PEDIR POUCO
 hook: tratar a IA como {estagiário} limita tudo
 Split frame on one desk, left side a fast-food takeout bag next to a laptop implying a quick shortcut, right side the same laptop later with layers of handwritten annotations and sticky notes surrounding the screen, no text visible, cinematic realistic photography
 
-IMAGEM 3 — "quem entende disso não pede" [alívio negado]
-headline: NÃO PEÇA RESPOSTA | PEÇA RACIOCÍNIO
+IMAGEM 3 — "quem entende disso nêo pede" [alívio negado]
+headline: NêO PEÇA RESPOSTA | PEÇA RACIOCÍNIO
 hook: a virada é mostrar o {contexto}
 An architect's blueprint spread on a table with a modern laptop placed on top, the blueprint's hand-drawn margin notes visible in soft focus, the laptop screen bright and sharp in contrast, no readable text on any surface, realistic photography
 
-IMAGEM 4 — "20 anos vendo padrão que ninguém" [orgulho]
-headline: 20 ANOS DE PADRÃO | VIRAM VANTAGEM
+IMAGEM 4 — "20 anos vendo padrêo que ninguém" [orgulho]
+headline: 20 ANOS DE PADRêO | VIRAM VANTAGEM
 hook: sua experiência é o {dado} que falta
 A weathered leather notebook full of handwritten diagrams sitting open next to a sleek modern tablet showing a clean digital version of a similar diagram, warm desk lamp light, no legible text, realistic still life photography
 

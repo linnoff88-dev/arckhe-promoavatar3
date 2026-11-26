@@ -1,19 +1,19 @@
 Tipo: pro
-Formato escolhido: direção (dor → consequência → primeiro passo)
+Formato escolhido: direçêo (dor → consequência → primeiro passo)
 Gatilho emocional: alívio negado
 Engajamento escolhido: compromisso público
 
 ### FALA
 Você virou testador de ferramenta da moda, e sabe disso.
 Se continuar só testando lançamento atrás de lançamento, sem sistema nenhum por trás, vai continuar recomeçando do zero a cada mês.
-Escreva hoje um arquivo com as regras fixas do seu projeto: contexto do que você constrói, padrão de código, o que nunca pode faltar.
+Escreva hoje um arquivo com as regras fixas do seu projeto: contexto do que você constrói, padrêo de código, o que nunca pode faltar.
 Aponte a próxima tarefa pra esse arquivo, antes de testar qualquer ferramenta nova.
 Comenta "vou montar meu arquivo" se topa fazer isso hoje.
-Sistema escrito atravessa qualquer ferramenta que vier depois. Teste de ferramenta sozinho, não.
+Sistema escrito atravessa qualquer ferramenta que vier depois. Teste de ferramenta sozinho, nêo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO: "Você virou testador de ferramenta da moda."
-RETENÇÃO: sem sistema, cada lançamento é recomeço do zero
+ATENÇêO: "Você virou testador de ferramenta da moda."
+RETENÇêO: sem sistema, cada lançamento é recomeço do zero
 PROVA: arquivo de regras fixas do projeto, apontado antes de testar ferramenta nova
 ENGAJAMENTO: compromisso público — comenta "vou montar meu arquivo"
 CTA: monta o arquivo hoje
@@ -35,7 +35,7 @@ hook: {sistema} escrito atravessa qualquer ferramenta nova
 A single labeled project rules file icon standing out among generic unlabeled ones, cinematic spotlight, no embedded text
 
 ## ESTRUTURA
-Gancho por alívio negado (testador de moda) sem culpar o técnico; direção liga
+Gancho por alívio negado (testador de moda) sem culpar o técnico; direçêo liga
 dor → consequência (recomeço a cada lançamento) → primeiro passo (escrever
 regras do projeto, apontar tarefa hoje); engajamento por compromisso público;
 fecho distinto do -alc e -aut.

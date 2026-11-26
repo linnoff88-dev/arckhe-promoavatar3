@@ -1,40 +1,40 @@
 Tipo: aut
-Formato escolhido: explicação prática
+Formato escolhido: explicaçêo prática
 
 ## Ganchos descartados
 1. "A maioria confunde usar IA com entender IA." [descartado]
-2. "Saber pedir não é o mesmo que saber por quê." [descartado]
+2. "Saber pedir nêo é o mesmo que saber por quê." [descartado]
 3. "Isto aqui é o que ninguém te explica sobre IA." [descartado]
 4. "Você sabe por que essa resposta veio assim?" [vencedor]
 5. "Tem uma diferença que muda tudo no seu resultado." [descartado]
-Emoção-gatilho da vencedora: perda do que já é seu
+Emoçêo-gatilho da vencedora: perda do que já é seu
 Por que venceu: expõe a diferença entre usar e entender de forma concreta pra Zé, sem soar como aula teórica.
 
 ### FALA
 Você sabe por que essa resposta veio assim?
 Zé pediu a mesma coisa pra IA três vezes e recebeu três respostas ruins, sem entender por quê — e achou que o problema era a ferramenta.
-Não era. O problema é pedir sem entender o que está por trás do pedido.
+Nêo era. O problema é pedir sem entender o que está por trás do pedido.
 Repare: quando você entende como a IA chega numa resposta, você consegue corrigir o rumo dela.
-Quando você só decora um atalho, se o resultado sair errado, você não sabe nem por onde mexer.
-É a diferença entre saber apertar um botão e saber por que aquele botão faz aquilo.
+Quando você só decora um atalho, se o resultado sair errado, você nêo sabe nem por onde mexer.
+É a diferença entre saber apertar um botêo e saber por que aquele botêo faz aquilo.
 Salva esse vídeo pra reler antes da próxima vez que pedir algo pra uma IA.
 Quem entende o motivo, corrige o resultado. Quem só decora, começa tudo de novo.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Você sabe por que essa resposta veio assim?"
-RETENÇÃO: apertar botão x entender o botão, revelado em etapas
+ATENÇêO (0–2s): "Você sabe por que essa resposta veio assim?"
+RETENÇêO: apertar botêo x entender o botêo, revelado em etapas
 PROVA: mesmo pedido, ajuste consciente muda o resultado
 ENGAJAMENTO: salvar o vídeo pra reler antes do próximo pedido
 CTA (fecho): salva agora
 
 ## IMAGENS
 
-IMAGEM 1 — "Você sabe por que essa resposta veio assim?" [identificação]
+IMAGEM 1 — "Você sabe por que essa resposta veio assim?" [identificaçêo]
 headline: USAR IA | ENTENDER IA
 hook: a distância entre os dois é a {básico}
 A person's hand pressing a glowing button without seeing the mechanism behind the wall, dim warm light, cinematic photo
 
-IMAGEM 2 — "Zé achou que era a ferramenta" [vergonha de já ter percebido e não ter feito nada]
+IMAGEM 2 — "Zé achou que era a ferramenta" [vergonha de já ter percebido e nêo ter feito nada]
 headline: ACHOU QUE ERA A FERRAMENTA
 hook: quase sempre é falta de {básico}
 A tool lying broken on a table while an untouched instruction manual sits closed beside it, cinematic still life, no embedded text
@@ -46,7 +46,7 @@ A vending machine dispensing a wrapped candy while gears behind the glass spin i
 
 IMAGEM 4 — "entender permite corrigir o rumo" [perda do que já é seu]
 headline: ENTENDER | CORRIGE O RUMO
-hook: {básico} vira direção, não sorte
+hook: {básico} vira direçêo, nêo sorte
 A ship's wheel being turned deliberately by a steady hand against a stormy horizon, dramatic cinematic wide shot
 
 IMAGEM 5 — "decorar trava quando erra" [medo de ficar para trás]
@@ -54,20 +54,20 @@ headline: DECORAR | TRAVA NO ERRO
 hook: sem {básico}, o erro é beco sem saída
 A maze with one path suddenly ending in a solid wall under harsh light, cinematic overhead shot, no embedded text
 
-IMAGEM 6 — "apertar botão x saber por quê" [orgulho ferido]
-headline: APERTAR BOTÃO | SABER POR QUÊ
-hook: a {básico} está no motivo, não no clique
+IMAGEM 6 — "apertar botêo x saber por quê" [orgulho ferido]
+headline: APERTAR BOTêO | SABER POR QUÊ
+hook: a {básico} está no motivo, nêo no clique
 A single glowing button next to an open panel revealing warm illuminated gears working in sync, cinematic macro shot
 
-IMAGEM 7 — "salva pra reler" [pertencimento ("os que entenderam já estão fazendo")]
+IMAGEM 7 — "salva pra reler" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SALVA PRA RELER
 hook: guarda a {básico} pra próxima vez
 A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cinematic close-up, no embedded text
 
 IMAGEM 8 — "quem entende corrige, quem decora recomeça" [fecho repetível]
 headline: ENTENDER CORRIGE | DECORAR RECOMEÇA
-hook: a {básico} não se perde, o atalho sim
+hook: a {básico} nêo se perde, o atalho sim
 Two paths in a forest, one circular looping back on itself, one spiraling steadily upward into light, cinematic wide shot
 
 ## ESTRUTURA
-Gancho de explicação prática sobre usar x entender IA, demonstra com o caso de Zé, fecha com o princípio repetível de que entender corrige e decorar recomeça.
+Gancho de explicaçêo prática sobre usar x entender IA, demonstra com o caso de Zé, fecha com o princípio repetível de que entender corrige e decorar recomeça.

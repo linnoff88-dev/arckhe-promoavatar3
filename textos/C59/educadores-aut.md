@@ -2,18 +2,18 @@ Tipo: autoridade
 Formato escolhido: mapa do fluxo
 
 ### FALA
-Se você é professor e a correção toma seu fim de semana inteiro, existe um jeito de separar o que é seu do que pode virar apoio de IA. Pegue sua rotina de correção e divida em três partes: primeiro, entender o que o aluno escreveu, segundo, verificar se atende o critério da atividade, terceiro, escrever um retorno que ajuda esse aluno específico a melhorar. A parte dois, verificar critério, é onde a IA ajuda de verdade — ela lê rápido e aponta o que bate ou não bate com o que você pediu. As partes um e três continuam suas, porque exigem entender aquele aluno, não só o texto dele. O erro comum é pedir pra IA fazer a correção inteira, incluindo o retorno — aí o aluno recebe um comentário genérico que podia ser de qualquer professor. O princípio que fica: use IA pra verificar critério, nunca pra escrever o que só você sabe sobre aquele aluno.
+Se você é professor e a correçêo toma seu fim de semana inteiro, existe um jeito de separar o que é seu do que pode virar apoio de IA. Pegue sua rotina de correçêo e divida em três partes: primeiro, entender o que o aluno escreveu, segundo, verificar se atende o critério da atividade, terceiro, escrever um retorno que ajuda esse aluno específico a melhorar. A parte dois, verificar critério, é onde a IA ajuda de verdade — ela lê rápido e aponta o que bate ou nêo bate com o que você pediu. As partes um e três continuam suas, porque exigem entender aquele aluno, nêo só o texto dele. O erro comum é pedir pra IA fazer a correçêo inteira, incluindo o retorno — aí o aluno recebe um comentário genérico que podia ser de qualquer professor. O princípio que fica: use IA pra verificar critério, nunca pra escrever o que só você sabe sobre aquele aluno.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Um jeito de separar o que é seu do que pode virar apoio de IA na correção.
-RETENÇÃO (miolo): divida a correção em entender, verificar critério e dar retorno
+ATENÇêO (0–2s): Um jeito de separar o que é seu do que pode virar apoio de IA na correçêo.
+RETENÇêO (miolo): divida a correçêo em entender, verificar critério e dar retorno
 PROVA: a IA ajuda rápido na parte de verificar critério
 ENGAJAMENTO: o erro é deixar a IA escrever o retorno, que fica genérico
-CTA (fecho): Testa essa divisão na próxima leva de correções.
+CTA (fecho): Testa essa divisêo na próxima leva de correções.
 
 ## IMAGENS
-IMAGEM 1 — "se a correção toma seu fim de semana" [gatilho]
-headline: A CORREÇÃO TOMA | SEU FIM DE SEMANA INTEIRO?
+IMAGEM 1 — "se a correçêo toma seu fim de semana" [gatilho]
+headline: A CORREÇêO TOMA | SEU FIM DE SEMANA INTEIRO?
 hook: existe um jeito de {dividir isso}
 A tall stack of paper exams sitting on a desk beside a cold cup of coffee, late evening light, no readable text
 
@@ -34,7 +34,7 @@ A checklist with several items being checked off quickly, motion blur on the pen
 
 IMAGEM 5 — "escrever um retorno que ajuda" [ensino]
 headline: PARTE 3 | UM RETORNO PRA ESSE ALUNO ESPECÍFICO
-hook: não um comentário {genérico}
+hook: nêo um comentário {genérico}
 A single handwritten note in the margin of a page, personal and specific, warm light close up
 
 IMAGEM 6 — "o erro comum" [contraste]
@@ -53,4 +53,4 @@ hook: a regra que {fica}
 A single voice waveform on a small screen, isolated and protected, symbolic of the teacher's own voice
 
 ## ESTRUTURA
-Mapa do fluxo: autoridade construída dividindo a correção em três partes concretas e mostrando exatamente onde a IA entra e onde não entra. Fecha em princípio sem vender — diferente do -alc (fica na reversão do medo de substituição) e do -pro (nomeia trilha como caminho pra reduzir a sobrecarga).
+Mapa do fluxo: autoridade construída dividindo a correçêo em três partes concretas e mostrando exatamente onde a IA entra e onde nêo entra. Fecha em princípio sem vender — diferente do -alc (fica na reversêo do medo de substituiçêo) e do -pro (nomeia trilha como caminho pra reduzir a sobrecarga).

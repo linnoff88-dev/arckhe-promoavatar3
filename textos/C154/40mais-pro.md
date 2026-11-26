@@ -1,29 +1,29 @@
-Tipo: direção
-Formato escolhido: dor específica → consequência de não agir → primeiro passo nomeado, fechando com compromisso público (sem marca/curso na fala).
+Tipo: direçêo
+Formato escolhido: dor específica → consequência de nêo agir → primeiro passo nomeado, fechando com compromisso público (sem marca/curso na fala).
 
 ### FALA
-Você tem mais de quarenta anos e passou a vida provando que sabe trabalhar. Agora te tratam como se sua experiência fosse um peso, não um valor. E enquanto isso, a inteligência artificial foi de escrever texto pra executar tarefa inteira sozinha. O próximo passo é ela ocupar espaço físico. Se você não aprender a trabalhar com essa ferramenta agora, quem vai aprender é quem tem vinte e cinco anos e nenhuma experiência sua pra perder. A diferença entre vocês dois vai deixar de ser a idade e vai virar quem sabe usar a IA a favor. O primeiro passo não é curso, não é diploma. É hoje, agora, abrir um aplicativo de inteligência artificial e pedir pra ele fazer uma tarefa que você faz toda semana no automático. Só isso. Ver o que ele entrega, e o que só você ainda sabe fazer melhor. Escreve aqui embaixo o que você vai testar essa semana. Não o que você pretende. O que você vai fazer.
+Você tem mais de quarenta anos e passou a vida provando que sabe trabalhar. Agora te tratam como se sua experiência fosse um peso, nêo um valor. E enquanto isso, a inteligência artificial foi de escrever texto pra executar tarefa inteira sozinha. O próximo passo é ela ocupar espaço físico. Se você nêo aprender a trabalhar com essa ferramenta agora, quem vai aprender é quem tem vinte e cinco anos e nenhuma experiência sua pra perder. A diferença entre vocês dois vai deixar de ser a idade e vai virar quem sabe usar a IA a favor. O primeiro passo nêo é curso, nêo é diploma. É hoje, agora, abrir um aplicativo de inteligência artificial e pedir pra ele fazer uma tarefa que você faz toda semana no automático. Só isso. Ver o que ele entrega, e o que só você ainda sabe fazer melhor. Escreve aqui embaixo o que você vai testar essa semana. Nêo o que você pretende. O que você vai fazer.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "SUA EXPERIÊNCIA VIROU PESO?"
-RETENÇÃO (miolo): contagem 1→2→3 (texto → tarefa → espaço físico) avançando enquanto ela fala do "próximo passo"
-PROVA: uma tarefa semanal concreta sendo "entregue" por um ícone de IA, ao lado da mesma tarefa feita à mão
+ATENÇêO (0-2s): "SUA EXPERIÊNCIA VIROU PESO?"
+RETENÇêO (miolo): contagem 1→2→3 (texto → tarefa → espaço físico) avançando enquanto ela fala do "próximo passo"
+PROVA: uma tarefa semanal concreta sendo "entregue" por um ícone de IA, ao lado da mesma tarefa feita à mêo
 ENGAJAMENTO: "ESCREVE O QUE VOCÊ VAI TESTAR ESSA SEMANA"
 CTA (fecho): "TESTA HOJE. ESCREVE O QUE VAI FAZER."
 
 ## IMAGENS
 
-IMAGEM 1 — "Você tem mais de quarenta" [ATENÇÃO]
+IMAGEM 1 — "Você tem mais de quarenta" [ATENÇêO]
 headline: A EXPERIÊNCIA | VIROU PESO
 hook: o que era {valor} virou desconto
 A weathered leather toolbelt hanging unused on a hook in a corner, dust visible in a light beam, a newer unused tool sitting shiny on a nearby shelf, realistic contrast composition
 
 IMAGEM 2 — "anos e passou a vida provando" 
 headline: A VIDA INTEIRA | PROVANDO
-hook: provar {não bastou}
+hook: provar {nêo bastou}
 A stack of old certificates or work documents tied together with string, placed in a drawer half open, soft warm light, realistic still life, nostalgic tone
 
-IMAGEM 3 — "que sabe trabalhar. Agora te tratam" [RETENÇÃO]
+IMAGEM 3 — "que sabe trabalhar. Agora te tratam" [RETENÇêO]
 headline: AGORA TE | TRATAM DIFERENTE
 hook: o olhar {mudou}
 An empty chair at the head of a meeting table, younger chairs around it occupied only by shadows, cold office lighting, realistic photography, isolating composition
@@ -33,9 +33,9 @@ headline: EXPERIÊNCIA | VIRA PESO?
 hook: peso ou {vantagem}
 A vintage compass sitting next to a modern GPS device on a wooden table, both pointing different directions, realistic still life, comparison mood
 
-IMAGEM 5 — "não um valor. E enquanto isso" [PROVA]
+IMAGEM 5 — "nêo um valor. E enquanto isso" [PROVA]
 headline: ENQUANTO ISSO | ELA AVANÇOU
-hook: a IA não {esperou}
+hook: a IA nêo {esperou}
 A single sheet of paper with text transforming into a small mechanical gear mid-air, motion blur, dark background, symbolic realistic composite
 
 IMAGEM 6 — "a inteligência artificial foi de escrever" 
@@ -48,17 +48,17 @@ headline: PRA EXECUTAR | SOZINHA
 hook: fase 2 está {rodando}
 A conveyor system in a small workshop moving a finished product along with no hands in frame, industrial lighting, sense of autonomous process
 
-IMAGEM 8 — "O próximo passo é ela ocupar" [RETENÇÃO]
+IMAGEM 8 — "O próximo passo é ela ocupar" [RETENÇêO]
 headline: O PRÓXIMO | É ESPAÇO FÍSICO
 hook: fase 3 está {chegando}
 A humanoid mechanical frame silhouette standing at the far end of a dim warehouse aisle, scale emphasized against ordinary shelving, photorealistic, unsettling distance
 
-IMAGEM 9 — "espaço físico. Se você não aprender" 
-headline: SE VOCÊ NÃO | APRENDER AGORA
+IMAGEM 9 — "espaço físico. Se você nêo aprender" 
+headline: SE VOCÊ NêO | APRENDER AGORA
 hook: alguém vai {aprender primeiro}
 Two work desks side by side, one empty and dusty, the other active with a soft glow from a device, contrast lighting, realistic photography
 
-IMAGEM 10 — "quem vai aprender é quem tem vinte" [ATENÇÃO]
+IMAGEM 10 — "quem vai aprender é quem tem vinte" [ATENÇêO]
 headline: QUEM TEM MENOS | EXPERIÊNCIA
 hook: tem {menos} a perder
 A brand new pair of work boots next to a well-worn pair, both facing the same direction on a factory floor, realistic contrast composition
@@ -68,8 +68,8 @@ headline: MAS TAMBÉM | MENOS A PERDER
 hook: o risco é {diferente}
 A single scale (balance) with a heavy old book on one side and a light empty notebook on the other, even balance, realistic still life
 
-IMAGEM 12 — "A diferença entre vocês dois vai deixar" [RETENÇÃO]
-headline: A DIFERENÇA | NÃO É A IDADE
+IMAGEM 12 — "A diferença entre vocês dois vai deixar" [RETENÇêO]
+headline: A DIFERENÇA | NêO É A IDADE
 hook: a diferença é {saber usar}
 Two open hands reaching toward the same glowing tablet-shaped light source from opposite sides, neutral warm tone, realistic symbolic photography
 
@@ -78,9 +78,9 @@ headline: VAI VIRAR | QUEM SABE USAR
 hook: usar {a favor}
 A single wrench being picked up and repositioned to point toward an open door of light, workshop setting, realistic photography, forward motion feeling
 
-IMAGEM 14 — "O primeiro passo não é curso" [PROVA]
-headline: NÃO É CURSO | NÃO É DIPLOMA
-hook: é uma {ação} de hoje
+IMAGEM 14 — "O primeiro passo nêo é curso" [PROVA]
+headline: NêO É CURSO | NêO É DIPLOMA
+hook: é uma {açêo} de hoje
 A single index card with a checkbox drawn on it, unchecked, placed on a clean desk, minimalist realistic still life, no readable extra text
 
 IMAGEM 15 — "É hoje, agora, abrir um aplicativo" 
@@ -110,5 +110,5 @@ A skilled hand adjusting a small mechanical part with precision, close-up, warm 
 
 IMAGEM 20 — "fazer melhor. Escreve aqui embaixo" [ENGAJAMENTO]
 headline: ESCREVE O QUE | VAI TESTAR
-hook: não o que {pretende}, o que vai fazer
+hook: nêo o que {pretende}, o que vai fazer
 Close-up of a hand writing with a pen on a blank card placed on a desk, warm focused light, realistic photography, no readable text, sense of commitment

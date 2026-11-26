@@ -1,24 +1,24 @@
 Tipo: autoridade
-Formato escolhido: explicação prática — emoção do gancho: alívio negado
+Formato escolhido: explicaçêo prática — emoçêo do gancho: alívio negado
 
 ### FALA
 "Depois eu testo outra IA" — ela promete isso há meses e nunca chega.
 
-Ela abre a mesma ferramenta de sempre, faz a mesma pergunta genérica, recebe o mesmo resultado morno. E vai assim, achando que o problema é o tempo. Não é.
+Ela abre a mesma ferramenta de sempre, faz a mesma pergunta genérica, recebe o mesmo resultado morno. E vai assim, achando que o problema é o tempo. Nêo é.
 
 Explica de um jeito prático: cada modelo de IA tem um ponto forte. Um escreve texto mais natural. Outro processa imagem mais rápido. Outro sai mais barato quando o pedido é simples. Se você usa sempre o mesmo, tá escolhendo perder em duas das três coisas o tempo todo.
 
-O jeito certo não é você decorar qual modelo é bom em quê. É deixar um sistema testar, comparar e escolher automaticamente pra cada tarefa — preço, qualidade, velocidade. Você só diz o que quer, ele decide onde rodar.
+O jeito certo nêo é você decorar qual modelo é bom em quê. É deixar um sistema testar, comparar e escolher automaticamente pra cada tarefa — preço, qualidade, velocidade. Você só diz o que quer, ele decide onde rodar.
 
 Isso muda o resultado sem você virar técnica em nada.
 
 Guarda esse princípio: ferramenta certa pra cada tarefa vale mais que ferramenta única pra tudo.
 
-Salva esse vídeo pra quando você for testar de novo — e não deixar pra depois.
+Salva esse vídeo pra quando você for testar de novo — e nêo deixar pra depois.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "DEPOIS EU TESTO OUTRA IA" — NUNCA CHEGA
-RETENÇÃO (miolo): o problema não é tempo, é usar sempre a mesma ferramenta pra tudo
+ATENÇêO (0-2s): "DEPOIS EU TESTO OUTRA IA" — NUNCA CHEGA
+RETENÇêO (miolo): o problema nêo é tempo, é usar sempre a mesma ferramenta pra tudo
 PROVA: um sistema testando, comparando e escolhendo o modelo certo pra cada tarefa
 ENGAJAMENTO: salva esse vídeo pra quando você for testar de novo
 CTA (fecho): salva agora antes que vire "depois" de novo
@@ -31,7 +31,7 @@ Photo of a woman glancing at her phone with a small guilty smile, a sticky note 
 
 IMAGEM 2 — "abre a mesma ferramenta faz a mesma pergunta"
 headline: MESMA PERGUNTA | MESMO RESULTADO MORNO
-hook: repetir o pedido não muda a {resposta}
+hook: repetir o pedido nêo muda a {resposta}
 Photo of a laptop screen showing a plain flat gray reply box, woman's finger hovering over the keyboard mid-thought, dim room lighting, realistic close-up, no legible paragraph text.
 
 IMAGEM 3 — "cada modelo de IA tem um ponto forte"
@@ -61,8 +61,8 @@ Photo of a single wrench replaced by a small organized toolbox with distinct too
 
 IMAGEM 8 — "salva esse vídeo pra quando for testar de novo"
 headline: SALVA AGORA | ANTES DO "DEPOIS"
-hook: pra não virar {promessa} de novo
+hook: pra nêo virar {promessa} de novo
 Photo of a phone screen showing a save/bookmark icon being tapped, woman's thumb mid-tap, realistic macro shot, warm ambient light, no readable interface text.
 
 ## ESTRUTURA
-Alívio negado no gancho (o "depois eu testo" que nunca vira ação), retenção explicando de forma prática por que usar uma IA só é perder em duas de três frentes, fecho em princípio repetível + CTA de salvar — combina com quem promete testar e esquece.
+Alívio negado no gancho (o "depois eu testo" que nunca vira açêo), retençêo explicando de forma prática por que usar uma IA só é perder em duas de três frentes, fecho em princípio repetível + CTA de salvar — combina com quem promete testar e esquece.

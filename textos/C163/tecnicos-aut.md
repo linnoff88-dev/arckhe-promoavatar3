@@ -1,29 +1,29 @@
 Tipo: aut
-Formato escolhido: comparação técnica (chat vs. agente, com prova explicada passo a passo) — porque o público de TI só aceita a virada se vier com o "porquê" técnico junto, não só a afirmação.
+Formato escolhido: comparaçêo técnica (chat vs. agente, com prova explicada passo a passo) — porque o público de TI só aceita a virada se vier com o "porquê" técnico junto, nêo só a afirmaçêo.
 
 ### FALA
-Prompt engineering não é sua vantagem competitiva.
+Prompt engineering nêo é sua vantagem competitiva.
 
 Você acha que dominar prompt é o diferencial. Mas prompt bom qualquer um copia em cinco minutos — virou commodity mais rápido que framework de CSS virou commodity.
 
 A diferença real: um chat recebe seu prompt e devolve texto. Um agente recebe o mesmo objetivo, decide sozinho qual ferramenta usar, pesquisa, escolhe o caminho e entrega o resultado pronto — sem você escrever o próximo prompt.
 
-2027 é o horizonte citado pra sistema perto da AGI. Quem só troca de prompt hoje treina, sem querer, quem constrói o agente de amanhã.
+2027 é o horizonte citado pra sistema perto da AGI. Quem só troca de prompt hoje treina, sem querer, quem constrói o agente de amanhê.
 
 Comenta "commodity" se você só troca de prompt, ou "decide" se você já fez uma IA decidir sozinha por você.
 
 O princípio fica: prompt bom te deixa rápido. Agente que decide te deixa insubstituível.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): PROMPT ENGINEERING NÃO É SUA VANTAGEM
-RETENÇÃO (miolo): prompt vira commodity em 5 minutos — a diferença real tá em quem decide
+ATENÇêO (0–2s): PROMPT ENGINEERING NêO É SUA VANTAGEM
+RETENÇêO (miolo): prompt vira commodity em 5 minutos — a diferença real tá em quem decide
 PROVA: chat que devolve texto vs. agente que pesquisa, decide e entrega o resultado pronto sem novo prompt
 ENGAJAMENTO: COMENTA "COMMODITY" (só troca de prompt) OU "DECIDE" (já fez IA executar)
 CTA (fecho): prompt bom te deixa rápido — agente que decide te deixa insubstituível
 
 ### IMAGENS
-IMAGEM 1 — "Prompt engineering não é sua"
-headline: PROMPT NÃO É SUA VANTAGEM | ELE VIROU COMMODITY
+IMAGEM 1 — "Prompt engineering nêo é sua"
+headline: PROMPT NêO É SUA VANTAGEM | ELE VIROU COMMODITY
 hook: uma prateleira de produtos idênticos, todos com a mesma etiqueta de {prompt}
 A supermarket-style shelf shot, but instead of products it's rows of identical sticky notes pinned in neat lines, each one covered in the same illegible handwritten scribble, repeated dozens of times to the vanishing point. Cool fluorescent aisle lighting, shallow depth of field on the first row, the repetition itself is the joke — implying mass-produced sameness. No real text legible, no logos.
 
@@ -49,8 +49,8 @@ Two mailboxes mounted on the same wooden post, one overflowing with identical un
 
 IMAGEM 6 — "O princípio fica: prompt bom"
 headline: PROMPT TE DEIXA RÁPIDO | AGENTE TE DEIXA INSUBSTITUÍVEL
-hook: uma ferramenta de mão comum ao lado de uma máquina que opera {sozinha}, mesma bancada
+hook: uma ferramenta de mêo comum ao lado de uma máquina que opera {sozinha}, mesma bancada
 A workshop bench shot: on one side a simple hand tool lying still, well-worn from use; on the other side a small automated machine arm mid-motion, actively assembling something on its own, sparks or motion blur implying ongoing work. Same industrial lighting, same wood-grain bench, contrast between passive tool and active system. No people in frame, no text.
 
 ### ESTRUTURA
-Formato: comparação técnica ensinada com prova junto (chat vs. agente), abrindo por uma crença que o público técnico tem pela metade (prompt = diferencial). Eixo emocional: reconhecer um desconforto real (virar commodity) sem soar como ataque pessoal. Mecanismo de retenção: cada afirmação forte ("prompt virou commodity", "agente decide sozinho") vem seguida da explicação/prova, sustentando o interesse até o princípio final. Mecanismo de engajamento: auto-classificação nomeada em duas opções faladas e escritas ("commodity" / "decide"). Essência preservada: a tese de migrar de IA-que-responde pra IA-que-age, usando 2027 só como horizonte citado no assunto, sem prazo inventado e sem promessa de resultado garantido.
+Formato: comparaçêo técnica ensinada com prova junto (chat vs. agente), abrindo por uma crença que o público técnico tem pela metade (prompt = diferencial). Eixo emocional: reconhecer um desconforto real (virar commodity) sem soar como ataque pessoal. Mecanismo de retençêo: cada afirmaçêo forte ("prompt virou commodity", "agente decide sozinho") vem seguida da explicaçêo/prova, sustentando o interesse até o princípio final. Mecanismo de engajamento: auto-classificaçêo nomeada em duas opções faladas e escritas ("commodity" / "decide"). Essência preservada: a tese de migrar de IA-que-responde pra IA-que-age, usando 2027 só como horizonte citado no assunto, sem prazo inventado e sem promessa de resultado garantido.

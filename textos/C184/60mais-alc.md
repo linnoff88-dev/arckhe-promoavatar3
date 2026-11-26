@@ -4,32 +4,32 @@ Formato escolhido: mito versus realidade
 ### FALA
 Dizem que IA é coisa de jovem. É coisa de quem sabe ensinar.
 
-Você acha que ficou fora do jogo porque não entende de aplicativo.
+Você acha que ficou fora do jogo porque nêo entende de aplicativo.
 
 Só que a IA mais moderna é igual pra todo mundo. O que faz ela prestar é outra coisa: alguém que diga o que ela precisa saber, corrija quando ela erra, e mostre como é o certo.
 
 Isso é ensinar. E ensinar você faz a vida inteira. Com filho, com neto, com quem começou do seu lado no trabalho.
 
-A IA pode ser igual à de todo mundo. O jardim, não. E jardim se cuida com paciência, que é justamente o que você tem.
+A IA pode ser igual à de todo mundo. O jardim, nêo. E jardim se cuida com paciência, que é justamente o que você tem.
 
 Comenta: você acha que IA é coisa de jovem? Se discorda, escreve o porquê.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "É COISA DE QUEM SABE ENSINAR"
-RETENÇÃO (miolo): mito (coisa de jovem) → realidade (a IA é igual pra todos) → o que a faz prestar
+ATENÇêO (0–2s): "É COISA DE QUEM SABE ENSINAR"
+RETENÇêO (miolo): mito (coisa de jovem) → realidade (a IA é igual pra todos) → o que a faz prestar
 PROVA: uma pessoa mais velha corrigindo a resposta da IA, e a próxima resposta saindo certa
 ENGAJAMENTO: "IA é coisa de jovem? se discorda, escreve o porquê"
 CTA (fecho): "comenta"
 
 ## IMAGENS
-IMAGEM 1 — "dizem que ia é coisa" [tensão]
+IMAGEM 1 — "dizem que ia é coisa" [tensêo]
 headline: COISA DE JOVEM? | COISA DE QUEM ENSINA
 hook: o {mito} que te deixou de fora
 a grandparent's hands guiding a grandchild's hands on a bicycle handlebar in a quiet street, photographic, no text, no lettering
 
 IMAGEM 2 — "você acha que ficou fora"
 headline: FORA DO JOGO | POR CAUSA DE APLICATIVO?
-hook: a sensação de ter {ficado} para trás
+hook: a sensaçêo de ter {ficado} para trás
 an older person sitting on a park bench holding a phone at arm's length, uncertain, photographic, no text, no lettering
 
 IMAGEM 3 — "só que a ia mais" [virada]

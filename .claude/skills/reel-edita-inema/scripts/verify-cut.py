@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """COMPORTA DURA — Verifica programaticamente que um corte está LIMPO antes de animar.
-Falha (exit 1) se houver silêncios longos no corpo ou repetições. É bloqueante: NÃO se
-anima nem se entrega um corte que não passe nisto.
+Falha (exit 1) se houver silêncios longos no corpo ou repetições. É bloqueante: NêO se
+anima nem se entrega um corte que nêo passe nisto.
 
 Verifica 3 coisas:
-  1) Silêncios >= --max-sil dentro do CORPO (são permitidos no final, p.ex. encerramento "tchau tchau").
-  2) N-gramas (2/3/4) consecutivos repetidos na transcrição -> repetição audível.
-  3) (info) duração total.
+  1) Silêncios >= --max-sil dentro do CORPO (sêo permitidos no final, p.ex. encerramento "tchau tchau").
+  2) N-gramas (2/3/4) consecutivos repetidos na transcriçêo -> repetiçêo audível.
+  3) (info) duraçêo total.
 
 Uso:
   verify-cut.py --media corte.mp4 --transcript corte-word.json [--max-sil 0.6]
                 [--noise -30dB] [--tail 1.5]
-  (transcript = re-transcrição do CORTE já feito, word-level)
+  (transcript = re-transcriçêo do CORTE já feito, word-level)
 
 Exit 0 = PASSA. Exit 1 = FALHA (imprime o que falha).
 """
@@ -25,15 +25,15 @@ def main():
     ap.add_argument("--noise", default="-30dB")
     ap.add_argument("--tail", type=float, default=1.5, help="margem final ignorada (encerramento)")
     ap.add_argument("--allow", action="append", default=[],
-        help="n-grama de repetição PRÓXIMA confirmado como paralelismo retórico intencional "
-             "(não é tomada dobrada). Repetível. Só use após LER o texto e confirmar que "
-             "não soa repetido. Ex: --allow 'lo veo para'")
+        help="n-grama de repetiçêo PRÓXIMA confirmado como paralelismo retórico intencional "
+             "(nêo é tomada dobrada). Repetível. Só use após LER o texto e confirmar que "
+             "nêo soa repetido. Ex: --allow 'lo veo para'")
     a = ap.parse_args()
     allow = {s.lower().strip() for s in a.allow}
 
     fails = []
 
-    # duração
+    # duraçêo
     dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration",
         "-of","csv=p=0",a.media], capture_output=True, text=True).stdout.strip())
 
@@ -41,7 +41,7 @@ def main():
     out = subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",a.media,
         "-af",f"silencedetect=noise={a.noise}:d={a.max_sil}","-f","null","-"],
         capture_output=True, text=True).stderr
-    # start e duration saem em linhas distintas; são emparelhados na ordem de aparição
+    # start e duration saem em linhas distintas; sêo emparelhados na ordem de apariçêo
     starts = [float(m) for m in re.findall(r"silence_start: ([-\d.]+)", out)]
     sdurs  = [float(m) for m in re.findall(r"silence_duration: ([\d.]+)", out)]
     durs = list(zip(starts, sdurs))
@@ -63,10 +63,10 @@ def main():
         uniq = sorted(set(reps))
         fails.append("REPETIÇÕES consecutivas: " + "; ".join(f"[{n}] {g}" for n,g in uniq))
 
-    # 2b) repetições PRÓXIMAS não adjacentes (tomada dobrada com inciso no meio:
+    # 2b) repetições PRÓXIMAS nêo adjacentes (tomada dobrada com inciso no meio:
     #     p.ex. "quem entender ... e é que é assim ... quem entender").
-    #     o verify consecutivo não as pega. Busca um n-grama de CONTEÚDO que reapareça
-    #     dentro das próximas GAP palavras. Filtra stopwords para não marcar vícios de linguagem.
+    #     o verify consecutivo nêo as pega. Busca um n-grama de CONTEÚDO que reapareça
+    #     dentro das próximas GAP palavras. Filtra stopwords para nêo marcar vícios de linguagem.
     STOP = {"de","la","el","que","y","a","en","lo","un","una","o","se","es","le","su",
             "por","con","los","las","sea","te","me","va","al","ya","si","no","más","mas",
             "tu","mi","él","el","ese","eso","esto","esta","este","como","cómo"}
@@ -75,7 +75,7 @@ def main():
     for n in (2,3):
         for i in range(len(wl)-n):
             x = wl[i:i+n]
-            # o n-grama deve ter ao menos uma palavra de CONTEÚDO (len>=4 e não stopword)
+            # o n-grama deve ter ao menos uma palavra de CONTEÚDO (len>=4 e nêo stopword)
             if not any(len(t) >= 4 and t not in STOP for t in x):
                 continue
             for j in range(i+n, min(i+n+GAP, len(wl)-n+1)):
@@ -90,7 +90,7 @@ def main():
                      "retórico intencional -> rode de novo com --allow '<n-grama>'. Suspeitas: " +
                      "; ".join(f"[{n}] {g}" for n,g in uniq))
 
-    print(f"duração: {dur:.2f}s")
+    print(f"duraçêo: {dur:.2f}s")
     if fails:
         print("RESULTADO: ❌ FALHA")
         for f in fails: print("  -", f)

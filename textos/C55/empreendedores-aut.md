@@ -2,24 +2,24 @@ Tipo: autoridade (aut)
 Formato escolhido: desmontagem de erro
 
 ### FALA
-Quase todo empreendedor acha que documentar o negócio é escrever um manual. Não é. Manual vira arquivo esquecido numa pasta que ninguém abre. O que funciona de verdade é diferente: pegar as decisões que você já toma no automático — como você precifica, como você resolve um cliente difícil, como você prioriza o que fazer primeiro quando tudo é urgente — e transformar isso em algo que outra pessoa, ou uma inteligência, consegue seguir sem precisar te interromper. Repara na diferença. Manual descreve o processo. O que multiplica é capturar o critério por trás da decisão — o porquê, não só o passo a passo. É esse critério que uma IA consegue aprender e aplicar quando você não está olhando. Comece pequeno: pegue uma única decisão que você repete toda semana e escreva o raciocínio completo por trás dela, não só o resultado. O princípio é esse: conhecimento que vira sistema não é o que você escreve, é o critério que você consegue explicar.
+Quase todo empreendedor acha que documentar o negócio é escrever um manual. Nêo é. Manual vira arquivo esquecido numa pasta que ninguém abre. O que funciona de verdade é diferente: pegar as decisões que você já toma no automático — como você precifica, como você resolve um cliente difícil, como você prioriza o que fazer primeiro quando tudo é urgente — e transformar isso em algo que outra pessoa, ou uma inteligência, consegue seguir sem precisar te interromper. Repara na diferença. Manual descreve o processo. O que multiplica é capturar o critério por trás da decisêo — o porquê, nêo só o passo a passo. É esse critério que uma IA consegue aprender e aplicar quando você nêo está olhando. Comece pequeno: pegue uma única decisêo que você repete toda semana e escreva o raciocínio completo por trás dela, nêo só o resultado. O princípio é esse: conhecimento que vira sistema nêo é o que você escreve, é o critério que você consegue explicar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Documentar o negócio não é escrever manual"
-RETENÇÃO: a diferença entre descrever processo e capturar critério
-PROVA: precificar, resolver cliente difícil, priorizar sob pressão
-ENGAJAMENTO: escreva o raciocínio de uma decisão que você repete toda semana
+ATENÇêO (0–2s): "Documentar o negócio nêo é escrever manual"
+RETENÇêO: a diferença entre descrever processo e capturar critério
+PROVA: precificar, resolver cliente difícil, priorizar sob pressêo
+ENGAJAMENTO: escreva o raciocínio de uma decisêo que você repete toda semana
 CTA (fecho): salva esse vídeo antes de testar isso essa semana
 
 ## IMAGENS
-IMAGEM 1 — "Quase todo empreendedor acha que" [ATENÇÃO]
-headline: MANUAL NÃO É | O QUE FUNCIONA
-hook: documentar não é o mesmo que {ensinar}
+IMAGEM 1 — "Quase todo empreendedor acha que" [ATENÇêO]
+headline: MANUAL NêO É | O QUE FUNCIONA
+hook: documentar nêo é o mesmo que {ensinar}
 A thick binder manual sitting on a shelf covered in a visible layer of dust, untouched, while beside it a small notebook lies open and worn from use, contrast between neglect and active use, warm lighting
 
 IMAGEM 2 — "Manual vira arquivo esquecido" [problema]
 headline: ARQUIVO ESQUECIDO | NINGUÉM ABRE
-hook: o que não é usado {desaparece} rápido
+hook: o que nêo é usado {desaparece} rápido
 A filing cabinet drawer left slightly open in a dim room, papers visibly yellowing inside, spider web detail in the corner of the frame, moody and neglected atmosphere
 
 IMAGEM 3 — "pegar as decisões que você toma" [conceito]
@@ -47,15 +47,15 @@ headline: O CRITÉRIO | UMA IA CONSEGUE APRENDER
 hook: o que você explica bem, um sistema {repete}
 A single seed resting in an open palm, faint golden light tracing a path from the seed outward into the shape of a small root network on the skin, macro photography, warm tones
 
-IMAGEM 8 — "Comece pequeno: pegue uma única decisão" [passo prático]
-headline: COMECE POR | UMA DECISÃO SÓ
-hook: escreva o {raciocínio}, não só o resultado
+IMAGEM 8 — "Comece pequeno: pegue uma única decisêo" [passo prático]
+headline: COMECE POR | UMA DECISêO SÓ
+hook: escreva o {raciocínio}, nêo só o resultado
 A single index card placed on an otherwise empty desk, handwriting visible but not legible in the shot, pen resting beside it, minimalist composition, natural window light
 
 IMAGEM 9 — "O princípio é esse: conhecimento" [fechamento/princípio]
-headline: SISTEMA NÃO É | O QUE VOCÊ ESCREVE
+headline: SISTEMA NêO É | O QUE VOCÊ ESCREVE
 hook: é o critério que você consegue {explicar}
 A single lit match held upright, its flame reflected and multiplied across a row of unlit matches beside it, warm glow, symbolic composition suggesting one clear source teaching many
 
 ## ESTRUTURA
-Fórmula: desmontagem de erro — desfaz a crença comum de que documentar é escrever manual, mostra o que realmente funciona (capturar critério, não processo) e fecha com um princípio aplicável e uma ação prática de uma decisão só.
+Fórmula: desmontagem de erro — desfaz a crença comum de que documentar é escrever manual, mostra o que realmente funciona (capturar critério, nêo processo) e fecha com um princípio aplicável e uma açêo prática de uma decisêo só.

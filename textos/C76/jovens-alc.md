@@ -1,10 +1,10 @@
 Tipo: alcance
-Formato escolhido: previsão
+Formato escolhido: previsêo
 
 ### FALA
 Um robô vai trabalhar por um dólar a hora.
 
-Não é anúncio, é o Tesla Optimus. Uma máquina que não dorme, não falta, não pede aumento.
+Nêo é anúncio, é o Tesla Optimus. Uma máquina que nêo dorme, nêo falta, nêo pede aumento.
 
 Agora pensa na vaga que você tá mirando pros próximos dez anos.
 
@@ -12,19 +12,19 @@ Se um robô faz o trabalho pesado por quase nada, alguém vai pagar humano pra f
 
 E tem uma parte que ninguém tá comentando: um robô aprende uma tarefa, e todos os outros da frota aprendem junto, na hora.
 
-Não é um robô ficando bom. É a frota inteira ficando boa ao mesmo tempo.
+Nêo é um robô ficando bom. É a frota inteira ficando boa ao mesmo tempo.
 
 Enquanto isso, cada pessoa aprende sozinha, no seu próprio ritmo, do zero.
 
-Escreve aqui embaixo: você escolheria uma profissão que um robô não replica, ou uma que te bota junto com os robôs?
+Escreve aqui embaixo: você escolheria uma profissêo que um robô nêo replica, ou uma que te bota junto com os robôs?
 
 Porque quem entende essa mudança antes escolhe melhor o próprio caminho.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): 1 DÓLAR A HORA
-RETENÇÃO (miolo): o que ninguém comentou — a frota aprende junto
+ATENÇêO (0–2s): 1 DÓLAR A HORA
+RETENÇêO (miolo): o que ninguém comentou — a frota aprende junto
 PROVA: 1 dólar/hora (robô) vs salário humano, lado a lado
-ENGAJAMENTO: escolhe: profissão que robô não replica, ou trabalhar junto com os robôs
+ENGAJAMENTO: escolhe: profissêo que robô nêo replica, ou trabalhar junto com os robôs
 CTA (fecho): comenta sua escolha aqui embaixo
 
 ## IMAGENS
@@ -33,8 +33,8 @@ headline: 1 DÓLAR | POR HORA
 hook: o trabalho pesado agora custa {quase nada}
 Wide shot of a single humanoid robot standing alone in the middle of an empty factory floor at night, rows of idle workstations stretching into darkness on both sides, cold blue overhead light, sense of scale and absence, cinematic, photorealistic
 
-IMAGEM 2 — "não dorme, não falta, não pede aumento"
-headline: NÃO DORME | NÃO PEDE AUMENTO
+IMAGEM 2 — "nêo dorme, nêo falta, nêo pede aumento"
+headline: NêO DORME | NêO PEDE AUMENTO
 hook: uma máquina que trabalha {o dia inteiro}
 Close-up of a robotic hand mid-motion on an assembly line, sparks and motion blur, a wall clock behind reading late night hours, photorealistic industrial photography
 
@@ -70,8 +70,8 @@ Two empty chairs facing each other in a stark studio space, one lit warm and one
 
 ## ESTRUTURA
 - Ideia escolhida do assunto: o custo de 1 dólar/hora comparado ao salário humano, e o aprendizado compartilhado da frota como acelerador da mudança.
-- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Um robô vai trabalhar por um dólar a hora." (venceu — factual, do assunto, sem explicar, obriga a continuar); 2) "Você sabia que existe um robô que trabalha por 1 dólar?" (descartada — abre com "você sabia", proibido); 3) "Imagine perder seu emprego pra uma máquina de 1 dólar." (descartada — soa catastrofismo vazio sem a virada do aprendizado); 4) "Tem um robô aprendendo a trabalhar igual você." (descartada — mais fraca, menos concreta); 5) "O Tesla Optimus vai custar 1 dólar a hora pra trabalhar." (descartada — nome antes do gancho, enfraquece a tensão).
+- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Um robô vai trabalhar por um dólar a hora." (venceu — factual, do assunto, sem explicar, obriga a continuar); 2) "Você sabia que existe um robô que trabalha por 1 dólar?" (descartada — abre com "você sabia", proibido); 3) "Imagine perder seu emprego pra uma máquina de 1 dólar." (descartada — soa catastrofismo vazio sem a virada do aprendizado); 4) "Tem um robô aprendendo a trabalhar igual você." (descartada — mais fraca, menos concreta); 5) "O Tesla Optimus vai custar 1 dólar a hora pra trabalhar." (descartada — nome antes do gancho, enfraquece a tensêo).
 - Gatilho emocional usado: medo de ficar pra trás.
-- Retenção: entrega o fato (1 dólar/hora) logo, e abre a parte não comentada — a frota aprendendo junto — antes de fechar com a pergunta.
-- Engajamento: escolha binária com lado declarado (profissão que robô não replica vs. trabalhar junto com os robôs).
-- Formato do tipo: previsão.
+- Retençêo: entrega o fato (1 dólar/hora) logo, e abre a parte nêo comentada — a frota aprendendo junto — antes de fechar com a pergunta.
+- Engajamento: escolha binária com lado declarado (profissêo que robô nêo replica vs. trabalhar junto com os robôs).
+- Formato do tipo: previsêo.

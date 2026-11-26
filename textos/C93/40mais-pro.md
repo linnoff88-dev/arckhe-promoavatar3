@@ -1,9 +1,9 @@
-Tipo: direção
-Formato escolhido: dor específica → consequência de não agir → primeiro passo nomeado
+Tipo: direçêo
+Formato escolhido: dor específica → consequência de nêo agir → primeiro passo nomeado
 
 ## 5 GANCHOS CANDIDATOS
-1. Se você não usar sua experiência com IA esse ano, alguém mais novo vai.
-2. Daqui a dois anos, quem não juntou experiência com IA vai competir com quem juntou os dois.
+1. Se você nêo usar sua experiência com IA esse ano, alguém mais novo vai.
+2. Daqui a dois anos, quem nêo juntou experiência com IA vai competir com quem juntou os dois.
 3. Você tem o conhecimento. Só falta a ferramenta que multiplica ele.
 4. Enquanto você espera "aprender direito", alguém já tá usando errado e ganhando.
 5. Seus vinte anos de estrada têm prazo de validade se ficarem parados.
@@ -11,20 +11,20 @@ Formato escolhido: dor específica → consequência de não agir → primeiro p
 
 ### FALA
 Seus vinte anos de estrada têm prazo de validade se ficarem parados.
-Não porque eles perderam valor. Porque o mundo ao redor mudou de velocidade.
-Se você não junta experiência com IA, alguém mais novo vai juntar velocidade com a experiência que ainda não tem.
-E essa combinação, mesmo incompleta, começa a competir com a sua.
-A boa notícia é que você não precisa aprender programação, nem virar especialista em tecnologia.
+Nêo porque eles perderam valor. Porque o mundo ao redor mudou de velocidade.
+Se você nêo junta experiência com IA, alguém mais novo vai juntar velocidade com a experiência que ainda nêo tem.
+E essa combinaçêo, mesmo incompleta, começa a competir com a sua.
+A boa notícia é que você nêo precisa aprender programaçêo, nem virar especialista em tecnologia.
 Precisa dar um passo pequeno e específico.
 Abre o ChatGPT agora, hoje, e pede pra ele te ajudar a resolver um problema que só alguém com sua experiência saberia explicar direito.
-Não é sobre a ferramenta ser inteligente.
+Nêo é sobre a ferramenta ser inteligente.
 É sobre você ensinar pra ela o que só você sabe.
 Escreve aqui embaixo o que você vai pedir pra IA fazer essa semana.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): 20 ANOS DE ESTRADA | TÊM PRAZO DE VALIDADE
-RETENÇÃO (miolo): a combinação "velocidade + experiência incompleta" já compete com quem só tem experiência parada
-PROVA: instrução concreta — abrir o ChatGPT e pedir ajuda num problema que só a experiência da pessoa explica
+ATENÇêO (0–2s): 20 ANOS DE ESTRADA | TÊM PRAZO DE VALIDADE
+RETENÇêO (miolo): a combinaçêo "velocidade + experiência incompleta" já compete com quem só tem experiência parada
+PROVA: instruçêo concreta — abrir o ChatGPT e pedir ajuda num problema que só a experiência da pessoa explica
 ENGAJAMENTO: escreve nos comentários o que você vai pedir pra IA fazer essa semana
 CTA (fecho): escreve aqui embaixo o que você vai pedir essa semana
 
@@ -35,23 +35,23 @@ headline: 20 ANOS DE ESTRADA | PRAZO DE VALIDADE
 hook: quando o {tempo parado} custa mais caro do que parecia
 A vintage pocket watch with a cracked glass face lying on top of a stack of old diplomas and certificates, dust particles visible in warm side light, realistic still life photography, no legible text.
 
-IMAGEM 2 — "Não porque eles perderam"
-headline: O VALOR NÃO CAIU | A VELOCIDADE MUDOU
+IMAGEM 2 — "Nêo porque eles perderam"
+headline: O VALOR NêO CAIU | A VELOCIDADE MUDOU
 hook: o mesmo conhecimento correndo contra um {relógio mais rápido}
 A single runner's shoe planted firmly on the ground while a blurred motion trail of another runner passes swiftly beside it, realistic dynamic photography, no text.
 
-IMAGEM 3 — "Se você não junta experiência"
+IMAGEM 3 — "Se você nêo junta experiência"
 headline: EXPERIÊNCIA + IA | VELOCIDADE + INEXPERIÊNCIA
 hook: duas combinações competindo pelo mesmo {lugar}
 Two chess pieces facing each other on a board, one an old weathered king piece, the other a shiny new pawn, dramatic lighting, realistic photography, no text.
 
-IMAGEM 4 — "E essa combinação, mesmo"
+IMAGEM 4 — "E essa combinaçêo, mesmo"
 headline: MESMO INCOMPLETA | JÁ COMPETE
 hook: o que falta pro mais novo é justamente o que sobra em {você}
 A young sapling growing rapidly next to an old, thick tree trunk, both under the same patch of sunlight, realistic nature photography, no text.
 
 IMAGEM 5 — "A boa notícia é que"
-headline: NÃO PRECISA | VIRAR PROGRAMADOR
+headline: NêO PRECISA | VIRAR PROGRAMADOR
 hook: o primeiro passo cabe numa {tela e um dedo}
 A single smartphone resting on an open, well-worn notebook, both illuminated by warm desk light, realistic close-up photography, no legible text on screen.
 
@@ -65,8 +65,8 @@ headline: ABRE O CHATGPT | AGORA, HOJE
 hook: o problema que só {sua experiência} sabe explicar direito
 A hand (cropped at wrist) hovering over a smartphone screen about to tap, warm ambient light, realistic close-up photography, no legible text on screen.
 
-IMAGEM 8 — "Não é sobre a ferramenta"
-headline: NÃO É A FERRAMENTA | É O QUE VOCÊ SABE
+IMAGEM 8 — "Nêo é sobre a ferramenta"
+headline: NêO É A FERRAMENTA | É O QUE VOCÊ SABE
 hook: quem ensina quem, quando {a experiência} entra em cena
 Weathered leather work gloves resting beside a glowing smartphone on a wooden workbench, both objects equally lit, realistic still life photography, no text visible.
 
@@ -76,4 +76,4 @@ hook: o compromisso desta semana começa com {uma frase escrita}
 An open notebook page with a single empty ruled line highlighted by a soft spotlight, pen resting beside it, realistic photography, no legible text.
 
 ## ESTRUTURA
-Formato dor específica → consequência de não agir → primeiro passo nomeado: nomeia a dor (experiência tratada como perecível), mostra a consequência concreta (combinação velocidade+experiência incompleta já competindo) e fecha com ação nomeada e verificável (abrir o ChatGPT hoje com um problema real). Eixo emocional: medo de ficar pra trás, sem prazo/número inventado. Retenção por reformulação da dor em termos de combinação, não de ameaça vazia. Engajamento por compromisso público nos comentários.
+Formato dor específica → consequência de nêo agir → primeiro passo nomeado: nomeia a dor (experiência tratada como perecível), mostra a consequência concreta (combinaçêo velocidade+experiência incompleta já competindo) e fecha com açêo nomeada e verificável (abrir o ChatGPT hoje com um problema real). Eixo emocional: medo de ficar pra trás, sem prazo/número inventado. Retençêo por reformulaçêo da dor em termos de combinaçêo, nêo de ameaça vazia. Engajamento por compromisso público nos comentários.

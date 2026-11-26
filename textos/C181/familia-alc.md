@@ -1,21 +1,21 @@
 Tipo: alc
 Formato escolhido: descoberta
 Gatilho emocional: medo de ficar para trás
-Engajamento escolhido: marcação com motivo
+Engajamento escolhido: marcaçêo com motivo
 
 ### FALA
-Seu filho já está sendo formado por alguém. Só que não é pela escola.
+Seu filho já está sendo formado por alguém. Só que nêo é pela escola.
 Ele aprende a usar IA sozinho, testando, errando, sem ninguém do lado explicando o que é regra e o que é atalho preguiçoso.
-A escola ensina o conteúdo de ontem. Quem ensina a lidar com IA de verdade é quem senta do lado e mostra como pensar, não só qual botão apertar.
-Isso não precisa ser um curso. Pode ser você, hoje, perguntando o que ele já pediu pra IA essa semana.
-Marca outro pai ou mãe que também percebeu isso e nunca comentou.
-Formar pra esse mundo não é sobre a escola. É sobre quem senta do lado.
+A escola ensina o conteúdo de ontem. Quem ensina a lidar com IA de verdade é quem senta do lado e mostra como pensar, nêo só qual botêo apertar.
+Isso nêo precisa ser um curso. Pode ser você, hoje, perguntando o que ele já pediu pra IA essa semana.
+Marca outro pai ou mêe que também percebeu isso e nunca comentou.
+Formar pra esse mundo nêo é sobre a escola. É sobre quem senta do lado.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO: "Seu filho já está sendo formado — só que não pela escola."
-RETENÇÃO: a escola ensina o conteúdo de ontem, alguém mais ensina o resto
+ATENÇêO: "Seu filho já está sendo formado — só que nêo pela escola."
+RETENÇêO: a escola ensina o conteúdo de ontem, alguém mais ensina o resto
 PROVA: sentar do lado e perguntar o que ele já pediu pra IA essa semana
-ENGAJAMENTO: marcação com motivo — marca outro pai/mãe que também percebeu
+ENGAJAMENTO: marcaçêo com motivo — marca outro pai/mêe que também percebeu
 CTA: marca essa pessoa
 
 ## IMAGENS
@@ -34,12 +34,12 @@ headline: A ESCOLA ENSINA | O DE ONTEM
 hook: {presença} de hoje é o que falta no currículo
 An old school textbook lying closed beside a glowing screen left open on the same desk, cinematic contrast light, no embedded text
 
-IMAGEM 4 — "isso não precisa ser um curso" [pertencimento]
-headline: NÃO PRECISA | SER UM CURSO
+IMAGEM 4 — "isso nêo precisa ser um curso" [pertencimento]
+headline: NêO PRECISA | SER UM CURSO
 hook: {presença} de uma conversa já muda o rumo
 Two chairs pulled close together facing the same glowing screen, cinematic warm light, no embedded text
 
 ## ESTRUTURA
-Gancho por medo de ficar para trás (formação sem supervisão) via descoberta;
-retenção separa escola x presença; engajamento por marcação com motivo; fecho é
+Gancho por medo de ficar para trás (formaçêo sem supervisêo) via descoberta;
+retençêo separa escola x presença; engajamento por marcaçêo com motivo; fecho é
 princípio repetível — distinto do -aut e -pro.

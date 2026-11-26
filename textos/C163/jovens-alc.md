@@ -1,22 +1,22 @@
 Tipo: alc
-Formato escolhido: confronto amistoso (afirmação provocativa que separa dois grupos de comportamento, sem citar marca/curso) — porque em 25-40s pra quem não conhece nada, o jeito mais rápido de prender é te colocar dentro de um dos dois lados antes que você perceba.
+Formato escolhido: confronto amistoso (afirmaçêo provocativa que separa dois grupos de comportamento, sem citar marca/curso) — porque em 25-40s pra quem nêo conhece nada, o jeito mais rápido de prender é te colocar dentro de um dos dois lados antes que você perceba.
 
 ### FALA
 Você pergunta. Tem gente que manda a IA trabalhar.
 
-Presta atenção: se você usa IA pra fazer o trabalho da faculdade em dois minutos, você tá numa cadeira. Se você usa IA pra ELA fazer o trabalho sozinha, do início ao fim, sem você guiando cada passo, você tá em outra.
+Presta atençêo: se você usa IA pra fazer o trabalho da faculdade em dois minutos, você tá numa cadeira. Se você usa IA pra ELA fazer o trabalho sozinha, do início ao fim, sem você guiando cada passo, você tá em outra.
 
-Mesmo pedido. Duas telas. Numa, um chat te devolve um textão que você ainda vai ter que organizar. Na outra, um agente pesquisa, decide, e te entrega pronto — o arquivo, a tarefa, o resultado.
+Mesmo pedido. Duas telas. Numa, um chat te devolve um textêo que você ainda vai ter que organizar. Na outra, um agente pesquisa, decide, e te entrega pronto — o arquivo, a tarefa, o resultado.
 
 2027 tá aí na esquina com sistema quase virando isso. E metade de vocês nem sabe que essa segunda cadeira existe.
 
 Responde 1 ou 2 nos comentários: 1 se você só pergunta pra IA, 2 se você já mandou ela agir sozinha.
 
-Porque a diferença entre essas duas cadeiras não é sobre tecnologia. É sobre quem vai sair na frente antes do primeiro emprego.
+Porque a diferença entre essas duas cadeiras nêo é sobre tecnologia. É sobre quem vai sair na frente antes do primeiro emprego.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Você pergunta. Tem gente que manda a IA trabalhar.
-RETENÇÃO (miolo): duas cadeiras, mesmo pedido, resultado bem diferente
+ATENÇêO (0–2s): Você pergunta. Tem gente que manda a IA trabalhar.
+RETENÇêO (miolo): duas cadeiras, mesmo pedido, resultado bem diferente
 PROVA: mesmo pedido — um chat devolve texto pra você organizar, um agente entrega pronto
 ENGAJAMENTO: responde 1 ou 2: 1 é só pergunta, 2 é manda agir
 CTA (fecho): a diferença entre as cadeiras define quem sai na frente antes do primeiro emprego
@@ -53,4 +53,4 @@ hook: qual cadeira é a {sua} agora
 Close-up of two chairs again from image one but now shot from behind, empty, a single spotlight moving between them caught mid-motion as a light streak, inviting the viewer to imagine sitting in either one, minimal set design.
 
 ### ESTRUTURA
-Formato: confronto amistoso via metáfora física (duas cadeiras), sem citar produto. Eixo emoção: vergonha/orgulho ferido auto-dirigido, sem atacar quem assiste. Eixo retenção: a lacuna entre "cadeira 1" e "cadeira 2" só fecha quando a PROVA aparece. Eixo engajamento: escolha binária nomeada (1/2) exigida na fala e escrita. Essência preservada: migrar de IA-que-responde pra IA-que-age, com 2027 como horizonte citado no assunto, sem inventar prazo.
+Formato: confronto amistoso via metáfora física (duas cadeiras), sem citar produto. Eixo emoçêo: vergonha/orgulho ferido auto-dirigido, sem atacar quem assiste. Eixo retençêo: a lacuna entre "cadeira 1" e "cadeira 2" só fecha quando a PROVA aparece. Eixo engajamento: escolha binária nomeada (1/2) exigida na fala e escrita. Essência preservada: migrar de IA-que-responde pra IA-que-age, com 2027 como horizonte citado no assunto, sem inventar prazo.

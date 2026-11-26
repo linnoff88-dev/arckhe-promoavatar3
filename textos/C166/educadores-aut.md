@@ -1,25 +1,25 @@
 Tipo: autoridade
-Formato escolhido: demonstração passo a passo (antes/depois de um processo real de sala de aula)
+Formato escolhido: demonstraçêo passo a passo (antes/depois de um processo real de sala de aula)
 
 ### FALA
-Imagina esse professor corrigindo quarenta redações num domingo à noite. Ele pode continuar lendo cada frase sozinho, ou pode redesenhar o processo: um agente separa erros de gramática, outro sinaliza argumentação fraca, outro organiza um resumo por aluno — e ele entra só na parte que exige julgamento humano, a correção fina. Repara na diferença: não é a máquina corrigindo por ele, é ele decidindo o que delega e o que segura pra si. Isso é uma competência que se ensina em três passos: primeiro você mapeia o processo inteiro, depois separa o que é mecânico do que é julgamento, e só então distribui cada parte pro lugar certo — agente ou humano. Quem entende esse desenho consegue aplicar isso em qualquer tarefa repetitiva da escola, não só em redação. A regra fica: antes de acelerar uma tarefa, primeiro descubra qual parte dela realmente precisa de você.
+Imagina esse professor corrigindo quarenta redações num domingo à noite. Ele pode continuar lendo cada frase sozinho, ou pode redesenhar o processo: um agente separa erros de gramática, outro sinaliza argumentaçêo fraca, outro organiza um resumo por aluno — e ele entra só na parte que exige julgamento humano, a correçêo fina. Repara na diferença: nêo é a máquina corrigindo por ele, é ele decidindo o que delega e o que segura pra si. Isso é uma competência que se ensina em três passos: primeiro você mapeia o processo inteiro, depois separa o que é mecânico do que é julgamento, e só entêo distribui cada parte pro lugar certo — agente ou humano. Quem entende esse desenho consegue aplicar isso em qualquer tarefa repetitiva da escola, nêo só em redaçêo. A regra fica: antes de acelerar uma tarefa, primeiro descubra qual parte dela realmente precisa de você.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): QUARENTA REDAÇÕES, UM DOMINGO
-RETENÇÃO (miolo): a diferença entre ler tudo sozinho e desenhar quem faz o quê
+ATENÇêO (0-2s): QUARENTA REDAÇÕES, UM DOMINGO
+RETENÇêO (miolo): a diferença entre ler tudo sozinho e desenhar quem faz o quê
 PROVA: tela dividida mostrando alguém lendo página por página manualmente vs. um painel com etapas do processo distribuídas entre agentes que rodam em paralelo
-ENGAJAMENTO: auto-classificação — você ainda lê tudo sozinho, ou já delega alguma etapa?
-CTA: guarda esse vídeo pra revisar antes da próxima correção
+ENGAJAMENTO: auto-classificaçêo — você ainda lê tudo sozinho, ou já delega alguma etapa?
+CTA: guarda esse vídeo pra revisar antes da próxima correçêo
 
 ### IMAGENS
 IMAGEM 1 — "Imagina esse professor corrigindo"
 headline: DOMINGO À NOITE | QUARENTA REDAÇÕES
-hook: quando a {correção} engole o fim de semana
+hook: quando a {correçêo} engole o fim de semana
 A tired teacher alone at a kitchen table late at night, surrounded by tall stacks of paper essays under a single warm lamp, exhaustion visible in posture, dark window behind showing night sky, no embedded text
 
 IMAGEM 2 — "ele pode continuar lendo"
 headline: LER TUDO SOZINHO | OU REDESENHAR O PROCESSO
-hook: a escolha entre {exaustão} e {método}
+hook: a escolha entre {exaustêo} e {método}
 A forked path shown from above, one path made of endless stacked papers fading into darkness, the other path made of organized glowing panels arranged in clear sequence, symbolic and clean, no embedded text
 
 IMAGEM 3 — "um agente separa erros"
@@ -39,7 +39,7 @@ An overhead view of a large sheet of paper on a desk with a flowchart being draw
 
 IMAGEM 6 — "separa o que é mecânico"
 headline: PASSO 2 | MECÂNICO VS JULGAMENTO
-hook: nem toda {tarefa} pede a mesma atenção
+hook: nem toda {tarefa} pede a mesma atençêo
 Two transparent trays on a desk, one filled with uniform identical papers labeled by repetitive small icons, the other with a single distinct paper glowing softly, contrast between volume and importance, no embedded text
 
 IMAGEM 7 — "distribui cada parte"
@@ -53,4 +53,4 @@ hook: o espelho que separa {hábito} de {método}
 A teacher's reflection split across a cracked mirror surface on a desk, one side showing the old tired posture, the other side showing an upright organized posture, dim classroom light, no embedded text
 
 ### ESTRUTURA
-Formato de demonstração em três passos (mapear, separar, distribuir) ensina algo concreto e replicável em qualquer tarefa repetitiva da escola. ATENÇÃO usa a dor universal do professor de domingo corrigindo provas, RETENÇÃO segura na virada entre ler tudo e redesenhar, PROVA cruza direto com o elemento demonstrável do passo zero, e o fecho fixa o princípio repetível: descobrir antes o que precisa de você.
+Formato de demonstraçêo em três passos (mapear, separar, distribuir) ensina algo concreto e replicável em qualquer tarefa repetitiva da escola. ATENÇêO usa a dor universal do professor de domingo corrigindo provas, RETENÇêO segura na virada entre ler tudo e redesenhar, PROVA cruza direto com o elemento demonstrável do passo zero, e o fecho fixa o princípio repetível: descobrir antes o que precisa de você.

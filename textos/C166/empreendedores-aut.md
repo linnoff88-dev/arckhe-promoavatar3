@@ -1,14 +1,14 @@
 Tipo: autoridade
-Formato escolhido: demonstração passo a passo (as seis competências aplicadas a um caso concreto)
+Formato escolhido: demonstraçêo passo a passo (as seis competências aplicadas a um caso concreto)
 
 ### FALA
-Existe uma diferença enorme entre pedir uma tarefa pra IA e dirigir um time de agentes de IA. Pega o caso de uma agência pequena: hoje, uma pessoa atende cliente, escreve proposta, organiza contrato e responde e-mail — tudo na mão, um de cada vez. Pra virar diretor desse trabalho, tem seis movimentos. Primeiro, redesenhar o processo: separar o que só um humano decide do que pode ser delegado. Segundo, dirigir por objetivo, não por passo a passo — dizer "feche essa proposta até sexta", não "digite isso, depois aquilo". Terceiro, montar os agentes: um cuida do primeiro contato, outro organiza contrato, outro acompanha prazo. Quarto, integrar com os sistemas reais — CRM, e-mail, planilha — pra não virar mais uma ferramenta solta. Quinto, supervisionar: revisar erro, ajustar permissão, garantir que nada saia fora do combinado. Sexto, e o mais esquecido: conhecer o próprio negócio fundo o bastante pra saber o que vale automatizar e o que não vale. Quem entende as seis peças não está usando IA. Está dirigindo uma força de trabalho.
+Existe uma diferença enorme entre pedir uma tarefa pra IA e dirigir um time de agentes de IA. Pega o caso de uma agência pequena: hoje, uma pessoa atende cliente, escreve proposta, organiza contrato e responde e-mail — tudo na mêo, um de cada vez. Pra virar diretor desse trabalho, tem seis movimentos. Primeiro, redesenhar o processo: separar o que só um humano decide do que pode ser delegado. Segundo, dirigir por objetivo, nêo por passo a passo — dizer "feche essa proposta até sexta", nêo "digite isso, depois aquilo". Terceiro, montar os agentes: um cuida do primeiro contato, outro organiza contrato, outro acompanha prazo. Quarto, integrar com os sistemas reais — CRM, e-mail, planilha — pra nêo virar mais uma ferramenta solta. Quinto, supervisionar: revisar erro, ajustar permissêo, garantir que nada saia fora do combinado. Sexto, e o mais esquecido: conhecer o próprio negócio fundo o bastante pra saber o que vale automatizar e o que nêo vale. Quem entende as seis peças nêo está usando IA. Está dirigindo uma força de trabalho.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): PEDIR TAREFA × DIRIGIR UM TIME
-RETENÇÃO (miolo): as seis competências reveladas uma a uma, cada uma amarrada no mesmo caso de agência
+ATENÇêO (0-2s): PEDIR TAREFA × DIRIGIR UM TIME
+RETENÇêO (miolo): as seis competências reveladas uma a uma, cada uma amarrada no mesmo caso de agência
 PROVA: painel de mesa de comando mostrando os seis módulos operando ao mesmo tempo, cada um numerado
-ENGAJAMENTO: auto-classificação — em qual das seis competências você está mais fraco hoje?
+ENGAJAMENTO: auto-classificaçêo — em qual das seis competências você está mais fraco hoje?
 CTA: comenta o número da competência que te falta
 
 ### IMAGENS
@@ -52,10 +52,10 @@ headline: 6. CONHECER | O PRÓPRIO NEGÓCIO
 hook: o único módulo que nenhum agente substitui
 Close shot of a business owner looking at a corkboard covered with notes about their own operation, thoughtful expression, warm natural light, no visible screen, photorealistic
 
-IMAGEM 9 — "quem entende as seis peças não está usando IA"
-headline: NÃO ESTÁ USANDO IA | ESTÁ DIRIGINDO UM TIME
+IMAGEM 9 — "quem entende as seis peças nêo está usando IA"
+headline: NêO ESTÁ USANDO IA | ESTÁ DIRIGINDO UM TIME
 hook: a régua que separa {2026} de {2027}
 Confident figure standing before a wide desk with six illuminated task panels all active and synchronized, calm posture, cinematic wide shot, cool amber and blue lighting, photorealistic
 
 ### ESTRUTURA
-Formato de demonstração numerada: a ATENÇÃO abre com o contraste do passo zero, a RETENÇÃO percorre as seis competências uma a uma ancoradas no mesmo caso de agência (o que segura até o fim), a PROVA visualiza o painel com os seis módulos ativos, e o ENGAJAMENTO pede auto-classificação em vez de opinião — mais natural pra quem ensina. Fecha com o princípio repetível "não está usando IA, está dirigindo uma força de trabalho", que fica na cabeça sem precisar decorar as seis etapas.
+Formato de demonstraçêo numerada: a ATENÇêO abre com o contraste do passo zero, a RETENÇêO percorre as seis competências uma a uma ancoradas no mesmo caso de agência (o que segura até o fim), a PROVA visualiza o painel com os seis módulos ativos, e o ENGAJAMENTO pede auto-classificaçêo em vez de opiniêo — mais natural pra quem ensina. Fecha com o princípio repetível "nêo está usando IA, está dirigindo uma força de trabalho", que fica na cabeça sem precisar decorar as seis etapas.

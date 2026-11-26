@@ -8,15 +8,15 @@ Repara na diferença: você digita uma pergunta, a IA te devolve um texto, e voc
 
 Isso incomoda mais em quem já rodou 20, 30 anos de mercado. Porque a experiência que você levou décadas pra construir vira custo pros outros quando você só sabe usar a ferramenta no modo básico — e vira vantagem de novo quando você sai desse modo.
 
-2027 é o ano que estão citando pra sistemas bem perto disso virar padrão. Não é sobre adivinhar a data certa. É sobre em que modo você chega lá.
+2027 é o ano que estêo citando pra sistemas bem perto disso virar padrêo. Nêo é sobre adivinhar a data certa. É sobre em que modo você chega lá.
 
-Responde rápido, 1 ou 2: 1 é "eu só pergunto pra IA e faço o resto na mão", 2 é "eu já mandei a IA executar algo sozinha, sem eu guiar passo a passo". Comenta o número.
+Responde rápido, 1 ou 2: 1 é "eu só pergunto pra IA e faço o resto na mêo", 2 é "eu já mandei a IA executar algo sozinha, sem eu guiar passo a passo". Comenta o número.
 
 Quem só pergunta guia a IA. Quem manda trabalhar é guiado pelo resultado.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): VOCÊ PERGUNTA. TEM GENTE QUE MANDA TRABALHAR.
-RETENÇÃO (miolo): a mesma pergunta, dois resultados diferentes — um texto pra você terminar, um trabalho já pronto
+ATENÇêO (0–2s): VOCÊ PERGUNTA. TEM GENTE QUE MANDA TRABALHAR.
+RETENÇêO (miolo): a mesma pergunta, dois resultados diferentes — um texto pra você terminar, um trabalho já pronto
 PROVA: o mesmo pedido em dois modos — chat que só responde vs. agente que pesquisa, decide e entrega pronto
 ENGAJAMENTO: RESPONDE 1 OU 2 — 1: SÓ PERGUNTO E FAÇO O RESTO / 2: JÁ MANDEI A IA EXECUTAR SOZINHA
 CTA (fecho): QUEM SÓ PERGUNTA GUIA A IA. QUEM MANDA TRABALHAR É GUIADO PELO RESULTADO.
@@ -37,8 +37,8 @@ headline: DÉCADAS DE EXPERIÊNCIA | VIRANDO CUSTO OU VANTAGEM
 hook: a mesma cadeira de escritório, vazia, com {duas placas} de destino opostas atrás dela
 Empty ergonomic office chair centered in frame, worn leather showing decades of use, positioned at a fork in a hallway: one path behind it leads toward a dim storage room stacked with old boxes labeled with dates, the other path leads toward a bright open floor with a single spotlighted desk. No people, no text baked in, moody contrast lighting, photorealistic.
 
-IMAGEM 4 — "2027 é o ano que estão"
-headline: 2027 | SISTEMAS PERTO DISSO VIRANDO PADRÃO
+IMAGEM 4 — "2027 é o ano que estêo"
+headline: 2027 | SISTEMAS PERTO DISSO VIRANDO PADRêO
 hook: um calendário de parede com {uma única página} destacada das demais
 Wall calendar photographed close, most months curled and yellowed from age except one page near the end sitting crisp, bright white and slightly luminous compared to the rest, no visible printed text or numbers legible, soft directional light isolating that one page. Photorealistic still life, no clichés.
 
@@ -49,8 +49,8 @@ Two identical doors side by side in the same hallway, same paint, same handle st
 
 IMAGEM 6 — "Quem só pergunta guia a IA"
 headline: QUEM MANDA TRABALHAR | É GUIADO PELO RESULTADO
-hook: uma mão soltando as rédeas exatamente quando {o resultado} chega sozinho
+hook: uma mêo soltando as rédeas exatamente quando {o resultado} chega sozinho
 Overhead shot of a hand releasing a set of leather reins onto a desk at the exact moment a sealed envelope marked with a wax stamp (no legible text) slides into frame from the side, as if delivered on its own. Warm cinematic light, high contrast, photorealistic, no clichés like robots or holograms.
 
 ### ESTRUTURA
-Formato: confronto amistoso via escolha binária nomeada, sem venda, sem marca. Eixo emoção: vergonha/orgulho ferido auto-dirigido (você reconhece seu próprio modo de uso, ninguém debocha de ninguém). Eixo retenção: contraste passo a passo entre "texto pra terminar" e "trabalho pronto", que só fecha sentido na segunda frase. Eixo engajamento: escolha binária 1/2 nomeada na fala e escrita ao mesmo tempo. Essência preservada: migração de "IA que responde" pra "IA que age", com 2027 citado só como horizonte, sem data inventada, sem promessa de emprego/renda.
+Formato: confronto amistoso via escolha binária nomeada, sem venda, sem marca. Eixo emoçêo: vergonha/orgulho ferido auto-dirigido (você reconhece seu próprio modo de uso, ninguém debocha de ninguém). Eixo retençêo: contraste passo a passo entre "texto pra terminar" e "trabalho pronto", que só fecha sentido na segunda frase. Eixo engajamento: escolha binária 1/2 nomeada na fala e escrita ao mesmo tempo. Essência preservada: migraçêo de "IA que responde" pra "IA que age", com 2027 citado só como horizonte, sem data inventada, sem promessa de emprego/renda.

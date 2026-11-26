@@ -1,33 +1,33 @@
 > ⚙️ DOC DE MOTOR (universal). Copiado tal como está pela forja-reel. As cores que você vir nos
-> exemplos são PLACEHOLDERS: sua paleta real vive em `references/estilo.md` e sobrescreve o
-> `:root`. Não há estilo de ninguém embutido aqui, só a técnica.
+> exemplos sêo PLACEHOLDERS: sua paleta real vive em `references/estilo.md` e sobrescreve o
+> `:root`. Nêo há estilo de ninguém embutido aqui, só a técnica.
 
 # Fases 2-3 — Motion graphics (Hyperframes)
 
-Só se entra aqui com o corte APROVADO (comporta Fase 1). Re-transcreva o corte aprovado para ter os timestamps FINAIS exatos e mapeie cada animação a eles.
+Só se entra aqui com o corte APROVADO (comporta Fase 1). Re-transcreva o corte aprovado para ter os timestamps FINAIS exatos e mapeie cada animaçêo a eles.
 
 ## Arranque
 
 ```bash
 bash ~/.claude/skills/reel-edita-inema/scripts/hf.sh init motion --video corte-final.mp4 --non-interactive
 ```
-Reescreva `motion/index.html` em vertical: root `data-width="1080" data-height="1920"`, `data-duration` = duração do corte. O scaffold sai em 1920×1080, mude isso.
+Reescreva `motion/index.html` em vertical: root `data-width="1080" data-height="1920"`, `data-duration` = duraçêo do corte. O scaffold sai em 1920×1080, mude isso.
 
 Antes de escrever, leia (uma vez) a skill `hyperframes`: `house-style.md` e `references/video-composition.md` (regras de vídeo que atropelam os instintos de web: preencher o frame, escalas grandes, cor presente, movimento constante).
 
 ## Sistema de camadas (z-index)
 
-- `#broll` (z:2): cenas B-roll em tela cheia, `opacity:0` por padrão.
+- `#broll` (z:2): cenas B-roll em tela cheia, `opacity:0` por padrêo.
 - `#camera` (z:5): o vídeo. **Fica ACIMA do B-roll.**
 - `#orbs` (z:9): glows ambientais que pulsam.
 - `#ov` (z:10): overlays (tags, chips, stickers).
-- `#br_teaser` (z:13) e `#flash` (z:14): hook e flashes de transição.
+- `#br_teaser` (z:13) e `#flash` (z:14): hook e flashes de transiçêo.
 
-⚠️ **Gotcha crítico:** o B-roll está ABAIXO da câmera. Se a câmera está em tela cheia, **cobre o B-roll**. Para que um B-roll apareça, a câmera PRECISA estar em PiP (canto). Cada cena B-roll vem acompanhada de `camPiP()`. (Um diagrama pensado como "overlay full-frame" não vai aparecer se a câmera continuar full.)
+⚠️ **Gotcha crítico:** o B-roll está ABAIXO da câmera. Se a câmera está em tela cheia, **cobre o B-roll**. Para que um B-roll apareça, a câmera PRECISA estar em PiP (canto). Cada cena B-roll vem acompanhada de `camPiP()`. (Um diagrama pensado como "overlay full-frame" nêo vai aparecer se a câmera continuar full.)
 
-## A câmera: animar layout, não transform
+## A câmera: animar layout, nêo transform
 
-Para o PiP com borda nítida, **anime `width/height/top/left/borderWidth/borderRadius`** (não `transform: scale`, que escala também a borda e a sombra). O zoom interno (push-in/snap) vai em um wrapper filho `#vidzoom` com `transform: scale`.
+Para o PiP com borda nítida, **anime `width/height/top/left/borderWidth/borderRadius`** (nêo `transform: scale`, que escala também a borda e a sombra). O zoom interno (push-in/snap) vai em um wrapper filho `#vidzoom` com `transform: scale`.
 
 ```css
 #camera { position:absolute; top:0; left:0; width:1080px; height:1920px;
@@ -45,7 +45,7 @@ Snap-zoom em palavras-chave (em trechos full-frame), sobre `#vidzoom`, sem se so
 ```js
 function snap(t){ tl.to("#vidzoom",{scale:1.08,duration:0.18,ease:"power3.out"},t); tl.to("#vidzoom",{scale:1.0,duration:0.34,ease:"power2.inOut"},t+0.2); }
 ```
-**O track de escala de `#vidzoom` é um só**: ordene reveal/push/snap por tempo e que NÃO se sobreponham (dois tweens sobre `scale` ao mesmo tempo = conflito). Durante PiP, deixe `#vidzoom` em 1.0.
+**O track de escala de `#vidzoom` é um só**: ordene reveal/push/snap por tempo e que NêO se sobreponham (dois tweens sobre `scale` ao mesmo tempo = conflito). Durante PiP, deixe `#vidzoom` em 1.0.
 
 ## Sistema de estilo (INEMA punchy — paleta da marca, ver references/estilo.md)
 
@@ -57,8 +57,8 @@ function snap(t){ tl.to("#vidzoom",{scale:1.08,duration:0.18,ease:"power3.out"},
 /* fundo B-roll: scene-bg com glows radiais na cor de acento/secundária + grid sutil 64px; nunca cor chapada */
 ```
 - Chips: fundo escuro `rgba(20,16,31,.9)`, borda de acento 2.5px, sombra, peso 800/900, 52-80px. Sobre fundo em movimento precisam desse fundo+borda para legibilidade.
-- **Posição de títulos/chips = altura do microfone, NÃO embaixo.** Nas redes a faixa inferior é comida pela descrição/UI. Ancore o contêiner em `top:1040px` (um pouco abaixo do centro, sobre o peito/microfone), nunca `bottom:180px`. O rosto (~y300-1000) fica livre.
-- **NÃO coloque pílulas de seção no topo** ("O PROBLEMA / A SOLUÇÃO" com pontinho de cor). É um clichê de IA e denuncia que o vídeo foi feito com IA — o estilo de referência do pacote pede isso fora. Se precisar dar estrutura, faça com o ritmo e os chips de conteúdo, não com rótulos-capítulo genéricos.
+- **Posiçêo de títulos/chips = altura do microfone, NêO embaixo.** Nas redes a faixa inferior é comida pela descriçêo/UI. Ancore o contêiner em `top:1040px` (um pouco abaixo do centro, sobre o peito/microfone), nunca `bottom:180px`. O rosto (~y300-1000) fica livre.
+- **NêO coloque pílulas de seçêo no topo** ("O PROBLEMA / A SOLUÇêO" com pontinho de cor). É um clichê de IA e denuncia que o vídeo foi feito com IA — o estilo de referência do pacote pede isso fora. Se precisar dar estrutura, faça com o ritmo e os chips de conteúdo, nêo com rótulos-capítulo genéricos.
 
 ## Texto cinético (chips palavra a palavra)
 
@@ -74,7 +74,7 @@ function kpop(sel,tin,tout,opt={}){
 
 ## Helpers de motion ampliados (v10 — vocabulário estendido)
 
-Todos esses helpers são deterministas, GPU-safe (`transform`/`opacity`/`filter`/`clip-path`) e são pensados para 1080×1920 com rótulos à altura do microfone.
+Todos esses helpers sêo deterministas, GPU-safe (`transform`/`opacity`/`filter`/`clip-path`) e sêo pensados para 1080×1920 com rótulos à altura do microfone.
 
 ### `wipe(sel, tin, tout)`
 Revela um rótulo com máscara esquerda→direita e barra de luz; use para claims, títulos e nomes de ferramenta.
@@ -95,7 +95,7 @@ function wipe(sel, tin, tout){
 ```
 
 ### `typeIn(sel, tin, opt)`
-Digitação char a char sem reescrever conteúdo; use em terminais, comandos, URLs e frases curtas.
+Digitaçêo char a char sem reescrever conteúdo; use em terminais, comandos, URLs e frases curtas.
 
 Markup obrigatório:
 ```html
@@ -115,9 +115,9 @@ function typeIn(sel, tin, opt={}){
 ```
 
 ### `flashCut(t, fromSel, toSel)`
-Muda de cena escondendo o corte sob um flash branco; use para passar de problema para solução ou de câmera para B-roll.
+Muda de cena escondendo o corte sob um flash branco; use para passar de problema para soluçêo ou de câmera para B-roll.
 
-Requer o `#flash` padrão:
+Requer o `#flash` padrêo:
 ```html
 <div id="flash"></div>
 ```
@@ -143,7 +143,7 @@ function whipOut(sel, t){
 ```
 
 ### `burstLines(t, opt)`
-Linhas manga radiais para impactos; use só em beats fortes, punchlines e mudanças de seção energéticas.
+Linhas manga radiais para impactos; use só em beats fortes, punchlines e mudanças de seçêo energéticas.
 
 Markup obrigatório (18 linhas, centradas à altura do microfone):
 ```html
@@ -170,7 +170,7 @@ function burstLines(t, opt={}){
 ```
 
 ### `shake(t, opt)`
-Tremida de impacto com amplitude decrescente sobre `#vidzoom`; use em trechos full-frame e não durante PiP.
+Tremida de impacto com amplitude decrescente sobre `#vidzoom`; use em trechos full-frame e nêo durante PiP.
 
 ```js
 function shake(t, opt={}){
@@ -246,7 +246,7 @@ function fillWord(sel, tin){
 ```
 
 ### `iris(t, dir, opt)`
-Abertura/fechamento circular para transição de seção; use sobre uma cena ou overlay, com anel opcional.
+Abertura/fechamento circular para transiçêo de seçêo; use sobre uma cena ou overlay, com anel opcional.
 
 Markup opcional para o anel:
 ```html
@@ -266,9 +266,9 @@ function iris(t, dir, opt={}){
 
 ## Vocabulário de easings canônico (coerência entre reels)
 
-Não invente curvas novas por reel; escolha desta paleta. É o equivalente ao dicionário de easings do motor.
+Nêo invente curvas novas por reel; escolha desta paleta. É o equivalente ao dicionário de easings do motor.
 
-| Intenção | GSAP ease | Duração típica | Uso |
+| Intençêo | GSAP ease | Duraçêo típica | Uso |
 |---|---|---|---|
 | `snappy` | `back.out(1.7)` | 0.30-0.40s | entradas de chip/rótulo/selo com punch |
 | `gentle` | `power2.out` | 0.30-0.50s | fades de cena, aparições suaves |
@@ -279,7 +279,7 @@ Não invente curvas novas por reel; escolha desta paleta. É o equivalente ao di
 
 ## Hook (0-3s) — o mais importante
 
-Os 3 primeiros segundos decidem o scroll. Movimento imediato. Padrão validado: **teaser do dado mais absurdo em tela cheia que explode e revela o rosto**:
+Os 3 primeiros segundos decidem o scroll. Movimento imediato. Padrêo validado: **teaser do dado mais absurdo em tela cheia que explode e revela o rosto**:
 - `#br_teaser` (z:13) full-frame com o dado gigante (ex. "100.000 ⭐ / em uma semana?") que entra com slam (`scale 1.32→1` em 0.16s) + glitch-shake (`x` yoyo) + a pergunta em pop.
 - Em ~0.8s explode: `scale→1.5, opacity→0, filter:blur(22px)` + `flash()`, e a câmera se revela com zoom-out (`#vidzoom` `scale 1.3→1.0`).
 Alternativas se encaixar melhor: slam tipográfico palavra a palavra, ou micro-trailer de 0.8s com flashes das melhores cenas. Decida conforme o estilo de referência do pacote se estiver em dúvida.
@@ -287,7 +287,7 @@ Alternativas se encaixar melhor: slam tipográfico palavra a palavra, ou micro-t
 ## B-roll desenhado (catálogo, adapte ao conteúdo)
 
 Cada um full-frame com `scene-bg`+`grid`, **preenchido** (8-10 elementos; nada de meio frame vazio — adicione ghost glyph gigante em baixa opacidade, tokens mono de fundo, métricas), e a câmera em PiP. Exemplos usados:
-- **Cartão de repo/dado**: card com contador animado (count-up via proxy `{v:0}`→objetivo + `onUpdate` `toLocaleString('es-ES')`), badge, barras `scaleY`, pills.
+- **Cartêo de repo/dado**: card com contador animado (count-up via proxy `{v:0}`→objetivo + `onUpdate` `toLocaleString('es-ES')`), badge, barras `scaleY`, pills.
 - **Chat de IA que falha**: balões (user/bot), pontos de "digitando", janela de app que dá glitch em vermelho (erros tipo `TypeError`, `build failed`, 💩). Bom recurso para o "problema".
 - **Terminal ao vivo**: janela `spec-kit — zsh` que vai escrevendo comandos um a um (cada linha entra com slide + check verde + tick SFX, cursor que pisca com `repeat` finito). Peça central para enumerações/passos.
 - **Reveal/sting**: logo gigante + kicker + badges.
@@ -295,23 +295,23 @@ Cada um full-frame com `scene-bg`+`grid`, **preenchido** (8-10 elementos; nada d
 - **Grade**: grid 2×2 com checks que se encaixam.
 - **Endcard CTA**: "EXPERIMENTE" + sua-url + @sua-marca.
 
-Preencha o vão inicial de um B-roll com algo sincronizado ao áudio (ex. se nomeia ferramentas, que apareçam como chips enquanto ele as diz).
+Preencha o vêo inicial de um B-roll com algo sincronizado ao áudio (ex. se nomeia ferramentas, que apareçam como chips enquanto ele as diz).
 
-## J-cuts / L-cuts (não troque de cena "a machadadas")
+## J-cuts / L-cuts (nêo troque de cena "a machadadas")
 
-O corte de áudio está colado sem pausas, mas as **cenas/B-roll não precisam mudar exatamente no limite da frase**. Para que flua:
+O corte de áudio está colado sem pausas, mas as **cenas/B-roll nêo precisam mudar exatamente no limite da frase**. Para que flua:
 - **J-cut** (visual entra ANTES do seu áudio): comece a revelar a cena/chip ~0.15-0.3s antes de a voz dizer a palavra que ilustra → o olho já está lá quando a voz chega.
 - **L-cut** (visual sai DEPOIS): mantenha a cena anterior ~0.15-0.3s sobre o início da frase seguinte antes de transicionar.
 - Sobreponha assim as entradas/saídas (`kpop` in um tiquinho antes do timestamp, out um tiquinho depois) em vez de alinhar tudo ao milissegundo do corte. Alinhar cada mudança exata ao limite da frase é o que faz um talking-head parecer picotado.
 
-> **Gramática de cortes completa (Hard/J/Zoom/Action Cut):** ver `hyperframes-animation/transitions/cut-grammar.md` — receita de timeline concreta do J-Cut (áudio 0.2-0.5s antes do corte visual) e mapa de onde cada corte já vive no motor. O **Modo 4** (retenção, `09-modos.md`) deve usar ativamente o **J-Cut** na troca de card do topo e o **Zoom Cut** (`snap()` acima) em palavras-chave — não deixe as transições planas.
+> **Gramática de cortes completa (Hard/J/Zoom/Action Cut):** ver `hyperframes-animation/transitions/cut-grammar.md` — receita de timeline concreta do J-Cut (áudio 0.2-0.5s antes do corte visual) e mapa de onde cada corte já vive no motor. O **Modo 4** (retençêo, `09-modos.md`) deve usar ativamente o **J-Cut** na troca de card do topo e o **Zoom Cut** (`snap()` acima) em palavras-chave — nêo deixe as transições planas.
 
 ## Transições e ambiente
 
 - `flash()` (overlay branco que pisca 0.05s) nos cortes fortes; glitch (shake `x` de `#camera`) ao entrar em uma cena tipo "erro".
-- Orbs (`#orbs`): 2 glows nos cantos que pulsam (`scale`/`opacity` yoyo, `repeat` finito que cubra a duração).
+- Orbs (`#orbs`): 2 glows nos cantos que pulsam (`scale`/`opacity` yoyo, `repeat` finito que cubra a duraçêo).
 - Stickers (👀🔥🥄): pop+bounce perto do chip, à altura do microfone.
 
 ## Regras Hyperframes (inegociáveis)
 
-Determinista (sem `Math.random()`/`Date.now()`); `gsap.timeline({paused:true})` registrado em `window.__timelines["main"]`; nunca `repeat:-1` (calcule repetições finitas); vídeo `muted` + `<audio>` separado; não animar dimensões do `<video>` (anime o wrapper); overlays = divs normais (sem `class="clip"`) controlados pelo timeline (CSS `opacity:0` de base; `fromTo` para entrar, `to` para sair). Lint + inspect com 0 erros antes de renderizar.
+Determinista (sem `Math.random()`/`Date.now()`); `gsap.timeline({paused:true})` registrado em `window.__timelines["main"]`; nunca `repeat:-1` (calcule repetições finitas); vídeo `muted` + `<audio>` separado; nêo animar dimensões do `<video>` (anime o wrapper); overlays = divs normais (sem `class="clip"`) controlados pelo timeline (CSS `opacity:0` de base; `fromTo` para entrar, `to` para sair). Lint + inspect com 0 erros antes de renderizar.

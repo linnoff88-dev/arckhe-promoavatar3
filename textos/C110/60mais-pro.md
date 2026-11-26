@@ -1,9 +1,9 @@
-Tipo: direção (-pro, adaptado)
+Tipo: direçêo (-pro, adaptado)
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
 
-Você trabalhou a vida inteira e hoje sente que virou espectador do mundo, não parte dele.
+Você trabalhou a vida inteira e hoje sente que virou espectador do mundo, nêo parte dele.
 
 Se você continuar deixando a tecnologia passar longe, essa distância só cresce — e o propósito do seu dia encolhe junto.
 
@@ -15,15 +15,15 @@ Escreve aqui embaixo o que você vai tentar. Compromisso vale mais dito em voz a
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "VIROU | ESPECTADOR?"
-RETENÇÃO (miolo): consequência de não agir (distância cresce, propósito encolhe) → vira virada com o primeiro passo
+ATENÇêO (0–2s): "VIROU | ESPECTADOR?"
+RETENÇêO (miolo): consequência de nêo agir (distância cresce, propósito encolhe) → vira virada com o primeiro passo
 PROVA: uma pessoa mais velha ensinando algo enquanto consulta uma tela de IA ao lado
 ENGAJAMENTO: "escreve o que você vai tentar essa semana"
 CTA (fecho): "compromisso público, agora"
 
 ### IMAGENS
 
-IMAGEM 1 — "Você trabalhou a vida" [cena/tensão]
+IMAGEM 1 — "Você trabalhou a vida" [cena/tensêo]
 headline: ESPECTADOR | DO PRÓPRIO MUNDO
 hook: a distância cresce quando a gente {para de tentar}
 An armchair facing a window with the curtains half closed, soft afternoon light, no text
@@ -43,7 +43,7 @@ headline: ENSINAR | COM APOIO DE IA
 hook: o que você sabe, {multiplicado}
 An older person gesturing while explaining something, a tablet propped nearby showing a simple diagram, warm light, no text
 
-IMAGEM 5 — "O primeiro passo é" [ação nomeada]
+IMAGEM 5 — "O primeiro passo é" [açêo nomeada]
 headline: UMA COISA | QUE VOCÊ SABE FAZER
 hook: pergunte à IA como {ensinar isso}
 A single handwritten recipe card on a wooden table, warm kitchen light, no text
@@ -55,4 +55,4 @@ An open notebook with a blank line waiting to be filled, warm desk lamp light, n
 
 ### ESTRUTURA
 
-Fórmula (direção, sem marca/CTA comercial): dor específica (virar espectador) → consequência de não agir (distância e propósito encolhendo) → primeiro passo nomeado (somar experiência própria com IA numa coisa concreta) → CTA de compromisso público.
+Fórmula (direçêo, sem marca/CTA comercial): dor específica (virar espectador) → consequência de nêo agir (distância e propósito encolhendo) → primeiro passo nomeado (somar experiência própria com IA numa coisa concreta) → CTA de compromisso público.

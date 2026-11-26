@@ -2,32 +2,32 @@ Tipo: alcance (alc)
 Formato escolhido: erro comum
 
 ### FALA
-Currículo bonito não abre porta nenhuma se ele é igual ao de mais mil pessoas formadas esse ano. É esse o erro que quase todo recém-formado comete: espera o diploma provar alguma coisa sozinho. Não prova. O que separa quem consegue a primeira oportunidade de quem fica esperando não é experiência — é ter algo visível pra mostrar enquanto a experiência ainda não chegou. Um projeto, uma solução, uma prova concreta do que você sabe fazer. Hoje dá pra construir isso rápido, com inteligência artificial organizando o que você já aprendeu na faculdade em algo que qualquer recrutador entende de cara. Comenta aqui: o que você sabe fazer hoje que ninguém, além de você, sabe que você sabe?
+Currículo bonito nêo abre porta nenhuma se ele é igual ao de mais mil pessoas formadas esse ano. É esse o erro que quase todo recém-formado comete: espera o diploma provar alguma coisa sozinho. Nêo prova. O que separa quem consegue a primeira oportunidade de quem fica esperando nêo é experiência — é ter algo visível pra mostrar enquanto a experiência ainda nêo chegou. Um projeto, uma soluçêo, uma prova concreta do que você sabe fazer. Hoje dá pra construir isso rápido, com inteligência artificial organizando o que você já aprendeu na faculdade em algo que qualquer recrutador entende de cara. Comenta aqui: o que você sabe fazer hoje que ninguém, além de você, sabe que você sabe?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Seu currículo é igual ao de mais mil"
-RETENÇÃO: o erro que todo recém-formado comete sem perceber
-PROVA: diploma sozinho não abre porta, prova visível abre
+ATENÇêO (0–2s): "Seu currículo é igual ao de mais mil"
+RETENÇêO: o erro que todo recém-formado comete sem perceber
+PROVA: diploma sozinho nêo abre porta, prova visível abre
 ENGAJAMENTO: comenta o que você sabe fazer que ninguém sabe
 CTA (fecho): nenhum CTA comercial
 
 ## IMAGENS
-IMAGEM 1 — "Currículo bonito não abre porta" [ATENÇÃO]
+IMAGEM 1 — "Currículo bonito nêo abre porta" [ATENÇêO]
 headline: MIL CURRÍCULOS | IGUAIS AO SEU
-hook: o que te diferencia não está no {papel}
+hook: o que te diferencia nêo está no {papel}
 A tall stack of identical white resume papers on a desk, all perfectly aligned except one sheet pulled slightly out and turned face down, dramatic side light, shallow depth of field, photographic realism
 
-IMAGEM 2 — "espera o diploma provar alguma" [RETENÇÃO]
-headline: O DIPLOMA | NÃO FALA SOZINHO
-hook: ele abre a porta, não {atravessa} ela
+IMAGEM 2 — "espera o diploma provar alguma" [RETENÇêO]
+headline: O DIPLOMA | NêO FALA SOZINHO
+hook: ele abre a porta, nêo {atravessa} ela
 A framed diploma leaning against a closed wooden door, unhung, dust visible on the frame's edge, soft window light from the side, quiet still life
 
-IMAGEM 3 — "não é experiência — é ter algo" [virada]
-headline: NÃO É EXPERIÊNCIA | É EVIDÊNCIA
+IMAGEM 3 — "nêo é experiência — é ter algo" [virada]
+headline: NêO É EXPERIÊNCIA | É EVIDÊNCIA
 hook: mostrar vale mais do que {esperar}
 An empty picture frame mounted on a gallery wall, spotlight already on it, waiting for something to be hung, minimal composition, museum lighting
 
-IMAGEM 4 — "Um projeto, uma solução, uma prova" [conceito]
+IMAGEM 4 — "Um projeto, uma soluçêo, uma prova" [conceito]
 headline: UM PROJETO | JÁ É PROVA
 hook: pequeno e {real} vale mais que grande e adiado
 A single small potted seedling placed on an otherwise empty long boardroom table, morning light through blinds casting stripes, symbolic contrast in scale
@@ -39,7 +39,7 @@ Loose scattered index cards with handwritten notes being gently pulled into a si
 
 IMAGEM 6 — "qualquer recrutador entende de cara" [reforço]
 headline: CLARO PARA QUEM | DECIDE EM SEGUNDOS
-hook: recrutador não lê, ele {escaneia}
+hook: recrutador nêo lê, ele {escaneia}
 A pair of reading glasses resting on top of a single clean sheet of paper on an otherwise cluttered desk, everything else slightly out of focus, selective focus photography
 
 IMAGEM 7 — "Comenta aqui: o que você sabe" [ENGAJAMENTO]

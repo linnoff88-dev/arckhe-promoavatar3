@@ -2,11 +2,11 @@ Tipo: aut
 Formato escolhido: ensino direto em segunda pessoa, com princípio repetível no fecho
 
 ### FALA
-Toda vez que você paga por mais uma ferramenta de IA, você está alugando um pedaço do seu conteúdo. Repara nisso: cada ferramenta separada resolve uma tarefa, mas quem resolve o processo inteiro é um sistema de agentes conversando entre si — um agente pesquisa o tema, outro escreve o roteiro, outro organiza a publicação. Isso não é programação, é encadeamento: você desenha o caminho, o sistema segue ele sozinho. O ponto que ninguém te conta é que montar esse encadeamento não exige aprender a programar, exige entender a ordem certa das etapas. Quem constrói o próprio sistema para de alugar ferramenta por ferramenta e passa a ter uma fábrica que trabalha por conta própria. Se você quer testar esse caminho do zero, comenta QUERO que eu te mando onde começar — está disponível agora, sem custo. Guarda esse princípio: ferramenta você aluga, sistema você constrói.
+Toda vez que você paga por mais uma ferramenta de IA, você está alugando um pedaço do seu conteúdo. Repara nisso: cada ferramenta separada resolve uma tarefa, mas quem resolve o processo inteiro é um sistema de agentes conversando entre si — um agente pesquisa o tema, outro escreve o roteiro, outro organiza a publicaçêo. Isso nêo é programaçêo, é encadeamento: você desenha o caminho, o sistema segue ele sozinho. O ponto que ninguém te conta é que montar esse encadeamento nêo exige aprender a programar, exige entender a ordem certa das etapas. Quem constrói o próprio sistema para de alugar ferramenta por ferramenta e passa a ter uma fábrica que trabalha por conta própria. Se você quer testar esse caminho do zero, comenta QUERO que eu te mando onde começar — está disponível agora, sem custo. Guarda esse princípio: ferramenta você aluga, sistema você constrói.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Pagar ferramenta é alugar seu conteúdo
-RETENÇÃO (miolo): agentes conversando entre si formam um sistema
+ATENÇêO (0-2s): Pagar ferramenta é alugar seu conteúdo
+RETENÇêO (miolo): agentes conversando entre si formam um sistema
 PROVA: fluxo de agentes se conectando, cada um com uma etapa
 ENGAJAMENTO: comenta QUERO pra receber o caminho do zero
 CTA (fecho): ferramenta você aluga, sistema você constrói
@@ -14,7 +14,7 @@ CTA (fecho): ferramenta você aluga, sistema você constrói
 ## IMAGENS
 IMAGEM 1 — "Toda vez que você paga" [perda]
 headline: VOCÊ ESTÁ | ALUGANDO SEU CONTEÚDO
-hook: cada {ferramenta} paga é um pedaço que não é seu
+hook: cada {ferramenta} paga é um pedaço que nêo é seu
 Close-up of a hand holding a phone with a subscription-style payment icon glowing faintly, dim room, contemplative mood, no legible text, no lettering.
 
 IMAGEM 2 — "Repara nisso, cada ferramenta separada" [injustiça]
@@ -27,8 +27,8 @@ headline: AGENTES | CONVERSANDO ENTRE SI
 hook: um {agente} entrega pro próximo, em cadeia
 Glowing network of connected nodes passing light between each other in sequence, dark background, cinematic depth, no text, no lettering.
 
-IMAGEM 4 — "Isso não é programação, é" [alívio negado]
-headline: NÃO É | PROGRAMAÇÃO
+IMAGEM 4 — "Isso nêo é programaçêo, é" [alívio negado]
+headline: NêO É | PROGRAMAÇêO
 hook: é {encadeamento}, uma etapa puxando a outra
 Person's hands arranging simple physical blocks in a sequence on a table, warm light, tactile and human, no screens, no text.
 
@@ -58,4 +58,4 @@ hook: guarda essa frase como {princípio}
 Close-up of hands closing a notebook gently, warm evening light, sense of resolution and closure, no text, no lettering.
 
 ## ESTRUTURA
-Ensino direto em segunda pessoa; gatilho de perda (alugar vs. construir); retenção por revelação progressiva do "encadeamento"; engajamento único via "comenta QUERO"; fecho entrega princípio repetível que reconecta com o gancho da primeira frase.
+Ensino direto em segunda pessoa; gatilho de perda (alugar vs. construir); retençêo por revelaçêo progressiva do "encadeamento"; engajamento único via "comenta QUERO"; fecho entrega princípio repetível que reconecta com o gancho da primeira frase.

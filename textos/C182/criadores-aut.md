@@ -4,7 +4,7 @@ Formato escolhido: desmontagem de um erro
 ### FALA
 Você paga três ferramentas de IA por mês e ainda demora o mesmo tempo pra postar.
 
-O erro não é a ferramenta. É onde ela entra no seu processo.
+O erro nêo é a ferramenta. É onde ela entra no seu processo.
 
 Ferramenta isolada resolve uma etapa. Roteiro por IA, corte manual, thumbnail manual, cada parte separada do resto — você continua sendo o gargalo entre uma etapa e outra.
 
@@ -15,20 +15,20 @@ Guarda esse princípio: ferramenta isolada custa tempo, processo conectado devol
 Salva esse vídeo antes de assinar a próxima ferramenta.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "3 FERRAMENTAS PAGAS. MESMO TEMPO GASTO"
-RETENÇÃO (miolo): ferramenta isolada x processo conectado
-PROVA: comparação de fluxo com abas separadas vs fluxo único
+ATENÇêO (0–2s): "3 FERRAMENTAS PAGAS. MESMO TEMPO GASTO"
+RETENÇêO (miolo): ferramenta isolada x processo conectado
+PROVA: comparaçêo de fluxo com abas separadas vs fluxo único
 ENGAJAMENTO: "guarda esse princípio: processo conectado devolve tempo"
 CTA (fecho): "salva esse vídeo"
 
 ## IMAGENS
-IMAGEM 1 — "você paga três ferramentas" [tensão]
+IMAGEM 1 — "você paga três ferramentas" [tensêo]
 headline: 3 FERRAMENTAS PAGAS | MESMO TEMPO GASTO
-hook: pagar mais não significa {gastar} menos tempo
+hook: pagar mais nêo significa {gastar} menos tempo
 Three separate app icons glowing on a phone screen with credit card receipts scattered beneath, cluttered desk, cold light
 
-IMAGEM 2 — "o erro não é a" [retenção]
-headline: O ERRO | NÃO É A FERRAMENTA
+IMAGEM 2 — "o erro nêo é a" [retençêo]
+headline: O ERRO | NêO É A FERRAMENTA
 hook: o problema está entre uma {etapa} e outra
 A hand copying text from one browser tab to another on a laptop, visible frustration in posture, office lighting
 

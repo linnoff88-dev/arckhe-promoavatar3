@@ -4,53 +4,53 @@ Formato escolhido: virada inesperada | gatilho emocional: medo disfarçado de ur
 ### FALA
 Você manda currículo desde março.
 
-Volta função de RH pedindo "experiência com IA" pra uma vaga que nem tinha isso há um ano.
+Volta funçêo de RH pedindo "experiência com IA" pra uma vaga que nem tinha isso há um ano.
 
-Não é você que ficou pra trás. É a corrida que mudou de velocidade.
+Nêo é você que ficou pra trás. É a corrida que mudou de velocidade.
 
-Pensa nos cavalos. Um dia carregavam a cidade inteira. Vinte anos depois, sumiram — não porque eram ruins, porque o automóvel chegou rápido demais pra alguém se adaptar devagar.
+Pensa nos cavalos. Um dia carregavam a cidade inteira. Vinte anos depois, sumiram — nêo porque eram ruins, porque o automóvel chegou rápido demais pra alguém se adaptar devagar.
 
-Com profissão qualificada é igual. Um anestesista sozinho hoje cuida de um paciente por vez. Amanhã, a tecnologia faz o grosso do trabalho e um especialista supervisiona várias telas ao mesmo tempo. Não é preguiça de empresa. É velocidade de mudança que ninguém freia sozinho.
+Com profissêo qualificada é igual. Um anestesista sozinho hoje cuida de um paciente por vez. Amanhê, a tecnologia faz o grosso do trabalho e um especialista supervisiona várias telas ao mesmo tempo. Nêo é preguiça de empresa. É velocidade de mudança que ninguém freia sozinho.
 
 Voltar a mandar currículo pro mesmo formulário é lutar a corrida de ontem. Quem tem alcance — nome que alguém reconhece, gente que confia antes mesmo da entrevista — passa na frente de quem só tem o currículo perfeito.
 
 Responde 1 ou 2 aqui embaixo: você está tentando ser achado, ou já está tentando aparecer?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Currículo desde março. Zero resposta."
-RETENÇÃO (miolo): por que a demissão não é o problema — é a velocidade da mudança que ninguém consegue frear
+ATENÇêO (0-2s): "Currículo desde março. Zero resposta."
+RETENÇêO (miolo): por que a demissêo nêo é o problema — é a velocidade da mudança que ninguém consegue frear
 PROVA: cavalo substituído pelo automóvel em vinte anos, e o anestesista que vai supervisionar várias telas ao mesmo tempo
 ENGAJAMENTO: escolha binária nomeada — "tentando ser achado" ou "tentando aparecer"
 CTA (fecho): responde 1 ou 2 aqui embaixo
 
 ### IMAGENS
-IMAGEM 1 — "Você manda currículo desde março" [gatilho ATENÇÃO]
+IMAGEM 1 — "Você manda currículo desde março" [gatilho ATENÇêO]
 headline: CURRÍCULO DESDE MARÇO | ZERO RESPOSTA
 hook: {meses} mandando o mesmo formulário
 A single sheet of paper standing alone in a physical inbox tray stacked with dozens of identical unopened envelopes, the tray overflowing onto the desk, a small dust layer on top suggesting weeks of no movement. Documentary style, flat overhead light, muted colors.
 
-IMAGEM 2 — "Volta função de RH pedindo" [gatilho]
+IMAGEM 2 — "Volta funçêo de RH pedindo" [gatilho]
 headline: A VAGA MUDOU | E NINGUÉM AVISOU
-hook: pede {experiência} que não existia há {um ano}
+hook: pede {experiência} que nêo existia há {um ano}
 Close-up of a printed job posting taped to a corkscrew board, a fresh sticky note stuck crookedly on top with a single handwritten requirement that doesn't match the rest of the text below it. Tight framing, cold office light.
 
-IMAGEM 3 — "Não é você que ficou" [gatilho RETENÇÃO]
-headline: NÃO É VOCÊ | É A VELOCIDADE
+IMAGEM 3 — "Nêo é você que ficou" [gatilho RETENÇêO]
+headline: NêO É VOCÊ | É A VELOCIDADE
 hook: a {corrida} mudou de marcha
 A wristwatch lying on a table with its hands frozen while, in the same frame slightly blurred by long exposure, a second watch beside it shows motion-blurred spinning hands — same table, same light, two completely different speeds. Cinematic, shallow depth of field.
 
 IMAGEM 4 — "Pensa nos cavalos. Um dia" [gatilho PROVA]
 headline: O CAVALO CARREGAVA A CIDADE | ATÉ SUMIR EM 20 ANOS
-hook: o {automóvel} não avisou, só chegou rápido
+hook: o {automóvel} nêo avisou, só chegou rápido
 A row of empty horse stalls in an old stable, straw still fresh on the floor as if recently used, one stall door left wide open facing toward a modern gas station glowing faintly in the distance beyond the barn entrance. Wide shot, golden hour light, quiet abandonment.
 
-IMAGEM 5 — "sumiram — não porque eram" [gatilho]
-headline: NÃO ERAM RUINS | ERAM LENTOS DEMAIS PRA MUDAR
-hook: a {rapidez} da troca, não a qualidade, decidiu
+IMAGEM 5 — "sumiram — nêo porque eram" [gatilho]
+headline: NêO ERAM RUINS | ERAM LENTOS DEMAIS PRA MUDAR
+hook: a {rapidez} da troca, nêo a qualidade, decidiu
 A single horseshoe hanging on a rusted nail on a barn wall, directly beside a shiny car key hanging on an identical nail a few centimeters away — same wall, same light, one object clearly outdated next to the other. Still life, natural light, quiet contrast.
 
-IMAGEM 6 — "Com profissão qualificada é" [gatilho]
-headline: MESMO O ESPECIALISTA | NÃO ESTÁ FORA DA CORRIDA
+IMAGEM 6 — "Com profissêo qualificada é" [gatilho]
+headline: MESMO O ESPECIALISTA | NêO ESTÁ FORA DA CORRIDA
 hook: até {profissões qualificadas} entram na mudança
 A single hospital monitor screen glowing in an otherwise dim room, showing one vital-signs waveform, with five more identical dark screens mounted in a row beside it, still switched off, waiting. Clinical, cool light, quiet tension.
 
@@ -70,4 +70,4 @@ hook: escreve {1} ou {2} aqui embaixo
 Two identical wooden doors side by side in the same hallway, one closed with a small "please knock" sign, the other slightly open with warm light spilling out from inside. Symmetrical composition, warm versus cool light contrast, no text embedded.
 
 ### ESTRUTURA
-Gancho mira o medo concreto de quem manda currículo e não recebe resposta, virando a culpa de "eu não sirvo" em "a corrida mudou de velocidade"; a prova usa cavalo→automóvel e o anestesista supervisionando várias telas como imagem física da mudança; o engajamento pede escolha binária nomeada e o fecho repete a pergunta sem resolver, deixando a decisão com quem assiste.
+Gancho mira o medo concreto de quem manda currículo e nêo recebe resposta, virando a culpa de "eu nêo sirvo" em "a corrida mudou de velocidade"; a prova usa cavalo→automóvel e o anestesista supervisionando várias telas como imagem física da mudança; o engajamento pede escolha binária nomeada e o fecho repete a pergunta sem resolver, deixando a decisêo com quem assiste.

@@ -1,30 +1,30 @@
 Tipo: pro
 Formato escolhido: dor → consequência → primeiro passo, cena de quem evita mexer no próprio celular na frente dos netos
-Emoção do gancho: vergonha auto-dirigida
+Emoçêo do gancho: vergonha auto-dirigida
 
 ### FALA
 Você tem 68 anos e pede pro seu neto mexer no celular por você de novo.
-Isso não é falta de inteligência. É falta de alguém explicar por dentro, sem pressa, o que essas máquinas realmente fazem.
-Enquanto isso, um robô está aprendendo a segurar um ovo sem quebrar — vendo trabalhador de fábrica de verdade fazer aquilo. Ele não decorou regra nenhuma. Ele observou, com atenção, até entender.
-Se uma máquina aprende assim, devagar, prestando atenção, por que você acha que precisa aprender tudo de uma vez?
-Continuar evitando esse assunto tem um custo: cada vez que você entrega o celular pro neto, você reforça pra si mesmo que tecnologia não é lugar seu.
-Hoje mesmo, procura um vídeo de fábrica com robô trabalhando e assiste devagar, do jeito que ele aprende — sem pressa, prestando atenção.
-Curiosidade não tem idade. Ela só precisa de tempo, do jeito que o robô também precisou.
+Isso nêo é falta de inteligência. É falta de alguém explicar por dentro, sem pressa, o que essas máquinas realmente fazem.
+Enquanto isso, um robô está aprendendo a segurar um ovo sem quebrar — vendo trabalhador de fábrica de verdade fazer aquilo. Ele nêo decorou regra nenhuma. Ele observou, com atençêo, até entender.
+Se uma máquina aprende assim, devagar, prestando atençêo, por que você acha que precisa aprender tudo de uma vez?
+Continuar evitando esse assunto tem um custo: cada vez que você entrega o celular pro neto, você reforça pra si mesmo que tecnologia nêo é lugar seu.
+Hoje mesmo, procura um vídeo de fábrica com robô trabalhando e assiste devagar, do jeito que ele aprende — sem pressa, prestando atençêo.
+Curiosidade nêo tem idade. Ela só precisa de tempo, do jeito que o robô também precisou.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VOCÊ PEDE PRO NETO MEXER NO CELULAR
-RETENÇÃO: o robô mais avançado do momento também aprende devagar, observando
-PROVA: robô observando a mão de um trabalhador antes de repetir o movimento com um ovo
+ATENÇêO (0-2s): VOCÊ PEDE PRO NETO MEXER NO CELULAR
+RETENÇêO: o robô mais avançado do momento também aprende devagar, observando
+PROVA: robô observando a mêo de um trabalhador antes de repetir o movimento com um ovo
 ENGAJAMENTO: compromisso público — comenta "eu assisto" se você vai ver um vídeo de fábrica hoje
 CTA (fecho): comenta "eu assisto" agora
 
 ### IMAGENS
-IMAGEM 1 — "Você tem 68 anos e pede" [gatilho ATENÇÃO]
+IMAGEM 1 — "Você tem 68 anos e pede" [gatilho ATENÇêO]
 headline: "PEDE PRO NETO | MEXER"
-hook: não é falta de {inteligência}
+hook: nêo é falta de {inteligência}
 prompt: close shot of an older adult's hand holding out a smartphone to a younger person's hand nearby, warm living room lighting, hands as visual focus, no text in scene
 
-IMAGEM 2 — "Isso não é falta de inteligência" [ângulo reformulação]
+IMAGEM 2 — "Isso nêo é falta de inteligência" [ângulo reformulaçêo]
 headline: FALTA EXPLICAR | POR DENTRO
 hook: sem {pressa} nenhuma
 prompt: an open notebook with simple hand-drawn diagrams next to a pair of reading glasses on a wooden table, warm lamp light, no text visible in the drawing details
@@ -34,8 +34,8 @@ headline: O ROBÔ | TAMBÉM APRENDE DEVAGAR
 hook: vendo trabalhador de {fábrica}
 prompt: close-up of a humanoid robotic hand hovering carefully near a whole egg on a workbench, cables visible at the wrist, focused framing, no text
 
-IMAGEM 4 — "Ele não decorou regra nenhuma" [ângulo prova]
-headline: NÃO DECOROU | OBSERVOU
+IMAGEM 4 — "Ele nêo decorou regra nenhuma" [ângulo prova]
+headline: NêO DECOROU | OBSERVOU
 hook: até {entender} de verdade
 prompt: factory scene, experienced worker's hands performing a precise task, a humanoid robot's sensor-equipped head visible out of focus observing from the side, no text
 
@@ -46,7 +46,7 @@ prompt: split frame, left side a robotic hand slowly approaching an egg, right s
 
 IMAGEM 6 — "Continuar evitando esse assunto tem" [ângulo consequência]
 headline: EVITAR | TEM UM CUSTO
-hook: reforça que não é seu {lugar}
+hook: reforça que nêo é seu {lugar}
 prompt: a smartphone left face-down and untouched on a side table beside an armchair, soft dim lighting, quiet empty room feel, no text
 
 IMAGEM 7 — "Hoje mesmo procura um vídeo de" [ângulo primeiro passo]
@@ -54,10 +54,10 @@ headline: PRIMEIRO PASSO | HOJE
 hook: assiste do jeito que {ele aprende}
 prompt: an older adult's hand holding a tablet showing a paused factory video with a robotic hand near a workbench, warm home lighting, no text on screen
 
-IMAGEM 8 — "Curiosidade não tem idade" [fecho/princípio]
-headline: CURIOSIDADE | NÃO TEM IDADE
+IMAGEM 8 — "Curiosidade nêo tem idade" [fecho/princípio]
+headline: CURIOSIDADE | NêO TEM IDADE
 hook: só precisa de {tempo}
 prompt: an older adult sitting calmly with a small robotic hand model on the table, gentle curious expression suggested by posture and hands, warm light, no text
 
 ### ESTRUTURA
-Cena da vergonha de depender do neto abre o gancho -> retenção reformula a dor comparando com o robô que também aprende devagar -> prova mostra o robô observando -> consequência de continuar evitando -> primeiro passo nomeado e simples -> fecho fixa o princípio sem produto.
+Cena da vergonha de depender do neto abre o gancho -> retençêo reformula a dor comparando com o robô que também aprende devagar -> prova mostra o robô observando -> consequência de continuar evitando -> primeiro passo nomeado e simples -> fecho fixa o princípio sem produto.

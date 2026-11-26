@@ -1,19 +1,19 @@
 Tipo: pro
-Formato escolhido: direção (dor → consequência → primeiro passo)
+Formato escolhido: direçêo (dor → consequência → primeiro passo)
 Gatilho emocional: injustiça
 Engajamento escolhido: confronto amistoso
 
 ### FALA
 Sua experiência de vinte anos virou linha de currículo que ninguém lê até o fim.
 E enquanto isso, o mesmo modelo de IA que todo mundo usa continua tratando você como iniciante — porque ninguém contou pra ele o que você sabe.
-Se você não escreve isso em algum lugar, a IA nunca vai saber. E você continua competindo igual a quem tem dois anos de experiência.
-Da próxima vez que abrir o chat, escreva antes as regras do seu ofício que um júnior ainda não aprendeu.
+Se você nêo escreve isso em algum lugar, a IA nunca vai saber. E você continua competindo igual a quem tem dois anos de experiência.
+Da próxima vez que abrir o chat, escreva antes as regras do seu ofício que um júnior ainda nêo aprendeu.
 Isso muda o ponto de partida de toda conversa.
-Quem escreve a própria experiência não compete mais igual a quem não escreveu.
+Quem escreve a própria experiência nêo compete mais igual a quem nêo escreveu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO: "Sua experiência virou linha que ninguém lê."
-RETENÇÃO: a IA trata você como iniciante porque ninguém contou o que você sabe
+ATENÇêO: "Sua experiência virou linha que ninguém lê."
+RETENÇêO: a IA trata você como iniciante porque ninguém contou o que você sabe
 PROVA: regra escrita muda o ponto de partida da conversa
 ENGAJAMENTO: confronto amistoso — você já escreveu sua experiência em algum lugar, ou ainda deixa isso só na cabeça?
 CTA: escreve isso hoje, antes do próximo chat
@@ -21,7 +21,7 @@ CTA: escreve isso hoje, antes do próximo chat
 ## IMAGENS
 IMAGEM 1 — "Sua experiência de vinte anos virou" [injustiça]
 headline: 20 ANOS | VIRARAM UMA LINHA
-hook: sem {registro}, a experiência não conta pra IA
+hook: sem {registro}, a experiência nêo conta pra IA
 A thick worn resume folder shrunk down to a single sticky note pinned on a corkboard, cinematic contrast lighting, no embedded text
 
 IMAGEM 2 — "a IA continua tratando você como" [orgulho ferido]
@@ -35,7 +35,7 @@ hook: o {registro} muda o ponto de partida
 An open notebook with a short handwritten list being placed next to a keyboard, cinematic warm desk light, no embedded text
 
 ## ESTRUTURA
-Gancho por injustiça (experiência ignorada) sem prometer emprego; direção liga
+Gancho por injustiça (experiência ignorada) sem prometer emprego; direçêo liga
 dor à consequência (IA trata como iniciante) e ao primeiro passo nomeado
 (escrever as regras do ofício antes do próximo chat); engajamento por confronto
 amistoso; fecho repete o princípio sem prometer resultado — distinto de -alc e

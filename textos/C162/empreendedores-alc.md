@@ -1,38 +1,38 @@
 Tipo: alcance (-alc)
-Formato escolhido: comparação direta
+Formato escolhido: comparaçêo direta
 
 ### FALA
 
 Seu concorrente menor que você tá entregando mais rápido e cobrando menos.
 
-Você acha que ele contratou mais gente. Não contratou.
+Você acha que ele contratou mais gente. Nêo contratou.
 
 Ele só parou de pagar por coisa que dá pra fazer sozinho, com as ferramentas certas, em menos tempo.
 
-Isso não é sobre demitir sua equipe. É sobre parar de pagar agência ou freela pro que você mesmo resolve numa tarde.
+Isso nêo é sobre demitir sua equipe. É sobre parar de pagar agência ou freela pro que você mesmo resolve numa tarde.
 
-Responde aqui: 1, você já sentiu esse concorrente respirando no seu pescoço; 2, ainda não sentiu, mas sabe que existe.
+Responde aqui: 1, você já sentiu esse concorrente respirando no seu pescoço; 2, ainda nêo sentiu, mas sabe que existe.
 
-Quem aprende a fazer o básico sozinho, negocia o resto de outra posição.
+Quem aprende a fazer o básico sozinho, negocia o resto de outra posiçêo.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "MENOR QUE VOCÊ | ENTREGANDO MAIS"
-RETENÇÃO (miolo): lacuna aberta em "não contratou mais gente" — fecha em "ferramentas certas, menos tempo"
+ATENÇêO (0–2s): "MENOR QUE VOCÊ | ENTREGANDO MAIS"
+RETENÇêO (miolo): lacuna aberta em "nêo contratou mais gente" — fecha em "ferramentas certas, menos tempo"
 PROVA: tela dividida entre uma fatura de agência e uma tarefa feita internamente na mesma tarde
 ENGAJAMENTO: "responde 1 ou 2 aqui embaixo"
-CTA (fecho): "quem faz o básico sozinho negocia o resto de outra posição"
+CTA (fecho): "quem faz o básico sozinho negocia o resto de outra posiçêo"
 
 ### IMAGENS
 
 IMAGEM 1 — "concorrente menor entregando mais" [injustiça/ameaça]
 headline: MENOR QUE VOCÊ | ENTREGANDO MAIS
-hook: o tamanho da empresa não é mais o que decide {a velocidade}
+hook: o tamanho da empresa nêo é mais o que decide {a velocidade}
 A small boat overtaking a larger ship in calm water, wide shot, dramatic lighting, no text
 
-IMAGEM 2 — "não contratou mais gente" [tensão]
-headline: NÃO CONTRATOU | MAIS NINGUÉM
-hook: o time continua o mesmo, o resultado {não}
+IMAGEM 2 — "nêo contratou mais gente" [tensêo]
+headline: NêO CONTRATOU | MAIS NINGUÉM
+hook: o time continua o mesmo, o resultado {nêo}
 An empty extra chair at a small office table, same number of chairs occupied as before, no text
 
 IMAGEM 3 — "parou de pagar" [prova]
@@ -45,16 +45,16 @@ headline: FERRAMENTA CERTA | MENOS TEMPO
 hook: a tarefa que levava dias agora leva {uma tarde}
 A clock hand moving fast across hours in a single blurred motion, artistic long exposure, no text
 
-IMAGEM 5 — "não é demitir a equipe" [clarificação]
-headline: NÃO É | DEMITIR NINGUÉM
+IMAGEM 5 — "nêo é demitir a equipe" [clarificaçêo]
+headline: NêO É | DEMITIR NINGUÉM
 hook: é parar de pagar pelo que {já dá pra fazer dentro}
 A small team gathered around a table pointing at a shared screen together, collaborative office scene, no text
 
 IMAGEM 6 — "responde 1 ou 2" [engajamento]
 headline: 1 OU 2 | VOCÊ ESCOLHE
-hook: sentir a pressão é o primeiro sinal de que {é hora de mudar}
+hook: sentir a pressêo é o primeiro sinal de que {é hora de mudar}
 A rearview mirror reflecting a car approaching fast on an open road, dramatic angle, no text
 
 ### ESTRUTURA
 
-Fórmula: comparação direta com concorrente → tensão/injustiça → virada (ferramenta, não demissão) → engajamento binário → fecho repetível. Emoção: medo de ficar pra trás/injustiça competitiva. Dor e gatilho de empreendedores.
+Fórmula: comparaçêo direta com concorrente → tensêo/injustiça → virada (ferramenta, nêo demissêo) → engajamento binário → fecho repetível. Emoçêo: medo de ficar pra trás/injustiça competitiva. Dor e gatilho de empreendedores.

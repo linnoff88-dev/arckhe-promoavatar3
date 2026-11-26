@@ -2,19 +2,19 @@ Tipo: autoridade
 Formato escolhido: conceito explicado
 
 ### FALA
-Tem uma confusão comum entre quem já mexe com tecnologia: chamar qualquer coisa de "agente de IA". Vamos separar isso em três camadas. Ferramenta é o que executa uma ação quando você manda — gerar um texto, criar uma imagem. Agente é o que decide sozinho, dentro de um limite, qual ação tomar — ele recebe um objetivo e escolhe o caminho. Sistema é quando vários agentes e ferramentas trabalham juntos resolvendo um problema real de alguém, do início ao fim, sem você acompanhar cada passo. A maior parte de quem testa IA fica na primeira camada e acha que chegou na terceira. A regra pra saber onde você está: se você ainda aperta o botão pra cada etapa, é ferramenta. Se o processo continua sem sua mão no meio, é sistema. Guarda essa régua.
+Tem uma confusêo comum entre quem já mexe com tecnologia: chamar qualquer coisa de "agente de IA". Vamos separar isso em três camadas. Ferramenta é o que executa uma açêo quando você manda — gerar um texto, criar uma imagem. Agente é o que decide sozinho, dentro de um limite, qual açêo tomar — ele recebe um objetivo e escolhe o caminho. Sistema é quando vários agentes e ferramentas trabalham juntos resolvendo um problema real de alguém, do início ao fim, sem você acompanhar cada passo. A maior parte de quem testa IA fica na primeira camada e acha que chegou na terceira. A regra pra saber onde você está: se você ainda aperta o botêo pra cada etapa, é ferramenta. Se o processo continua sem sua mêo no meio, é sistema. Guarda essa régua.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Ferramenta, agente e sistema não são a mesma coisa — a maioria confunde os três.
-RETENÇÃO (miolo): três camadas, uma régua simples pra saber em qual você está
+ATENÇêO (0–2s): Ferramenta, agente e sistema nêo sêo a mesma coisa — a maioria confunde os três.
+RETENÇêO (miolo): três camadas, uma régua simples pra saber em qual você está
 PROVA: ferramenta executa quando você manda, agente decide dentro de um limite, sistema roda sozinho do início ao fim
 ENGAJAMENTO: aplica essa régua no que você usa hoje
 CTA (fecho): Salva esse vídeo pra usar como régua no seu próximo projeto.
 
 ## IMAGENS
-IMAGEM 1 — "Tem uma confusão comum" [gatilho]
-headline: FERRAMENTA, AGENTE, SISTEMA | NÃO SÃO A MESMA COISA
-hook: a confusão que {trava o avanço}
+IMAGEM 1 — "Tem uma confusêo comum" [gatilho]
+headline: FERRAMENTA, AGENTE, SISTEMA | NêO SêO A MESMA COISA
+hook: a confusêo que {trava o avanço}
 Three identical wooden boxes of different sizes stacked unevenly, unlabeled, on a workshop floor, no text
 
 IMAGEM 2 — "vamos separar isso em três camadas" [ensino]
@@ -24,7 +24,7 @@ Three separate glass jars arranged in a row, each containing a different level o
 
 IMAGEM 3 — "ferramenta é o que executa" [conceito]
 headline: FERRAMENTA | EXECUTA QUANDO VOCÊ MANDA
-hook: a ação {sob comando}
+hook: a açêo {sob comando}
 A single light switch on a plain wall, mid-flip position, minimal composition, no text
 
 IMAGEM 4 — "agente é o que decide sozinho" [conceito]
@@ -43,7 +43,7 @@ hook: acha que chegou na {terceira}
 A single ladder leaning against a wall, only the first rung showing wear, the rest untouched, side light
 
 IMAGEM 7 — "a regra pra saber onde você está" [síntese]
-headline: A REGRA | SUA MÃO AINDA ESTÁ NO MEIO?
+headline: A REGRA | SUA MêO AINDA ESTÁ NO MEIO?
 hook: a régua que {separa} os três
 A wooden ruler placed diagonally across an open notebook, close up, warm light, no text
 
@@ -53,4 +53,4 @@ hook: aplica {no seu próximo projeto}
 A single bookmark tucked into a closed notebook, ready to reopen, warm reading light, no text
 
 ## ESTRUTURA
-Conceito explicado: autoridade demonstrada por uma hierarquia clara e testável (ferramenta / agente / sistema) com uma régua prática pra se autoavaliar, não declarada. Termina em princípio que fica e CTA de salvar — diferente do -alc (que nomeia o erro comum, sem ensinar a hierarquia) e do -pro (que nomeia curso e chama pro inema.club).
+Conceito explicado: autoridade demonstrada por uma hierarquia clara e testável (ferramenta / agente / sistema) com uma régua prática pra se autoavaliar, nêo declarada. Termina em princípio que fica e CTA de salvar — diferente do -alc (que nomeia o erro comum, sem ensinar a hierarquia) e do -pro (que nomeia curso e chama pro inema.club).

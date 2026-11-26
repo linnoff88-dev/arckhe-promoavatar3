@@ -7,42 +7,42 @@ Tem um erro que quase todo mundo comete quando pensa em IA e emprego.
 
 Acha que a ameaça é a máquina.
 
-Não é. A ameaça é continuar trabalhando só por obrigação, esperando a empresa te entregar tudo pronto, enquanto o mundo já mudou de moeda.
+Nêo é. A ameaça é continuar trabalhando só por obrigaçêo, esperando a empresa te entregar tudo pronto, enquanto o mundo já mudou de moeda.
 
-A moeda nova não é diploma nem tempo de casa. É quem sabe USAR o que tem — inclusive a experiência que ninguém tira de você — pra construir alguma coisa própria.
+A moeda nova nêo é diploma nem tempo de casa. É quem sabe USAR o que tem — inclusive a experiência que ninguém tira de você — pra construir alguma coisa própria.
 
-Sua experiência não perdeu valor. Ela só precisa de uma ferramenta nova nas mãos.
+Sua experiência nêo perdeu valor. Ela só precisa de uma ferramenta nova nas mêos.
 
 Isso aqui é regra, guarda: quem constrói se atualiza sozinho. Quem só espera, fica pra trás mesmo sem IA nenhuma.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "A AMEAÇA NÃO É | A MÁQUINA"
-RETENÇÃO (miolo): lacuna em "moeda nova" — fecha em "quem sabe usar o que tem"
-PROVA: comparação lado a lado — currículo parado x currículo virando projeto ativo
+ATENÇêO (0–2s): "A AMEAÇA NêO É | A MÁQUINA"
+RETENÇêO (miolo): lacuna em "moeda nova" — fecha em "quem sabe usar o que tem"
+PROVA: comparaçêo lado a lado — currículo parado x currículo virando projeto ativo
 ENGAJAMENTO: "salva isso pra reler quando bater a dúvida"
 CTA (fecho): "guarda essa regra"
 
 ### IMAGENS
 
-IMAGEM 1 — "A ameaça não é a" [tensão/prova]
-headline: A AMEAÇA NÃO É | A MÁQUINA
+IMAGEM 1 — "A ameaça nêo é a" [tensêo/prova]
+headline: A AMEAÇA NêO É | A MÁQUINA
 hook: o que ameaça de verdade é esperar receber {pronto}
 An old brass key sitting on a modern glass table, contrast between eras, soft studio lighting, no text
 
 IMAGEM 2 — "continuar trabalhando só" [dor]
-headline: TRABALHAR POR | OBRIGAÇÃO
-hook: quem só cumpre horário não constrói {nada seu}
+headline: TRABALHAR POR | OBRIGAÇêO
+hook: quem só cumpre horário nêo constrói {nada seu}
 An hourglass with sand barely moving, dim light, quiet and still, close crop, no text
 
-IMAGEM 3 — "A moeda nova não" [conceito]
+IMAGEM 3 — "A moeda nova nêo" [conceito]
 headline: A MOEDA | MUDOU
-hook: hoje vale quem sabe {construir}, não quem só guarda tempo de casa
+hook: hoje vale quem sabe {construir}, nêo quem só guarda tempo de casa
 Old coins next to a small circuit board on a wooden surface, macro shot, warm light, no text
 
-IMAGEM 4 — "Sua experiência não perdeu" [virada]
-headline: EXPERIÊNCIA | NÃO PERDEU VALOR
-hook: ela só precisa de uma {ferramenta} nova nas mãos
+IMAGEM 4 — "Sua experiência nêo perdeu" [virada]
+headline: EXPERIÊNCIA | NêO PERDEU VALOR
+hook: ela só precisa de uma {ferramenta} nova nas mêos
 Weathered hands holding a small modern tool, close crop, natural light, no text
 
 IMAGEM 5 — "quem constrói se atualiza" [princípio]
@@ -57,4 +57,4 @@ A hand placing a small bookmark into an open notebook, warm desk light, no text
 
 ### ESTRUTURA
 
-Fórmula: conceito explicado (a ameaça real não é a máquina) → prova/explicação em cada afirmação → fecho com princípio repetível → engajamento de salvar. Dor e gatilho do público 40+, sem venda direta.
+Fórmula: conceito explicado (a ameaça real nêo é a máquina) → prova/explicaçêo em cada afirmaçêo → fecho com princípio repetível → engajamento de salvar. Dor e gatilho do público 40+, sem venda direta.

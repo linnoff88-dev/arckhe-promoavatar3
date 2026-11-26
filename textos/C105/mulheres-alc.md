@@ -1,5 +1,5 @@
 Tipo: alcance
-Formato escolhido: confronto amistoso — "você faz isso ou não faz?"
+Formato escolhido: confronto amistoso — "você faz isso ou nêo faz?"
 
 ### FALA
 
@@ -7,17 +7,17 @@ Ela pediu pra IA resumir um contrato. Colou. Confiou. Assinou.
 
 Pergunta rápida: você checa o que a IA te dá, ou só copia e cola?
 
-Porque tem gente que trata resposta de IA como se fosse fato. E não é. É palpite bem vestido.
+Porque tem gente que trata resposta de IA como se fosse fato. E nêo é. É palpite bem vestido.
 
 Tem uma sigla que separa as duas: VAULT. A letra que interessa agora é o V. Verify. Verificar.
 
-Se a IA te deu um número, uma data, um nome — confere na fonte. Simples assim. Quem não confere não é usuária avançada. É só descuidada com sorte até agora.
+Se a IA te deu um número, uma data, um nome — confere na fonte. Simples assim. Quem nêo confere nêo é usuária avançada. É só descuidada com sorte até agora.
 
 Você confere ou você confia cego? Comenta "confiro" ou "confio" aqui embaixo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): ELA COLOU. CONFIOU. ASSINOU.
-RETENÇÃO (miolo): a diferença entre usar IA e ser usada por ela
+ATENÇêO (0–2s): ELA COLOU. CONFIOU. ASSINOU.
+RETENÇêO (miolo): a diferença entre usar IA e ser usada por ela
 PROVA: VAULT — V de Verify (verificar)
 ENGAJAMENTO: comenta "confiro" ou "confio"
 CTA (fecho): responde antes de fechar o vídeo
@@ -53,9 +53,9 @@ headline: CONFERE | NA FONTE
 hook: dois cliques a mais evitam {um erro caro}
 Woman's finger tapping a second browser tab open beside the AI chat window, both screens visible in soft focus, quiet determined posture, natural window light
 
-IMAGEM 7 — "não é usuária avançada" [orgulho ferido, auto-dirigido]
-headline: NÃO É AVANÇADA | É DESCUIDADA
-hook: sorte não é a mesma coisa que {método}
+IMAGEM 7 — "nêo é usuária avançada" [orgulho ferido, auto-dirigido]
+headline: NêO É AVANÇADA | É DESCUIDADA
+hook: sorte nêo é a mesma coisa que {método}
 A woman looking at her own reflection in a dark laptop screen before it lights up, thoughtful and slightly self-critical expression, minimal high-contrast lighting
 
 IMAGEM 8 — "confere ou confia cego" [escolha binária]

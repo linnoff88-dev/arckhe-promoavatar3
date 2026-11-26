@@ -2,11 +2,11 @@ Tipo: autoridade
 Formato escolhido: ensinar as peças do sistema com exemplo rápido
 
 ### FALA
-Isso aqui você aprende uma vez e não precisa mais decorar prompt nenhum. Pega um exemplo simples: você quer que a IA te ajude a organizar a semana. Se você só manda "organiza minha semana", a resposta sai genérica, porque falta o sistema em volta. Primeiro, o contexto: quantos filhos, que horário de trabalho, o que já está marcado. Segundo, a regra: por exemplo, nada de compromisso depois das oito da noite. Terceiro, a ferramenta: se a IA pode olhar seu calendário de verdade, em vez de inventar horário. Quarto, a memória: ela lembrar da sua rotina da semana passada, sem você explicar tudo de novo. Quinto, o critério de sucesso: você já sabe o que uma boa organização de semana parece, antes mesmo de pedir. Com essas cinco peças, o mesmo pedido simples vira uma resposta que serve de verdade. Guarda esse princípio: o prompt é só a ponta, o sistema é o que sustenta.
+Isso aqui você aprende uma vez e nêo precisa mais decorar prompt nenhum. Pega um exemplo simples: você quer que a IA te ajude a organizar a semana. Se você só manda "organiza minha semana", a resposta sai genérica, porque falta o sistema em volta. Primeiro, o contexto: quantos filhos, que horário de trabalho, o que já está marcado. Segundo, a regra: por exemplo, nada de compromisso depois das oito da noite. Terceiro, a ferramenta: se a IA pode olhar seu calendário de verdade, em vez de inventar horário. Quarto, a memória: ela lembrar da sua rotina da semana passada, sem você explicar tudo de novo. Quinto, o critério de sucesso: você já sabe o que uma boa organizaçêo de semana parece, antes mesmo de pedir. Com essas cinco peças, o mesmo pedido simples vira uma resposta que serve de verdade. Guarda esse princípio: o prompt é só a ponta, o sistema é o que sustenta.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Aprende uma vez" | "não decora mais prompt"
-RETENÇÃO (miolo): o exemplo prático (organizar a semana) ancora cada peça abstrata em algo concreto e reconhecível.
+ATENÇêO (0-2s): "Aprende uma vez" | "nêo decora mais prompt"
+RETENÇêO (miolo): o exemplo prático (organizar a semana) ancora cada peça abstrata em algo concreto e reconhecível.
 PROVA: o mesmo pedido "organiza minha semana" aparecendo pobre de um lado, e cercado das cinco peças do outro, com resultado visivelmente mais completo.
 ENGAJAMENTO: confronto amistoso — "se você acha que só o prompt resolve, escreve o porquê aqui embaixo".
 CTA: "Salva esse vídeo pra testar na sua próxima semana."
@@ -24,7 +24,7 @@ A weekly planner open on a kitchen counter with only one vague scribbled line on
 
 IMAGEM 3 — "Se você só manda 'organiza"
 headline: SÓ O PEDIDO | SAI GENÉRICO
-hook: sem {contexto} a resposta não serve
+hook: sem {contexto} a resposta nêo serve
 The same planner page still nearly empty, a coffee cup steaming beside it, morning light, slightly frustrated composition.
 
 IMAGEM 4 — "Primeiro, o contexto: quantos filhos"
@@ -58,4 +58,4 @@ hook: o {sistema} completo em volta do pedido simples
 Wide shot of the planner now fully filled and organized, surrounded by the small symbolic objects from before — photo, clock, phone, drawer, checkmark — arranged neatly, warm cinematic light.
 
 ### ESTRUTURA
-Ensino numerado ancorado num exemplo doméstico reconhecível (organizar a semana) demonstra autoridade sem declará-la e respeita o tempo escasso de quem tem jornada dupla — aprende uma vez, aplica sempre. A retenção vem de completar as cinco peças aplicadas ao mesmo exemplo prático. O confronto amistoso funciona bem porque convida a discordar sem constranger, e "salvar" serve a quem quer voltar a consultar depois, sem pressa.
+Ensino numerado ancorado num exemplo doméstico reconhecível (organizar a semana) demonstra autoridade sem declará-la e respeita o tempo escasso de quem tem jornada dupla — aprende uma vez, aplica sempre. A retençêo vem de completar as cinco peças aplicadas ao mesmo exemplo prático. O confronto amistoso funciona bem porque convida a discordar sem constranger, e "salvar" serve a quem quer voltar a consultar depois, sem pressa.

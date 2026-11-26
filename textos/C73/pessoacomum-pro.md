@@ -2,11 +2,11 @@ Tipo: pro
 Formato escolhido: dor específica → consequência → primeiro passo nomeado
 
 ### FALA
-Sua ideia vai morrer do jeito que a maioria morre: guardada. Você adia porque quer construir certo antes de mostrar pra alguém. Só que enquanto você programa, ajusta o app na cabeça, escolhe cor de botão, ninguém confirmou se o problema é real. Se continuar assim, você gasta semanas de energia — e descobre depois que ninguém precisava daquilo. O primeiro passo é hoje: escolha três pessoas que sofrem esse problema no seu bairro e pergunte o que elas já tentaram fazer sozinhas. Não peça opinião sobre sua ideia — peça o problema delas. Comenta aqui embaixo o nome da pessoa que você vai procurar hoje; isso vira compromisso público. Quem valida antes de construir gasta menos e erra menos.
+Sua ideia vai morrer do jeito que a maioria morre: guardada. Você adia porque quer construir certo antes de mostrar pra alguém. Só que enquanto você programa, ajusta o app na cabeça, escolhe cor de botêo, ninguém confirmou se o problema é real. Se continuar assim, você gasta semanas de energia — e descobre depois que ninguém precisava daquilo. O primeiro passo é hoje: escolha três pessoas que sofrem esse problema no seu bairro e pergunte o que elas já tentaram fazer sozinhas. Nêo peça opiniêo sobre sua ideia — peça o problema delas. Comenta aqui embaixo o nome da pessoa que você vai procurar hoje; isso vira compromisso público. Quem valida antes de construir gasta menos e erra menos.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Sua ideia vai morrer do jeito que a maioria morre
-RETENÇÃO (miolo): o primeiro passo cabe em hoje, não em semanas
+ATENÇêO (0-2s): Sua ideia vai morrer do jeito que a maioria morre
+RETENÇêO (miolo): o primeiro passo cabe em hoje, nêo em semanas
 PROVA: caderno com um nome e uma pergunta anotados, ao lado de um esboço de app riscado
 ENGAJAMENTO: Comenta o nome da pessoa que você vai procurar hoje
 CTA (fecho): Comenta agora o nome da pessoa que você vai procurar hoje
@@ -33,13 +33,13 @@ hook: o {tempo} passa sem resposta
 Close-up of a calendar with several weeks marked, resting beside a dimmed desk lamp, quiet composition, warm tones, documentary style.
 
 IMAGEM 5 — "O primeiro passo é hoje"
-headline: O PRIMEIRO PASSO | É HOJE, NÃO DEPOIS
+headline: O PRIMEIRO PASSO | É HOJE, NêO DEPOIS
 hook: um passo pequeno, ainda {hoje}
 A single shoe stepping onto a doorway threshold, morning light streaming in, motion-suggestive but static photograph, documentary realism.
 
 IMAGEM 6 — "escolha três pessoas que sofrem esse problema"
 headline: TRÊS PESSOAS | DO SEU PRÓPRIO BAIRRO
-hook: gente real, não uma {pesquisa} abstrata
+hook: gente real, nêo uma {pesquisa} abstrata
 A modest neighborhood street with three doorways visible in a row, midday light, wide documentary photograph, no people's faces emphasized.
 
 IMAGEM 7 — "pergunte o que elas já tentaram fazer sozinhas"
@@ -58,4 +58,4 @@ hook: menos {erro}, menos tempo perdido
 A neatly organized desk at the end of a productive session — closed notebook, pen placed on top — soft warm light, calm documentary photograph.
 
 ## ESTRUTURA
-Formato dor específica → consequência de não agir → primeiro passo nomeado (falar com três pessoas do bairro hoje); gatilho emocional perda do que já é seu na abertura; retenção pela urgência contida no "hoje" sem prazo fabricado; engajamento por compromisso público (nomear a pessoa a procurar); fecho com princípio repetível após o CTA.
+Formato dor específica → consequência de nêo agir → primeiro passo nomeado (falar com três pessoas do bairro hoje); gatilho emocional perda do que já é seu na abertura; retençêo pela urgência contida no "hoje" sem prazo fabricado; engajamento por compromisso público (nomear a pessoa a procurar); fecho com princípio repetível após o CTA.

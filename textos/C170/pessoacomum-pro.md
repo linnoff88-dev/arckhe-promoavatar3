@@ -1,20 +1,20 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo concreto
 
 ### FALA
-Você vê todo mundo postando resultado incrível de IA e pensa que só falta você achar o prompt certo. Aquele que todo mundo parece ter e você não. Só que quanto mais você procura esse prompt perfeito, mais você fica tentando frase de outra pessoa, numa situação que não é a sua, e o resultado nunca sai igual. Se você continuar só nessa caça, você vai passar meses trocando de frase e nunca vai sentir que "pegou o jeito", porque o jeito nunca esteve na frase. O primeiro passo é simples e você faz agora, sem baixar nada, sem pagar nada. Da próxima vez que você for pedir algo pra IA, antes de escrever o pedido, escreve uma linha dizendo o que você espera ver na resposta pra considerar que ficou boa. Isso é o critério de sucesso, e ele muda a pergunta inteira, não só a resposta. Faz isso na próxima vez que abrir o chat, e escreve aqui embaixo o que você vai testar.
+Você vê todo mundo postando resultado incrível de IA e pensa que só falta você achar o prompt certo. Aquele que todo mundo parece ter e você nêo. Só que quanto mais você procura esse prompt perfeito, mais você fica tentando frase de outra pessoa, numa situaçêo que nêo é a sua, e o resultado nunca sai igual. Se você continuar só nessa caça, você vai passar meses trocando de frase e nunca vai sentir que "pegou o jeito", porque o jeito nunca esteve na frase. O primeiro passo é simples e você faz agora, sem baixar nada, sem pagar nada. Da próxima vez que você for pedir algo pra IA, antes de escrever o pedido, escreve uma linha dizendo o que você espera ver na resposta pra considerar que ficou boa. Isso é o critério de sucesso, e ele muda a pergunta inteira, nêo só a resposta. Faz isso na próxima vez que abrir o chat, e escreve aqui embaixo o que você vai testar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Você vê todo mundo" | "postando resultado incrível"
-RETENÇÃO (miolo): nomear a comparação social ("todo mundo parece ter e você não") antes de revelar que o alvo da busca estava errado prende até o passo final.
-PROVA: uma pessoa cercada de telas mostrando resultados alheios impressionantes, e no centro uma única linha escrita à mão (o critério de sucesso) se destacando.
+ATENÇêO (0-2s): "Você vê todo mundo" | "postando resultado incrível"
+RETENÇêO (miolo): nomear a comparaçêo social ("todo mundo parece ter e você nêo") antes de revelar que o alvo da busca estava errado prende até o passo final.
+PROVA: uma pessoa cercada de telas mostrando resultados alheios impressionantes, e no centro uma única linha escrita à mêo (o critério de sucesso) se destacando.
 ENGAJAMENTO: compromisso público — "escreve aqui embaixo o que você vai testar".
 CTA: "Escreve o que você vai testar."
 
 ### IMAGENS
 IMAGEM 1 — "Você vê todo mundo postando"
 headline: TODO MUNDO | POSTANDO RESULTADO INCRÍVEL
-hook: a sensação de ficar de fora do {avanço}
+hook: a sensaçêo de ficar de fora do {avanço}
 A person scrolling a phone in a dim room, the screen glow reflecting impressive results while their own laptop nearby shows a blank page, cinematic contrast lighting.
 
 IMAGEM 2 — "resultado incrível de IA e"
@@ -33,8 +33,8 @@ hook: copiar a {frase} de outra pessoa raramente cola
 Two identical typed notes side by side, one crisp under warm light, the other faded and smudged under cold light, split composition.
 
 IMAGEM 5 — "que todo mundo parece ter"
-headline: E VOCÊ | NÃO
-hook: a comparação alimenta a {frustração}
+headline: E VOCÊ | NêO
+hook: a comparaçêo alimenta a {frustraçêo}
 A person's silhouette standing outside a lit window looking in at others working comfortably, cinematic wide shot.
 
 IMAGEM 6 — "Só que quanto mais você"
@@ -58,4 +58,4 @@ hook: o {hábito} novo começa agora, sem custo
 A laptop glowing softly in a quiet room at night, a single sticky note attached to the screen edge, calm composition, cinematic.
 
 ### ESTRUTURA
-Dor-consequência-passo fala direto com o medo de ficar pra trás mesmo no básico, validando a comparação social dolorosa (ver todo mundo postando resultado e se sentir excluído) antes de reformular o problema. A consequência (caçar prompt sem nunca "pegar o jeito") é honesta, sem prometer resultado garantido. O passo é gratuito, imediato e extraído literalmente do assunto. O compromisso público fecha convidando a testar e relatar, dando à pessoa comum uma vitória pequena e verificável.
+Dor-consequência-passo fala direto com o medo de ficar pra trás mesmo no básico, validando a comparaçêo social dolorosa (ver todo mundo postando resultado e se sentir excluído) antes de reformular o problema. A consequência (caçar prompt sem nunca "pegar o jeito") é honesta, sem prometer resultado garantido. O passo é gratuito, imediato e extraído literalmente do assunto. O compromisso público fecha convidando a testar e relatar, dando à pessoa comum uma vitória pequena e verificável.

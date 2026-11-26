@@ -1,12 +1,12 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
-Você já viu aluno usar IA melhor que você na frente da turma toda. Isso dói, e se você reagir proibindo ou ignorando, a distância só cresce — porque o aluno continua usando, só que sem você por perto pra orientar. O primeiro passo não é dominar toda ferramenta de IA que existe. É escolher UM uso pedagógico simples — uma forma de usar IA numa aula específica sua — e testar com uma turma essa semana. Não precisa ser perfeito. Precisa ser real. Escreve aqui embaixo qual aula você vai testar isso.
+Você já viu aluno usar IA melhor que você na frente da turma toda. Isso dói, e se você reagir proibindo ou ignorando, a distância só cresce — porque o aluno continua usando, só que sem você por perto pra orientar. O primeiro passo nêo é dominar toda ferramenta de IA que existe. É escolher UM uso pedagógico simples — uma forma de usar IA numa aula específica sua — e testar com uma turma essa semana. Nêo precisa ser perfeito. Precisa ser real. Escreve aqui embaixo qual aula você vai testar isso.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "ALUNO USA IA | MELHOR QUE VOCÊ?"
-RETENÇÃO (miolo): a virada de "proibir aumenta a distância" segura até o primeiro passo nomeado
+ATENÇêO (0-2s): "ALUNO USA IA | MELHOR QUE VOCÊ?"
+RETENÇêO (miolo): a virada de "proibir aumenta a distância" segura até o primeiro passo nomeado
 PROVA: um plano de aula simples com uma linha marcada como "uso de IA testado"
 ENGAJAMENTO: compromisso público — qual aula vai testar
 CTA: "Escreve aqui embaixo em qual aula você vai testar"
@@ -14,17 +14,17 @@ CTA: "Escreve aqui embaixo em qual aula você vai testar"
 ### IMAGENS
 IMAGEM 1 — "Você já viu aluno usar IA melhor"
 headline: ALUNO USA IA | MELHOR QUE VOCÊ?
-hook: ver isso na frente da turma {dói}, e fingir que não viu não ajuda
+hook: ver isso na frente da turma {dói}, e fingir que nêo viu nêo ajuda
 A teacher standing at the front of a classroom while a student's laptop screen glows visibly ahead of others, tense realistic scene.
 
 IMAGEM 2 — "se você reagir proibindo ou ignorando"
 headline: PROIBIR | SÓ AUMENTA A DISTÂNCIA
-hook: {proibir} não faz o aluno parar de usar, só te afasta da conversa
+hook: {proibir} nêo faz o aluno parar de usar, só te afasta da conversa
 A closed classroom door with a small handwritten sign taped to it, symbolic of avoidance, dim lighting.
 
 IMAGEM 3 — "o aluno continua usando, sem você por perto"
 headline: ELE CONTINUA | SEM VOCÊ POR PERTO
-hook: sem {orientação}, o aluno aprende sozinho e do jeito errado
+hook: sem {orientaçêo}, o aluno aprende sozinho e do jeito errado
 A student using a phone under the desk during class, teacher unaware in the background, realistic candid classroom moment.
 
 IMAGEM 4 — "escolher UM uso pedagógico simples"
@@ -39,7 +39,7 @@ A teacher guiding students in small groups around a laptop, engaged and present,
 
 IMAGEM 6 — "escreve aqui embaixo qual aula"
 headline: ESCREVE AQUI | EM QUAL AULA VOCÊ VAI TESTAR
-hook: nomear a {aula} é o que transforma intenção em plano real
+hook: nomear a {aula} é o que transforma intençêo em plano real
 Close-up of a teacher writing a note in a planner, warm focused lighting, realistic.
 
 ### ESTRUTURA

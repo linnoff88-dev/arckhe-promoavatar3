@@ -2,7 +2,7 @@ Tipo: aut
 Formato escolhido: conceito explicado
 
 ### FALA
-Empresa não roda com instrução falada. IA também não.
+Empresa nêo roda com instruçêo falada. IA também nêo.
 
 Você acha que usar bem a IA é escrever o prompt certo. Isso é metade.
 
@@ -12,29 +12,29 @@ Um: um arquivo com o contexto — o seu produto, o seu cliente, o jeito da sua m
 
 Dois: as regras. Três: o passo a passo do que se repete. Quatro: o histórico, onde parou.
 
-Com isso, a IA deixa de ser um chat que você alimenta e vira uma parte da operação que já sabe o negócio.
+Com isso, a IA deixa de ser um chat que você alimenta e vira uma parte da operaçêo que já sabe o negócio.
 
 A pergunta deixa de ser 'qual prompt eu uso' e vira 'onde a minha IA trabalha'. Salva pra montar as suas quatro peças.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "EMPRESA NÃO RODA COM INSTRUÇÃO FALADA. IA TAMBÉM NÃO"
-RETENÇÃO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
+ATENÇêO (0–2s): "EMPRESA NêO RODA COM INSTRUÇêO FALADA. IA TAMBÉM NêO"
+RETENÇêO (miolo): contagem das quatro peças: contexto, regras, procedimentos, histórico
 PROVA: as quatro peças aparecendo como pastas/arquivos na tela
 ENGAJAMENTO: "salva este vídeo pra montar as suas quatro peças"
 CTA (fecho): "salva"
 
 ## IMAGENS
-IMAGEM 1 — "empresa não roda com instrução" [tensão]
+IMAGEM 1 — "empresa nêo roda com instruçêo" [tensêo]
 headline: USANDO PELA | METADE
-hook: o que falta não é a {pergunta}
+hook: o que falta nêo é a {pergunta}
 a small shop counter at opening time, a brand new employee's empty desk with a blank badge and no instructions, photographic, no text, no lettering
 
 IMAGEM 2 — "você acha que usar bem"
 headline: PROMPT É | SÓ METADE
-hook: acabou a conversa, acabou a {instrução}
+hook: acabou a conversa, acabou a {instruçêo}
 a sand timer running out next to a sheet of instructions that is fading away, photographic, no text, no lettering
 
-IMAGEM 3 — "prompt acaba junto com a" [retenção]
+IMAGEM 3 — "prompt acaba junto com a" [retençêo]
 headline: QUATRO PEÇAS | DO AMBIENTE
 hook: a outra metade é o {lugar} de trabalho
 four empty labeled drawers of a wooden cabinet, one slightly open, top view, photographic, no text, no lettering

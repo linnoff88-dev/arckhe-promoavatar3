@@ -1,9 +1,9 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: consequência inesperada
 
 ### FALA
 
-Sua renda vai continuar acabando enquanto a resposta não vem, se o tempo de espera continuar parado do mesmo jeito.
+Sua renda vai continuar acabando enquanto a resposta nêo vem, se o tempo de espera continuar parado do mesmo jeito.
 
 Porque uma tarefa que exigia um profissional e um dia inteiro, hoje qualquer pessoa resolve sozinha, em minutos, com IA — e isso está indo pro trabalho físico também, com robô ganhando corpo, entrando em fábrica, em loja, em serviço.
 
@@ -17,17 +17,17 @@ Comenta aqui: "vou estudar isso hoje" — e marca alguém que também está ness
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "SUA RENDA VAI CONTINUAR ACABANDO SE NADA MUDAR".
-RETENÇÃO (miolo): "tempo parado" com seta, robô entrando em cena.
-PROVA: comparação profissional/um dia vs pessoa/minutos, depois robô replicando em várias telas.
+ATENÇêO (0–2s): "SUA RENDA VAI CONTINUAR ACABANDO SE NADA MUDAR".
+RETENÇêO (miolo): "tempo parado" com seta, robô entrando em cena.
+PROVA: comparaçêo profissional/um dia vs pessoa/minutos, depois robô replicando em várias telas.
 ENGAJAMENTO: "comenta VOU ESTUDAR ISSO HOJE e marca alguém".
-CTA (fecho): compromisso público — sem venda, sem produto, só a ação nomeada.
+CTA (fecho): compromisso público — sem venda, sem produto, só a açêo nomeada.
 
 ### IMAGENS
 
-IMAGEM 1 — "renda acabando enquanto a resposta não vem" [ATENÇÃO]
+IMAGEM 1 — "renda acabando enquanto a resposta nêo vem" [ATENÇêO]
 headline: A RENDA VAI | CONTINUAR ACABANDO
-hook: o motivo por trás da {espera} que não termina está prestes a piorar.
+hook: o motivo por trás da {espera} que nêo termina está prestes a piorar.
 A near-empty wallet resting on a kitchen table beside unpaid bills, dim light, no text.
 
 IMAGEM 2 — "profissional e um dia vira pessoa e minutos" [PROVA]
@@ -35,7 +35,7 @@ headline: DE UM DIA | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {tempo} cabe agora num intervalo curto.
 Split image: a cluttered professional desk fading into a single glowing laptop, cinematic transition, no text.
 
-IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇÃO]
+IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO TRABALHO FÍSICO
 hook: depois da mente barata, vem o {corpo} barato entrando em cena.
 A robotic arm on a small factory line, industrial lighting, no text.
@@ -52,7 +52,7 @@ A laptop screen showing a job listing page with a highlighted requirement, warm 
 
 IMAGEM 6 — "passa uma hora estudando hoje" [CTA]
 headline: ESTUDA UMA HORA | HOJE MESMO
-hook: dedicar {tempo} a isso hoje muda o que você domina amanhã.
+hook: dedicar {tempo} a isso hoje muda o que você domina amanhê.
 A person's hands typing on a laptop keyboard, close-up, warm desk light, no text.
 
 IMAGEM 7 — "comenta vou estudar isso hoje e marca alguém" [ENGAJAMENTO/CTA]
@@ -62,4 +62,4 @@ A chalkboard with the words "VOU ESTUDAR HOJE" being written by a hand, chalk du
 
 ## ESTRUTURA
 
-Formato: consequência inesperada com direção concreta. Emoção: urgência financeira sóbria. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o tempo parado só some se não virar vantagem pra você".
+Formato: consequência inesperada com direçêo concreta. Emoçêo: urgência financeira sóbria. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o tempo parado só some se nêo virar vantagem pra você".

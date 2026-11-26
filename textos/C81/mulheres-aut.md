@@ -1,36 +1,36 @@
 Tipo: aut
-Formato escolhido: demonstração — emoção do gancho: injustiça
+Formato escolhido: demonstraçêo — emoçêo do gancho: injustiça
 
 ### FALA
-Você pergunta igual, mas não recebe a mesma ajuda que ele recebe.
+Você pergunta igual, mas nêo recebe a mesma ajuda que ele recebe.
 
-Calma, não é a IA que discrimina. É que boa parte de quem usa comando específico aprendeu isso em espaço que a maioria das mulheres, sobrecarregadas de tarefa, nunca teve tempo de frequentar. Isso muda agora, em menos de um minuto.
+Calma, nêo é a IA que discrimina. É que boa parte de quem usa comando específico aprendeu isso em espaço que a maioria das mulheres, sobrecarregadas de tarefa, nunca teve tempo de frequentar. Isso muda agora, em menos de um minuto.
 
-Vou te mostrar ao vivo. Pedido comum: "me ajuda a decidir se eu volto a trabalhar fora agora". Olha a resposta — genérica, dá pra qualquer pessoa, qualquer situação.
+Vou te mostrar ao vivo. Pedido comum: "me ajuda a decidir se eu volto a trabalhar fora agora". Olha a resposta — genérica, dá pra qualquer pessoa, qualquer situaçêo.
 
-Agora o mesmo pedido com comando: "verifica a realidade da minha situação, depois acha as lacunas que eu não vi, depois recomenda com base nisso". A resposta muda de figura — específica, considera o que eu realmente falei, entrega caminho.
+Agora o mesmo pedido com comando: "verifica a realidade da minha situaçêo, depois acha as lacunas que eu nêo vi, depois recomenda com base nisso". A resposta muda de figura — específica, considera o que eu realmente falei, entrega caminho.
 
 O princípio é esse: comando nomeado obriga o trabalho, pedido solto libera a IA de fazer esforço.
 
-Salva esse vídeo e testa com uma decisão sua essa semana.
+Salva esse vídeo e testa com uma decisêo sua essa semana.
 
 Pedido vago recebe resposta vaga; comando específico obriga o trabalho difícil que você evitaria sozinha.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): VOCÊ PERGUNTA IGUAL. NÃO RECEBE IGUAL.
-RETENÇÃO (miolo): mesmo pedido, dois comandos, respostas opostas ao vivo
-PROVA: comparação lado a lado das duas respostas na tela
+ATENÇêO (0-2s): VOCÊ PERGUNTA IGUAL. NêO RECEBE IGUAL.
+RETENÇêO (miolo): mesmo pedido, dois comandos, respostas opostas ao vivo
+PROVA: comparaçêo lado a lado das duas respostas na tela
 ENGAJAMENTO: salva esse vídeo pra testar essa semana
 CTA (fecho): salva agora e testa
 
 ### IMAGENS
-IMAGEM 1 — "você pergunta igual, não recebe a mesma ajuda" [tensão: injustiça no resultado]
+IMAGEM 1 — "você pergunta igual, nêo recebe a mesma ajuda" [tensêo: injustiça no resultado]
 headline: MESMA PERGUNTA | AJUDA DIFERENTE
-hook: o que separa as duas respostas não é {sorte}
+hook: o que separa as duas respostas nêo é {sorte}
 Split-composition photo: left side a woman looking at a phone with a flat disappointed expression, plain gray-toned reply visible faintly on screen; right side a different framing of confident focused typing, warmer tones, same phone model, realistic photography, no long readable text.
 
-IMAGEM 2 — "não é a IA que discrimina"
-headline: NÃO É A FERRAMENTA
+IMAGEM 2 — "nêo é a IA que discrimina"
+headline: NêO É A FERRAMENTA
 hook: é quem teve tempo de aprender o {comando}
 Photo of a woman multitasking, holding a phone in one hand and a child's shoe in the other, chaotic warm home background, realistic candid documentary style, no text overlay.
 
@@ -41,12 +41,12 @@ Photo of a phone screen timer showing under a minute counting, hand steady besid
 
 IMAGEM 4 — "pedido comum: me ajuda a decidir"
 headline: PEDIDO 1 | GENÉRICO
-hook: dá pra qualquer pessoa, qualquer {situação}
+hook: dá pra qualquer pessoa, qualquer {situaçêo}
 Photo of a phone screen showing a short vague grayscale text block, blurred slightly for emphasis on vagueness, dim lighting, realistic, no fully legible sentences.
 
 IMAGEM 5 — "olha a resposta genérica"
-headline: RESPOSTA VAGA | NÃO SERVE PRA NINGUÉM
-hook: uma resposta que serve pra {todo mundo} não serve pra você
+headline: RESPOSTA VAGA | NêO SERVE PRA NINGUÉM
+hook: uma resposta que serve pra {todo mundo} nêo serve pra você
 Photo of a woman squinting unconvinced at her phone screen, neutral indoor lighting, realistic candid portrait, no text emphasis.
 
 IMAGEM 6 — "agora com comando: verifica, acha lacunas, recomenda"
@@ -66,8 +66,8 @@ Photo of a small handwritten card with a short labeled word placed next to a pho
 
 IMAGEM 9 — "salva esse vídeo e testa essa semana"
 headline: SALVA E TESTA ESSA SEMANA
-hook: a próxima decisão sua merece o {comando certo}
+hook: a próxima decisêo sua merece o {comando certo}
 Photo of a woman's finger tapping a save or bookmark icon area on a phone screen, warm home lighting, realistic close-up, no legible long text.
 
 ### ESTRUTURA
-Demonstração ao vivo lado a lado: mesmo pedido em duas versões (vago x com comando), mostrando a diferença de resposta na tela como prova, fechando com princípio repetível e CTA de salvar para testar.
+Demonstraçêo ao vivo lado a lado: mesmo pedido em duas versões (vago x com comando), mostrando a diferença de resposta na tela como prova, fechando com princípio repetível e CTA de salvar para testar.

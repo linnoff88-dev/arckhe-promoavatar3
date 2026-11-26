@@ -2,38 +2,38 @@ Tipo: pro
 Formato escolhido: dor específica → consequência → primeiro passo nomeado
 
 ## Ganchos descartados
-1. "Sua aposentadoria não fecha a conta. Você sabe disso." [descartado — afirmação genérica, sem cena]
+1. "Sua aposentadoria nêo fecha a conta. Você sabe disso." [descartado — afirmaçêo genérica, sem cena]
 2. "Imagina essa senhora com a conta de luz na mesa e a calculadora do lado." [descartado — bom mas menos aperto que a vencedora]
 3. "O propósito que você tinha no trabalho, ninguém devolveu." [descartado — forte, mas mais vago que a vencedora]
-4. "Você tem 67 anos e ainda não decidiu o que fazer com o tempo que sobrou." [descartado — próximo, mas "decidiu" é mais frio que "sabe"]
-5. "Você tem 67 anos, a conta não fecha, e o dia tem horas demais sobrando." [vencedor]
-Emoção-gatilho da vencedora: injustiça
-Por que venceu: junta idade concreta + dor financeira + tempo vazio numa cena só, sem citar número/preço inventado, e dói por ser específico, não genérico.
+4. "Você tem 67 anos e ainda nêo decidiu o que fazer com o tempo que sobrou." [descartado — próximo, mas "decidiu" é mais frio que "sabe"]
+5. "Você tem 67 anos, a conta nêo fecha, e o dia tem horas demais sobrando." [vencedor]
+Emoçêo-gatilho da vencedora: injustiça
+Por que venceu: junta idade concreta + dor financeira + tempo vazio numa cena só, sem citar número/preço inventado, e dói por ser específico, nêo genérico.
 
 ### FALA
-Você tem 67 anos, a conta não fecha, e o dia tem horas demais sobrando. Essa combinação não é falta de sorte. É o que ninguém te avisou: experiência de vida virou a coisa mais barata do mercado, porque quase ninguém sabe transformar ela em outra coisa. Se você continuar só reclamando da conta, daqui a um ano a conta continua igual e o tempo também. O primeiro passo não é procurar emprego. É abrir uma tela e perguntar pra uma IA: "o que eu sei fazer que outras pessoas pagariam pra aprender?" Comenta aqui embaixo "eu vou perguntar" se você topa fazer isso ainda hoje.
+Você tem 67 anos, a conta nêo fecha, e o dia tem horas demais sobrando. Essa combinaçêo nêo é falta de sorte. É o que ninguém te avisou: experiência de vida virou a coisa mais barata do mercado, porque quase ninguém sabe transformar ela em outra coisa. Se você continuar só reclamando da conta, daqui a um ano a conta continua igual e o tempo também. O primeiro passo nêo é procurar emprego. É abrir uma tela e perguntar pra uma IA: "o que eu sei fazer que outras pessoas pagariam pra aprender?" Comenta aqui embaixo "eu vou perguntar" se você topa fazer isso ainda hoje.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "67 anos, conta que não fecha"
-RETENÇÃO: nomeia a causa real cedo (experiência virou barata) antes de qualquer solução
+ATENÇêO (0–2s): "67 anos, conta que nêo fecha"
+RETENÇêO: nomeia a causa real cedo (experiência virou barata) antes de qualquer soluçêo
 PROVA: a pergunta exata que pode ser feita a uma IA, escrita na tela
 ENGAJAMENTO: comentar "eu vou perguntar" como compromisso público
 CTA (fecho): "Comenta 'eu vou perguntar' se topa hoje"
 
 ## IMAGENS
 IMAGEM 1 — "Você tem 67 anos, a conta" [injustiça]
-headline: A CONTA | QUE NÃO FECHA
+headline: A CONTA | QUE NêO FECHA
 hook: {experiência} de uma vida inteira, parada numa gaveta
 A stack of unpaid bills fanned out on a kitchen table next to a pair of worn reading glasses, warm late afternoon light, photorealistic, quiet domestic tension
 
-IMAGEM 2 — "não fecha, e o dia tem" [perda do que já é seu]
+IMAGEM 2 — "nêo fecha, e o dia tem" [perda do que já é seu]
 headline: HORAS SOBRANDO | TODOS OS DIAS
 hook: o {tempo} vazio também tem custo
 An empty armchair by a window with afternoon light casting a long shadow across an untouched clock on the wall, photorealistic, melancholic stillness
 
-IMAGEM 3 — "horas demais sobrando. Essa combinação não" [injustiça]
-headline: NÃO É FALTA | DE SORTE
-hook: {sorte} não explica isso, explicação é outra
+IMAGEM 3 — "horas demais sobrando. Essa combinaçêo nêo" [injustiça]
+headline: NêO É FALTA | DE SORTE
+hook: {sorte} nêo explica isso, explicaçêo é outra
 A closed piggy bank sitting empty next to a calendar with many days crossed out, photorealistic, flat natural light, still life
 
 IMAGEM 4 — "é falta de sorte. É o" [alívio negado]
@@ -51,8 +51,8 @@ headline: SE NADA MUDA | A CONTA SEGUE IGUAL
 hook: daqui a um {ano}, o mesmo quadro
 A wall calendar showing twelve identical crossed-off months in a row, photorealistic, flat lighting, repetition visible at a glance
 
-IMAGEM 7 — "O primeiro passo não é procurar" [prova]
-headline: NÃO É | PROCURAR EMPREGO
+IMAGEM 7 — "O primeiro passo nêo é procurar" [prova]
+headline: NêO É | PROCURAR EMPREGO
 hook: o primeiro {passo} é bem menor que isso
 A single open door leading to a small well-lit room, modest and unassuming, not grand, photorealistic, inviting scale
 
@@ -72,4 +72,4 @@ hook: seu {compromisso} escrito vale mais que pensado
 A single handwritten sticky note reading a short phrase, placed prominently on a bathroom mirror, photorealistic, morning light, personal commitment visual
 
 ## ESTRUTURA
-Dor específica (idade + conta + tempo vazio) → consequência de não agir (ano igual se nada muda) → primeiro passo nomeado (pergunta específica a uma IA); CTA de compromisso público via comentário, sem promessa de renda/emprego garantido e sem marca/curso.
+Dor específica (idade + conta + tempo vazio) → consequência de nêo agir (ano igual se nada muda) → primeiro passo nomeado (pergunta específica a uma IA); CTA de compromisso público via comentário, sem promessa de renda/emprego garantido e sem marca/curso.

@@ -1,12 +1,12 @@
 Tipo: alcance
-Formato escolhido: virada de percepção — "o que você acha que é" vs "o que realmente é"
+Formato escolhido: virada de percepçêo — "o que você acha que é" vs "o que realmente é"
 
 ### FALA
-Você já deve ter aberto uma IA, perguntado alguma coisa boba e fechado achando que era só isso mesmo. A maioria das pessoas usa IA do jeito preguiçoso e nunca descobre o resto. Só que hoje uma pessoa sozinha consegue fazer o que antes precisava de uma equipe inteira: atender cliente, organizar informação, criar conteúdo, montar proposta, tudo ao mesmo tempo, na mesma tela. A IA não troca o que você já sabe — ela multiplica. A pergunta certa nunca foi "o que essa IA faz". É "qual problema eu já conheço bem que agora eu resolvo mais rápido com ela". Pensa num problema seu agora. Tem uma resposta. Comenta aqui qual foi.
+Você já deve ter aberto uma IA, perguntado alguma coisa boba e fechado achando que era só isso mesmo. A maioria das pessoas usa IA do jeito preguiçoso e nunca descobre o resto. Só que hoje uma pessoa sozinha consegue fazer o que antes precisava de uma equipe inteira: atender cliente, organizar informaçêo, criar conteúdo, montar proposta, tudo ao mesmo tempo, na mesma tela. A IA nêo troca o que você já sabe — ela multiplica. A pergunta certa nunca foi "o que essa IA faz". É "qual problema eu já conheço bem que agora eu resolvo mais rápido com ela". Pensa num problema seu agora. Tem uma resposta. Comenta aqui qual foi.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Você já abriu uma IA, perguntou algo bobo e fechou achando que era só isso.
-RETENÇÃO (miolo): a maioria usa do jeito preguiçoso e nunca descobre o resto
+ATENÇêO (0–2s): Você já abriu uma IA, perguntou algo bobo e fechou achando que era só isso.
+RETENÇêO (miolo): a maioria usa do jeito preguiçoso e nunca descobre o resto
 PROVA: uma pessoa sozinha fazendo o que antes precisava de equipe inteira, tudo na mesma tela
 ENGAJAMENTO: pensa num problema seu agora — comenta aqui qual foi
 CTA (fecho): Comenta o problema. A resposta pode estar mais perto do que parece.
@@ -32,13 +32,13 @@ headline: TUDO AO MESMO TEMPO | NA MESMA TELA
 hook: quatro tarefas, {uma} pessoa
 A laptop screen showing four soft glowing quadrants of light arranged in a grid, no readable text, warm ambient room around it
 
-IMAGEM 5 — "a IA não troca o que você já sabe" [virada]
-headline: NÃO TROCA | MULTIPLICA
+IMAGEM 5 — "a IA nêo troca o que você já sabe" [virada]
+headline: NêO TROCA | MULTIPLICA
 hook: o que você sabe, só fica {maior}
 A single seed on a wooden table beside a small handful of seeds sprouted into thriving plants, growth metaphor, warm natural light
 
 IMAGEM 6 — "a pergunta certa" [princípio]
-headline: A PERGUNTA CERTA | NÃO É "O QUE ELA FAZ"
+headline: A PERGUNTA CERTA | NêO É "O QUE ELA FAZ"
 hook: é "que problema eu já {conheço bem}"
 A single compass resting on an open notebook page, pointing toward one direction, no visible writing, warm desk light
 
@@ -48,4 +48,4 @@ hook: a resposta pode estar mais {perto}
 An open blank notebook page with a pen resting diagonally across it, inviting composition, soft natural window light
 
 ## ESTRUTURA
-Gancho de constrangimento leve (abrir a IA e não saber usar direito) seguido de virada de percepção — o contraste "jeito preguiçoso vs o que dá pra fazer" carrega a tese sem citar marca. Fecha em convite de comentário, sem qualquer menção a produto/curso. Diferente do -aut (que ensina o passo concreto do princípio) e do -pro (que nomeia solução e vende a trilha) — este só planta a dúvida e pede reação.
+Gancho de constrangimento leve (abrir a IA e nêo saber usar direito) seguido de virada de percepçêo — o contraste "jeito preguiçoso vs o que dá pra fazer" carrega a tese sem citar marca. Fecha em convite de comentário, sem qualquer mençêo a produto/curso. Diferente do -aut (que ensina o passo concreto do princípio) e do -pro (que nomeia soluçêo e vende a trilha) — este só planta a dúvida e pede reaçêo.

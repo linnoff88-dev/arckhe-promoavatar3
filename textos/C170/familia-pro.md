@@ -1,14 +1,14 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor específica → consequência → primeiro passo concreto sem compra
 
 ### FALA
 Todo dia que passa ensinando seu filho só a "escrever bem pra IA" é um dia sem ensinar a coisa que fica de verdade. Se continuar assim, ele vai saber usar a ferramenta de hoje e vai travar quando ela mudar — e ela vai mudar. O primeiro passo você faz hoje, na próxima vez que ele for pedir ajuda pra IA fazer um trabalho: para ele antes de digitar e pergunta "o que você quer que essa resposta faça, e como você vai saber se ficou boa?". Só essa pergunta já ensina mais do que qualquer prompt pronto. Escreve nos comentários: você já parou seu filho pra perguntar isso antes?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Todo dia que passa" | "sem ensinar o que fica"
-RETENÇÃO (miolo): a virada de "ensinar a ferramenta" pra "ensinar a pergunta que atravessa qualquer ferramenta" segura até o CTA.
-PROVA: um calendário de parede marcando dias passando, ao lado uma folha em branco ganhando, em close, uma única pergunta escrita à mão.
-ENGAJAMENTO: compromisso/auto-classificação — "você já parou seu filho pra perguntar isso?"
+ATENÇêO (0-2s): "Todo dia que passa" | "sem ensinar o que fica"
+RETENÇêO (miolo): a virada de "ensinar a ferramenta" pra "ensinar a pergunta que atravessa qualquer ferramenta" segura até o CTA.
+PROVA: um calendário de parede marcando dias passando, ao lado uma folha em branco ganhando, em close, uma única pergunta escrita à mêo.
+ENGAJAMENTO: compromisso/auto-classificaçêo — "você já parou seu filho pra perguntar isso?"
 CTA: "Comenta se você já fez isso"
 
 ### IMAGENS
@@ -19,7 +19,7 @@ A wall calendar with several days crossed off in red marker, home kitchen light,
 
 IMAGEM 2 — "ensinando seu filho só a escrever"
 headline: SÓ ESCREVER | BEM PRA IA
-hook: não é a coisa que {fica}
+hook: nêo é a coisa que {fica}
 A child's notebook with one polished sentence written neatly, but the page around it otherwise blank, soft desk light
 
 IMAGEM 3 — "Se continuar assim, ele vai saber"
@@ -53,4 +53,4 @@ hook: comenta {aqui} embaixo
 A family tablet on the dinner table with a blank comment field glowing softly, evening warm light, inviting and calm
 
 ### ESTRUTURA
-A dor (ensinar a ferramenta errada) e a consequência (travar quando ela mudar) levam a um primeiro passo de uma pergunta só, sem qualquer venda ou compra envolvida. A emoção trabalhada é o medo de orientar o filho pro caminho errado, suavizado por uma ação imediata e gratuita. O compromisso via pergunta reflexiva combina com pais, que respondem melhor a introspecção sobre a própria conduta do que a desafios públicos.
+A dor (ensinar a ferramenta errada) e a consequência (travar quando ela mudar) levam a um primeiro passo de uma pergunta só, sem qualquer venda ou compra envolvida. A emoçêo trabalhada é o medo de orientar o filho pro caminho errado, suavizado por uma açêo imediata e gratuita. O compromisso via pergunta reflexiva combina com pais, que respondem melhor a introspecçêo sobre a própria conduta do que a desafios públicos.

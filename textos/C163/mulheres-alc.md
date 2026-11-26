@@ -1,22 +1,22 @@
 Tipo: alc
-Formato escolhido: Confronto amistoso (afirmação provocativa sobre um hábito comum) — porque expõe sem atacar ninguém: só nomeia um comportamento que quase toda mulher ocupada reconhece em si mesma.
+Formato escolhido: Confronto amistoso (afirmaçêo provocativa sobre um hábito comum) — porque expõe sem atacar ninguém: só nomeia um comportamento que quase toda mulher ocupada reconhece em si mesma.
 
 ### FALA
 Você pergunta pra IA. Tem gente que já manda ela trabalhar.
 
 Enquanto você digita a pergunta, tem gente pedindo pra IA pesquisar sozinha, decidir o caminho e entregar pronto — arquivo, tarefa, resultado — sem ficar guiando passo a passo.
 
-Pensa numa mulher com cinco minutos livres entre uma tarefa e outra: ela não tem tempo pra ficar conversando com a IA. Então ela ensina a IA a fazer a coisa inteira, sozinha, enquanto ela cuida de outra coisa.
+Pensa numa mulher com cinco minutos livres entre uma tarefa e outra: ela nêo tem tempo pra ficar conversando com a IA. Entêo ela ensina a IA a fazer a coisa inteira, sozinha, enquanto ela cuida de outra coisa.
 
 É diferente. Uma é bate-papo. A outra é trabalho de verdade acontecendo sem você.
 
 Responde aqui: 1 ou 2? 1 é "eu só pergunto e leio a resposta". 2 é "eu já mandei a IA fazer algo do início ao fim sozinha".
 
-Não é sobre saber mais. É sobre quem já parou de perguntar e começou a mandar.
+Nêo é sobre saber mais. É sobre quem já parou de perguntar e começou a mandar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): VOCÊ PERGUNTA. TEM GENTE QUE MANDA TRABALHAR.
-RETENÇÃO (miolo): perguntar ≠ mandar trabalhar sozinha
+ATENÇêO (0–2s): VOCÊ PERGUNTA. TEM GENTE QUE MANDA TRABALHAR.
+RETENÇêO (miolo): perguntar ≠ mandar trabalhar sozinha
 PROVA: mesmo pedido, dois modos — chat que só responde vs. agente que pesquisa, decide e entrega pronto
 ENGAJAMENTO: 1 ou 2? 1 = só pergunta e lê. 2 = já mandou fazer sozinha do início ao fim.
 CTA (fecho): quem já parou de perguntar e começou a mandar
@@ -44,7 +44,7 @@ Split composition on the same countertop: left side shows a hand typing instruct
 
 IMAGEM 5 — "uma é bate-papo, a outra é trabalho"
 headline: BATE-PAPO | OU TRABALHO
-hook: o mesmo balcão guarda duas {rotinas} bem diferentes
+hook: o mesmo balcêo guarda duas {rotinas} bem diferentes
 Two identical mugs on the same wooden counter, one surrounded by scattered sticky notes and a phone mid-conversation, the other sitting alone next to a completed stack of paperwork with a small checkmark stamp on top, symmetric framing, muted warm tones
 
 IMAGEM 6 — "responde aqui: 1 ou 2" [CAPA]
@@ -53,4 +53,4 @@ hook: escolha entre a {pergunta} e a {entrega}
 A wooden table split exactly down the middle by a hard shadow line: left half lit warm and cluttered with a phone showing an unanswered question, right half lit cool and clean with a single finished folder stamped "done", nobody in frame, dramatic contrast, tension between the two halves, photorealistic
 
 ### ESTRUTURA
-Formato: confronto amistoso com escolha binária nomeada. Eixos: (1) emoção — vergonha/orgulho ferido auto-dirigido, nunca mirado no público; (2) retenção — lacuna entre "pergunta" e "manda trabalhar" só fecha com a demonstração do meio; (3) engajamento — escolha binária 1/2 falada e escrita, sem pergunta educada. Essência preservada: fala de migrar de IA-que-responde pra IA-que-age, motivada pela relevância de 2027, sem citar datas extras, sem venda.
+Formato: confronto amistoso com escolha binária nomeada. Eixos: (1) emoçêo — vergonha/orgulho ferido auto-dirigido, nunca mirado no público; (2) retençêo — lacuna entre "pergunta" e "manda trabalhar" só fecha com a demonstraçêo do meio; (3) engajamento — escolha binária 1/2 falada e escrita, sem pergunta educada. Essência preservada: fala de migrar de IA-que-responde pra IA-que-age, motivada pela relevância de 2027, sem citar datas extras, sem venda.

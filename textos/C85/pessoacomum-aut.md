@@ -12,27 +12,27 @@ Metade dois é diferente. Antes de escrever qualquer coisa, você define três p
 
 Só depois disso o prompt entra — e quando entra, ele é curto, porque já sabe exatamente o que precisa pedir.
 
-Repara: o prompt bom não nasce de tentativa e erro. Ele nasce de uma pergunta respondida antes — qual problema, pra quem, que processo.
+Repara: o prompt bom nêo nasce de tentativa e erro. Ele nasce de uma pergunta respondida antes — qual problema, pra quem, que processo.
 
-É por isso que ferramenta muda, modelo muda, e quem trabalha assim continua entregando resultado. A IA virou só o braço executor de uma decisão que já tava clara antes de abrir a tela.
+É por isso que ferramenta muda, modelo muda, e quem trabalha assim continua entregando resultado. A IA virou só o braço executor de uma decisêo que já tava clara antes de abrir a tela.
 
 Com o Nei e a Tiza a gente treina exatamente essa parte, a que ninguém filma: como mapear o problema antes do prompt.
 
-Guarda esse princípio: prompt bom é consequência, não é ponto de partida.
+Guarda esse princípio: prompt bom é consequência, nêo é ponto de partida.
 
 Testa isso na próxima IA que você abrir — antes de escrever, escreve numa folha qual problema, de quem, que processo. Depois compara o resultado.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO (0-2s): você só usa METADE da IA
-RETENÇÃO (miolo): as duas metades — caçar prompt vs mapear problema antes
+ATENÇêO (0-2s): você só usa METADE da IA
+RETENÇêO (miolo): as duas metades — caçar prompt vs mapear problema antes
 PROVA: tela de chat com texto repetido genérico vira folha rabiscada com problema/pessoa/processo circulados
 ENGAJAMENTO: testa isso na próxima IA que você abrir e compara o resultado
 CTA (fecho): salva esse vídeo antes de testar
 
 ## IMAGENS
-IMAGEM 1 — "você acha que sabe" [tensão]
+IMAGEM 1 — "você acha que sabe" [tensêo]
 headline: METADE DA IA | VOCÊ NUNCA USOU
-hook: a parte que falta não aparece na {tela}
+hook: a parte que falta nêo aparece na {tela}
 A smartphone lying face-up on a table showing a chat interface, but half the screen is physically obscured by a torn piece of paper taped over it, dark moody lighting, unsettling incompleteness
 
 IMAGEM 2 — "metade um você abre o chat"
@@ -42,7 +42,7 @@ A close-up time-lapse style composite of a hand typing on a phone screen, motion
 
 IMAGEM 3 — "metade dois é diferente"
 headline: ANTES DO PROMPT | TEM UM PASSO
-hook: o {processo} que ninguém mostra na demonstração
+hook: o {processo} que ninguém mostra na demonstraçêo
 A hand placing three index cards on a table, each card blank except for a small hand-drawn icon, natural daylight, organized deliberate composition, shallow depth of field
 
 IMAGEM 4 — "qual é o problema real"
@@ -55,8 +55,8 @@ headline: O PROMPT ENTRA | POR ÚLTIMO
 hook: {texto} curto porque já sabia o que pedir
 A single short handwritten note pinned to a corkboard, surrounded by empty space, other pins visible but bare, minimalist composition, soft focus background
 
-IMAGEM 6 — "prompt bom não nasce"
-headline: NÃO É SORTE | É ORDEM
+IMAGEM 6 — "prompt bom nêo nasce"
+headline: NêO É SORTE | É ORDEM
 hook: {resultado} bom vem de pergunta respondida antes
 A row of dominoes mid-fall captured in freeze frame, one domino toppling into the next in clear sequence, dramatic side lighting, high contrast, sense of cause and consequence
 
@@ -72,7 +72,7 @@ A cluttered desk corner with a notebook full of diagrams, a pen resting on top, 
 
 IMAGEM 9 — "guarda esse princípio"
 headline: PROMPT É | CONSEQUÊNCIA
-hook: não é {ponto de partida}, é resultado final
+hook: nêo é {ponto de partida}, é resultado final
 A single seed next to a fully grown small plant on the same table, clear before-and-after within one frame, soft natural light, simple grounded composition
 
 IMAGEM 10 — "testa isso na próxima ia"

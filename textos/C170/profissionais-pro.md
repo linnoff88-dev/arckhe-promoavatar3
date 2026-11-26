@@ -1,13 +1,13 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor específica → consequência → primeiro passo concreto
 
 ### FALA
-Você continua pedindo ajuda pra IA do mesmo jeito que pedia há dois anos. Digita uma frase, espera, copia, cola, torce. Enquanto isso o colega que "descobriu alguma coisa" já não escreve prompt bonito — ele escreve o critério de sucesso antes, define o que a IA pode assumir, guarda o que funcionou pra próxima vez. Se você continuar só caçando a frase mágica, seu trabalho com IA sempre vai depender de sorte, e o do seu colega vai depender de método. Isso não corrige sozinho. O primeiro passo não custa nada: da próxima vez que for pedir algo pra IA, escreve antes, numa linha, qual é o critério de sucesso — antes do próprio prompt. Escreve aqui embaixo o que você vai mudar esta semana.
+Você continua pedindo ajuda pra IA do mesmo jeito que pedia há dois anos. Digita uma frase, espera, copia, cola, torce. Enquanto isso o colega que "descobriu alguma coisa" já nêo escreve prompt bonito — ele escreve o critério de sucesso antes, define o que a IA pode assumir, guarda o que funcionou pra próxima vez. Se você continuar só caçando a frase mágica, seu trabalho com IA sempre vai depender de sorte, e o do seu colega vai depender de método. Isso nêo corrige sozinho. O primeiro passo nêo custa nada: da próxima vez que for pedir algo pra IA, escreve antes, numa linha, qual é o critério de sucesso — antes do próprio prompt. Escreve aqui embaixo o que você vai mudar esta semana.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "Você ainda pede" | "do jeito de 2 anos atrás"
-RETENÇÃO (miolo): a comparação direta entre "sorte" e "método" segura porque nomeia uma diferença que o espectador já sente mas nunca formulou.
-PROVA: duas mãos digitando ao mesmo tempo — uma só com uma frase solta na tela, outra com uma lista curta (critério, contexto, regra) antes da frase.
+ATENÇêO (0-2s): "Você ainda pede" | "do jeito de 2 anos atrás"
+RETENÇêO (miolo): a comparaçêo direta entre "sorte" e "método" segura porque nomeia uma diferença que o espectador já sente mas nunca formulou.
+PROVA: duas mêos digitando ao mesmo tempo — uma só com uma frase solta na tela, outra com uma lista curta (critério, contexto, regra) antes da frase.
 ENGAJAMENTO: compromisso público — texto "Escreve o que você vai mudar"
 CTA: "Escreve aqui embaixo o que muda esta semana"
 
@@ -44,11 +44,11 @@ A labeled glass jar collecting small tokens one by one over an implied sequence,
 
 IMAGEM 7 — "seu trabalho com IA sempre vai"
 headline: SORTE | OU MÉTODO
-hook: escolher {método} muda o que você repete amanhã
+hook: escolher {método} muda o que você repete amanhê
 A weather vane spinning unpredictably in strong wind, contrasted with a compass sitting still and steady on a table nearby, dramatic sky
 
-IMAGEM 8 — "O primeiro passo não custa nada"
-headline: PRIMEIRO PASSO | NÃO CUSTA NADA
+IMAGEM 8 — "O primeiro passo nêo custa nada"
+headline: PRIMEIRO PASSO | NêO CUSTA NADA
 hook: o {primeiro passo} cabe em uma linha, hoje
 A single small key resting on an open blank notebook page, soft morning light, minimalist composition, sense of a beginning
 
@@ -58,4 +58,4 @@ hook: nomear o {compromisso} é o que faz ele acontecer
 A hand writing a short commitment on a sticky note and placing it on a visible spot on a monitor frame, warm desk lighting, close-up
 
 ### ESTRUTURA
-A dor específica (ainda pedindo do jeito antigo) puxa vergonha auto-dirigida sem atacar quem assiste, e a consequência (sorte vs. método) cria urgência real sem inventar prazo. O primeiro passo é literalmente executável sem comprar nada, coerente com a regra de não vender nesta variante. Compromisso público fecha bem porque o vídeo já pediu uma ação concreta — pedir que a pessoa declare o que vai mudar reforça sem soar comercial.
+A dor específica (ainda pedindo do jeito antigo) puxa vergonha auto-dirigida sem atacar quem assiste, e a consequência (sorte vs. método) cria urgência real sem inventar prazo. O primeiro passo é literalmente executável sem comprar nada, coerente com a regra de nêo vender nesta variante. Compromisso público fecha bem porque o vídeo já pediu uma açêo concreta — pedir que a pessoa declare o que vai mudar reforça sem soar comercial.

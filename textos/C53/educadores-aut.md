@@ -2,11 +2,11 @@ Tipo: autoridade (aut)
 Formato escolhido: passo a passo curto
 
 ### FALA
-Se você é professor, aqui vai um jeito de nunca mais explicar do zero o que você já explicou bem antes. Primeiro passo: escolha um conceito que você domina — aquele que sempre trava a turma. Segundo passo: escreva não a explicação em si, mas o seu método de explicar. A ordem que você segue, os exemplos que funcionam, os erros que você já sabe que vão aparecer. Terceiro passo: isso vira uma skill — um bloco de conhecimento que pode ser consultado, reaproveitado, até usado por um agente pra apoiar o aluno fora da aula. Com o Nei e a Tiza acompanhando esse tipo de construção na comunidade, o que se vê é sempre o mesmo padrão: quem registra o método uma vez, para de repetir trabalho pra sempre. O princípio é este: não guarde a explicação. Guarde o método de explicar. A explicação você repete. O método você reusa.
+Se você é professor, aqui vai um jeito de nunca mais explicar do zero o que você já explicou bem antes. Primeiro passo: escolha um conceito que você domina — aquele que sempre trava a turma. Segundo passo: escreva nêo a explicaçêo em si, mas o seu método de explicar. A ordem que você segue, os exemplos que funcionam, os erros que você já sabe que vêo aparecer. Terceiro passo: isso vira uma skill — um bloco de conhecimento que pode ser consultado, reaproveitado, até usado por um agente pra apoiar o aluno fora da aula. Com o Nei e a Tiza acompanhando esse tipo de construçêo na comunidade, o que se vê é sempre o mesmo padrêo: quem registra o método uma vez, para de repetir trabalho pra sempre. O princípio é este: nêo guarde a explicaçêo. Guarde o método de explicar. A explicaçêo você repete. O método você reusa.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Pare de explicar o mesmo conceito do zero toda vez"
-RETENÇÃO: os 3 passos até o método virar skill reaproveitável
+ATENÇêO (0–2s): "Pare de explicar o mesmo conceito do zero toda vez"
+RETENÇêO: os 3 passos até o método virar skill reaproveitável
 PROVA: skills como propriedade intelectual — o "como fazemos aqui" codificado
 ENGAJAMENTO: salva esse vídeo pra aplicar no seu próximo plano de aula
 CTA (fecho): testa isso no próximo conceito difícil que você for ensinar
@@ -22,9 +22,9 @@ headline: PASSO 1 | O PONTO QUE TRAVA
 hook: identifique o {gargalo} antes de tentar resolver
 Close-up of a single tangled knot in an otherwise straight rope, stretched taut, dramatic side lighting, sharp focus on the knot, rest of rope blurred
 
-IMAGEM 3 — "escreva não a explicação em si"
+IMAGEM 3 — "escreva nêo a explicaçêo em si"
 headline: PASSO 2 | REGISTRE O MÉTODO
-hook: não a fala, o {caminho} que a fala percorre
+hook: nêo a fala, o {caminho} que a fala percorre
 Overhead shot of a hand-drawn flowchart on paper with numbered steps and arrows, pencil resting beside it, desk lamp light, handwriting visible but illegible at this distance, no readable text
 
 IMAGEM 4 — "vira uma skill, um bloco"
@@ -34,18 +34,18 @@ A single labeled wooden drawer module removed from a modular shelving unit, held
 
 IMAGEM 5 — "apoiar o aluno fora da aula"
 headline: O MÉTODO | TRABALHANDO SEM VOCÊ
-hook: ensinando mesmo quando {voce} não está por perto
+hook: ensinando mesmo quando {voce} nêo está por perto
 An empty student desk at night with a single soft light glowing from an open notebook on it, rest of the room dark, sense of quiet ongoing support, no people
 
 IMAGEM 6 — "quem registra o método uma vez"
 headline: REGISTRAR UMA VEZ | REUSAR SEMPRE
-hook: o {trabalho} que você não repete de novo
+hook: o {trabalho} que você nêo repete de novo
 Time-lapse style long exposure of a single lightbulb staying lit while a row of other bulbs flicker on and off around it, dark background, no text
 
 IMAGEM 7 — "guarde o método de explicar"
-headline: A EXPLICAÇÃO SE REPETE | O MÉTODO SE REUSA
+headline: A EXPLICAÇêO SE REPETE | O MÉTODO SE REUSA
 hook: a diferença entre {gastar} energia e investir ela
 Close-up split-focus image: a candle burning down fully on one side, a rechargeable battery with a visible charge indicator on the other, same warm light source, no text
 
 ## ESTRUTURA
-Fórmula: passo a passo de 3 etapas (identificar → registrar método → transformar em skill) fechado num princípio memorável, autoridade demonstrada pelo próprio conteúdo ensinado, não declarada.
+Fórmula: passo a passo de 3 etapas (identificar → registrar método → transformar em skill) fechado num princípio memorável, autoridade demonstrada pelo próprio conteúdo ensinado, nêo declarada.

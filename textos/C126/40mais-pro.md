@@ -1,4 +1,4 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: consequência inesperada
 
 ### FALA
@@ -13,19 +13,19 @@ Se você continuar deixando sua experiência guardada só na sua cabeça, sem tr
 
 Hoje mesmo, escreve num papel o que só você sabe decidir no seu trabalho, aquilo que ninguém mais na equipe resolve do mesmo jeito.
 
-Comenta aqui: "vou escrever" — e marca alguém que também passou dos 40 e trata a própria experiência como se já não valesse nada.
+Comenta aqui: "vou escrever" — e marca alguém que também passou dos 40 e trata a própria experiência como se já nêo valesse nada.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "O MERCADO TRATA SUA EXPERIÊNCIA COMO CUSTO — E VAI PIORAR".
-RETENÇÃO (miolo): "trabalho fica barato" com seta, robô entrando em cena.
-PROVA: comparação equipe/dias vs pessoa/minutos, depois robô replicando em várias telas.
+ATENÇêO (0–2s): "O MERCADO TRATA SUA EXPERIÊNCIA COMO CUSTO — E VAI PIORAR".
+RETENÇêO (miolo): "trabalho fica barato" com seta, robô entrando em cena.
+PROVA: comparaçêo equipe/dias vs pessoa/minutos, depois robô replicando em várias telas.
 ENGAJAMENTO: "comenta VOU ESCREVER e marca alguém".
-CTA (fecho): compromisso público — sem venda, sem produto, só a ação nomeada.
+CTA (fecho): compromisso público — sem venda, sem produto, só a açêo nomeada.
 
 ### IMAGENS
 
-IMAGEM 1 — "experiência tratada como custo vai piorar" [ATENÇÃO]
+IMAGEM 1 — "experiência tratada como custo vai piorar" [ATENÇêO]
 headline: SUA EXPERIÊNCIA | VAI VALER MENOS SE NADA MUDAR
 hook: o motivo por trás de virar {custo} está prestes a se agravar.
 A resume with visible experience section under a magnifying glass on a desk, dim office light, no text.
@@ -35,7 +35,7 @@ headline: DE EQUIPE E DIAS | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {dias} cabe agora num intervalo curto.
 Split image: a crowded meeting table fading into a single glowing laptop, cinematic transition, no text.
 
-IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇÃO]
+IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO TRABALHO FÍSICO
 hook: depois da mente barata, vem o {corpo} barato entrando em cena.
 A robotic arm on a small factory line, industrial lighting, no text.
@@ -62,4 +62,4 @@ A chalkboard with the words "VOU ESCREVER" being written by a hand, chalk dust, 
 
 ## ESTRUTURA
 
-Formato: consequência inesperada com direção concreta. Emoção: urgência sóbria sobre o valor da experiência. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o que não vira registro se perde quando você sai".
+Formato: consequência inesperada com direçêo concreta. Emoçêo: urgência sóbria sobre o valor da experiência. Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o que nêo vira registro se perde quando você sai".

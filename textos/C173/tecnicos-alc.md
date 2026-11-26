@@ -3,39 +3,39 @@ Formato escolhido: contraste testar x construir
 
 ## Ganchos descartados
 1. "Você já testou 40 ferramentas de IA. Construiu quantos sistemas?" [vencedor]
-2. "Prompt bom não é sistema. É sorte documentada." [descartado]
+2. "Prompt bom nêo é sistema. É sorte documentada." [descartado]
 3. "Ferramenta nova sai toda semana. Cargo pra IA, quase nunca." [descartado]
-4. "Testador de IA vira mão de obra descartável em pouco tempo." [descartado]
+4. "Testador de IA vira mêo de obra descartável em pouco tempo." [descartado]
 5. "Todo mundo testa a mesma IA. Poucos definem o mesmo cargo." [descartado]
-Emoção-gatilho da vencedora: medo de virar mão de obra commodity
-Por que venceu: nomeia direto a dor de quem já domina a ferramenta mas nunca formalizou nada, sem soar como aula de gestão corporativa.
+Emoçêo-gatilho da vencedora: medo de virar mêo de obra commodity
+Por que venceu: nomeia direto a dor de quem já domina a ferramenta mas nunca formalizou nada, sem soar como aula de gestêo corporativa.
 
 ### FALA
 Você já testou 40 ferramentas de IA. Construiu quantos sistemas?
-Testar é fácil: abre, manda prompt, compara resposta. Isso qualquer um faz, e é exatamente por isso que não separa ninguém.
-Um agente de verdade recebe um lead, pesquisa, consulta o CRM, classifica e recomenda a próxima ação — sozinho, com função definida.
+Testar é fácil: abre, manda prompt, compara resposta. Isso qualquer um faz, e é exatamente por isso que nêo separa ninguém.
+Um agente de verdade recebe um lead, pesquisa, consulta o CRM, classifica e recomenda a próxima açêo — sozinho, com funçêo definida.
 Ele sabe o que recebe, o que pode fazer, quais ferramentas usar, o que precisa entregar, e quando chama um humano.
-Isso não é prompt bonito. É cargo escrito: função, entradas, regras, ferramentas, autonomia, saídas, metas.
+Isso nêo é prompt bonito. É cargo escrito: funçêo, entradas, regras, ferramentas, autonomia, saídas, metas.
 Testar ferramenta te deixa raso. Definir cargo pra um agente te tira do lote.
 Comenta aqui: você testa ferramenta ou você já construiu um sistema?
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Você já testou 40 ferramentas de IA. Construiu quantos sistemas?"
-RETENÇÃO: testar é fácil — separar ninguém
-PROVA: agente com função, entradas, regras, ferramentas, autonomia, saídas, metas
+ATENÇêO (0–2s): "Você já testou 40 ferramentas de IA. Construiu quantos sistemas?"
+RETENÇêO: testar é fácil — separar ninguém
+PROVA: agente com funçêo, entradas, regras, ferramentas, autonomia, saídas, metas
 ENGAJAMENTO: escolha binária — testa ferramenta ou constrói sistema
 CTA (fecho): comenta qual dos dois é você agora
 
 ## IMAGENS
 
-IMAGEM 1 — "quantos sistemas você construiu?" [medo de virar mão de obra commodity]
+IMAGEM 1 — "quantos sistemas você construiu?" [medo de virar mêo de obra commodity]
 headline: TESTOU 40 | CONSTRUIU QUANTOS
 hook: {sistema} é o que separa você do resto
 A row of identical app icons glowing faintly on a dark screen, one icon detached and wired into a larger structure below it, cinematic close-up, no embedded text
 
-IMAGEM 2 — "testar é fácil, é o que todo mundo faz" [vergonha de saber que não é suficiente]
+IMAGEM 2 — "testar é fácil, é o que todo mundo faz" [vergonha de saber que nêo é suficiente]
 headline: TESTAR | É O QUE TODO MUNDO FAZ
-hook: sem {sistema}, o teste não vira nada
+hook: sem {sistema}, o teste nêo vira nada
 A crowded desk with dozens of browser tabs open on a monitor, each showing a different generic interface, dim office light, cinematic wide shot
 
 IMAGEM 3 — "um agente recebe um lead" [prova concreta]
@@ -48,14 +48,14 @@ headline: SABE QUANDO | CHAMAR ALGUÉM
 hook: {sistema} sem esse limite vira risco
 A single red handoff switch on an otherwise fully automated control panel, warm dramatic spotlight, cinematic photo, no embedded text
 
-IMAGEM 5 — "cargo escrito, não prompt bonito" [orgulho ferido]
-headline: CARGO ESCRITO | NÃO PROMPT BONITO
+IMAGEM 5 — "cargo escrito, nêo prompt bonito" [orgulho ferido]
+headline: CARGO ESCRITO | NêO PROMPT BONITO
 hook: {sistema} nasce do que fica documentado
 A formal contract document with structured fields laid on a dark desk beside a single glowing terminal cursor, cinematic close-up
 
 IMAGEM 6 — "testar te deixa raso" [medo de ficar pra trás]
 headline: TESTAR | TE DEIXA RASO
-hook: {sistema} é o próximo nível, não o próximo app
+hook: {sistema} é o próximo nível, nêo o próximo app
 A shallow puddle reflecting a tall structure rising just beyond it, dim blue hour light, cinematic wide shot, no embedded text
 
 IMAGEM 7 — "você testa ou constrói?" [pertencimento]

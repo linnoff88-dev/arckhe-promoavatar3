@@ -1,31 +1,31 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo nomeado, fechando em compromisso público
 
 ### FALA
-Sua experiência virou instrução. Devia virar critério.
+Sua experiência virou instruçêo. Devia virar critério.
 
 Você tem vinte, vinte e cinco anos de estrada. E quando chega numa IA capaz, faz o que o mercado fez com você: trata como se tivesse que provar valor passo a passo.
 
-Escreve prompt de dez linhas pra pedir uma coisa simples. Explica o óbvio. Repete o contexto três vezes com medo de não ser entendido.
+Escreve prompt de dez linhas pra pedir uma coisa simples. Explica o óbvio. Repete o contexto três vezes com medo de nêo ser entendido.
 
 Se você continuar assim, o resultado nunca muda: você vai gastar energia ensinando o que já sabe, em vez de usar o que só você tem depois de vinte anos — julgamento.
 
-Aqui está o primeiro passo, hoje, sem comprar nada: pega a última instrução longa que você escreveu pra uma IA. E corta pela metade. Tira os "por favor lembre", os passo a passo óbvios. Deixa só o problema, o resultado que você quer, e o limite.
+Aqui está o primeiro passo, hoje, sem comprar nada: pega a última instruçêo longa que você escreveu pra uma IA. E corta pela metade. Tira os "por favor lembre", os passo a passo óbvios. Deixa só o problema, o resultado que você quer, e o limite.
 
 Depois comenta aqui embaixo: "cortei" — com o que você removeu.
 
-Sua experiência não precisa de manual. Ela é o manual.
+Sua experiência nêo precisa de manual. Ela é o manual.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): SUA EXPERIÊNCIA VIROU INSTRUÇÃO. DEVIA VIRAR CRITÉRIO.
-RETENÇÃO (miolo): você trata a IA do jeito que o mercado tratou você — passo a passo, provando valor
+ATENÇêO (0–2s): SUA EXPERIÊNCIA VIROU INSTRUÇêO. DEVIA VIRAR CRITÉRIO.
+RETENÇêO (miolo): você trata a IA do jeito que o mercado tratou você — passo a passo, provando valor
 PROVA: prompt de dez linhas repetindo o óbvio três vezes
-ENGAJAMENTO: pega sua última instrução longa e corta pela metade — hoje
+ENGAJAMENTO: pega sua última instruçêo longa e corta pela metade — hoje
 CTA (fecho): comenta "cortei" com o que você removeu
 
 ### IMAGENS
-IMAGEM 1 — "sua experiência virou instrução, devia virar critério" [ATENÇÃO/capa]
-headline: EXPERIÊNCIA VIROU INSTRUÇÃO | DEVIA VIRAR CRITÉRIO
+IMAGEM 1 — "sua experiência virou instruçêo, devia virar critério" [ATENÇêO/capa]
+headline: EXPERIÊNCIA VIROU INSTRUÇêO | DEVIA VIRAR CRITÉRIO
 hook: quando vinte anos viram {manual} em vez de bússola
 A well-worn compass resting on top of a thick stack of printed instruction manuals, warm directional light on the compass only, the manuals in shadow, symbolic contrast, no text embedded, no people
 
@@ -44,7 +44,7 @@ headline: ENSINANDO O ÓBVIO | EM VEZ DE JULGAR
 hook: onde vai a energia que devia ir pro {julgamento}
 An hourglass with sand draining fast, positioned next to a closed notebook labeled with a blank cover, warm desk lamp light, sense of wasted time, no text embedded
 
-IMAGEM 5 — "pega a última instrução longa e corta pela metade"
+IMAGEM 5 — "pega a última instruçêo longa e corta pela metade"
 headline: CORTA PELA METADE | HOJE
 hook: o primeiro passo que cabe em um {minuto}
 A pair of scissors mid-cut through a long printed strip of paper on a clean desk, precise and deliberate motion, bright even lighting, no readable text, no people
@@ -59,14 +59,14 @@ headline: COMENTA "CORTEI"
 hook: o compromisso que vira {prova}
 A single open notebook page with one line crossed out and one line remaining clearly visible in silhouette, warm lamp light, intimate close framing, no readable text, no people
 
-IMAGEM 8 — "sua experiência não precisa de manual, ela é o manual"
-headline: VOCÊ NÃO PRECISA DE MANUAL | VOCÊ É O MANUAL
+IMAGEM 8 — "sua experiência nêo precisa de manual, ela é o manual"
+headline: VOCÊ NêO PRECISA DE MANUAL | VOCÊ É O MANUAL
 hook: o princípio que fica depois do {corte}
 A senior person's weathered hands closing an old leather-bound journal gently, warm golden hour light, dignified and calm, no face visible, no text embedded
 
 ### ESTRUTURA
-Emoção do gancho: medo de ficar pra trás
-5 primeiras frases candidatas: 1) "Você trata a IA melhor do que a si." 2) "Sua experiência virou instrução. Devia virar critério." 3) "Você escreve manuais pra IA. Ninguém escreveu um pra você." 4) "Quem tem 20 anos não devia dar passo a passo." 5) "Você aprendeu a obedecer. A IA não pede isso."
+Emoçêo do gancho: medo de ficar pra trás
+5 primeiras frases candidatas: 1) "Você trata a IA melhor do que a si." 2) "Sua experiência virou instruçêo. Devia virar critério." 3) "Você escreve manuais pra IA. Ninguém escreveu um pra você." 4) "Quem tem 20 anos nêo devia dar passo a passo." 5) "Você aprendeu a obedecer. A IA nêo pede isso."
 Por que a escolhida venceu: nomeia o problema em termos que o público já sente (experiência desvalorizada) e cria a lacuna "devia virar o quê" sem entregar a resposta na mesma frase.
 Engajamento escolhido: compromisso público (comentar "cortei" com o que removeu)
 Formato: dor → consequência → primeiro passo nomeado hoje, sem produto envolvido

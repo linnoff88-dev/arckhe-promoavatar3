@@ -4,15 +4,15 @@ Formato escolhido: conceito explicado — desmonta a ideia de "IA é só chat" m
 ### FALA
 Todo mundo acha que usar IA é só mandar uma pergunta no chat.
 Isso é só o nível 1 — o nível mais fraco de todos.
-No nível 2, a IA não responde: ela executa a tarefa inteira sozinha, do começo ao fim.
-No nível 3, ela sai da tela e ocupa espaço físico, fazendo trabalho com as mãos.
+No nível 2, a IA nêo responde: ela executa a tarefa inteira sozinha, do começo ao fim.
+No nível 3, ela sai da tela e ocupa espaço físico, fazendo trabalho com as mêos.
 A maioria das pessoas ainda tá presa no nível 1, do jeito mais preguiçoso possível.
 Quem entende os 3 níveis, entende pra onde o trabalho tá indo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Usar IA no chat é o nível mais fraco que existe
-RETENÇÃO (miolo): nível 1 pergunta → nível 2 executa sozinha → nível 3 corpo físico
-PROVA: escada de 3 degraus com ícone crescendo em cada um (texto → engrenagem → mão)
+ATENÇêO (0-2s): Usar IA no chat é o nível mais fraco que existe
+RETENÇêO (miolo): nível 1 pergunta → nível 2 executa sozinha → nível 3 corpo físico
+PROVA: escada de 3 degraus com ícone crescendo em cada um (texto → engrenagem → mêo)
 ENGAJAMENTO: em qual nível você usa a IA hoje?
 CTA (fecho): salva esse vídeo antes de subir de nível
 
@@ -55,8 +55,8 @@ Full wooden staircase with three steps clearly visible, each lit progressively b
 
 IMAGEM 8 — "Salva antes de subir de nível"
 headline: SALVA ESSE VÍDEO | ANTES DE SUBIR
-hook: guarda pra {não esquecer}
+hook: guarda pra {nêo esquecer}
 Bookmark ribbon icon resting on top of a closed notebook on a wooden desk, warm light, photorealistic.
 
 ## ESTRUTURA
-Conceito explicado (3 níveis de uso de IA); eixo emocional: vergonha auto-dirigida por estar preso no nível 1 + alívio de entender o mapa; engajamento de auto-classificação (em qual nível você está) + CTA de salvar.
+Conceito explicado (3 níveis de uso de IA); eixo emocional: vergonha auto-dirigida por estar preso no nível 1 + alívio de entender o mapa; engajamento de auto-classificaçêo (em qual nível você está) + CTA de salvar.

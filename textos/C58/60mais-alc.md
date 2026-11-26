@@ -1,13 +1,13 @@
 Tipo: alcance
-Formato escolhido: reversão de crença
+Formato escolhido: reversêo de crença
 
 ### FALA
-Todo mundo fala que depois dos sessenta é hora de desacelerar. Ninguém fala que é a hora em que você tem mais resposta pronta na cabeça do que quem está começando agora. Décadas resolvendo problema de verdade, atendendo gente de verdade, sabendo exatamente onde as coisas dão errado numa profissão. Isso não é currículo pra guardar na gaveta. É matéria-prima. Porque hoje o que transforma esse tipo de conhecimento em algo que funciona não é mais fôlego de carreira inteira pela frente — é ter vivido o suficiente pra saber o que realmente resolve um problema. A pergunta que ninguém faz é: e se a experiência de uma vida inteira não fosse o fim de uma etapa, mas o material bruto de outra?
+Todo mundo fala que depois dos sessenta é hora de desacelerar. Ninguém fala que é a hora em que você tem mais resposta pronta na cabeça do que quem está começando agora. Décadas resolvendo problema de verdade, atendendo gente de verdade, sabendo exatamente onde as coisas dêo errado numa profissêo. Isso nêo é currículo pra guardar na gaveta. É matéria-prima. Porque hoje o que transforma esse tipo de conhecimento em algo que funciona nêo é mais fôlego de carreira inteira pela frente — é ter vivido o suficiente pra saber o que realmente resolve um problema. A pergunta que ninguém faz é: e se a experiência de uma vida inteira nêo fosse o fim de uma etapa, mas o material bruto de outra?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Todo mundo fala que depois dos 60 é hora de desacelerar.
-RETENÇÃO (miolo): décadas de experiência resolvendo problema real viram matéria-prima, não currículo velho
-PROVA: saber onde as coisas dão errado numa profissão é conhecimento raro
+ATENÇêO (0–2s): Todo mundo fala que depois dos 60 é hora de desacelerar.
+RETENÇêO (miolo): décadas de experiência resolvendo problema real viram matéria-prima, nêo currículo velho
+PROVA: saber onde as coisas dêo errado numa profissêo é conhecimento raro
 ENGAJAMENTO: e se a experiência de uma vida fosse o material bruto de outra etapa?
 CTA (fecho): Comenta: qual foi o problema que você mais resolveu na sua carreira?
 
@@ -27,13 +27,13 @@ headline: DÉCADAS RESOLVENDO | PROBLEMA DE VERDADE
 hook: o arquivo que só {o tempo} constrói
 A tall stack of hand-labeled file folders on a shelf, each label slightly different handwriting over the years, documentary light
 
-IMAGEM 4 — "isso não é currículo pra guardar" [reforço]
-headline: NÃO É CURRÍCULO | PRA GUARDAR NA GAVETA
-hook: é {matéria-prima}, não arquivo morto
+IMAGEM 4 — "isso nêo é currículo pra guardar" [reforço]
+headline: NêO É CURRÍCULO | PRA GUARDAR NA GAVETA
+hook: é {matéria-prima}, nêo arquivo morto
 An old drawer left slightly open with papers visible but not falling out, someone about to pull it back open, warm light
 
-IMAGEM 5 — "não é mais fôlego de carreira" [reversão]
-headline: NÃO PRECISA MAIS | DE 20 ANOS DE CARREIRA PELA FRENTE
+IMAGEM 5 — "nêo é mais fôlego de carreira" [reversêo]
+headline: NêO PRECISA MAIS | DE 20 ANOS DE CARREIRA PELA FRENTE
 hook: o que muda é {ter vivido o suficiente}
 A long winding path seen from above ending in an open horizon, no urgency implied, calm wide shot
 
@@ -48,4 +48,4 @@ hook: o fim de uma coisa é o {começo} de outra
 Two hands, one older passing a small object to another slightly younger hand, warm generational light, object not clearly visible
 
 ## ESTRUTURA
-Reversão de crença: parte da ideia comum de que 60+ é desaceleração e vira essa crença ao mostrar que a experiência acumulada é matéria-prima ativa, não fim de carreira. Sem produto, sem venda; termina com pergunta pessoal que convida comentário — diferente do -aut (ensina como transformar experiência em algo prático) e do -pro (nomeia caminho e chama para a trilha).
+Reversêo de crença: parte da ideia comum de que 60+ é desaceleraçêo e vira essa crença ao mostrar que a experiência acumulada é matéria-prima ativa, nêo fim de carreira. Sem produto, sem venda; termina com pergunta pessoal que convida comentário — diferente do -aut (ensina como transformar experiência em algo prático) e do -pro (nomeia caminho e chama para a trilha).

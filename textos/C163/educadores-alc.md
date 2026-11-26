@@ -4,17 +4,17 @@ Formato escolhido: pergunta incômoda — porque professor corrige prova até ta
 ### FALA
 Seu aluno já manda a IA trabalhar. E você?
 
-Ele pede pra ela pesquisar, montar o argumento, organizar a apresentação inteira — e só revisa no fim. Você, enquanto isso, escreve a prova sozinho até tarde e usa a IA pra, no máximo, ajeitar um parágrafo.
+Ele pede pra ela pesquisar, montar o argumento, organizar a apresentaçêo inteira — e só revisa no fim. Você, enquanto isso, escreve a prova sozinho até tarde e usa a IA pra, no máximo, ajeitar um parágrafo.
 
-Isso não é sobre ser bom ou ruim de tecnologia. É sobre dois modos diferentes de usar a mesma ferramenta: um pergunta e espera resposta, o outro dá uma missão e recebe o resultado pronto.
+Isso nêo é sobre ser bom ou ruim de tecnologia. É sobre dois modos diferentes de usar a mesma ferramenta: um pergunta e espera resposta, o outro dá uma missêo e recebe o resultado pronto.
 
-Responde aqui: 1 se você trata a IA como um assistente que só fala, ou 2 se já trata ela como alguém que trabalha por você. Não existe resposta errada — só a resposta de agora.
+Responde aqui: 1 se você trata a IA como um assistente que só fala, ou 2 se já trata ela como alguém que trabalha por você. Nêo existe resposta errada — só a resposta de agora.
 
 Enquanto a diferença entre pergunta e ordem continuar invisível pra você, ela vai continuar bem visível pro seu aluno.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): SEU ALUNO JÁ MANDA A IA TRABALHAR
-RETENÇÃO (miolo): pesquisa, monta, organiza sozinha — e só revisa no fim
+ATENÇêO (0–2s): SEU ALUNO JÁ MANDA A IA TRABALHAR
+RETENÇêO (miolo): pesquisa, monta, organiza sozinha — e só revisa no fim
 PROVA: mesmo pedido, dois modos: chat que responde x agente que entrega pronto
 ENGAJAMENTO: RESPONDE 1 ou 2 — 1: só pergunto | 2: já mando trabalhar
 CTA (fecho): a diferença entre pergunta e ordem
@@ -35,8 +35,8 @@ headline: VOCÊ ESCREVE | SOZINHO ATÉ TARDE
 hook: a mesma ferramenta, usada pela {metade}
 Close-up of a wall clock reading past midnight above a teacher's cluttered desk, exam papers half-graded, a coffee cup gone cold, single desk lamp the only light source, photorealistic, quiet exhaustion.
 
-IMAGEM 4 — "Não é sobre ser bom" [virada conceitual]
-headline: NÃO É SOBRE | SER BOM COM TECNOLOGIA
+IMAGEM 4 — "Nêo é sobre ser bom" [virada conceitual]
+headline: NêO É SOBRE | SER BOM COM TECNOLOGIA
 hook: dois modos de usar a {mesma} ferramenta
 Two identical smartphones lying side by side on a wooden table, one screen showing a simple text bubble reply, the other screen showing a completed organized document icon with a checkmark, stark side-by-side comparison, studio lighting, no hands visible.
 
@@ -51,4 +51,4 @@ hook: visível pro seu aluno, {invisível} pra você
 A teacher's shadow cast long on an empty classroom floor at dusk, the room otherwise empty and still, single window casting the light, photorealistic, contemplative mood.
 
 ### ESTRUTURA
-Formato: pergunta incômoda com auto-classificação binária. Eixo 1 (emoção do gancho): vergonha/orgulho ferido auto-dirigido — o professor se vê atrás do próprio aluno sem ser atacado. Eixo 2 (mecanismo de retenção): a lacuna entre "pergunta" e "manda trabalhar" só fecha no meio do roteiro, com a prova concreta do pedido único em dois modos. Eixo 3 (mecanismo de engajamento): escolha binária nomeada (1 ou 2) falada e escrita ao mesmo tempo. Essência preservada: migração de IA-que-responde para IA-que-age, sem data além de 2027 (que aqui nem precisou aparecer, pois o gancho é comportamental).
+Formato: pergunta incômoda com auto-classificaçêo binária. Eixo 1 (emoçêo do gancho): vergonha/orgulho ferido auto-dirigido — o professor se vê atrás do próprio aluno sem ser atacado. Eixo 2 (mecanismo de retençêo): a lacuna entre "pergunta" e "manda trabalhar" só fecha no meio do roteiro, com a prova concreta do pedido único em dois modos. Eixo 3 (mecanismo de engajamento): escolha binária nomeada (1 ou 2) falada e escrita ao mesmo tempo. Essência preservada: migraçêo de IA-que-responde para IA-que-age, sem data além de 2027 (que aqui nem precisou aparecer, pois o gancho é comportamental).

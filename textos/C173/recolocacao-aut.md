@@ -6,25 +6,25 @@ Formato escolhido: ensino demonstrado com exemplo prático
 2. "Ninguém te ensinou a vaga que está sendo criada agora." [descartado]
 3. "O emprego que sumiu virou uma vaga diferente, e nova." [descartado]
 4. "Sete perguntas decidem se você preenche a próxima vaga." [descartado]
-5. "A vaga nova não pede seu passado, pede um checklist." [descartado]
-Emoção-gatilho da vencedora: injustiça
-Por que venceu: nomeia direto a dor de vaga pedindo requisito que a pessoa não tem, sem prometer emprego — só abre a lacuna de "isso muda" pra puxar o ensino.
+5. "A vaga nova nêo pede seu passado, pede um checklist." [descartado]
+Emoçêo-gatilho da vencedora: injustiça
+Por que venceu: nomeia direto a dor de vaga pedindo requisito que a pessoa nêo tem, sem prometer emprego — só abre a lacuna de "isso muda" pra puxar o ensino.
 
 ### FALA
 Vaga pedindo o que seu currículo nunca teve?
 Isso muda.
-Não é sobre aprender IA. É sobre aprender a gerenciar IA como você gerenciaria um funcionário novo.
-Existem sete perguntas: função, entradas, regras, ferramentas, autonomia, saídas e metas.
-Pega um exemplo real: um agente recebe um lead, pesquisa a pessoa, consulta o CRM, classifica o interesse e recomenda a próxima ação.
+Nêo é sobre aprender IA. É sobre aprender a gerenciar IA como você gerenciaria um funcionário novo.
+Existem sete perguntas: funçêo, entradas, regras, ferramentas, autonomia, saídas e metas.
+Pega um exemplo real: um agente recebe um lead, pesquisa a pessoa, consulta o CRM, classifica o interesse e recomenda a próxima açêo.
 Ele sabe o que recebe, o que pode fazer, quais ferramentas usar, o que precisa entregar, e quando parar pra chamar um humano.
-Isso é o que está virando função nova dentro das empresas: não só usar a ferramenta, montar o time que usa ela.
+Isso é o que está virando funçêo nova dentro das empresas: nêo só usar a ferramenta, montar o time que usa ela.
 Você já escreveu essas sete respostas pra alguma IA, ou nunca escreveu nenhuma?
 Salva esse vídeo, escolhe uma IA que você usa, e preenche as sete respostas antes de usar de novo.
-Quem sabe escrever isso não fica esperando vaga. Cria a próxima.
+Quem sabe escrever isso nêo fica esperando vaga. Cria a próxima.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Vaga pedindo o que seu currículo nunca teve?"
-RETENÇÃO: sete perguntas que definem uma IA como funcionário
+ATENÇêO (0–2s): "Vaga pedindo o que seu currículo nunca teve?"
+RETENÇêO: sete perguntas que definem uma IA como funcionário
 PROVA: lead → pesquisa → CRM → classifica → recomenda
 ENGAJAMENTO: já escreveu as sete respostas, ou nunca escreveu nenhuma?
 CTA (fecho): salva esse vídeo antes de testar a primeira IA
@@ -56,9 +56,9 @@ headline: SABE QUANDO | CHAMAR UM HUMANO
 hook: o {limite} está escrito antes
 A single red line painted on the floor in front of a closed door, dramatic soft light, cinematic photo, no embedded text
 
-IMAGEM 6 — "função nova dentro das empresas" [pertencimento]
-headline: FUNÇÃO NOVA | DENTRO DAS EMPRESAS
-hook: monta o {time}, não só usa a ferramenta
+IMAGEM 6 — "funçêo nova dentro das empresas" [pertencimento]
+headline: FUNÇêO NOVA | DENTRO DAS EMPRESAS
+hook: monta o {time}, nêo só usa a ferramenta
 A round table with mixed empty chairs and open laptops, warm light, cinematic wide shot, no embedded text
 
 IMAGEM 7 — "já escreveu as sete respostas?" [vergonha]
@@ -71,10 +71,10 @@ headline: SALVA | E TESTA DEPOIS
 hook: escolhe uma IA e escreve o {cargo}
 A hand bookmarking a page in a notebook with a pencil, warm light, cinematic close-up, no embedded text
 
-IMAGEM 9 — "quem escreve isso não espera vaga" [fecho repetível]
-headline: QUEM ESCREVE ISSO | NÃO ESPERA VAGA
+IMAGEM 9 — "quem escreve isso nêo espera vaga" [fecho repetível]
+headline: QUEM ESCREVE ISSO | NêO ESPERA VAGA
 hook: cria a {próxima}
 A single open door with light flooding into a quiet room, cinematic wide shot, no embedded text
 
 ## ESTRUTURA
-Gancho de injustiça sobre vaga com requisito novo, ensina as sete perguntas (função, entradas, regras, ferramentas, autonomia, saídas, metas) com exemplo demonstrado do agente de leads, pergunta binária sobre já ter escrito essas respostas, fecha com princípio repetível e CTA de salvar pra testar.
+Gancho de injustiça sobre vaga com requisito novo, ensina as sete perguntas (funçêo, entradas, regras, ferramentas, autonomia, saídas, metas) com exemplo demonstrado do agente de leads, pergunta binária sobre já ter escrito essas respostas, fecha com princípio repetível e CTA de salvar pra testar.

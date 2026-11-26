@@ -4,47 +4,47 @@ Formato escolhido: cena de sala de aula
 ### FALA
 O aluno usa IA melhor que o professor explica a matéria.
 
-Isso já está acontecendo, não é previsão distante.
+Isso já está acontecendo, nêo é previsêo distante.
 
-Hoje um professor pega uma redação e não sabe se foi o aluno ou uma IA que escreveu. Em 2027 essa dúvida vira rotina em toda sala, não exceção de escola cara.
+Hoje um professor pega uma redaçêo e nêo sabe se foi o aluno ou uma IA que escreveu. Em 2027 essa dúvida vira rotina em toda sala, nêo exceçêo de escola cara.
 
 O professor que vira fiscal de cola perde a aula pra tecnologia. O que ensina a usar a IA junto continua sendo insubstituível.
 
-A diferença não vai estar no quadro. Vai estar em quem decidiu qual dos dois papéis assumir.
+A diferença nêo vai estar no quadro. Vai estar em quem decidiu qual dos dois papéis assumir.
 
 Você já pegou um aluno usando IA numa tarefa? Comenta aqui embaixo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "O ALUNO USA IA MELHOR QUE O PROFESSOR EXPLICA"
-RETENÇÃO (miolo): fiscal de cola x professor que ensina com IA
-PROVA: redação que o professor não sabe se é do aluno ou da IA
+ATENÇêO (0–2s): "O ALUNO USA IA MELHOR QUE O PROFESSOR EXPLICA"
+RETENÇêO (miolo): fiscal de cola x professor que ensina com IA
+PROVA: redaçêo que o professor nêo sabe se é do aluno ou da IA
 ENGAJAMENTO: "você já pegou um aluno usando IA?"
 CTA (fecho): "comenta aqui embaixo"
 
 ## IMAGENS
-IMAGEM 1 — "o aluno usa ia melhor" [tensão]
+IMAGEM 1 — "o aluno usa ia melhor" [tensêo]
 headline: O ALUNO USA IA | MELHOR QUE O PROFESSOR EXPLICA
-hook: quem {ensina} quem já não é tão claro
+hook: quem {ensina} quem já nêo é têo claro
 A classroom desk with a printed essay and a smartphone screen glowing beside it, teacher's red pen resting untouched, tense lighting
 
-IMAGEM 2 — "isso já está acontecendo não" [tensão]
+IMAGEM 2 — "isso já está acontecendo nêo" [tensêo]
 headline: JÁ ESTÁ | ACONTECENDO
-hook: não é {previsão}, é hoje na sala
+hook: nêo é {previsêo}, é hoje na sala
 A wall clock in a classroom with the second hand blurred mid-motion, empty chairs in soft focus behind, cool tone
 
 IMAGEM 3 — "hoje um professor pega uma" [prova]
-headline: QUEM ESCREVEU | O PROFESSOR NÃO SABE
-hook: a {dúvida} vira rotina de correção
+headline: QUEM ESCREVEU | O PROFESSOR NêO SABE
+hook: a {dúvida} vira rotina de correçêo
 A teacher's hand holding a printed essay with a magnifying glass hovering over it, a phone screen glowing faintly in the background
 
 IMAGEM 4 — "o professor que vira fiscal" [virada]
 headline: FISCAL DE COLA | PERDE A AULA
-hook: virar {vigia} não é a saída
+hook: virar {vigia} nêo é a saída
 An empty teacher's desk with a stack of essays and a stern red stamp, isolated cold lighting
 
 IMAGEM 5 — "o que ensina a usar" [prova]
 headline: ENSINAR COM IA | CONTINUA INSUBSTITUÍVEL
-hook: o papel de {guia} não desaparece
+hook: o papel de {guia} nêo desaparece
 A teacher and student looking at the same tablet screen together, collaborative posture, warm classroom light
 
 IMAGEM 6 — "você já pegou um aluno" [engajamento]

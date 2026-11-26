@@ -2,31 +2,31 @@ Tipo: autoridade
 Formato escolhido: bastidor de sistema
 
 ### FALA
-Você acha que edição é o seu maior gargalo. Não é.
+Você acha que ediçêo é o seu maior gargalo. Nêo é.
 O gargalo real é repetir o mesmo processo manual toda vez que precisa postar.
 Deixa eu te mostrar o bastidor de um sistema que resolve isso.
 O Inemaccbot recebe o assunto, gera o roteiro, monta o vídeo e entrega pronto.
 Sozinho, sem você abrir editor nenhum.
 Isso significa que sua única tarefa vira decidir sobre o quê postar.
-Não como editar, não como cortar, não como legendar.
+Nêo como editar, nêo como cortar, nêo como legendar.
 Com o Nei e a Tiza junto na comunidade, o acompanhamento de quem já monta esse fluxo todo dia.
-O princípio é simples: quem automatiza a produção, automatiza a constância.
+O princípio é simples: quem automatiza a produçêo, automatiza a constância.
 E constância é o que decide quem cresce.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): seu gargalo não é edição, é repetir o processo
-RETENÇÃO (miolo): bastidor do sistema que produz sozinho
+ATENÇêO (0–2s): seu gargalo nêo é ediçêo, é repetir o processo
+RETENÇêO (miolo): bastidor do sistema que produz sozinho
 PROVA: fluxo assunto → roteiro → vídeo pronto, sem editor
 ENGAJAMENTO: segue pra ver o próximo bastidor
 CTA (fecho): o Inemaccbot tá grátis no inema.club, testa
 
 ## IMAGENS
-IMAGEM 1 — "Você acha que edição" [capa-provocação]
-headline: NÃO É A EDIÇÃO | É O PROCESSO REPETIDO
-hook: o verdadeiro gargalo é {repetição}, não talento
+IMAGEM 1 — "Você acha que ediçêo" [capa-provocaçêo]
+headline: NêO É A EDIÇêO | É O PROCESSO REPETIDO
+hook: o verdadeiro gargalo é {repetiçêo}, nêo talento
 A single gear grinding down to a nub from overuse while identical unused gears sit stacked beside it, macro shot, dramatic contrast, no text on screen
 
-IMAGEM 2 — "O gargalo real é repetir" [tensão]
+IMAGEM 2 — "O gargalo real é repetir" [tensêo]
 headline: O MESMO PASSO | TODA VEZ
 hook: repetir manual custa mais que {tempo}
 A hand stamping the exact same shape onto paper over and over, a tall stack of identical stamped sheets piling up, monotone lighting, no text
@@ -36,7 +36,7 @@ headline: O BASTIDOR | DE UM SISTEMA QUE PRODUZ
 hook: por trás da tela, uma {máquina} trabalhando
 Behind-the-scenes view of a small automated production line on a desk, gears and belts moving under warm workshop light, curtain pulled slightly aside, no text
 
-IMAGEM 4 — "Recebe o assunto, gera o roteiro" [demonstração]
+IMAGEM 4 — "Recebe o assunto, gera o roteiro" [demonstraçêo]
 headline: ASSUNTO ENTRA | VÍDEO SAI PRONTO
 hook: da ideia ao {vídeo pronto}, sem parar no meio
 A funnel with a single note dropping in at the top and a finished stacked video reel coming out the bottom, clean product-shot lighting, no text
@@ -57,7 +57,7 @@ hook: comunidade que testa o fluxo {todo dia}
 Two mentor figures silhouetted reviewing a running production line together on a workbench, collaborative warm lighting, no text, no faces detailed
 
 IMAGEM 8 — "O princípio é simples" [princípio final]
-headline: QUEM AUTOMATIZA A PRODUÇÃO | AUTOMATIZA A CONSTÂNCIA
+headline: QUEM AUTOMATIZA A PRODUÇêO | AUTOMATIZA A CONSTÂNCIA
 hook: {constância} é o que decide quem cresce
 A steady metronome ticking in sharp focus while a blurred crowd of stalled clocks fades in the background, symbolic of consistency winning, no text
 

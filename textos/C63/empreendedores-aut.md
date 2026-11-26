@@ -2,18 +2,18 @@ Tipo: autoridade
 Formato escolhido: desmontagem de erro
 
 ### FALA
-Boa parte dos empreendedores acha que automatizar é trocar uma pessoa por um robô. Não é. Automatizar é identificar a tarefa que mais se repete no seu negócio — atendimento inicial, cobrança, agendamento, resposta padrão — e tirar ela da sua cabeça e da cabeça da sua equipe. O erro comum é automatizar o processo bagunçado do jeito que ele é hoje. Isso só faz a bagunça rodar mais rápido. O caminho certo é mapear a tarefa, simplificar ela, e só depois colocar IA pra executar o que sobrou de repetitivo. Feito assim, você não perde controle — você ganha tempo pra decidir o que só você pode decidir. O princípio é simples: IA executa o repetitivo, você decide o que importa.
+Boa parte dos empreendedores acha que automatizar é trocar uma pessoa por um robô. Nêo é. Automatizar é identificar a tarefa que mais se repete no seu negócio — atendimento inicial, cobrança, agendamento, resposta padrêo — e tirar ela da sua cabeça e da cabeça da sua equipe. O erro comum é automatizar o processo bagunçado do jeito que ele é hoje. Isso só faz a bagunça rodar mais rápido. O caminho certo é mapear a tarefa, simplificar ela, e só depois colocar IA pra executar o que sobrou de repetitivo. Feito assim, você nêo perde controle — você ganha tempo pra decidir o que só você pode decidir. O princípio é simples: IA executa o repetitivo, você decide o que importa.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): AUTOMATIZAR NÃO É TROCAR PESSOA POR ROBÔ
-RETENÇÃO (miolo): o erro que faz a bagunça rodar mais rápido
-PROVA: um fluxo bagunçado sendo simplificado antes de virar automação
+ATENÇêO (0–2s): AUTOMATIZAR NêO É TROCAR PESSOA POR ROBÔ
+RETENÇêO (miolo): o erro que faz a bagunça rodar mais rápido
+PROVA: um fluxo bagunçado sendo simplificado antes de virar automaçêo
 ENGAJAMENTO: salva esse vídeo antes de automatizar seu próximo processo
 CTA (fecho): mapeia sua tarefa mais repetitiva antes de automatizar
 
 ## IMAGENS
 IMAGEM 1 — "Boa parte dos empreendedores"
-headline: AUTOMATIZAR NÃO É | TROCAR PESSOA POR ROBÔ
+headline: AUTOMATIZAR NêO É | TROCAR PESSOA POR ROBÔ
 hook: o erro está na {ordem}
 A cluttered workflow diagram on a whiteboard with arrows crossing chaotically, close-up realistic photo, no on-screen text
 
@@ -32,8 +32,8 @@ headline: MAPEIA | SIMPLIFICA | DEPOIS AUTOMATIZA
 hook: nessa {ordem exata}
 A clean three-step flowchart being drawn by hand on paper, organized and simple, no on-screen text
 
-IMAGEM 5 — "Feito assim, você não"
-headline: VOCÊ NÃO PERDE CONTROLE | VOCÊ GANHA TEMPO
+IMAGEM 5 — "Feito assim, você nêo"
+headline: VOCÊ NêO PERDE CONTROLE | VOCÊ GANHA TEMPO
 hook: pra decidir o que {só você decide}
 A business owner with a calm expression reviewing fewer, clearer priorities on a notepad, warm light, no on-screen text
 

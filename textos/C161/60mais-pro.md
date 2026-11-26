@@ -1,39 +1,39 @@
 Tipo: pro
-Formato escolhido: dor → consequência de não agir → primeiro passo nomeado
+Formato escolhido: dor → consequência de nêo agir → primeiro passo nomeado
 
 ## Ganchos descartados
 1. "Ficar só olhando IA de longe tem um preço." [descartado]
 2. "Enquanto você adia o básico, alguém já entendeu." [vencedor]
-3. "Essa sensação de ficar pra trás não passa sozinha." [descartado]
-4. "O primeiro passo não é ferramenta, é fundamento." [descartado]
+3. "Essa sensaçêo de ficar pra trás nêo passa sozinha." [descartado]
+4. "O primeiro passo nêo é ferramenta, é fundamento." [descartado]
 5. "Adiar o básico custa mais do que aprender ele." [descartado]
-Emoção-gatilho da vencedora: pertencimento ("os que entenderam já estão fazendo")
-Por que venceu: liga direto à dor de Dona Vera (sentir que IA é assunto de gente nova, não dela) sem inventar prazo nem número.
+Emoçêo-gatilho da vencedora: pertencimento ("os que entenderam já estêo fazendo")
+Por que venceu: liga direto à dor de Dona Vera (sentir que IA é assunto de gente nova, nêo dela) sem inventar prazo nem número.
 
 ### FALA
 Enquanto você adia o básico, alguém já entendeu.
 Dona Vera vive isso agora: o neto explicou uma ferramenta de IA em trinta segundos e saiu, achando que já tinha ensinado tudo.
-Se isso continuar, a distância entre quem entende IA e quem só ouve falar aumenta toda semana — e é isso que alimenta sentir que IA é assunto de gente nova, não dela.
-Não é sobre virar especialista da noite pro dia. É sobre parar de adiar o primeiro fundamento.
+Se isso continuar, a distância entre quem entende IA e quem só ouve falar aumenta toda semana — e é isso que alimenta sentir que IA é assunto de gente nova, nêo dela.
+Nêo é sobre virar especialista da noite pro dia. É sobre parar de adiar o primeiro fundamento.
 O primeiro passo de hoje é simples: escolhe uma dúvida real que você tem sobre IA e vai atrás só dessa resposta, sem se perder em mil abas.
 Comenta aqui embaixo qual é essa dúvida que você vai resolver esta semana.
 Quem começa pelo fundamento chega mais longe do que quem só corre atrás de atalho.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Enquanto você adia o básico, alguém já entendeu."
-RETENÇÃO: consequência de adiar o básico, sem prazo inventado
+ATENÇêO (0–2s): "Enquanto você adia o básico, alguém já entendeu."
+RETENÇêO: consequência de adiar o básico, sem prazo inventado
 PROVA: distância crescente entre quem entende e quem só ouve falar
 ENGAJAMENTO: compromisso público — comenta a dúvida que vai resolver
 CTA (fecho): comenta agora o compromisso
 
 ## IMAGENS
 
-IMAGEM 1 — "Enquanto você adia o básico, alguém já entendeu." [pertencimento ("os que entenderam já estão fazendo")]
+IMAGEM 1 — "Enquanto você adia o básico, alguém já entendeu." [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SÓ OLHAR | TEM UM PREÇO
 hook: ninguém te mostra essa {tempo}
 An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cinematic photo, no embedded text
 
-IMAGEM 2 — "Dona Vera vive isso agora" [identificação]
+IMAGEM 2 — "Dona Vera vive isso agora" [identificaçêo]
 headline: UMA CENA REAL
 hook: a {tempo} que falta pesa todo dia
 A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cinematic photo
@@ -43,8 +43,8 @@ headline: A DISTÂNCIA | SÓ AUMENTA
 hook: toda semana sem {tempo} custa mais
 Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cinematic wide shot
 
-IMAGEM 4 — "não é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
-headline: NÃO É VIRAR EXPERT | É NÃO ADIAR
+IMAGEM 4 — "nêo é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
+headline: NêO É VIRAR EXPERT | É NêO ADIAR
 hook: o primeiro passo cabe {tempo}
 A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cinematic composition
 
@@ -65,7 +65,7 @@ A hand writing a short commitment note on paper under warm desk light, rest of r
 
 IMAGEM 8 — "quem começa pelo fundamento chega mais longe" [fecho repetível]
 headline: FUNDAMENTO PRIMEIRO | CHEGA MAIS LONGE
-hook: a {tempo} sólida não se perde
+hook: a {tempo} sólida nêo se perde
 A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot, no embedded text
 
 ## ESTRUTURA

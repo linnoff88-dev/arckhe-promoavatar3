@@ -7,15 +7,15 @@ Formato escolhido: passo a passo curto
 3. "Você para no primeiro rascunho da IA." [descartado]
 4. "Existe um truque simples que ninguém mostra." [descartado]
 5. "A resposta rasa da IA tem uma causa." [vencedor]
-Emoção-gatilho da vencedora: vergonha por não saber / alívio ao descobrir
+Emoçêo-gatilho da vencedora: vergonha por nêo saber / alívio ao descobrir
 Por que venceu: nomeia uma causa concreta sem culpar a pessoa e abre curiosidade legítima pelo passo a passo.
 
 ### FALA
-A resposta rasa da IA tem uma causa: você pede tudo de uma vez só. Primeiro passo, peça só o esqueleto da ideia. Segundo passo, escolha uma parte e peça pra aprofundar só ela. Terceiro passo, peça pra IA apontar o que ainda está fraco. Isso se chama construir em camadas. Pensa agora: qual dessas três camadas você sempre pula? Camada por camada, não tudo de uma vez.
+A resposta rasa da IA tem uma causa: você pede tudo de uma vez só. Primeiro passo, peça só o esqueleto da ideia. Segundo passo, escolha uma parte e peça pra aprofundar só ela. Terceiro passo, peça pra IA apontar o que ainda está fraco. Isso se chama construir em camadas. Pensa agora: qual dessas três camadas você sempre pula? Camada por camada, nêo tudo de uma vez.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "A resposta rasa da IA tem uma causa"
-RETENÇÃO: esqueleto → aprofundar → apontar o fraco
+ATENÇêO (0–2s): "A resposta rasa da IA tem uma causa"
+RETENÇêO: esqueleto → aprofundar → apontar o fraco
 PROVA: construir em camadas muda o resultado
 ENGAJAMENTO: qual camada você sempre pula?
 CTA (fecho): comenta qual camada você pula
@@ -47,7 +47,7 @@ headline: PASSO 3 | ACHE O PONTO FRACO
 hook: aponte o que ainda {falha}
 Close-up of a red pencil circling a flaw on a printed technical drawing, shallow depth of field, studio lighting, photorealistic
 
-IMAGEM 6 — "camada por camada, não tudo de uma vez" [pertencimento]
+IMAGEM 6 — "camada por camada, nêo tudo de uma vez" [pertencimento]
 headline: CAMADA | POR CAMADA
 hook: construir em {camadas} muda tudo
 Macro shot of a potter layering wet clay coils one at a time to build a vessel on a wheel, warm studio light, textured detail, photorealistic craftsmanship

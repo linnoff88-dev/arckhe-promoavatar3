@@ -5,13 +5,13 @@ Formato escolhido: confronto amistoso (binário)
 Enquanto você hesita, outra mulher já resolveu isso.
 Você chega em casa depois de um dia inteiro, ainda com louça pra lavar e criança pra ajudar com o dever — e nem sobra energia pra abrir aplicativo nenhum.
 Só que tem mulher nessa mesma correria perguntando pra IA um currículo melhor, uma resposta em inglês, um contrato que ninguém explicou.
-A diferença não é tempo. É saber pedir a coisa certa.
+A diferença nêo é tempo. É saber pedir a coisa certa.
 Responde 1 ou 2: 1 se você só usa IA pra coisa boba, 2 se já usou pra resolver um problema de verdade.
 Quem sabe perguntar direito sai na frente — o resto continua na mesma correria de sempre.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): ELA JÁ RESOLVEU | ENQUANTO VOCÊ HESITA
-RETENÇÃO (miolo): a mesma correria, resultado diferente — o que muda é a pergunta que você faz
+ATENÇêO (0-2s): ELA JÁ RESOLVEU | ENQUANTO VOCÊ HESITA
+RETENÇêO (miolo): a mesma correria, resultado diferente — o que muda é a pergunta que você faz
 PROVA: currículo escrito do jeito raso de sempre vs. currículo reescrito sabendo pedir certo, lado a lado
 ENGAJAMENTO: Responde 1 ou 2: 1 é só coisa boba, 2 é já resolvi um problema de verdade
 CTA (fecho): responde agora, 1 ou 2
@@ -25,7 +25,7 @@ Split composition: on the left a woman's hand hovering over a phone screen, froz
 
 IMAGEM 2 — "Você chega em casa depois de um dia inteiro"
 headline: FIM DE DIA | AINDA TEM TRABALHO
-hook: o dia não {acabou}, só {mudou} de tarefa
+hook: o dia nêo {acabou}, só {mudou} de tarefa
 A woman in work clothes standing in a dim kitchen doorway, keys still in hand, looking at a sink full of dishes and a child's backpack on the floor, exhaustion visible in posture. Warm evening light through a window, documentary photography style, no text visible anywhere.
 
 IMAGEM 3 — "nem sobra energia pra abrir aplicativo nenhum"
@@ -48,8 +48,8 @@ headline: O CONTRATO | QUE NINGUÉM EXPLICA
 hook: entender antes de {assinar}
 A woman's hands holding a printed document at a kitchen table, magnifying glass resting beside it, worried but focused expression partially visible, warm indoor light, no legible text on the paper, documentary style.
 
-IMAGEM 7 — "A diferença não é tempo. É saber pedir a coisa certa"
-headline: NÃO É TEMPO | É A PERGUNTA CERTA
+IMAGEM 7 — "A diferença nêo é tempo. É saber pedir a coisa certa"
+headline: NêO É TEMPO | É A PERGUNTA CERTA
 hook: {tempo} igual, resultado {diferente}
 Split-screen single frame: same clock on a kitchen wall shown twice, one side blurred and chaotic background, other side calm and organized background, symbolizing same hours different outcome, no text overlays in the scene itself.
 
@@ -64,4 +64,4 @@ hook: quem entende {sai} na frente
 Wide shot of a woman standing confidently in a doorway with morning light streaming in, holding a folder of papers, calm assured posture, warm golden hour tone, no text visible anywhere in frame.
 
 ## ESTRUTURA
-Gatilho emocional: medo de ficar pra trás, sempre auto-dirigido (a pessoa se vê hesitando, não é atacada por outra). Mecanismo de retenção: a lacuna entre "ela já resolveu" e o motivo real (não é tempo, é saber perguntar) só fecha no meio do roteiro. Engajamento: confronto amistoso binário (1 ou 2), que obriga auto-classificação sem constranger.
+Gatilho emocional: medo de ficar pra trás, sempre auto-dirigido (a pessoa se vê hesitando, nêo é atacada por outra). Mecanismo de retençêo: a lacuna entre "ela já resolveu" e o motivo real (nêo é tempo, é saber perguntar) só fecha no meio do roteiro. Engajamento: confronto amistoso binário (1 ou 2), que obriga auto-classificaçêo sem constranger.

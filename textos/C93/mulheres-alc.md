@@ -3,11 +3,11 @@ Formato escolhido: mito vs realidade
 
 ## 5 GANCHOS CANDIDATOS
 1. Ninguém mais quer aprender sobre IA.
-2. O que muda de curso pra IA não é o tema, é a pergunta.
+2. O que muda de curso pra IA nêo é o tema, é a pergunta.
 3. Elogiam quem "entende de IA" e ela nem usou nenhuma.
-4. Aprender sobre IA virou desculpa pra não fazer nada.
+4. Aprender sobre IA virou desculpa pra nêo fazer nada.
 5. A pergunta certa nunca foi "o que é IA".
-(escolhido: nº 1 — motivo: frase seca, contraintuitiva, sem alvo humano, abre a lacuna sem precisar de saudação, e puxa direto pro contraste mito/realidade do resto do texto.)
+(escolhido: nº 1 — motivo: frase seca, contraintuitiva, sem alvo humano, abre a lacuna sem precisar de saudaçêo, e puxa direto pro contraste mito/realidade do resto do texto.)
 
 ### FALA
 Ninguém mais quer aprender sobre IA.
@@ -19,20 +19,20 @@ Como eu consigo um cliente com isso.
 Como eu faço um app sem saber programar.
 Isso muda tudo pra quem só tem tempo de sobra à noite.
 Curso longo vira mais uma coisa empilhada pra depois.
-A pergunta boa não é "o que é IA".
+A pergunta boa nêo é "o que é IA".
 É "o que eu faço com ela agora".
 Qual dessas cinco perguntas já passou pela sua cabeça essa semana?
 Escreve o número aí embaixo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "NINGUÉM MAIS QUER APRENDER SOBRE IA"
-RETENÇÃO (miolo): a pergunta mudou — de "o que é" pra "como eu faço"
+ATENÇêO (0–2s): "NINGUÉM MAIS QUER APRENDER SOBRE IA"
+RETENÇêO (miolo): a pergunta mudou — de "o que é" pra "como eu faço"
 PROVA: 5 perguntas reais, uma listada por vez
 ENGAJAMENTO: qual dessas já passou pela sua cabeça? escreve o número
 CTA (fecho): comenta o número da pergunta que é sua
 
 ## IMAGENS
-IMAGEM 1 — "celular vira ferramenta na mão" [posse]
+IMAGEM 1 — "celular vira ferramenta na mêo" [posse]
 headline: NINGUÉM MAIS QUER | APRENDER SOBRE IA
 hook: a pergunta virou {como eu faço}
 Extreme close-up of a woman's thumb hovering over a glowing phone screen at night, kitchen counter blurred behind her, tension in the frame, no text overlay, cinematic low light.
@@ -73,6 +73,6 @@ hook: escreve o {número}
 Five handwritten numbered sticky notes arranged in a vertical row on a fridge, one being pointed at by a finger, natural kitchen light, notes left blank/illegible.
 
 ## ESTRUTURA
-Abre com a virada seca (ninguém quer aprender, quer fazer) sem qualquer saudação.
+Abre com a virada seca (ninguém quer aprender, quer fazer) sem qualquer saudaçêo.
 Meio lista as 5 perguntas reais em sequência rápida, cada imagem reforça uma.
 Fecha nomeando a pergunta certa e pede o número nos comentários — engajamento numerado e nomeado, falado e escrito.

@@ -1,12 +1,12 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo
 
 ### FALA
-Você virou testador de ferramenta nova toda semana, mas nunca sobra tempo pra construir algo próprio que continue rodando depois. Se continuar só testando, vai continuar dependente de tutorial novo cada vez que uma interface muda — e nunca vai ter um sistema seu pra mostrar. O primeiro passo não é testar mais uma ferramenta. É pegar UM processo pequeno que você já faz manualmente e desenhar como ele viraria um fluxo automatizado, mesmo que só no papel. Escreve aqui embaixo qual processo você vai desenhar esta semana.
+Você virou testador de ferramenta nova toda semana, mas nunca sobra tempo pra construir algo próprio que continue rodando depois. Se continuar só testando, vai continuar dependente de tutorial novo cada vez que uma interface muda — e nunca vai ter um sistema seu pra mostrar. O primeiro passo nêo é testar mais uma ferramenta. É pegar UM processo pequeno que você já faz manualmente e desenhar como ele viraria um fluxo automatizado, mesmo que só no papel. Escreve aqui embaixo qual processo você vai desenhar esta semana.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "SÓ TESTA FERRAMENTA | NOVA TODA SEMANA?"
-RETENÇÃO (miolo): a virada de "dependente de tutorial" pra "desenhar um fluxo próprio" segura até o primeiro passo
+ATENÇêO (0-2s): "SÓ TESTA FERRAMENTA | NOVA TODA SEMANA?"
+RETENÇêO (miolo): a virada de "dependente de tutorial" pra "desenhar um fluxo próprio" segura até o primeiro passo
 PROVA: um processo manual sendo desenhado como fluxo automatizado num papel simples
 ENGAJAMENTO: compromisso público — qual processo vai desenhar
 CTA: "Escreve aqui embaixo o que você vai desenhar"
@@ -29,7 +29,7 @@ A stack of tutorial video thumbnails all showing slightly different app versions
 
 IMAGEM 4 — "nunca vai ter um sistema seu pra mostrar"
 headline: NUNCA TER UM | SISTEMA SEU
-hook: {mostrar} apenas testes feitos não constrói portfólio nenhum
+hook: {mostrar} apenas testes feitos nêo constrói portfólio nenhum
 An empty portfolio folder icon on a desktop beside many scattered tool trial screenshots, symbolic emptiness.
 
 IMAGEM 5 — "pegar UM processo pequeno que já faz manualmente"

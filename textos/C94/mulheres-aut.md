@@ -7,8 +7,8 @@ Formato escolhido: passo a passo curto
 3. "A maioria erra o primeiro passo com IA." [descartado]
 4. "Autonomia de renda começa num teste de três minutos." [descartado]
 5. "Existe um teste de três minutos pra saber se IA te ajuda." [vencedor]
-Emoção-gatilho da vencedora: alívio negado / esperança concreta
-Por que venceu: entrega verdade cedo (existe um teste real e curto), não promete renda garantida, e prepara o passo a passo sem soar venda.
+Emoçêo-gatilho da vencedora: alívio negado / esperança concreta
+Por que venceu: entrega verdade cedo (existe um teste real e curto), nêo promete renda garantida, e prepara o passo a passo sem soar venda.
 
 ### FALA
 Existe um teste de três minutos pra saber se IA te ajuda de verdade.
@@ -16,16 +16,16 @@ Passo um: escolha uma tarefa que você repete toda semana entre a casa e o traba
 Uma resposta de mensagem, um resumo, uma lista de compras organizada.
 Passo dois: descreva essa tarefa pra IA como se explicasse pra alguém novo ajudando você.
 Contexto, o que precisa sair no final, o tom que você usaria.
-Passo três: peça pra ela fazer agora, na sua frente, sem enrolação.
+Passo três: peça pra ela fazer agora, na sua frente, sem enrolaçêo.
 Se o resultado precisar só de um ajuste pequeno, essa tarefa pode sair da sua lista hoje.
-Se precisar refazer do zero, ainda não é essa tarefa, tudo bem.
-O ponto não é aprender tudo sobre IA de uma vez.
+Se precisar refazer do zero, ainda nêo é essa tarefa, tudo bem.
+O ponto nêo é aprender tudo sobre IA de uma vez.
 É achar as tarefas que ela já resolve, uma de cada vez.
 Quem testa uma tarefa por semana, em um mês já tem cinco a menos na cabeça.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "TESTE DE 3 MINUTOS: A IA TE AJUDA?"
-RETENÇÃO: três passos, um resultado real no fim
+ATENÇêO (0–2s): "TESTE DE 3 MINUTOS: A IA TE AJUDA?"
+RETENÇêO: três passos, um resultado real no fim
 PROVA: tarefa repetida sai da lista se o ajuste for pequeno
 ENGAJAMENTO: qual tarefa repetida você vai testar essa semana?
 CTA (fecho): compartilha com quem também vive na correria
@@ -56,8 +56,8 @@ headline: SÓ UM AJUSTE PEQUENO? | ESSA TAREFA SAI HOJE
 hook: risca e {resolve}
 A hand making a small pen correction on a printed page next to a laptop, warm light, shallow focus, no readable text.
 
-IMAGEM 6 — "tarefa não resolvida deixada de lado" [realismo sem frustração]
-headline: PRECISOU REFAZER? | AINDA NÃO É ESSA
+IMAGEM 6 — "tarefa nêo resolvida deixada de lado" [realismo sem frustraçêo]
+headline: PRECISOU REFAZER? | AINDA NêO É ESSA
 hook: tudo bem, {tenta outra}
 A single task card set gently aside on a table while other cards remain in a neat stack, soft natural light, no text on the cards.
 

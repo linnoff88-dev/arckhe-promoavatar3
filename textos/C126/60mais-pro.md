@@ -1,15 +1,15 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: consequência inesperada
 
 ### FALA
 
-Aposentadoria que não fecha a conta vai ficar mais comum, não menos.
+Aposentadoria que nêo fecha a conta vai ficar mais comum, nêo menos.
 
-Porque o mesmo motivo que hoje deixa uma tarefa cara barata — uma pessoa fazendo em minutos o que era equipe e dias — está prestes a baratear trabalho físico também, com robô entrando em fábrica, em serviço, em tudo que hoje ainda depende de mão de gente.
+Porque o mesmo motivo que hoje deixa uma tarefa cara barata — uma pessoa fazendo em minutos o que era equipe e dias — está prestes a baratear trabalho físico também, com robô entrando em fábrica, em serviço, em tudo que hoje ainda depende de mêo de gente.
 
-Quando um robô aprende uma tarefa, ela se copia pra milhares de robôs de uma vez. Quando você aprende algo, fica só com você — a não ser que você registre isso em algum lugar.
+Quando um robô aprende uma tarefa, ela se copia pra milhares de robôs de uma vez. Quando você aprende algo, fica só com você — a nêo ser que você registre isso em algum lugar.
 
-Se você não nomear agora o que só você sabe fazer com a sua experiência, esse conhecimento se perde quando você parar, e ninguém mais acessa ele.
+Se você nêo nomear agora o que só você sabe fazer com a sua experiência, esse conhecimento se perde quando você parar, e ninguém mais acessa ele.
 
 Hoje mesmo, escreve num papel três coisas que você sabe decidir bem, fruto só da sua vivência, que nenhum curso ensina em uma semana.
 
@@ -17,16 +17,16 @@ Comenta aqui embaixo: "vou escrever" — e marca alguém que também devia fazer
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "APOSENTADORIA QUE NÃO FECHA VAI FICAR MAIS COMUM".
-RETENÇÃO (miolo): "trabalho fica barato" com seta subindo sobre robô entrando em cena.
-PROVA: comparação equipe/dias vs pessoa/minutos, depois robô replicando em várias telas.
+ATENÇêO (0–2s): "APOSENTADORIA QUE NêO FECHA VAI FICAR MAIS COMUM".
+RETENÇêO (miolo): "trabalho fica barato" com seta subindo sobre robô entrando em cena.
+PROVA: comparaçêo equipe/dias vs pessoa/minutos, depois robô replicando em várias telas.
 ENGAJAMENTO: "comenta VOU ESCREVER e marca alguém".
-CTA (fecho): compromisso público — sem venda, sem produto, só a ação nomeada.
+CTA (fecho): compromisso público — sem venda, sem produto, só a açêo nomeada.
 
 ### IMAGENS
 
-IMAGEM 1 — "aposentadoria que não fecha a conta" [ATENÇÃO]
-headline: A CONTA QUE | NÃO VAI FECHAR
+IMAGEM 1 — "aposentadoria que nêo fecha a conta" [ATENÇêO]
+headline: A CONTA QUE | NêO VAI FECHAR
 hook: o motivo por trás da {aposentadoria} apertada está prestes a piorar.
 A worn wallet with a few coins spilling out on a kitchen table, dim warm light, no text.
 
@@ -35,7 +35,7 @@ headline: DE EQUIPE E DIAS | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {dias} cabe agora num intervalo curto.
 Split image: a crowded meeting table fading into a single glowing laptop, cinematic transition, no text.
 
-IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇÃO]
+IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO SERVIÇO
 hook: depois da mente barata, vem o {corpo} barato entrando em cena.
 Rows of identical robotic arms performing the same task on a factory line, industrial lighting, no text.
@@ -62,4 +62,4 @@ A chalkboard with the words "VOU ESCREVER" being written by a hand, chalk dust, 
 
 ## ESTRUTURA
 
-Formato: consequência inesperada com direção concreta. Emoção: urgência sóbria (registrar antes de perder). Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o que não se registra, se perde quando você parar".
+Formato: consequência inesperada com direçêo concreta. Emoçêo: urgência sóbria (registrar antes de perder). Engajamento: compromisso público (comentar + marcar alguém). Fecho repetível: "o que nêo se registra, se perde quando você parar".

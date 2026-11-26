@@ -6,7 +6,7 @@ Um robô vai fazer o trabalho de casa por 1 dólar a hora. E ninguém tá faland
 
 O Tesla Optimus foi pensado pra fábrica primeiro. Mas o plano é chegar dentro de casa.
 
-Pensa: máquina que não cansa, não reclama, trabalha o dia inteiro nas tarefas repetitivas.
+Pensa: máquina que nêo cansa, nêo reclama, trabalha o dia inteiro nas tarefas repetitivas.
 
 Isso devia liberar tempo. Só que também é o mesmo tipo de tarefa que sustenta muitos empregos hoje — e boa parte é ocupada por mulher.
 
@@ -14,13 +14,13 @@ E tem uma coisa que acelera tudo: um robô aprende uma tarefa e todos os outros 
 
 Enquanto isso, quem já carrega duas jornadas segue sem tempo nem pra acompanhar o que tá mudando.
 
-Comenta aqui: se essa tecnologia chegasse na sua casa amanhã, ela ia liberar seu tempo ou tirar seu espaço?
+Comenta aqui: se essa tecnologia chegasse na sua casa amanhê, ela ia liberar seu tempo ou tirar seu espaço?
 
 Porque entender essa mudança antes é uma forma de proteger sua própria autonomia.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): O ROBÔ VAI ENTRAR EM CASA
-RETENÇÃO (miolo): a mesma tarefa que libera tempo é a que sustenta empregos hoje
+ATENÇêO (0–2s): O ROBÔ VAI ENTRAR EM CASA
+RETENÇêO (miolo): a mesma tarefa que libera tempo é a que sustenta empregos hoje
 PROVA: 1 dólar/hora + frota que aprende junto, dentro de casa
 ENGAJAMENTO: comenta se isso liberaria seu tempo ou tiraria seu espaço
 CTA (fecho): comenta sua resposta agora
@@ -36,8 +36,8 @@ headline: COMEÇOU | NA FÁBRICA
 hook: o plano sempre foi ir {mais longe}
 A robot on a factory line in the background, faintly overlapping with a blurred image of a home hallway in the foreground, transition concept, photorealistic
 
-IMAGEM 3 — "máquina que não cansa, não reclama"
-headline: NÃO CANSA | NÃO RECLAMA
+IMAGEM 3 — "máquina que nêo cansa, nêo reclama"
+headline: NêO CANSA | NêO RECLAMA
 hook: trabalha o dia inteiro sem {parar}
 Close-up of robotic hands folding a towel with mechanical precision, late evening light through a window, quiet domestic scene, photorealistic
 
@@ -53,7 +53,7 @@ Several identical humanoid robots in a row inside a bright facility, each with a
 
 IMAGEM 6 — "quem carrega duas jornadas segue sem tempo"
 headline: DUAS JORNADAS | SEM TEMPO PRA VER ISSO
-hook: enquanto a frota evolui, o dia {não estica}
+hook: enquanto a frota evolui, o dia {nêo estica}
 A cluttered kitchen counter at night with an open laptop showing a paused video, a mug going cold beside it, symbolic of no time left, photorealistic
 
 IMAGEM 7 — "liberar tempo ou tirar espaço"
@@ -68,8 +68,8 @@ A blank notebook page on a kitchen table beside a cup of coffee, natural morning
 
 ## ESTRUTURA
 - Ideia escolhida do assunto: o trabalho doméstico/repetitivo que o robô promete assumir é o mesmo tipo de trabalho que hoje sustenta empregos majoritariamente femininos.
-- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Um robô vai fazer o trabalho de casa por 1 dólar a hora." (venceu — concreta, usa o dado do assunto, cria tensão imediata sobre quem faz esse trabalho hoje); 2) "Você já pensou em um robô lavando sua roupa?" (descartada — "você já pensou" é proibido); 3) "O futuro da casa não é o que você imagina." (descartada — vago); 4) "Tem um robô que quer seu lugar em casa." (descartada — soa acusatório sem necessidade, menos preciso); 5) "1 dólar a hora: é isso que vale o trabalho de casa agora." (descartada — mais fraca, menos gancho narrativo).
+- As 5 primeiras frases candidatas e por que a escolhida venceu: 1) "Um robô vai fazer o trabalho de casa por 1 dólar a hora." (venceu — concreta, usa o dado do assunto, cria tensêo imediata sobre quem faz esse trabalho hoje); 2) "Você já pensou em um robô lavando sua roupa?" (descartada — "você já pensou" é proibido); 3) "O futuro da casa nêo é o que você imagina." (descartada — vago); 4) "Tem um robô que quer seu lugar em casa." (descartada — soa acusatório sem necessidade, menos preciso); 5) "1 dólar a hora: é isso que vale o trabalho de casa agora." (descartada — mais fraca, menos gancho narrativo).
 - Gatilho emocional usado: perda do que já é seu (o espaço/trabalho que sustenta autonomia).
-- Retenção: entrega o fato real logo (robô pensado pra fábrica, indo pra casa) e nomeia o desconforto (mesma tarefa que sustenta empregos de mulher) antes da pergunta final.
-- Engajamento: auto-classificação (liberaria tempo ou tiraria espaço).
+- Retençêo: entrega o fato real logo (robô pensado pra fábrica, indo pra casa) e nomeia o desconforto (mesma tarefa que sustenta empregos de mulher) antes da pergunta final.
+- Engajamento: auto-classificaçêo (liberaria tempo ou tiraria espaço).
 - Formato do tipo: consequência inesperada.

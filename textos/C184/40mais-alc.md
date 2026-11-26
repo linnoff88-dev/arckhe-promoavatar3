@@ -2,45 +2,45 @@ Tipo: alc
 Formato escolhido: consequência inesperada
 
 ### FALA
-O mais novo tem a mesma IA. Não tem o que você sabe.
+O mais novo tem a mesma IA. Nêo tem o que você sabe.
 
 Te trataram como custo. Como se a novidade tivesse passado por cima dos seus anos.
 
-Só que a IA é igual pra todo mundo. O mesmo modelo, na mesma versão. O que faz ela ser boa num trabalho é quem ensina: o que é certo ali, que erro não pode, como se faz direito.
+Só que a IA é igual pra todo mundo. O mesmo modelo, na mesma versêo. O que faz ela ser boa num trabalho é quem ensina: o que é certo ali, que erro nêo pode, como se faz direito.
 
-Isso não se baixa. Se aprende em anos. E você já tem.
+Isso nêo se baixa. Se aprende em anos. E você já tem.
 
 Quem cultiva a IA com o que sabe transforma experiência em regra, exemplo, critério.
 
-A IA pode ser igual à de todo mundo. O jardim, não. E o seu já tem raiz.
+A IA pode ser igual à de todo mundo. O jardim, nêo. E o seu já tem raiz.
 
 Marca alguém de quarenta e poucos que precisa ouvir isto hoje.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "ELE TEM A MESMA IA. NÃO O QUE VOCÊ SABE"
-RETENÇÃO (miolo): tratado como custo → a IA é igual pra todos → o que a faz boa é quem ensina
+ATENÇêO (0–2s): "ELE TEM A MESMA IA. NêO O QUE VOCÊ SABE"
+RETENÇêO (miolo): tratado como custo → a IA é igual pra todos → o que a faz boa é quem ensina
 PROVA: experiência virando regras e exemplos que a IA segue
 ENGAJAMENTO: "marca alguém que precisa ouvir isto"
 CTA (fecho): "marca alguém"
 
 ## IMAGENS
-IMAGEM 1 — "o mais novo tem a" [tensão]
-headline: A MESMA IA | NÃO O QUE VOCÊ SABE
-hook: a diferença que o {mercado} não viu
+IMAGEM 1 — "o mais novo tem a" [tensêo]
+headline: A MESMA IA | NêO O QUE VOCÊ SABE
+hook: a diferença que o {mercado} nêo viu
 an experienced worker's hands with visible calluses holding a new tablet next to a young worker's smooth hands holding the same model, photographic, no text, no lettering
 
 IMAGEM 2 — "te trataram como custo. como"
 headline: TRATADO | COMO CUSTO
-hook: como se os seus anos {não} contassem
+hook: como se os seus anos {nêo} contassem
 a framed service certificate lying face down in a cardboard box of personal desk items, photographic, no text, no lettering
 
 IMAGEM 3 — "só que a ia é" [virada]
-headline: A IA É IGUAL | QUEM ENSINA NÃO
+headline: A IA É IGUAL | QUEM ENSINA NêO
 hook: o certo, o erro, o {jeito} de fazer
 a master craftsman guiding an apprentice's hand on a woodworking tool, photographic, no text, no lettering
 
-IMAGEM 4 — "isso não se baixa. se"
-headline: NÃO SE BAIXA | SE APRENDE EM ANOS
+IMAGEM 4 — "isso nêo se baixa. se"
+headline: NêO SE BAIXA | SE APRENDE EM ANOS
 hook: e você {já} tem
 a well-worn leather notebook full of handwritten know-how, pages dog-eared, photographic, no text, no lettering
 
@@ -55,4 +55,4 @@ hook: marca quem precisa {ouvir} isto hoje
 the thick old roots of a tree visible above the soil with fresh new shoots growing from them, photographic, no text, no lettering
 
 ## ESTRUTURA
-Consequência inesperada: gancho de orgulho ferido (auto-dirigido) → dor de ser custo → virada (quem ensina) → experiência como matéria do cultivo → frase-tese → marcação com motivo.
+Consequência inesperada: gancho de orgulho ferido (auto-dirigido) → dor de ser custo → virada (quem ensina) → experiência como matéria do cultivo → frase-tese → marcaçêo com motivo.

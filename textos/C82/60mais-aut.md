@@ -8,8 +8,8 @@ Existe um jeito de resolver isso: um sistema que aprende sozinho o que cada ferr
 Salva esse vídeo. Da próxima vez que for pedir algo pra uma IA, pergunte: essa é a ferramenta certa pra isso, ou é só a que eu já conheço?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): você usa só uma IA pra tudo?
-RETENÇÃO (miolo): cada modelo é bom numa coisa diferente
+ATENÇêO (0-2s): você usa só uma IA pra tudo?
+RETENÇêO (miolo): cada modelo é bom numa coisa diferente
 PROVA: tela comparando três resultados diferentes pro mesmo pedido, cada um de uma ferramenta
 ENGAJAMENTO: pergunte se é a ferramenta certa ou só a que você já conhece
 CTA (fecho): salva esse vídeo
@@ -41,4 +41,4 @@ hook: pergunte antes de {escolher}
 A signpost at a quiet crossroads with two paths, one worn smooth from overuse, the other barely touched, soft evening light, no text on the sign
 
 ## ESTRUTURA
-Gancho por confronto amistoso (usar só uma IA) sustenta autoridade demonstrada via metáfora da panela/ferramentas, sem jargão técnico. Prova visual comparando resultados. Engajamento por compromisso público de perguntar antes de agir, fecho entrega princípio repetível ligado ao gancho.
+Gancho por confronto amistoso (usar só uma IA) sustenta autoridade demonstrada via metáfora da panela/ferramentas, sem jargêo técnico. Prova visual comparando resultados. Engajamento por compromisso público de perguntar antes de agir, fecho entrega princípio repetível ligado ao gancho.

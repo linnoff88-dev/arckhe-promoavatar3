@@ -1,20 +1,20 @@
 Tipo: aut
-Formato escolhido: ensino direto de um padrão de três passos, prova visual segmento a segmento
+Formato escolhido: ensino direto de um padrêo de três passos, prova visual segmento a segmento
 
 ### FALA
-Um sistema de agentes tem só três peças. Presta atenção que isso muda como você pensa currículo, vaga, tudo: primeiro, um agente que recebe a tarefa e entende o que precisa ser feito. Segundo, um agente que executa essa parte, sem você escrever código, só ligando blocos na tela, como quem monta um quebra-cabeça. Terceiro, um agente que confere se o resultado ficou certo antes de entregar. É isso, receber, executar, conferir — o mesmo padrão que você usa pra resolver qualquer problema, só que agora automatizado. Testa esse padrão com uma tarefa boba primeiro: pedir pra montar uma lista, por exemplo. Salva esse vídeo antes de esquecer os três nomes: recebe, executa, confere.
+Um sistema de agentes tem só três peças. Presta atençêo que isso muda como você pensa currículo, vaga, tudo: primeiro, um agente que recebe a tarefa e entende o que precisa ser feito. Segundo, um agente que executa essa parte, sem você escrever código, só ligando blocos na tela, como quem monta um quebra-cabeça. Terceiro, um agente que confere se o resultado ficou certo antes de entregar. É isso, receber, executar, conferir — o mesmo padrêo que você usa pra resolver qualquer problema, só que agora automatizado. Testa esse padrêo com uma tarefa boba primeiro: pedir pra montar uma lista, por exemplo. Salva esse vídeo antes de esquecer os três nomes: recebe, executa, confere.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): Um sistema de agentes tem só três peças
-RETENÇÃO (miolo): recebe, executa, confere — montado na tela sem escrever código
+ATENÇêO (0-2s): Um sistema de agentes tem só três peças
+RETENÇêO (miolo): recebe, executa, confere — montado na tela sem escrever código
 PROVA: blocos se conectando na tela ao vivo, um por vez
-ENGAJAMENTO: testa esse padrão com uma tarefa boba primeiro
+ENGAJAMENTO: testa esse padrêo com uma tarefa boba primeiro
 CTA (fecho): salva esse vídeo antes de esquecer
 
 ## IMAGENS
 IMAGEM 1 — "Um sistema de agentes tem" [curiosidade]
 headline: SÓ TRÊS | PEÇAS
-hook: o {padrão} que ninguém te mostrou
+hook: o {padrêo} que ninguém te mostrou
 Minimalist computer screen showing three simple connected shapes on a clean workspace, soft light, no text, no screens.
 
 IMAGEM 2 — "primeiro um agente que recebe" [prova]
@@ -34,10 +34,10 @@ Screen with a checklist-style block glowing, satisfied expression reflected fain
 
 IMAGEM 5 — "é isso receber executar conferir" [alívio]
 headline: RECEBE EXECUTA | CONFERE
-hook: o mesmo {padrão} de resolver qualquer problema
+hook: o mesmo {padrêo} de resolver qualquer problema
 Person leaning back from a desk, relaxed, small smile, three connected shapes visible on a screen in the background, no text, no screens.
 
-IMAGEM 6 — "testa esse padrão com uma" [convite]
+IMAGEM 6 — "testa esse padrêo com uma" [convite]
 headline: TESTA HOJE | COM ALGO SIMPLES
 hook: uma {lista} boba já serve de teste
 Hands typing a short simple request into a screen, casual home desk setting, natural light, no text, no screens.
@@ -48,4 +48,4 @@ hook: {recebe} executa confere, guarda isso
 Close-up of a smartphone screen showing a save or bookmark icon being tapped, no text, no screens.
 
 ## ESTRUTURA
-Ensino em três passos nomeados (recebe, executa, confere); autoridade demonstrada por prova visual repetida bloco a bloco, nunca declarada; retenção por padrão repetível aplicável a qualquer problema; fecho reconecta o gancho "três peças" com os três nomes; CTA de salvar.
+Ensino em três passos nomeados (recebe, executa, confere); autoridade demonstrada por prova visual repetida bloco a bloco, nunca declarada; retençêo por padrêo repetível aplicável a qualquer problema; fecho reconecta o gancho "três peças" com os três nomes; CTA de salvar.

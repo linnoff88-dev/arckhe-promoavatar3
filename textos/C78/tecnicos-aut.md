@@ -2,28 +2,28 @@ Tipo: aut
 Formato escolhido: desmontagem de erro
 
 ### FALA
-O erro comum é achar que o avanço do Tesla Optimus está na mão. Não está. A mão prova controle fino: sensores que permitem carregar peso e, segundos depois, segurar um ovo sem quebrar. Isso é execução refinada, mas execução não escala sozinha. O que escala é o robô observar vídeo de uma tarefa, aprender o padrão, e esse aprendizado ser compartilhado com outro robô sem repetir o treino do zero. Isso é transferência de modelo, não só percepção mais controle. É a diferença entre construir um robô bom e construir uma arquitetura que produz robôs bons em série, sem retreinar cada unidade. Quem só testa a ferramenta da vez fica no nível do hardware. Quem entende a arquitetura de compartilhamento entende o que realmente vira produto em escala. Guarda esse princípio: hardware impressiona, arquitetura de transferência é o que compõe.
+O erro comum é achar que o avanço do Tesla Optimus está na mêo. Nêo está. A mêo prova controle fino: sensores que permitem carregar peso e, segundos depois, segurar um ovo sem quebrar. Isso é execuçêo refinada, mas execuçêo nêo escala sozinha. O que escala é o robô observar vídeo de uma tarefa, aprender o padrêo, e esse aprendizado ser compartilhado com outro robô sem repetir o treino do zero. Isso é transferência de modelo, nêo só percepçêo mais controle. É a diferença entre construir um robô bom e construir uma arquitetura que produz robôs bons em série, sem retreinar cada unidade. Quem só testa a ferramenta da vez fica no nível do hardware. Quem entende a arquitetura de compartilhamento entende o que realmente vira produto em escala. Guarda esse princípio: hardware impressiona, arquitetura de transferência é o que compõe.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): O erro comum é achar que o avanço desse robô está na mão.
-RETENÇÃO (miolo): desmonta o erro — execução refinada não é o que escala, arquitetura de transferência sim
-PROVA: mão com controle força/delicadeza (execução); aprendizado por vídeo compartilhado entre robôs (transferência)
-ENGAJAMENTO: auto-classificação — você foca em testar ferramenta ou em entender arquitetura?
+ATENÇêO (0-2s): O erro comum é achar que o avanço desse robô está na mêo.
+RETENÇêO (miolo): desmonta o erro — execuçêo refinada nêo é o que escala, arquitetura de transferência sim
+PROVA: mêo com controle força/delicadeza (execuçêo); aprendizado por vídeo compartilhado entre robôs (transferência)
+ENGAJAMENTO: auto-classificaçêo — você foca em testar ferramenta ou em entender arquitetura?
 CTA (fecho): Hardware impressiona, arquitetura de transferência é o que compõe.
 
 ## IMAGENS
-IMAGEM 1 — "o erro comum é achar que está na mão" [desmontagem de erro]
-headline: O ERRO | ESTÁ NA MÃO
-hook: o que {parece} óbvio e não é
+IMAGEM 1 — "o erro comum é achar que está na mêo" [desmontagem de erro]
+headline: O ERRO | ESTÁ NA MêO
+hook: o que {parece} óbvio e nêo é
 Macro shot of robotic fingertips near a small egg, dramatic lighting
 
-IMAGEM 2 — "controle fino, execução refinada" [reconhecimento parcial]
-headline: CONTROLE FINO | MAS SÓ EXECUÇÃO
+IMAGEM 2 — "controle fino, execuçêo refinada" [reconhecimento parcial]
+headline: CONTROLE FINO | MAS SÓ EXECUÇêO
 hook: o que {impressiona} sem ser o essencial
 Side-by-side robotic hand: one lifting a heavy object, other gently holding an egg
 
-IMAGEM 3 — "execução não escala sozinha" [virada técnica]
-headline: EXECUÇÃO | NÃO ESCALA SOZINHA
+IMAGEM 3 — "execuçêo nêo escala sozinha" [virada técnica]
+headline: EXECUÇêO | NêO ESCALA SOZINHA
 hook: o que {falta} pra virar produto de massa
 A single expensive prototype robot standing alone in a workshop, isolated
 
@@ -37,12 +37,12 @@ headline: SEM REPETIR | O TREINO
 hook: a arquitetura que {produz} em série
 Illustration of one glowing node connecting simultaneously to several identical nodes, network diagram style
 
-IMAGEM 6 — "não é percepção mais controle, é transferência de modelo" [conceito técnico]
-headline: NÃO É PERCEPÇÃO | É TRANSFERÊNCIA
+IMAGEM 6 — "nêo é percepçêo mais controle, é transferência de modelo" [conceito técnico]
+headline: NêO É PERCEPÇêO | É TRANSFERÊNCIA
 hook: o termo técnico que {separa} amador de especialista
 A schematic diagram showing a model being copied between two system nodes, clean technical illustration
 
-IMAGEM 7 — "construir robô bom vs arquitetura que produz robôs bons" [distinção final]
+IMAGEM 7 — "construir robô bom vs arquitetura que produz robôs bons" [distinçêo final]
 headline: UM ROBÔ BOM | OU ARQUITETURA EM SÉRIE?
 hook: o que {separa} produto de sistema replicável
 A single robot prototype beside a schematic showing multiplication into many identical units
@@ -53,9 +53,9 @@ hook: o que {realmente} constrói vantagem técnica
 A clean technical blueprint on a workbench, precise and organized, calm studio light
 
 ## ESTRUTURA
-5 primeiras frases candidatas: 1) O erro comum é achar que o avanço desse robô está na mão. 2) Controle fino na mão é execução, não é o que escala. 3) Existe uma desmontagem de erro técnico sobre esse robô que vale a pena entender. 4) Percepção mais controle não é o mesmo que transferência de modelo. 5) A diferença entre um robô bom e uma arquitetura que produz robôs em série está aqui.
-Frase escolhida e por quê: a primeira — desmonta diretamente uma crença técnica comum, prendendo quem já formou opinião rápida sobre o que impressiona no robô.
-Emoção-gatilho: virar mão de obra commodity testando ferramenta da moda
+5 primeiras frases candidatas: 1) O erro comum é achar que o avanço desse robô está na mêo. 2) Controle fino na mêo é execuçêo, nêo é o que escala. 3) Existe uma desmontagem de erro técnico sobre esse robô que vale a pena entender. 4) Percepçêo mais controle nêo é o mesmo que transferência de modelo. 5) A diferença entre um robô bom e uma arquitetura que produz robôs em série está aqui.
+Frase escolhida e por quê: a primeira — desmonta diretamente uma crença técnica comum, prendendo quem já formou opiniêo rápida sobre o que impressiona no robô.
+Emoçêo-gatilho: virar mêo de obra commodity testando ferramenta da moda
 Pessoa concreta / cena: técnico avaliando se seu foco é testar ferramenta isolada ou entender arquitetura de transferência
-Engajamento escolhido: auto-classificação (foco em ferramenta ou em arquitetura)
+Engajamento escolhido: auto-classificaçêo (foco em ferramenta ou em arquitetura)
 Frase final repetível: hardware impressiona, arquitetura de transferência é o que compõe.

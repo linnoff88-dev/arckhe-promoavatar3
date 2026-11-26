@@ -1,39 +1,39 @@
 Tipo: pro
-Formato escolhido: dor → consequência de não agir → primeiro passo nomeado
+Formato escolhido: dor → consequência de nêo agir → primeiro passo nomeado
 
 ## Ganchos descartados
 1. "Ficar só usando IA de longe tem um preço." [descartado]
 2. "Enquanto você só usa, alguém já está gerenciando." [vencedor]
-3. "Essa sensação de estar atrás do novo gestor não passa sozinha." [descartado]
-4. "O primeiro passo não é ferramenta nova, é papel novo." [descartado]
+3. "Essa sensaçêo de estar atrás do novo gestor nêo passa sozinha." [descartado]
+4. "O primeiro passo nêo é ferramenta nova, é papel novo." [descartado]
 5. "Adiar aprender a gerenciar IA custa mais do que aprender." [descartado]
-Emoção-gatilho da vencedora: pertencimento ("os que entenderam já estão fazendo")
-Por que venceu: liga direto à dor de Dona Vera (achar que gerir algo com IA é assunto de gente nova, não de quem já geriu gente a vida toda) sem inventar prazo nem número.
+Emoçêo-gatilho da vencedora: pertencimento ("os que entenderam já estêo fazendo")
+Por que venceu: liga direto à dor de Dona Vera (achar que gerir algo com IA é assunto de gente nova, nêo de quem já geriu gente a vida toda) sem inventar prazo nem número.
 
 ### FALA
 Enquanto você só usa, alguém já está gerenciando.
 Dona Vera vive isso agora: o neto comentou que hoje 'gerente também gerencia robô', e ela ficou sem saber se aquilo valia pra ela.
-Se isso continuar, a distância entre quem só usa IA e quem já gerencia um time com ela aumenta toda semana — e é isso que alimenta achar que gerir algo com IA é assunto de gente nova, não de quem já geriu gente a vida toda.
-Não é sobre virar especialista da noite pro dia. É sobre parar de adiar o primeiro passo de pensar como gestor, não como usuário.
+Se isso continuar, a distância entre quem só usa IA e quem já gerencia um time com ela aumenta toda semana — e é isso que alimenta achar que gerir algo com IA é assunto de gente nova, nêo de quem já geriu gente a vida toda.
+Nêo é sobre virar especialista da noite pro dia. É sobre parar de adiar o primeiro passo de pensar como gestor, nêo como usuário.
 O primeiro passo de hoje é simples: escolhe uma tarefa que você repete toda semana e pergunta: eu estou usando IA nela, ou estou gerenciando ela pra fazer isso por mim?
 Comenta aqui embaixo qual tarefa você vai repensar essa semana.
 Quem começa a pensar como gestor chega mais longe do que quem só aprende mais um atalho.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Enquanto você só usa, alguém já está gerenciando."
-RETENÇÃO: consequência de adiar o papel de gestor, sem prazo inventado
+ATENÇêO (0–2s): "Enquanto você só usa, alguém já está gerenciando."
+RETENÇêO: consequência de adiar o papel de gestor, sem prazo inventado
 PROVA: a distância crescente entre quem usa e quem gerencia
 ENGAJAMENTO: compromisso público — comenta a tarefa que vai repensar
 CTA (fecho): comenta agora o compromisso
 
 ## IMAGENS
 
-IMAGEM 1 — "Enquanto você só usa, alguém já está gerenciando." [pertencimento ("os que entenderam já estão fazendo")]
+IMAGEM 1 — "Enquanto você só usa, alguém já está gerenciando." [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SÓ USAR | TEM UM PREÇO
 hook: ninguém te mostra essa {experiência}
 An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cinematic photo, no embedded text
 
-IMAGEM 2 — "Dona Vera vive isso agora" [identificação]
+IMAGEM 2 — "Dona Vera vive isso agora" [identificaçêo]
 headline: UMA CENA REAL
 hook: a {experiência} que falta pesa todo dia
 A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cinematic photo
@@ -43,8 +43,8 @@ headline: A DISTÂNCIA | SÓ AUMENTA
 hook: toda semana sem {experiência} custa mais
 Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cinematic wide shot
 
-IMAGEM 4 — "não é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
-headline: NÃO É VIRAR EXPERT | É NÃO ADIAR
+IMAGEM 4 — "nêo é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
+headline: NêO É VIRAR EXPERT | É NêO ADIAR
 hook: o primeiro passo cabe {experiência}
 A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cinematic composition
 
@@ -65,7 +65,7 @@ A hand writing a short commitment note on paper under warm desk light, rest of r
 
 IMAGEM 8 — "pensar como gestor chega mais longe" [fecho repetível]
 headline: PENSAR COMO GESTOR | CHEGA MAIS LONGE
-hook: a {experiência} sólida não se perde
+hook: a {experiência} sólida nêo se perde
 A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot, no embedded text
 
 ## ESTRUTURA

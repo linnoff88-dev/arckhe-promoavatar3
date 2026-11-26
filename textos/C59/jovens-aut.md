@@ -2,12 +2,12 @@ Tipo: autoridade
 Formato escolhido: passo a passo curto
 
 ### FALA
-Se você quer entrar numa profissão sem ter experiência nenhuma nela, existe um jeito prático de construir isso antes mesmo do primeiro emprego. Escolhe uma pessoa que já trabalha na área que te interessa — um tio, um vizinho, alguém que você segue nas redes. Pergunta uma coisa só: qual tarefa do dia dela consome mais tempo e é mais chata de fazer. Anota o processo dela, passo a passo, do jeito que ela faz hoje. Isso vira o material bruto pra pensar, com ajuda de IA, um jeito mais rápido de fazer a mesma coisa. Você não precisa saber programar pra isso — precisa saber ouvir o processo direito. Quem chega numa entrevista com um problema real mapeado entra na frente de quem só chega com diploma.
+Se você quer entrar numa profissêo sem ter experiência nenhuma nela, existe um jeito prático de construir isso antes mesmo do primeiro emprego. Escolhe uma pessoa que já trabalha na área que te interessa — um tio, um vizinho, alguém que você segue nas redes. Pergunta uma coisa só: qual tarefa do dia dela consome mais tempo e é mais chata de fazer. Anota o processo dela, passo a passo, do jeito que ela faz hoje. Isso vira o material bruto pra pensar, com ajuda de IA, um jeito mais rápido de fazer a mesma coisa. Você nêo precisa saber programar pra isso — precisa saber ouvir o processo direito. Quem chega numa entrevista com um problema real mapeado entra na frente de quem só chega com diploma.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Existe um jeito de construir experiência antes do primeiro emprego.
-RETENÇÃO (miolo): escolha alguém da área, mapeie a tarefa mais chata do processo dela
-PROVA: o processo mapeado vira material pra pensar uma solução com IA
+ATENÇêO (0–2s): Existe um jeito de construir experiência antes do primeiro emprego.
+RETENÇêO (miolo): escolha alguém da área, mapeie a tarefa mais chata do processo dela
+PROVA: o processo mapeado vira material pra pensar uma soluçêo com IA
 ENGAJAMENTO: quem chega com problema mapeado entra na frente de quem só tem diploma
 CTA (fecho): Salva esse vídeo e escolhe quem você vai entrevistar essa semana.
 
@@ -33,12 +33,12 @@ hook: o detalhe é {a base}
 A hand drawing a simple numbered flowchart on paper, close up, focused light
 
 IMAGEM 5 — "vira material bruto pra pensar" [prova]
-headline: VIRA MATERIAL | PRA PENSAR A SOLUÇÃO
+headline: VIRA MATERIAL | PRA PENSAR A SOLUÇêO
 hook: o mapa que {sustenta} tudo
 Raw wooden planks stacked neatly before being assembled, workshop light
 
-IMAGEM 6 — "não precisa saber programar" [alívio]
-headline: NÃO PRECISA | SABER PROGRAMAR
+IMAGEM 6 — "nêo precisa saber programar" [alívio]
+headline: NêO PRECISA | SABER PROGRAMAR
 hook: precisa saber {ouvir certo}
 A person leaning in slightly to listen, attentive posture, no face emphasized, warm light
 
@@ -53,4 +53,4 @@ hook: o primeiro caso {está por perto}
 A bookmark placed in an open notebook at a specific page, close up reading light
 
 ## ESTRUTURA
-Passo a passo curto: autoridade construída ensinando como mapear a tarefa mais custosa do processo de alguém já empregado, transformando isso em portfólio antes do primeiro emprego. Fecha em princípio memorável e CTA de salvar — diferente do -alc (provocação sem ensinar o passo) e do -pro (nomeia curso como caminho formal pra quem já viu o princípio funcionar).
+Passo a passo curto: autoridade construída ensinando como mapear a tarefa mais custosa do processo de alguém já empregado, transformando isso em portfólio antes do primeiro emprego. Fecha em princípio memorável e CTA de salvar — diferente do -alc (provocaçêo sem ensinar o passo) e do -pro (nomeia curso como caminho formal pra quem já viu o princípio funcionar).

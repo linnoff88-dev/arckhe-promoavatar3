@@ -1,12 +1,12 @@
 Tipo: alcance
-Formato escolhido: previsão desconfortável que vira convite
+Formato escolhido: previsêo desconfortável que vira convite
 
 ### FALA
-Tem escritório fechando as portas agora e o dono nem sabe por quê. Não foi crise. Foi outro concorrente do lado usando inteligência artificial pra entregar o mesmo serviço mais rápido, mais barato e com menos erro. Enquanto isso, o primeiro continuava do jeito antigo, contando com o mesmo esforço de sempre. Só que essa mesma força que está fechando um pode abrir espaço pro outro. Pega o que mais toma tempo, custa caro ou se repete toda semana no seu trabalho. Junte isso com alguém que entende de tecnologia. E vira automação, vira sistema, vira operação mais leve — dentro do seu próprio serviço, não vendendo pra terceiro. Então fica a pergunta: na sua área, o que você consegue transformar antes que alguém transforme por você?
+Tem escritório fechando as portas agora e o dono nem sabe por quê. Nêo foi crise. Foi outro concorrente do lado usando inteligência artificial pra entregar o mesmo serviço mais rápido, mais barato e com menos erro. Enquanto isso, o primeiro continuava do jeito antigo, contando com o mesmo esforço de sempre. Só que essa mesma força que está fechando um pode abrir espaço pro outro. Pega o que mais toma tempo, custa caro ou se repete toda semana no seu trabalho. Junte isso com alguém que entende de tecnologia. E vira automaçêo, vira sistema, vira operaçêo mais leve — dentro do seu próprio serviço, nêo vendendo pra terceiro. Entêo fica a pergunta: na sua área, o que você consegue transformar antes que alguém transforme por você?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Tem escritório fechando as portas agora e o dono nem sabe por quê.
-RETENÇÃO (miolo): não foi crise — foi o concorrente do lado usando IA pra entregar mais rápido e mais barato
+ATENÇêO (0–2s): Tem escritório fechando as portas agora e o dono nem sabe por quê.
+RETENÇêO (miolo): nêo foi crise — foi o concorrente do lado usando IA pra entregar mais rápido e mais barato
 PROVA: quem continua do jeito antigo carrega o mesmo esforço de sempre
 ENGAJAMENTO: a mesma força que fecha um escritório pode abrir espaço pro outro
 CTA (fecho): Comenta: na sua área, o que você transformaria primeiro?
@@ -17,8 +17,8 @@ headline: TEM ESCRITÓRIO | FECHANDO AGORA
 hook: e o dono nem sabe {por quê}
 A closed office door with a "fechado" sign hanging crooked, dim hallway light, no people visible, no readable text
 
-IMAGEM 2 — "não foi crise" [virada]
-headline: NÃO FOI CRISE | FOI O CONCORRENTE DO LADO
+IMAGEM 2 — "nêo foi crise" [virada]
+headline: NêO FOI CRISE | FOI O CONCORRENTE DO LADO
 hook: entregando o mesmo serviço {mais rápido}
 Two neighboring office storefronts side by side, one dark and empty, one lit and busy, street level view, no people
 
@@ -43,4 +43,4 @@ hook: antes que {alguém} transforme por você
 A single lit window in a row of dark office windows at dusk, standing out, no readable signage
 
 ## ESTRUTURA
-Previsão desconfortável que vira convite: abre com um fato incômodo do próprio mercado (escritórios fechando por atraso tecnológico, não por crise), e reverte pra oportunidade sem nomear solução comercial nenhuma. Termina em pergunta aberta pra comentário — diferente do -aut (que ensina o passo a passo concreto) e do -pro (que nomeia a operação própria com IA como solução e chama pra trilha).
+Previsêo desconfortável que vira convite: abre com um fato incômodo do próprio mercado (escritórios fechando por atraso tecnológico, nêo por crise), e reverte pra oportunidade sem nomear soluçêo comercial nenhuma. Termina em pergunta aberta pra comentário — diferente do -aut (que ensina o passo a passo concreto) e do -pro (que nomeia a operaçêo própria com IA como soluçêo e chama pra trilha).

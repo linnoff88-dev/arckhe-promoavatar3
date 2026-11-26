@@ -2,13 +2,13 @@ Tipo: alcance
 Formato escolhido: mito versus realidade
 
 ### FALA
-Todo mundo te vendeu a ideia de que aposentadoria é a hora de parar de aprender. Mentira. É a hora que mais rende aprender de novo, porque agora você tem tempo que ninguém mais tem. Só que tem gente vendendo curso "vitalício" pra essa fase da vida, como se comprar uma vez resolvesse pra sempre. Não resolve — porque na IA quem fica parado seis meses já está desatualizado. O que vale é voltar, revisitar, ajustar. Me diz: você acha que aprender coisa nova depois dos sessenta é perda de tempo ou é exatamente a hora certa?
+Todo mundo te vendeu a ideia de que aposentadoria é a hora de parar de aprender. Mentira. É a hora que mais rende aprender de novo, porque agora você tem tempo que ninguém mais tem. Só que tem gente vendendo curso "vitalício" pra essa fase da vida, como se comprar uma vez resolvesse pra sempre. Nêo resolve — porque na IA quem fica parado seis meses já está desatualizado. O que vale é voltar, revisitar, ajustar. Me diz: você acha que aprender coisa nova depois dos sessenta é perda de tempo ou é exatamente a hora certa?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "APOSENTADORIA" | "NÃO É PONTO FINAL"
-RETENÇÃO (miolo): a virada do mito ("hora de parar") pra realidade ("hora de render mais") segura até o fecho
+ATENÇêO (0-2s): "APOSENTADORIA" | "NêO É PONTO FINAL"
+RETENÇêO (miolo): a virada do mito ("hora de parar") pra realidade ("hora de render mais") segura até o fecho
 PROVA: uma pessoa mais velha com caderno de anotações ao lado de uma tela mostrando progresso ao longo de semanas
-ENGAJAMENTO: auto-classificação — perda de tempo ou hora certa
+ENGAJAMENTO: auto-classificaçêo — perda de tempo ou hora certa
 CTA: "Comenta o que você acha"
 
 ### IMAGENS
@@ -24,7 +24,7 @@ A clock with hands moving slowly, softly blurred, beside a calm garden scene, sy
 
 IMAGEM 3 — "curso vitalício pra essa fase da vida"
 headline: "VITALÍCIO" | PRA QUEM PARA NO TEMPO?
-hook: vender {para sempre} pra quem mais precisa de atualização é o contrassenso
+hook: vender {para sempre} pra quem mais precisa de atualizaçêo é o contrassenso
 A single unopened package sitting on a porch step, slightly weathered, symbolic of something bought and never used.
 
 IMAGEM 4 — "quem fica parado seis meses"
@@ -43,4 +43,4 @@ hook: sua resposta aqui diz mais sobre {crença} do que sobre idade
 Split image: on one side a closed door, on the other an open door with warm light spilling through, symbolic choice, cinematic.
 
 ### ESTRUTURA
-Mito versus realidade ataca a crença de que idade encerra aprendizado, prova com o argumento do tempo disponível, e fecha pedindo posicionamento simples — emoção de pertencimento e alívio negado (a crença que engana).
+Mito versus realidade ataca a crença de que idade encerra aprendizado, prova com o argumento do tempo disponível, e fecha pedindo posicionamento simples — emoçêo de pertencimento e alívio negado (a crença que engana).

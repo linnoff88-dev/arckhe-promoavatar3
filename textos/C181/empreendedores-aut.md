@@ -4,16 +4,16 @@ Gatilho emocional: alívio negado
 Engajamento escolhido: escolha binária
 
 ### FALA
-Pega o mesmo chat que você usa hoje. Dois resultados possíveis, e a diferença não é o plano pago.
+Pega o mesmo chat que você usa hoje. Dois resultados possíveis, e a diferença nêo é o plano pago.
 Primeiro resultado: você pede uma campanha e recebe um texto genérico, que serve pra qualquer empresa do seu ramo.
 Segundo resultado: você já tinha escrito, antes, quem é seu cliente, o que sua marca nunca diria e o tom que usa. A resposta sai parecendo sua.
-O que muda no meio não é o modelo. É o que você deu pra ele antes de pedir.
+O que muda no meio nêo é o modelo. É o que você deu pra ele antes de pedir.
 Responde 1 se seu resultado costuma sair genérico, ou 2 se já sai com a cara do seu negócio.
 Ferramenta boa com contexto ruim ainda dá resultado ruim.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO: "Mesmo chat, dois resultados possíveis."
-RETENÇÃO: o que muda não é o modelo, é o que você deu antes
+ATENÇêO: "Mesmo chat, dois resultados possíveis."
+RETENÇêO: o que muda nêo é o modelo, é o que você deu antes
 PROVA: com contexto do negócio, a resposta sai com a cara da marca
 ENGAJAMENTO: escolha binária — 1 sai genérico, 2 sai com a cara do negócio
 CTA: comenta 1 ou 2
@@ -40,6 +40,6 @@ hook: {contexto} é o que separa os dois resultados
 A hand hovering between two identical buttons labeled only by number, dark studio light, no embedded text
 
 ## ESTRUTURA
-Gancho por alívio negado (não é o plano pago); análise de ferramenta compara dois
+Gancho por alívio negado (nêo é o plano pago); análise de ferramenta compara dois
 resultados do mesmo chat; engajamento binário; fecho é princípio repetível —
 distinto do -alc e -pro.

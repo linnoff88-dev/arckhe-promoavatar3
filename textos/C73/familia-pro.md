@@ -2,12 +2,12 @@ Tipo: pro
 Formato escolhido: dor específica → consequência → primeiro passo nomeado e concreto
 
 ### FALA
-A escola prepara seu filho pro mundo de ontem. Ela ensina resposta pronta, pra um mundo que já não existe mais assim. Enquanto isso, quem aprende a pensar por problema, não por tecnologia, vai se virar em qualquer versão do futuro que vier. O primeiro passo é simples: hoje à noite, sente com seu filho e escolham juntos um problema real de casa — de vizinho, de time, do que for. Peçam pra ele responder três coisas antes de qualquer solução: qual é a causa, quem sofre mais, o que a pessoa já tenta fazer. Nada de ferramenta ainda. Comenta aqui "vou sentar com ele hoje" se você topa fazer isso ainda essa semana. Quem começa pelo problema encontra a solução mais simples do que imaginava.
+A escola prepara seu filho pro mundo de ontem. Ela ensina resposta pronta, pra um mundo que já nêo existe mais assim. Enquanto isso, quem aprende a pensar por problema, nêo por tecnologia, vai se virar em qualquer versêo do futuro que vier. O primeiro passo é simples: hoje à noite, sente com seu filho e escolham juntos um problema real de casa — de vizinho, de time, do que for. Peçam pra ele responder três coisas antes de qualquer soluçêo: qual é a causa, quem sofre mais, o que a pessoa já tenta fazer. Nada de ferramenta ainda. Comenta aqui "vou sentar com ele hoje" se você topa fazer isso ainda essa semana. Quem começa pelo problema encontra a soluçêo mais simples do que imaginava.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): A ESCOLA PREPARA SEU FILHO PRO MUNDO DE ONTEM
-RETENÇÃO (miolo): o primeiro passo — sentar hoje à noite, escolher um problema real de casa
-PROVA: caderno com as três perguntas escritas à mão, sem notebook aberto
+ATENÇêO (0-2s): A ESCOLA PREPARA SEU FILHO PRO MUNDO DE ONTEM
+RETENÇêO (miolo): o primeiro passo — sentar hoje à noite, escolher um problema real de casa
+PROVA: caderno com as três perguntas escritas à mêo, sem notebook aberto
 ENGAJAMENTO: comenta "vou sentar com ele hoje" se topa fazer isso essa semana
 CTA (fecho): comenta "vou sentar com ele hoje"
 
@@ -23,7 +23,7 @@ hook: onde ficou a {pergunta}
 Close-up of a stack of school worksheets with checkmarks, pencil on top, flat overhead light, realistic photo style.
 
 IMAGEM 3 — "quem aprende a pensar por problema"
-headline: PENSAR POR PROBLEMA | NÃO POR TECNOLOGIA
+headline: PENSAR POR PROBLEMA | NêO POR TECNOLOGIA
 hook: a virada de {pensar}
 A parent and teenage child sitting face to face at a kitchen table, both leaning in, engaged expressions, warm evening light, candid realistic photography.
 
@@ -39,7 +39,7 @@ A parent and child sitting on a living room rug, papers spread between them, bot
 
 IMAGEM 6 — "qual é a causa, quem sofre mais"
 headline: CAUSA | QUEM SOFRE | O QUE JÁ TENTAM
-hook: as três perguntas antes da {solução}
+hook: as três perguntas antes da {soluçêo}
 Overhead close-up of a notepad with three short handwritten lines and a pen resting across it, natural window light, realistic photo.
 
 IMAGEM 7 — "Nada de ferramenta ainda"
@@ -53,4 +53,4 @@ hook: o compromisso de {hoje}
 A parent and teenage child sitting close together on a couch, parent's hand resting near an open notebook, both looking calm and connected, warm home light, candid realistic photography.
 
 ## ESTRUTURA
-Formato dor → consequência → primeiro passo nomeado (sentar hoje à noite, escolher um problema real, responder três perguntas antes de qualquer ferramenta). Sem marca, curso ou promessa de resultado garantido. Gatilho emocional único: perda do que já é seu (o tempo de orientar o filho antes que o mundo mude de novo). Retenção pela concretude do passo, sem prazo/dado inventado. Engajamento: compromisso público (comentar "vou sentar com ele hoje"), falado e escrito. Fecha sem "vem mais", só a marca nos 3s finais.
+Formato dor → consequência → primeiro passo nomeado (sentar hoje à noite, escolher um problema real, responder três perguntas antes de qualquer ferramenta). Sem marca, curso ou promessa de resultado garantido. Gatilho emocional único: perda do que já é seu (o tempo de orientar o filho antes que o mundo mude de novo). Retençêo pela concretude do passo, sem prazo/dado inventado. Engajamento: compromisso público (comentar "vou sentar com ele hoje"), falado e escrito. Fecha sem "vem mais", só a marca nos 3s finais.

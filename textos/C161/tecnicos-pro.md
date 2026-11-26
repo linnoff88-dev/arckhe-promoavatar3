@@ -1,39 +1,39 @@
 Tipo: pro
-Formato escolhido: dor → consequência de não agir → primeiro passo nomeado
+Formato escolhido: dor → consequência de nêo agir → primeiro passo nomeado
 
 ## Ganchos descartados
 1. "Ficar só olhando IA de longe tem um preço." [descartado]
 2. "Enquanto você adia o básico, alguém já entendeu." [vencedor]
-3. "Essa sensação de ficar pra trás não passa sozinha." [descartado]
-4. "O primeiro passo não é ferramenta, é fundamento." [descartado]
+3. "Essa sensaçêo de ficar pra trás nêo passa sozinha." [descartado]
+4. "O primeiro passo nêo é ferramenta, é fundamento." [descartado]
 5. "Adiar o básico custa mais do que aprender ele." [descartado]
-Emoção-gatilho da vencedora: vergonha de já ter percebido e não ter feito nada
+Emoçêo-gatilho da vencedora: vergonha de já ter percebido e nêo ter feito nada
 Por que venceu: liga direto à dor de Diego (virar testador de novidade sem nunca construir sistema próprio) sem inventar prazo nem número.
 
 ### FALA
 Enquanto você adia o básico, alguém já entendeu.
-Diego vive isso agora: percebeu que sabe usar dez ferramentas e não sabe montar nada com nenhuma delas.
+Diego vive isso agora: percebeu que sabe usar dez ferramentas e nêo sabe montar nada com nenhuma delas.
 Se isso continuar, a distância entre quem entende IA e quem só ouve falar aumenta toda semana — e é isso que alimenta virar testador de novidade sem nunca construir sistema próprio.
-Não é sobre virar especialista da noite pro dia. É sobre parar de adiar o primeiro fundamento.
+Nêo é sobre virar especialista da noite pro dia. É sobre parar de adiar o primeiro fundamento.
 O primeiro passo de hoje é simples: escolhe uma dúvida real que você tem sobre IA e vai atrás só dessa resposta, sem se perder em mil abas.
 Comenta aqui embaixo qual é essa dúvida que você vai resolver esta semana.
 Quem começa pelo fundamento chega mais longe do que quem só corre atrás de atalho.
 
 ### SOBREPOSIÇÕES DE TELA
-ATENÇÃO (0–2s): "Enquanto você adia o básico, alguém já entendeu."
-RETENÇÃO: consequência de adiar o básico, sem prazo inventado
+ATENÇêO (0–2s): "Enquanto você adia o básico, alguém já entendeu."
+RETENÇêO: consequência de adiar o básico, sem prazo inventado
 PROVA: distância crescente entre quem entende e quem só ouve falar
 ENGAJAMENTO: compromisso público — comenta a dúvida que vai resolver
 CTA (fecho): comenta agora o compromisso
 
 ## IMAGENS
 
-IMAGEM 1 — "Enquanto você adia o básico, alguém já entendeu." [vergonha de já ter percebido e não ter feito nada]
+IMAGEM 1 — "Enquanto você adia o básico, alguém já entendeu." [vergonha de já ter percebido e nêo ter feito nada]
 headline: SÓ OLHAR | TEM UM PREÇO
 hook: ninguém te mostra essa {sistema}
 An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cinematic photo, no embedded text
 
-IMAGEM 2 — "Diego vive isso agora" [identificação]
+IMAGEM 2 — "Diego vive isso agora" [identificaçêo]
 headline: UMA CENA REAL
 hook: a {sistema} que falta pesa todo dia
 A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cinematic photo
@@ -43,8 +43,8 @@ headline: A DISTÂNCIA | SÓ AUMENTA
 hook: toda semana sem {sistema} custa mais
 Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cinematic wide shot
 
-IMAGEM 4 — "não é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
-headline: NÃO É VIRAR EXPERT | É NÃO ADIAR
+IMAGEM 4 — "nêo é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
+headline: NêO É VIRAR EXPERT | É NêO ADIAR
 hook: o primeiro passo cabe {sistema}
 A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cinematic composition
 
@@ -65,7 +65,7 @@ A hand writing a short commitment note on paper under warm desk light, rest of r
 
 IMAGEM 8 — "quem começa pelo fundamento chega mais longe" [fecho repetível]
 headline: FUNDAMENTO PRIMEIRO | CHEGA MAIS LONGE
-hook: a {sistema} sólida não se perde
+hook: a {sistema} sólida nêo se perde
 A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot, no embedded text
 
 ## ESTRUTURA

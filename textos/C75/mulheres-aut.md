@@ -4,40 +4,40 @@ Formato escolhido: conceito explicado — a maioria acha que robô doméstico é
 ### FALA
 Todo mundo olha pra um robô humanoide e pensa: a parte difícil é ele conseguir carregar peso.
 
-Não é. A parte difícil é ele carregar peso e, dois segundos depois, segurar um ovo sem quebrar.
+Nêo é. A parte difícil é ele carregar peso e, dois segundos depois, segurar um ovo sem quebrar.
 
-Isso é sensor de força, não motor grande. É essa diferença que separa um robô de fábrica de um robô que pode entrar numa casa.
+Isso é sensor de força, nêo motor grande. É essa diferença que separa um robô de fábrica de um robô que pode entrar numa casa.
 
-Mas o que faz o Optimus da Tesla realmente valer a conversa não é a mão. É como ele aprende: observando vídeo, observando gente trabalhando. E o que um robô aprende, os outros aprendem junto — não é um robô treinando sozinho, é uma rede inteira ficando mais capaz ao mesmo tempo.
+Mas o que faz o Optimus da Tesla realmente valer a conversa nêo é a mêo. É como ele aprende: observando vídeo, observando gente trabalhando. E o que um robô aprende, os outros aprendem junto — nêo é um robô treinando sozinho, é uma rede inteira ficando mais capaz ao mesmo tempo.
 
 Isso muda a conta pra quem carrega jornada dupla. A tarefa doméstica, que hoje consome tempo que devia ser seu, é exatamente o que essa tecnologia tenta assumir.
 
-O princípio fica: força sem controle não entra na sua casa. Controle sem aprendizado contínuo não escala. As duas coisas precisam existir juntas — é isso que muda o que é possível.
+O princípio fica: força sem controle nêo entra na sua casa. Controle sem aprendizado contínuo nêo escala. As duas coisas precisam existir juntas — é isso que muda o que é possível.
 
 Salva esse vídeo se você quer acompanhar como essa tecnologia evolui, e segue pra próxima parte dessa conversa.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0-2s): "A parte difícil não é a força"
-RETENÇÃO (miolo): sensor de força é o que separa robô de fábrica de robô doméstico
+ATENÇêO (0-2s): "A parte difícil nêo é a força"
+RETENÇêO (miolo): sensor de força é o que separa robô de fábrica de robô doméstico
 PROVA: Optimus aprende observando vídeo e pessoas trabalhando, aprendizado compartilhado
-ENGAJAMENTO: salvar pra acompanhar a evolução da tecnologia
+ENGAJAMENTO: salvar pra acompanhar a evoluçêo da tecnologia
 CTA (fecho): salva e segue pra próxima parte
 
 ## IMAGENS
-IMAGEM 1 — "Todo mundo olha pra um" [tensão]
-headline: a força não é
+IMAGEM 1 — "Todo mundo olha pra um" [tensêo]
+headline: a força nêo é
 o difícil
 hook: o que ninguém {percebe}
 Photorealistic close-up of a robotic humanoid hand lifting a heavy metal toolbox with visible strain-free precision, industrial workshop lighting, dramatic contrast, no text overlay, no human hand in frame
 
 IMAGEM 2 — "carregar peso e, dois segundos" [prova]
 headline: peso e delicadeza
-na mesma mão
+na mesma mêo
 hook: dois segundos {depois}
 Photorealistic extreme close-up of the same robotic hand now gently holding a whole egg between fingertips without pressure marks, soft studio lighting, shallow focus, tension between power and fragility, no text
 
-IMAGEM 3 — "sensor de força, não motor" [mecanismo]
-headline: sensor, não
+IMAGEM 3 — "sensor de força, nêo motor" [mecanismo]
+headline: sensor, nêo
 força bruta
 hook: o que muda é o {controle}
 Macro photorealistic shot of robotic fingertip sensors visible in detail, subtle mechanical texture, cool blue-white lighting, technical but elegant, no text overlay, no logos
@@ -45,7 +45,7 @@ Macro photorealistic shot of robotic fingertip sensors visible in detail, subtle
 IMAGEM 4 — "separa um robô de fábrica" [contraste]
 headline: fábrica versus
 casa
-hook: entrar numa casa exige {precisão}
+hook: entrar numa casa exige {precisêo}
 Split-scene photorealistic image, left side an industrial robotic arm in a factory, right side a humanoid robot standing in a warm home kitchen, clear visual contrast, natural lighting on both sides, no text
 
 IMAGEM 5 — "observando vídeo, observando gente" [autoridade]
@@ -66,7 +66,7 @@ ser seu
 hook: a conta que pesa {hoje}
 Photorealistic candid image of a woman checking the time on her wrist while holding grocery bags and a phone, visible time pressure, natural street or doorway lighting, relatable and human, no text
 
-IMAGEM 8 — "força sem controle não entra" [princípio]
+IMAGEM 8 — "força sem controle nêo entra" [princípio]
 headline: força e aprendizado
 juntos
 hook: as duas coisas {precisam} coexistir

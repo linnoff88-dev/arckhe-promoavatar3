@@ -2,11 +2,11 @@ Tipo: autoridade
 Formato escolhido: desmontagem de erro
 
 ### FALA
-Você acha que já sabe usar IA porque manda uma pergunta e recebe uma resposta. Mas isso é só metade do caminho — e é a metade mais fraca. O erro comum é tratar a IA como oráculo: pergunta, recebe, copia, usa. Isso funciona uma vez. Não constrói nada. O jeito que multiplica capacidade é diferente: você leva um problema seu, pede pra IA te mostrar três formas de resolver, escolhe uma, pede pra explicar o porquê, e só depois decide. Repare a diferença: no primeiro jeito, a IA decide e você executa. No segundo, você decide e a IA acelera. É essa segunda forma que separa quem vai ficar mais capaz com o tempo de quem vai ficar mais dependente. Na comunidade, Nei e Tiza ensinam isso na prática, com exemplo real, não teoria solta. O princípio é simples: ferramenta boa te faz pensar mais rápido, não pensar por você.
+Você acha que já sabe usar IA porque manda uma pergunta e recebe uma resposta. Mas isso é só metade do caminho — e é a metade mais fraca. O erro comum é tratar a IA como oráculo: pergunta, recebe, copia, usa. Isso funciona uma vez. Nêo constrói nada. O jeito que multiplica capacidade é diferente: você leva um problema seu, pede pra IA te mostrar três formas de resolver, escolhe uma, pede pra explicar o porquê, e só depois decide. Repare a diferença: no primeiro jeito, a IA decide e você executa. No segundo, você decide e a IA acelera. É essa segunda forma que separa quem vai ficar mais capaz com o tempo de quem vai ficar mais dependente. Na comunidade, Nei e Tiza ensinam isso na prática, com exemplo real, nêo teoria solta. O princípio é simples: ferramenta boa te faz pensar mais rápido, nêo pensar por você.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Você acha que já sabe usar IA. Não sabe
-RETENÇÃO (miolo): existe um jeito de perguntar que multiplica sua capacidade, não substitui ela
+ATENÇêO (0–2s): Você acha que já sabe usar IA. Nêo sabe
+RETENÇêO (miolo): existe um jeito de perguntar que multiplica sua capacidade, nêo substitui ela
 PROVA: pergunta simples vs. pergunta que pede três caminhos e o porquê de cada um
 ENGAJAMENTO: salva esse vídeo pra testar da próxima vez que for perguntar algo
 CTA (fecho): salva e testa hoje
@@ -19,7 +19,7 @@ A half-open door with light spilling through only the visible half, the other ha
 
 IMAGEM 2 — "manda uma pergunta e recebe"
 headline: PERGUNTA | RECEBE | COPIA
-hook: pergunta e resposta viram um {reflexo}, não uma {escolha}
+hook: pergunta e resposta viram um {reflexo}, nêo uma {escolha}
 Close-up of a hand pressing send on a phone in a quick, automatic motion, blurred slightly to suggest speed and lack of thought, photographic realism, no screen content visible
 
 IMAGEM 3 — "O erro comum é tratar a IA como oráculo"
@@ -27,9 +27,9 @@ headline: TRATAR A IA | COMO ORÁCULO
 hook: quem trata resposta como {verdade pronta} para de {questionar}
 A single carved stone tablet-like object on a table, dramatic lighting, metaphor for treating an answer as absolute truth, photographic realism, no text on object
 
-IMAGEM 4 — "Isso funciona uma vez. Não constrói nada"
-headline: FUNCIONA UMA VEZ | NÃO CONSTRÓI NADA
-hook: resposta rápida sem entender é {atalho}, não é {conhecimento}
+IMAGEM 4 — "Isso funciona uma vez. Nêo constrói nada"
+headline: FUNCIONA UMA VEZ | NêO CONSTRÓI NADA
+hook: resposta rápida sem entender é {atalho}, nêo é {conhecimento}
 A sandcastle on a beach with a wave approaching, about to wash it away, photographic realism, dramatic lighting, metaphor for something built without foundation
 
 IMAGEM 5 — "pede pra IA te mostrar três formas"
@@ -48,13 +48,13 @@ hook: a ferramenta empurra, mas quem {dirige} é você
 Hands gripping a steering wheel firmly, warm interior light, sense of active control, photographic realism, close-up, no face visible
 
 IMAGEM 8 — "Nei e Tiza ensinam isso na prática"
-headline: ENSINO NA PRÁTICA | NÃO TEORIA SOLTA
-hook: exemplo real vale mais que {explicação abstrata}
+headline: ENSINO NA PRÁTICA | NêO TEORIA SOLTA
+hook: exemplo real vale mais que {explicaçêo abstrata}
 Two people reviewing handwritten notes and a laptop together at a table, collaborative and warm lighting, photographic realism, faces not the focus, natural community setting
 
 IMAGEM 9 — "O princípio é simples"
 headline: FERRAMENTA BOA | TE FAZ PENSAR MAIS RÁPIDO
-hook: o objetivo não é {resposta}, é {capacidade}
+hook: o objetivo nêo é {resposta}, é {capacidade}
 An hourglass with sand flowing, dramatic lighting, sharp focus, metaphor for accelerated but still active thinking, photographic realism, no text
 
 ## ESTRUTURA

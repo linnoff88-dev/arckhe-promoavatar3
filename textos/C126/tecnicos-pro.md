@@ -1,31 +1,31 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: consequência inesperada
 
 ### FALA
 
-Virar mão de obra commodity vai ficar mais fácil, não mais difícil, se você continuar só testando ferramenta da moda.
+Virar mêo de obra commodity vai ficar mais fácil, nêo mais difícil, se você continuar só testando ferramenta da moda.
 
 Porque uma tarefa que exigia um profissional e um dia inteiro, hoje qualquer pessoa resolve sozinha, em minutos, com IA — e isso está indo pro trabalho físico também, com robô ganhando corpo, entrando em fábrica, em linha, em serviço.
 
 Quando você aprende algo, fica com você. Quando você constrói um sistema, ele se repete sozinho, tarefa depois de tarefa, sem gastar de novo a mesma energia sua.
 
-Se você continuar sendo quem só aperta o botão da ferramenta da vez, qualquer outra pessoa treinada uma tarde também aperta o mesmo botão.
+Se você continuar sendo quem só aperta o botêo da ferramenta da vez, qualquer outra pessoa treinada uma tarde também aperta o mesmo botêo.
 
-Hoje mesmo, escolhe uma tarefa que você repete toda semana e desenha num papel os passos dela como se fosse virar um sistema, não mais uma ferramenta isolada.
+Hoje mesmo, escolhe uma tarefa que você repete toda semana e desenha num papel os passos dela como se fosse virar um sistema, nêo mais uma ferramenta isolada.
 
 Comenta aqui: "vou montar isso" — e marca outro técnico que também vive só testando ferramenta.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "VIRAR COMMODITY VAI FICAR MAIS FÁCIL SE VOCÊ NÃO MUDAR".
-RETENÇÃO (miolo): "aperta botão" com seta, robô entrando em cena.
-PROVA: comparação profissional/um dia vs pessoa/minutos, depois robô replicando em várias telas.
+ATENÇêO (0–2s): "VIRAR COMMODITY VAI FICAR MAIS FÁCIL SE VOCÊ NêO MUDAR".
+RETENÇêO (miolo): "aperta botêo" com seta, robô entrando em cena.
+PROVA: comparaçêo profissional/um dia vs pessoa/minutos, depois robô replicando em várias telas.
 ENGAJAMENTO: "comenta VOU MONTAR ISSO e marca outro técnico".
-CTA (fecho): compromisso público — sem venda, sem produto, só a ação nomeada.
+CTA (fecho): compromisso público — sem venda, sem produto, só a açêo nomeada.
 
 ### IMAGENS
 
-IMAGEM 1 — "virar commodity vai ficar mais fácil" [ATENÇÃO]
+IMAGEM 1 — "virar commodity vai ficar mais fácil" [ATENÇêO]
 headline: VIRAR COMMODITY | VAI FICAR MAIS FÁCIL
 hook: o motivo por trás de {testar} sem construir está prestes a custar caro.
 A desk with too many browser tabs open reflected on a screen, dim light, no text.
@@ -35,7 +35,7 @@ headline: DE UM DIA | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {tempo} cabe agora num intervalo curto.
 Split image: a cluttered technical desk fading into a single glowing laptop, cinematic transition, no text.
 
-IMAGEM 3 — "robô entrando em fábrica e linha" [RETENÇÃO]
+IMAGEM 3 — "robô entrando em fábrica e linha" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NA LINHA
 hook: depois da mente barata, vem o {corpo} barato entrando em cena.
 A robotic arm on a small factory line, industrial lighting, no text.
@@ -62,4 +62,4 @@ A chalkboard with the words "VOU MONTAR ISSO" being written by a hand, chalk dus
 
 ## ESTRUTURA
 
-Formato: consequência inesperada com direção concreta. Emoção: urgência técnica sóbria. Engajamento: compromisso público (comentar + marcar outro técnico). Fecho repetível: "quem só aperta o botão compete com qualquer um treinado numa tarde".
+Formato: consequência inesperada com direçêo concreta. Emoçêo: urgência técnica sóbria. Engajamento: compromisso público (comentar + marcar outro técnico). Fecho repetível: "quem só aperta o botêo compete com qualquer um treinado numa tarde".

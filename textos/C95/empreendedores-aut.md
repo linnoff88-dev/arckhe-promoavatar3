@@ -1,35 +1,35 @@
 Tipo: autoridade (-aut)
-Formato escolhido: previsão
+Formato escolhido: previsêo
 
 ### FALA
 
-Sua operação inteira depende de você responder tudo.
+Sua operaçêo inteira depende de você responder tudo.
 
-Mensagem, orçamento, agenda, cobrança — cada uma passando pela sua atenção.
+Mensagem, orçamento, agenda, cobrança — cada uma passando pela sua atençêo.
 
 Em pouco tempo isso vira o gargalo do próprio negócio: o dono que devia crescer virou o funcionário mais caro da empresa.
 
-Só que existe uma versão sua que não dorme, não erra por cansaço e responde o cliente às duas da manhã — um agente treinado pra fazer exatamente o que você faria.
+Só que existe uma versêo sua que nêo dorme, nêo erra por cansaço e responde o cliente às duas da manhê — um agente treinado pra fazer exatamente o que você faria.
 
-Isso não é terceirizar pra uma pessoa. É automatizar a decisão que se repete.
+Isso nêo é terceirizar pra uma pessoa. É automatizar a decisêo que se repete.
 
-Se você se pega respondendo a mesma pergunta pela décima vez esse mês, essa tarefa já devia ter saído da sua mão.
+Se você se pega respondendo a mesma pergunta pela décima vez esse mês, essa tarefa já devia ter saído da sua mêo.
 
 Classifica rápido: você é o dono que decide, ou o dono que ainda executa tudo sozinho?
 
-Fica a regra: o que se repete não precisa de você — precisa de sistema.
+Fica a regra: o que se repete nêo precisa de você — precisa de sistema.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "VOCÊ VIROU O FUNCIONÁRIO | MAIS CARO DO PRÓPRIO NEGÓCIO"
-RETENÇÃO (miolo): abre com "sua operação depende de você responder tudo" sem dizer o preço disso, fecha em "virou o funcionário mais caro da empresa"
+ATENÇêO (0–2s): "VOCÊ VIROU O FUNCIONÁRIO | MAIS CARO DO PRÓPRIO NEGÓCIO"
+RETENÇêO (miolo): abre com "sua operaçêo depende de você responder tudo" sem dizer o preço disso, fecha em "virou o funcionário mais caro da empresa"
 PROVA: uma tela de celular com a mesma pergunta de cliente repetida várias vezes, depois a mesma tela mostrando um agente respondendo sozinho enquanto o dono está em outra tarefa
 ENGAJAMENTO: "classifica rápido: você é o dono que decide, ou o dono que ainda executa tudo sozinho?"
 CTA (fecho): "responde nos comentários qual dos dois você é"
 
 ### IMAGENS
 
-IMAGEM 1 — "Sua operação inteira depende de você" [perda]
+IMAGEM 1 — "Sua operaçêo inteira depende de você" [perda]
 headline: VOCÊ VIROU O FUNCIONÁRIO | MAIS CARO DO NEGÓCIO
 hook: o dono que devia crescer virou {operador}
 A business owner sitting at a small desk surrounded by four separate phones and notebooks all showing pending notifications, visibly overwhelmed, harsh overhead light casting a tight shadow, no text in scene
@@ -44,13 +44,13 @@ headline: O GARGALO | É VOCÊ
 hook: o crescimento parado numa única {pessoa}
 A narrow physical bottleneck shape made of stacked papers and folders on a table, light struggling to pass through the narrow gap, symbolic of restricted flow, no text in scene
 
-IMAGEM 4 — "Só que existe uma versão sua"
-headline: UMA VERSÃO SUA | QUE NUNCA DORME
+IMAGEM 4 — "Só que existe uma versêo sua"
+headline: UMA VERSêO SUA | QUE NUNCA DORME
 hook: quem responde às 2h no seu {lugar}
 A softly lit late-night scene: an empty office chair with a glowing laptop screen still active on the desk at night, a clock on the wall showing very late hours, calm and steady light, no text in scene
 
-IMAGEM 5 — "Isso não é terceirizar pra uma"
-headline: NÃO É UMA PESSOA A MAIS | É UMA DECISÃO REPETIDA
+IMAGEM 5 — "Isso nêo é terceirizar pra uma"
+headline: NêO É UMA PESSOA A MAIS | É UMA DECISêO REPETIDA
 hook: o que se repete vira {automático}
 Close-up of a single gear mechanism connected to several smaller repeating gears, mechanical and precise, warm industrial lighting, no text in scene
 
@@ -66,6 +66,6 @@ Two office chairs side by side, one facing a window with an open notebook for pl
 
 ### ESTRUTURA
 
-Emoção: perda de tempo e controle — o dono virando o próprio funcionário mais caro.
-Retenção: abre em "operação depende de você responder tudo" e só fecha o preço disso na frase "funcionário mais caro da empresa".
-Engajamento: auto-classificação falada (dono que decide x dono que executa) — não repete a escolha binária numerada do -alc nem o confronto do -pro.
+Emoçêo: perda de tempo e controle — o dono virando o próprio funcionário mais caro.
+Retençêo: abre em "operaçêo depende de você responder tudo" e só fecha o preço disso na frase "funcionário mais caro da empresa".
+Engajamento: auto-classificaçêo falada (dono que decide x dono que executa) — nêo repete a escolha binária numerada do -alc nem o confronto do -pro.

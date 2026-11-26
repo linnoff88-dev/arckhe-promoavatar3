@@ -1,5 +1,5 @@
 Tipo: alc
-Formato escolhido: confronto amistoso (dois modos de trabalhar, lado a lado, sem apontar dedo pra ninguém específico) — porque o público técnico reconhece o padrão na hora e a comparação é o próprio elemento demonstrável do lote.
+Formato escolhido: confronto amistoso (dois modos de trabalhar, lado a lado, sem apontar dedo pra ninguém específico) — porque o público técnico reconhece o padrêo na hora e a comparaçêo é o próprio elemento demonstrável do lote.
 
 ### FALA
 Você pergunta. Tem gente mandando a IA trabalhar.
@@ -8,18 +8,18 @@ Enquanto você copia a resposta do chat, tem dev testando agente que decide sozi
 
 Mesmo pedido, dois resultados: um vira texto bonito na tela, o outro vira arquivo pronto — sem você guiar passo a passo.
 
-2027 já é citado como o ano de sistema perto da AGI. E metade da galera de TI ainda só ensina a IA a responder, não a agir.
+2027 já é citado como o ano de sistema perto da AGI. E metade da galera de TI ainda só ensina a IA a responder, nêo a agir.
 
 Responde aqui: 1 se você só pergunta pra IA, 2 se ela já executou algo sozinha por você. Marca um dev que só usa chat e nunca testou um agente de verdade.
 
-A diferença não é a ferramenta. É quem manda a IA trabalhar.
+A diferença nêo é a ferramenta. É quem manda a IA trabalhar.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): VOCÊ PERGUNTA. TEM GENTE MANDANDO TRABALHAR.
-RETENÇÃO (miolo): mesmo pedido, dois mundos — texto bonito vs. resultado pronto
+ATENÇêO (0–2s): VOCÊ PERGUNTA. TEM GENTE MANDANDO TRABALHAR.
+RETENÇêO (miolo): mesmo pedido, dois mundos — texto bonito vs. resultado pronto
 PROVA: chat que só devolve texto ao lado de um agente que pesquisa, decide e entrega o arquivo pronto
 ENGAJAMENTO: RESPONDE: 1 SÓ PERGUNTO / 2 JÁ FIZ EXECUTAR SOZINHA
-CTA (fecho): a diferença não é a ferramenta, é quem manda ela trabalhar
+CTA (fecho): a diferença nêo é a ferramenta, é quem manda ela trabalhar
 
 ### IMAGENS
 IMAGEM 1 — "Você pergunta. Tem gente mandando"
@@ -29,7 +29,7 @@ Two identical desks side by side in the same office at night. Left desk: chair p
 
 IMAGEM 2 — "Enquanto você copia a resposta"
 headline: COPIAR RESPOSTA | OU FAZER A IA DECIDIR
-hook: uma mão copiando texto de uma tela enquanto, ao fundo, um processo roda sozinho até o {fim}
+hook: uma mêo copiando texto de uma tela enquanto, ao fundo, um processo roda sozinho até o {fim}
 Close-up of a hand hovering over a trackpad mid copy-paste gesture, laptop screen showing a wall of chat text. In the blurred background, slightly out of focus, a second screen shows a progress bar completing on its own with no hands near the keyboard. Office desk, warm desk lamp light contrasting with cool screen glow, documentary realism, no UI logos visible.
 
 IMAGEM 3 — "Mesmo pedido, dois resultados"
@@ -47,10 +47,10 @@ headline: 1: SÓ PERGUNTO | 2: JÁ FIZ EXECUTAR
 hook: duas portas idênticas num corredor, uma levando a uma sala cheia de {telas} e outra a uma sala {vazia} e organizada
 Two identical unmarked doors at the end of a narrow office corridor, one propped slightly open revealing a cluttered room full of glowing monitors and cables, the other propped open revealing a clean minimal room with a single desk and a closed laptop. Symmetrical composition, corridor perspective, cool fluorescent hallway light versus warm room light spilling from each door. No text, no numbers in the scene.
 
-IMAGEM 6 — "A diferença não é a"
-headline: NÃO É A FERRAMENTA | É QUEM MANDA TRABALHAR
-hook: a mesma ferramenta em cima da mesa, mas só uma mão a está {soltando}
+IMAGEM 6 — "A diferença nêo é a"
+headline: NêO É A FERRAMENTA | É QUEM MANDA TRABALHAR
+hook: a mesma ferramenta em cima da mesa, mas só uma mêo a está {soltando}
 A single laptop sitting center-frame on an empty desk, lid open, screen glow visible but unreadable. One hand is shown reaching toward the keyboard as if about to type. A second, identical laptop beside it sits closed with a small green light blinking, clearly running unattended. Both laptops are the exact same model, emphasizing the tool is identical — only what's asked of it differs. Studio-quality product lighting, dark background, shallow focus.
 
 ### ESTRUTURA
-Formato: confronto amistoso entre dois modos de uso da IA (pergunta vs. execução), sem citar marca nem categoria de pessoa. Eixo emocional: vergonha/orgulho ferido auto-dirigido, ativado logo na 1ª frase e sustentado pela comparação lado a lado. Mecanismo de retenção: a lacuna do "mesmo pedido, resultado diferente" força a pessoa a esperar a virada pra entender o que muda. Mecanismo de engajamento: escolha binária nomeada (1/2) mais marcação com motivo de convite. Essência preservada: fala de 2027 como horizonte prático de sistemas perto da AGI e da migração de "IA que responde" pra "IA que age", sem prazo inventado, sem alarmismo, sem promessa de resultado.
+Formato: confronto amistoso entre dois modos de uso da IA (pergunta vs. execuçêo), sem citar marca nem categoria de pessoa. Eixo emocional: vergonha/orgulho ferido auto-dirigido, ativado logo na 1ª frase e sustentado pela comparaçêo lado a lado. Mecanismo de retençêo: a lacuna do "mesmo pedido, resultado diferente" força a pessoa a esperar a virada pra entender o que muda. Mecanismo de engajamento: escolha binária nomeada (1/2) mais marcaçêo com motivo de convite. Essência preservada: fala de 2027 como horizonte prático de sistemas perto da AGI e da migraçêo de "IA que responde" pra "IA que age", sem prazo inventado, sem alarmismo, sem promessa de resultado.

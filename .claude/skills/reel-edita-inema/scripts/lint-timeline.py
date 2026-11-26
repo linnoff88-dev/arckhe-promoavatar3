@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Lint estático do ritmo visual em timelines Hyperframes.
 
-Regra dura do motor: não pode haver mais de 4s sem um beat visual real.
+Regra dura do motor: nêo pode haver mais de 4s sem um beat visual real.
 Este script é uma rede de segurança automática para detectar buracos de ritmo
-em `motion/index.html`; não substitui olhar frames nem fazer QC a olho.
+em `motion/index.html`; nêo substitui olhar frames nem fazer QC a olho.
 """
 
 from __future__ import annotations
@@ -221,7 +221,7 @@ def collect_helpers(text: str) -> dict[str, list[int]]:
     for _index, name, params, body in iter_functions(text):
         if not params:
             continue
-        # O tempo pode vir em qualquer posição da assinatura (`wipe(sel,tin,tout)`,
+        # O tempo pode vir em qualquer posiçêo da assinatura (`wipe(sel,tin,tout)`,
         # `sIn(sel,t)`, etc.); guardamos todos os seus índices para contá-los como beats.
         time_indexes = [i for i, param in enumerate(params) if param_name(param) in TIME_PARAM_NAMES]
         if not time_indexes:
@@ -327,7 +327,7 @@ def lint(path: str, max_gap: float, window: float) -> dict:
 
     duration_attr = extract_attr(raw, "data-duration")
     if duration_attr is None:
-        raise ValueError("não encontro data-duration no index.html")
+        raise ValueError("nêo encontro data-duration no index.html")
     duration = float(duration_attr)
     width = extract_attr(raw, "data-width")
     height = extract_attr(raw, "data-height")
@@ -351,7 +351,7 @@ def lint(path: str, max_gap: float, window: float) -> dict:
             }
         )
     elif not beats:
-        warnings.append({"time": 0.0, "message": "Não foram detectados beats visuais reais"})
+        warnings.append({"time": 0.0, "message": "Nêo foram detectados beats visuais reais"})
 
     density, density_warnings = compute_density(beats, duration, window)
     warnings.extend(density_warnings)
@@ -375,7 +375,7 @@ def print_human(result: dict, path: str) -> None:
         size = f" · {result['width']}x{result['height']}"
     print(f"lint-timeline: {path}")
     print(
-        f"Duração {result['duration']:.2f}s{size} · "
+        f"Duraçêo {result['duration']:.2f}s{size} · "
         f"{len(result['beats'])} beats · densidade média {result['density_per_10s']:.2f} beats/10s"
     )
     print("")
@@ -403,7 +403,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     if not os.path.exists(args.index_html):
-        return fail_usage(f"arquivo não existe: {args.index_html}")
+        return fail_usage(f"arquivo nêo existe: {args.index_html}")
 
     try:
         result = lint(args.index_html, args.max_gap, args.window)

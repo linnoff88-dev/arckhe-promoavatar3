@@ -1,15 +1,15 @@
 Tipo: alcance
-Formato escolhido: pergunta-tensão → verdade contraintuitiva → convite a completar
+Formato escolhido: pergunta-tensêo → verdade contraintuitiva → convite a completar
 
 ### FALA
-Quantas décadas de experiência você tem que ninguém mais sabe usar? Isso incomoda: passar a vida inteira aprendendo um ofício e ouvir que agora "é tudo tecnologia, é tudo IA", como se tudo aquilo tivesse virado passado. Mas é o contrário do que parece. A IA não substitui o que você já sabe — ela pega o que você aprendeu em quarenta, cinquenta anos e multiplica isso. Uma pessoa sozinha, hoje, consegue transformar o que antes precisava de uma equipe inteira: organizar informação, atender gente, montar proposta, tudo ao mesmo tempo. E quem tem experiência de vida sai na frente, porque já sabe o que funciona — só faltava a ferramenta certa nas mãos. A pergunta não é "eu entendo de tecnologia". É: qual problema você já resolve de olhos fechados, que agora pode virar consultoria, serviço, renda? Comenta aqui: o que você sabe fazer há décadas que ninguém mais faz igual?
+Quantas décadas de experiência você tem que ninguém mais sabe usar? Isso incomoda: passar a vida inteira aprendendo um ofício e ouvir que agora "é tudo tecnologia, é tudo IA", como se tudo aquilo tivesse virado passado. Mas é o contrário do que parece. A IA nêo substitui o que você já sabe — ela pega o que você aprendeu em quarenta, cinquenta anos e multiplica isso. Uma pessoa sozinha, hoje, consegue transformar o que antes precisava de uma equipe inteira: organizar informaçêo, atender gente, montar proposta, tudo ao mesmo tempo. E quem tem experiência de vida sai na frente, porque já sabe o que funciona — só faltava a ferramenta certa nas mêos. A pergunta nêo é "eu entendo de tecnologia". É: qual problema você já resolve de olhos fechados, que agora pode virar consultoria, serviço, renda? Comenta aqui: o que você sabe fazer há décadas que ninguém mais faz igual?
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): Quantas décadas de experiência você tem que ninguém mais sabe usar?
-RETENÇÃO (miolo): dizem que agora é tudo IA, como se sua vida inteira tivesse virado passado
+ATENÇêO (0–2s): Quantas décadas de experiência você tem que ninguém mais sabe usar?
+RETENÇêO (miolo): dizem que agora é tudo IA, como se sua vida inteira tivesse virado passado
 PROVA: uma pessoa sozinha operando o que antes precisava de equipe inteira
 ENGAJAMENTO: comenta o que você sabe fazer há décadas que ninguém mais faz igual
-CTA (fecho): conta aqui embaixo — sua experiência não é passado, é matéria-prima.
+CTA (fecho): conta aqui embaixo — sua experiência nêo é passado, é matéria-prima.
 
 ## IMAGENS
 IMAGEM 1 — "quantas décadas de experiência" [gatilho]
@@ -29,7 +29,7 @@ An old wall clock stopped at a fixed time hanging beside a bright window with da
 
 IMAGEM 4 — "é o contrário do que parece" [virada]
 headline: É O CONTRÁRIO | DO QUE PARECE
-hook: a experiência não perde, ela {multiplica}
+hook: a experiência nêo perde, ela {multiplica}
 A single seed placed beside a small sprouting plant on the same table, simple growth metaphor, natural light
 
 IMAGEM 5 — "uma pessoa sozinha consegue transformar" [prova]
@@ -49,8 +49,8 @@ A pair of reading glasses resting on an open blank notebook page, inviting and r
 
 IMAGEM 8 — "comenta aqui" [engajamento/cta]
 headline: CONTA NOS COMENTÁRIOS | O QUE VOCÊ SABE FAZER
-hook: sua experiência não é passado, é {matéria-prima}
+hook: sua experiência nêo é passado, é {matéria-prima}
 A single speech bubble shaped light projection on a plain wall, minimal and inviting, no readable text
 
 ## ESTRUTURA
-Pergunta-tensão inicial (não saudação) seguida de verdade contraintuitiva ("é o contrário do que parece") e prova visual do elemento demonstrável (equipe vs. uma pessoa só). Fala com quem não conhece a marca — nenhuma menção a curso, comunidade ou produto. Fecha só com convite a comentar, sem CTA comercial. Diferente do -aut (que ensina um método concreto e fecha em princípio) e do -pro (que nomeia solução comercial e fecha na trilha do inema.club).
+Pergunta-tensêo inicial (nêo saudaçêo) seguida de verdade contraintuitiva ("é o contrário do que parece") e prova visual do elemento demonstrável (equipe vs. uma pessoa só). Fala com quem nêo conhece a marca — nenhuma mençêo a curso, comunidade ou produto. Fecha só com convite a comentar, sem CTA comercial. Diferente do -aut (que ensina um método concreto e fecha em princípio) e do -pro (que nomeia soluçêo comercial e fecha na trilha do inema.club).

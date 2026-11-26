@@ -1,27 +1,27 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: dor → consequência → primeiro passo nomeado, compromisso público em cena
 
 ### FALA
 
-Tem empreendedor pagando três ferramentas de IA pra fazer o que uma automação de dez reais resolveria.
+Tem empreendedor pagando três ferramentas de IA pra fazer o que uma automaçêo de dez reais resolveria.
 
-E o pior: ninguém audita isso. A conta cresce sozinha, mês a mês, e vira "custo fixo do negócio" — quando é só decisão mal feita que nunca foi revista.
+E o pior: ninguém audita isso. A conta cresce sozinha, mês a mês, e vira "custo fixo do negócio" — quando é só decisêo mal feita que nunca foi revista.
 
-Isso não para sozinho. Você vai descobrir na hora que o cliente perguntar "por que a IA respondeu isso" e ninguém souber explicar.
+Isso nêo para sozinho. Você vai descobrir na hora que o cliente perguntar "por que a IA respondeu isso" e ninguém souber explicar.
 
-O primeiro passo é hoje, não semana que vem: pega a última ferramenta de IA que você contratou. Pergunta uma coisa só — essa tarefa tinha regra clara, sempre igual?
+O primeiro passo é hoje, nêo semana que vem: pega a última ferramenta de IA que você contratou. Pergunta uma coisa só — essa tarefa tinha regra clara, sempre igual?
 
-Se a resposta for sim, você não precisava de IA. Precisava de automação.
+Se a resposta for sim, você nêo precisava de IA. Precisava de automaçêo.
 
-Escreve nos comentários o nome dessa ferramenta e a resposta: precisava ou não precisava.
+Escreve nos comentários o nome dessa ferramenta e a resposta: precisava ou nêo precisava.
 
-Compromisso público. Depois não dá pra fingir que não viu.
+Compromisso público. Depois nêo dá pra fingir que nêo viu.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): três ferramentas de IA pra fazer o que dez reais resolve
-RETENÇÃO (miolo): "custo fixo" que na verdade é decisão nunca revista
+ATENÇêO (0–2s): três ferramentas de IA pra fazer o que dez reais resolve
+RETENÇêO (miolo): "custo fixo" que na verdade é decisêo nunca revista
 PROVA: pergunta única — tinha regra clara, sempre igual?
-ENGAJAMENTO: comentar o nome da ferramenta + resposta sim/não hoje
+ENGAJAMENTO: comentar o nome da ferramenta + resposta sim/nêo hoje
 CTA (fecho): comenta agora, antes de fechar o vídeo
 
 ## IMAGENS
@@ -31,18 +31,18 @@ hook: o {custo} que ninguém questiona todo mês
 A cash register receipt unrolling excessively long across a dark desk, cold overhead light, three separate credit cards fanned beside it, tense financial atmosphere, no visible text
 
 IMAGEM 2 — "Vira custo fixo do negócio" [vergonha auto-dirigida]
-headline: VIROU "CUSTO FIXO" | MAS É DECISÃO ESQUECIDA
-hook: {custo} fixo é só decisão que ninguém revisou
+headline: VIROU "CUSTO FIXO" | MAS É DECISêO ESQUECIDA
+hook: {custo} fixo é só decisêo que ninguém revisou
 A calendar on a wall with the same expense circled in red across many months, dust visible on the frame, moody low light, sense of neglect
 
 IMAGEM 3 — "Cliente vai perguntar por que" [medo de ficar pra trás]
 headline: E QUANDO O CLIENTE | PERGUNTAR "POR QUÊ"?
-hook: sem {explicação}, a confiança quebra na hora
+hook: sem {explicaçêo}, a confiança quebra na hora
 A customer's silhouette leaning forward across a counter asking a question, the business owner's back turned searching frantically through papers, dramatic contrast lighting
 
-IMAGEM 4 — "Primeiro passo é hoje, não" [alívio negado]
-headline: O PASSO É HOJE | NÃO SEMANA QUE VEM
-hook: adiar o {passo} é o mesmo que não fazer
+IMAGEM 4 — "Primeiro passo é hoje, nêo" [alívio negado]
+headline: O PASSO É HOJE | NêO SEMANA QUE VEM
+hook: adiar o {passo} é o mesmo que nêo fazer
 A single desk calendar page torn off showing "HOJE" area blank and ready, morning light streaming through a window, fresh start atmosphere, no legible text
 
 IMAGEM 5 — "Última ferramenta que você contratou" [orgulho ferido]
@@ -60,9 +60,9 @@ headline: ESCREVE O NOME | DA FERRAMENTA AGORA
 hook: {compromisso} público muda o que você faz depois
 A smartphone held up with a comment box open and cursor blinking, dark ambient room, warm screen glow on fingertips ready to type
 
-IMAGEM 8 — "Depois não dá pra fingir" [orgulho ferido]
-headline: DEPOIS NÃO DÁ | PRA FINGIR QUE NÃO VIU
-hook: o {compromisso} escrito não se apaga
+IMAGEM 8 — "Depois nêo dá pra fingir" [orgulho ferido]
+headline: DEPOIS NêO DÁ | PRA FINGIR QUE NêO VIU
+hook: o {compromisso} escrito nêo se apaga
 A single footprint left in wet cement, slightly sunken and permanent, soft daylight, symbolic of an irreversible commitment, no people visible
 
 ## ESTRUTURA

@@ -1,8 +1,8 @@
 Tipo: aut
-Formato escolhido: comparação passo a passo
+Formato escolhido: comparaçêo passo a passo
 
 ### FALA
-Aposentadoria não paga a conta. IA sozinha também não paga nada.
+Aposentadoria nêo paga a conta. IA sozinha também nêo paga nada.
 
 O que muda é o que você faz entre essas duas frases.
 
@@ -10,24 +10,24 @@ Passo um: pega uma coisa que você sabe fazer há décadas — cozinhar, consert
 
 Quem tem sessenta anos de vivência já tem a matéria-prima. Só faltava saber que a IA é a ferramenta que organiza isso rápido.
 
-Guarda esse princípio: experiência é o insumo, IA é o processo, não o contrário.
+Guarda esse princípio: experiência é o insumo, IA é o processo, nêo o contrário.
 
 Salva esse vídeo antes de esquecer o passo dois.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "APOSENTADORIA NÃO PAGA A CONTA"
-RETENÇÃO (miolo): os três passos pra transformar vivência em algo pago
+ATENÇêO (0–2s): "APOSENTADORIA NêO PAGA A CONTA"
+RETENÇêO (miolo): os três passos pra transformar vivência em algo pago
 PROVA: exemplo de habilidade antiga virando oferta testável
 ENGAJAMENTO: "quem tem sessenta anos já tem a matéria-prima"
 CTA (fecho): "salva esse vídeo"
 
 ## IMAGENS
-IMAGEM 1 — "aposentadoria não paga a" [tensão]
-headline: APOSENTADORIA | NÃO PAGA A CONTA
-hook: o {rombo} mensal não espera 2027
+IMAGEM 1 — "aposentadoria nêo paga a" [tensêo]
+headline: APOSENTADORIA | NêO PAGA A CONTA
+hook: o {rombo} mensal nêo espera 2027
 An open envelope with bills spilling out on a kitchen table, a small pension check visibly short next to them, harsh overhead light
 
-IMAGEM 2 — "o que muda é o que" [retenção]
+IMAGEM 2 — "o que muda é o que" [retençêo]
 headline: O QUE MUDA | É O MEIO
 hook: entre reclamar e testar existe um {passo}
 A hand hovering between two paths drawn on a table, one labeled with a worn tool, the other with a glowing screen, no text in scene

@@ -1,45 +1,45 @@
-Tipo: direção
+Tipo: direçêo
 Formato escolhido: consequência inesperada
 
 ### FALA
 
 Noite consumida por plano de aula vai continuar acontecendo se nada mudar no seu método.
 
-Porque o tempo que a IA já liberou na correção — de horas pra minutos — só vira alívio de verdade se você usar esse tempo pra redesenhar como ensina, não pra tapar buraco.
+Porque o tempo que a IA já liberou na correçêo — de horas pra minutos — só vira alívio de verdade se você usar esse tempo pra redesenhar como ensina, nêo pra tapar buraco.
 
-E a próxima onda já começou: robô de demonstração, de simulação, de prática guiada, ganhando corpo dentro da sala de aula.
+E a próxima onda já começou: robô de demonstraçêo, de simulaçêo, de prática guiada, ganhando corpo dentro da sala de aula.
 
 Aqui está o detalhe que decide seu lugar nisso: quando um aluno aprende sozinho com uma ferramenta, esse aprendizado fica só com ele. Quando você desenha um jeito de ensinar que usa IA direito, esse jeito se replica em cada aula, cada turma, cada ano.
 
-Se você continuar usando o tempo livre só pra correr atrás do conteúdo de sempre, a exaustão volta do mesmo jeito, só que mais rápido.
+Se você continuar usando o tempo livre só pra correr atrás do conteúdo de sempre, a exaustêo volta do mesmo jeito, só que mais rápido.
 
-Hoje mesmo, escolhe uma aula da semana e reescreve ela usando o tempo que a IA te devolveu pra fazer uma pergunta melhor, não pra fazer mais do mesmo.
+Hoje mesmo, escolhe uma aula da semana e reescreve ela usando o tempo que a IA te devolveu pra fazer uma pergunta melhor, nêo pra fazer mais do mesmo.
 
 Comenta aqui: "vou redesenhar" — e marca um colega que também está exausto.
 
 ### SOBREPOSIÇÕES
 
-ATENÇÃO (0–2s): "A NOITE CONSUMIDA VAI CONTINUAR SE NADA MUDAR".
-RETENÇÃO (miolo): "tempo livre" com seta, robô de demonstração entrando em cena.
-PROVA: comparação horas/correção vs minutos/IA, depois robô replicando em várias telas.
+ATENÇêO (0–2s): "A NOITE CONSUMIDA VAI CONTINUAR SE NADA MUDAR".
+RETENÇêO (miolo): "tempo livre" com seta, robô de demonstraçêo entrando em cena.
+PROVA: comparaçêo horas/correçêo vs minutos/IA, depois robô replicando em várias telas.
 ENGAJAMENTO: "comenta VOU REDESENHAR e marca um colega".
-CTA (fecho): compromisso público — sem venda, sem produto, só a ação nomeada.
+CTA (fecho): compromisso público — sem venda, sem produto, só a açêo nomeada.
 
 ### IMAGENS
 
-IMAGEM 1 — "a noite consumida vai continuar" [ATENÇÃO]
+IMAGEM 1 — "a noite consumida vai continuar" [ATENÇêO]
 headline: A NOITE | VAI CONTINUAR ASSIM
 hook: o motivo por trás do {cansaço} de plano de aula está prestes a mudar de forma.
 A dim desk lamp lighting a pile of lesson planning notebooks late at night, no text.
 
-IMAGEM 2 — "horas de correção vira minutos com IA" [PROVA]
+IMAGEM 2 — "horas de correçêo vira minutos com IA" [PROVA]
 headline: DE HORAS | PRA MINUTOS COM IA
 hook: o tempo que sobrava zero agora vira um {recurso} disponível.
 Split image: a stack of graded exams fading into a single glowing laptop, cinematic transition, no text.
 
-IMAGEM 3 — "robô de demonstração em sala" [RETENÇÃO]
-headline: O PRÓXIMO PASSO: | ROBÔ NA DEMONSTRAÇÃO
-hook: depois da correção barata, vem a {prática} guiada barata também.
+IMAGEM 3 — "robô de demonstraçêo em sala" [RETENÇêO]
+headline: O PRÓXIMO PASSO: | ROBÔ NA DEMONSTRAÇêO
+hook: depois da correçêo barata, vem a {prática} guiada barata também.
 A robotic model arm demonstrating a science experiment beside a whiteboard, cool lighting, no text.
 
 IMAGEM 4 — "aprendizado se copia por turma e ano" [PROVA]
@@ -64,4 +64,4 @@ A chalkboard with the words "VOU REDESENHAR" being written by a hand, chalk dust
 
 ## ESTRUTURA
 
-Formato: consequência inesperada com direção concreta. Emoção: exaustão reconhecida com saída sóbria. Engajamento: compromisso público (comentar + marcar colega). Fecho repetível: "o tempo livre só vira alívio se virar pergunta melhor, não mais do mesmo".
+Formato: consequência inesperada com direçêo concreta. Emoçêo: exaustêo reconhecida com saída sóbria. Engajamento: compromisso público (comentar + marcar colega). Fecho repetível: "o tempo livre só vira alívio se virar pergunta melhor, nêo mais do mesmo".
