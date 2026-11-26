@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Seu trabalho tem uma parte chata, repetitiva, que consome sua semana inteira sem trazer nada de novo. E enquanto você continua fazendo do jeito de sempre, tem gente usando o computador pra fazer essa mesma parte chata sozinho, entregando mais rápido e mais barato. A consequência nêo avisa antes de chegar: cliente que compara, serviço que perde espaço, e a sensaçêo de estar correndo atrás de um jeito de trabalhar que já mudou. Isso nêo é falta de esforço seu — é que ninguém te mostrou como juntar o que você sabe da sua área com quem entende dessa tecnologia. É exatamente isso que a trilha de IA do seu perfil, no inema.club, resolve: você entra com o conhecimento que já tem, um especialista te acompanha na construçêo, com o Nei e a Tiza junto, e juntos vocês transformam a parte chata do seu trabalho em algo que roda sozinho. O resultado é tempo de volta, menos custo, e um serviço que continua sendo seu — só que mais rápido. Na sua área, o que você vai transformar antes que outra pessoa transforme por você? Começa pela trilha de IA do seu perfil no inema.club.
+Seu trabalho tem uma parte chata, repetitiva, que consome sua semana inteira sem trazer nada de novo. E enquanto você continua fazendo do jeito de sempre, tem gente usando o computador pra fazer essa mesma parte chata sozinho, entregando mais rápido e mais barato. A consequência nêo avisa antes de chegar: cliente que compara, serviço que perde espaço, e a sensaçêo de estar correndo atrás de um jeito de trabalhar que já mudou. Isso nêo é falta de esforço seu — é que ninguém te mostrou como juntar o que você sabe da sua área com quem entende dessa tecnologia. É exatamente isso que a trilha de IA do seu perfil, no ARCKHÉ AI, resolve: você entra com o conhecimento que já tem, um especialista te acompanha na construçêo, com o Nei e a Tiza junto, e juntos vocês transformam a parte chata do seu trabalho em algo que roda sozinho. O resultado é tempo de volta, menos custo, e um serviço que continua sendo seu — só que mais rápido. Na sua área, o que você vai transformar antes que outra pessoa transforme por você? Começa pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Tem uma parte do seu trabalho que consome sua semana e nêo traz nada de novo.
 RETENÇêO (miolo): cliente que compara, serviço que perde espaço, sensaçêo de correr atrás
 PROVA: ninguém te mostrou como juntar seu conhecimento com quem entende de tecnologia
 ENGAJAMENTO: tempo de volta, menos custo, o serviço continua seu
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "seu trabalho tem uma parte chata" [gatilho]
@@ -53,4 +53,4 @@ hook: comece antes que {outra pessoa} comece
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com prova social explícita (Nei e Tiza) e CTA fixo pra trilha do inema.club. Difere do -alc (sem soluçêo nomeada, sem CTA comercial, fecha em pergunta pra comentário) e do -aut (ensina os quatro passos como método replicável, sem vender nada).
+Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com prova social explícita (Nei e Tiza) e CTA fixo pra trilha do ARCKHÉ AI. Difere do -alc (sem soluçêo nomeada, sem CTA comercial, fecha em pergunta pra comentário) e do -aut (ensina os quatro passos como método replicável, sem vender nada).

@@ -100,6 +100,6 @@ escolha binária).
   ajustada pra nêo perder informaçêo cortada da primeira (marcados durante a
   geraçêo: jovens-pro, empreendedores-alc, educadores-pro, pessoacomum-pro,
   e os 9 arquivos do lote profissionais/tecnicos/criadores).
-- Nenhuma mençêo à marca/inema.club/curso comercial foi encontrada dentro das
+- Nenhuma mençêo à marca/ARCKHÉ AI/curso comercial foi encontrada dentro das
   seções FALA (validado por grep em todos os 36 arquivos). Todas as seções
   IMAGENS têm headline + hook presentes (validado por contagem).

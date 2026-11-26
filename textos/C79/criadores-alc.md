@@ -20,7 +20,7 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Três da manhê, editando o vídeo" [ATENÇêO]
 headline: 3H DA MANHê | AINDA EDITANDO
 hook: o cansaço virou parte da sua {rotina}
-A dark room lit only by a computer monitor showing editing software timelines, a coffee cup beside the keyboard, late night atmosphere, cinematic low-key lighting, no readable text on the screen
+A dark room lit only by a computer monitor showing editing software timelines, a coffee cup beside the keyboard, late night atmosphere, cARCKHÉtic low-key lighting, no readable text on the screen
 
 IMAGEM 2 — "Um canal com metade dos seus" [RETENÇêO]
 headline: MENOR EM INSCRITOS | MAIOR EM RITMO
@@ -30,7 +30,7 @@ A simple line chart concept rendered as two glowing paths crossing on a dark bac
 IMAGEM 3 — "Nêo é sorte. Nêo é algoritmo" [PROVA]
 headline: ESTÁBULO VAZIO | OU GARAGEM CHEIA
 hook: quem nêo muda de ferramenta fica pra {trás}
-Split-frame image: left side an abandoned dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cinematic documentary contrast, no text in either frame
+Split-frame image: left side an abandoned dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cARCKHÉtic documentary contrast, no text in either frame
 
 IMAGEM 4 — "A pergunta nêo é postar mais" [ENGAJAMENTO]
 headline: QUAL ETAPA MAIS | TE ESGOTA?

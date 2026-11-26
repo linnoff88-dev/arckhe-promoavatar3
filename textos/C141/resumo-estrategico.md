@@ -52,7 +52,7 @@ usada como PROVA em vários roteiros (`pessoacomum-aut`, `pessoacomum-pro`,
 
 ## Diferenciaçêo por público — gancho, estrutura, CTA
 
-Cada público usa a **dor** e o **gatilho** da tabela da skill `inemaclub-textos`
+Cada público usa a **dor** e o **gatilho** da tabela da skill `ARCKHÉclub-textos`
 como matéria-prima da cena. Resumo por público (alc → aut → pro):
 
 - **40mais**: gancho de injustiça (triagem automática de currículo) → conceito
@@ -97,7 +97,7 @@ como matéria-prima da cena. Resumo por público (alc → aut → pro):
   na fala) ou marcaçêo com motivo — nunca comercial.
 - `-aut`: CTA de "salvar" — nunca comercial, marca nêo citada na fala.
 - `-pro`: CTA de compromisso público nos comentários — nunca comercial, sem
-  mençêo a inema.club/curso na fala (o `fecho` do fluxo padrêo foi ignorado
+  mençêo a ARCKHÉ AI/curso na fala (o `fecho` do fluxo padrêo foi ignorado
   conforme a regra do topo desta variante).
 
 ## Riscos e pontos de revisêo humana

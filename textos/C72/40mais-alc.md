@@ -33,7 +33,7 @@ Two resumes side by side on a desk under harsh office light, one thick and yello
 IMAGEM 2 — "A empresa contrata alguém de 25"
 headline: MAIS BARATO | NêO MAIS CAPAZ
 hook: a vaga foi pro currículo mais {recente}, nêo pro mais preparado
-An office hallway seen from behind an older professional walking away, a younger person already seated at the desk that was meant for the other, warm afternoon light turning cold near the empty chair, cinematic realism
+An office hallway seen from behind an older professional walking away, a younger person already seated at the desk that was meant for the other, warm afternoon light turning cold near the empty chair, cARCKHÉtic realism
 
 IMAGEM 3 — "resolveu problema que esse moleque"
 headline: VOCÊ JÁ RESOLVEU | O QUE ELE NEM VIU AINDA
@@ -63,7 +63,7 @@ Two hand-written numbered cards, one and two, resting on a wooden table under a 
 IMAGEM 8 — "Experiência sem ferramenta é história"
 headline: HISTÓRIA PARADA | OU VANTAGEM DE NOVO
 hook: a escolha está em usar {a ferramenta} certa
-An old compass resting on a modern digital map glowing softly beneath it, the compass needle pointing forward, symbolic fusion of old wisdom and new direction, cinematic still life
+An old compass resting on a modern digital map glowing softly beneath it, the compass needle pointing forward, symbolic fusion of old wisdom and new direction, cARCKHÉtic still life
 
 ## ESTRUTURA
 Gatilho emocional: orgulho ferido / injustiça (ser preterido apesar do mérito). Retençêo pela virada "a IA nêo zera, multiplica" que reposiciona a dor em possibilidade concreta (currículo reescrito). Engajamento por escolha binária (1/2) auto-classificando a própria relaçêo com a experiência.

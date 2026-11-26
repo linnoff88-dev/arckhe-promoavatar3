@@ -22,22 +22,22 @@ CTA: escreve a regra do seu cargo essa semana
 IMAGEM 1 — "Prompt solto e prompt com regra" [injustiça]
 headline: PROMPT SOLTO | OU PROMPT COM REGRA?
 hook: parecem iguais, mas a {correçêo} depois nêo é
-Two identical envelopes, one sealed cleanly, the other overflowing with extra inserted papers, cinematic flat light, no embedded text
+Two identical envelopes, one sealed cleanly, the other overflowing with extra inserted papers, cARCKHÉtic flat light, no embedded text
 
 IMAGEM 2 — "prompt solto: você pede um relatório" [alívio negado]
 headline: SOLTO | VIRA RETRABALHO
 hook: sem regra, a {correçêo} recomeça do zero
-A document covered edge to edge in red revision marks, cinematic desk light, no embedded text
+A document covered edge to edge in red revision marks, cARCKHÉtic desk light, no embedded text
 
 IMAGEM 3 — "prompt com regra: você já tinha" [pertencimento]
 headline: COM REGRA | JÁ PARTE PRONTO
 hook: {correçêo} quase nêo existe quando a regra já foi dada
-A clean unmarked document lying next to a small card labeled with three short rules, cinematic warm light, no embedded text
+A clean unmarked document lying next to a small card labeled with three short rules, cARCKHÉtic warm light, no embedded text
 
 IMAGEM 4 — "comenta vou escrever minha regra se" [compromisso público]
 headline: ESCREVA A REGRA | DO SEU CARGO
 hook: a {correçêo} que some começa aqui
-A single business card with three short handwritten rules on a clean desk, cinematic warm light, no embedded text
+A single business card with three short handwritten rules on a clean desk, cARCKHÉtic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por injustiça (parecem iguais, nêo sêo); comparaçêo técnica lado a lado;

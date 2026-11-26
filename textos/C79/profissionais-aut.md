@@ -20,12 +20,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Ampliar a profissêo com IA nêo" [ATENÇêO]
 headline: AMPLIAR A PROFISSêO | NêO ABANDONAR ELA
 hook: você continua sendo você, só mais {rápido}
-A confident experienced professional standing calmly in a well-lit modern office, arms relaxed, looking forward with quiet assurance, cinematic portrait lighting, no text or screens with readable content
+A confident experienced professional standing calmly in a well-lit modern office, arms relaxed, looking forward with quiet assurance, cARCKHÉtic portrait lighting, no text or screens with readable content
 
 IMAGEM 2 — "Um motorista de 1905 nêo deixou" [RETENÇêO]
 headline: O CONHECIMENTO FICOU | O CAVALO SAIU
 hook: a habilidade continua, a {ferramenta} muda
-Vintage style image of an early automobile driving through city streets that still show old cobblestone paths, driver confidently at the wheel, sepia cinematic tone, sense of continuity between eras, no readable text
+Vintage style image of an early automobile driving through city streets that still show old cobblestone paths, driver confidently at the wheel, sepia cARCKHÉtic tone, sense of continuity between eras, no readable text
 
 IMAGEM 3 — "Na prática, identifique a parte" [PROVA]
 headline: REPETIÇêO A IA FAZ | JULGAMENTO É SEU
@@ -35,5 +35,5 @@ Split-frame concept: left side a stack of repetitive identical documents fading 
 IMAGEM 4 — "O princípio é simples: automatize" [ENGAJAMENTO]
 headline: QUAL PARTE DO SEU TRABALHO | É REPETIÇêO PURA?
 hook: comenta o que você já podia {automatizar}
-Professional at a clean desk pointing thoughtfully at a laptop screen glow, calm and analytical expression, soft natural window light, cinematic realism, no visible text on screen
+Professional at a clean desk pointing thoughtfully at a laptop screen glow, calm and analytical expression, soft natural window light, cARCKHÉtic realism, no visible text on screen
 

@@ -71,7 +71,7 @@ A single spotlight illuminating one empty chair at the head of a long conference
 IMAGEM 9 — "Quando todo mundo produz igual" [CTA]
 headline: Produzir | parou de sustentar ninguém
 hook: o que continua raro nêo é {velocidade}
-A lone lighthouse beam cutting through fog over a calm dark sea, steady and singular light source, cinematic wide shot, no text overlay
+A lone lighthouse beam cutting through fog over a calm dark sea, steady and singular light source, cARCKHÉtic wide shot, no text overlay
 
 ### ESTRUTURA
 

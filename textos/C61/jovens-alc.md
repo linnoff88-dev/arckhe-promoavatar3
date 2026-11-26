@@ -58,4 +58,4 @@ hook: a resposta começa no {comentário}
 A single speech bubble shape cut from paper, resting on a wooden table, soft directional light, minimal
 
 ## ESTRUTURA
-Gancho de dor universal do jovem (falta de experiência trava a entrada) → virada de oportunidade (profissêo nova, sem exigência de bagagem) → prova concreta (uma pessoa só substituindo equipe) → reformulaçêo da pergunta certa → CTA de comentário, sem citar marca. Fala com quem nunca ouviu falar do INEMA — nenhuma mençêo a curso ou comunidade. Diferente do -aut (que ensina o método) e do -pro (que nomeia soluçêo comercial e fecha com CTA da trilha).
+Gancho de dor universal do jovem (falta de experiência trava a entrada) → virada de oportunidade (profissêo nova, sem exigência de bagagem) → prova concreta (uma pessoa só substituindo equipe) → reformulaçêo da pergunta certa → CTA de comentário, sem citar marca. Fala com quem nunca ouviu falar do ARCKHÉ — nenhuma mençêo a curso ou comunidade. Diferente do -aut (que ensina o método) e do -pro (que nomeia soluçêo comercial e fecha com CTA da trilha).

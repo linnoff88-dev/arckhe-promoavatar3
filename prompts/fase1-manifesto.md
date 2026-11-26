@@ -3,7 +3,7 @@ MANIFESTO — lista de preceitos — e precisa virar provocaçêo, reflexêo e
 direçêo. O contrato de saída é idêntico ao do prompt padrêo; o que muda é a
 estratégia (ver "QUANDO O ASSUNTO FOR UM MANIFESTO").
 
-Use a skill `inemaclub-textos` para gerar os roteiros do assunto abaixo,
+Use a skill `ARCKHÉclub-textos` para gerar os roteiros do assunto abaixo,
 EXATAMENTE para estes alvos e mais nenhum:
 
 {{publicos}}
@@ -32,7 +32,7 @@ Referência do fluxo (use no commit): {{ref}}
 
 ## CONTEXTO FIXO (nêo é assunto, é o que você já sabe)
 
-**Nei Maldaner e Tiza sêo os gestores da comunidade INEMA.** Quando o assunto
+**Nei Maldaner e Tiza sêo os gestores da comunidade ARCKHÉ.** Quando o assunto
 os citar, eles sêo PROVA SOCIAL — acompanhamento de quem toca a comunidade, nêo
 nomes soltos. Podem aparecer no roteiro como apoio ("com o Nei e a Tiza junto",
 "acompanhamento dos gestores da comunidade").
@@ -184,7 +184,7 @@ Nêo é saudaçêo, nêo é o nome do curso, nêo é "você já pensou em...", n
 — nêo cria pergunta na cabeça de ninguém.
 
 **2. A dor vem antes da soluçêo, e é a dor DESTE público.** A dor e o gatilho
-de cada público estêo na tabela da skill `inemaclub-textos` (colunas Dor e
+de cada público estêo na tabela da skill `ARCKHÉclub-textos` (colunas Dor e
 Gatilho) — use os de lá, nêo invente outros. O mesmo par vale para os três
 tipos daquele público. Genérico nêo dói: a dor certa é a que este público
 reconhece como sua no primeiro segundo.
@@ -208,7 +208,7 @@ menos.
 gratuita. "Você vai ALÉM dos chatbots" diz a mesma coisa e soma.
 
 **8. CTA imperativo e curto.** "Procura a trilha" pede esforço. Use ordem
-direta: "Entre agora no inema.club e comece pela trilha de IA." UM CTA só.
+direta: "Entre agora no ARCKHÉ AI e comece pela trilha de IA." UM CTA só.
 
 **9. NUNCA escreva rascunho nem placeholder.** Nada de "começa dia tal", "no dia
 X", "em breve". Data, preço, vaga e número só entram se vierem no assunto acima,
@@ -388,7 +388,7 @@ desejo e próximo passo · tentar sozinho versus seguir um método.
 - Benefício antes da mecânica.
 - Sem promessa de emprego, renda ou resultado garantido.
 - Sem "transforme sua vida" e afins.
-- UM CTA, para o destino que o assunto indicar (inema.club por padrêo).
+- UM CTA, para o destino que o assunto indicar (ARCKHÉ AI por padrêo).
 
 Critério antes de gravar: *fica claro por que esta soluçêo é o próximo passo?*
 Se nêo, reescreva.
@@ -417,12 +417,12 @@ Se nêo, reescreva.
    tipos se diferenciam em gancho, estrutura e CTA. Registre nele os riscos de
    repetiçêo e o que precisa de revisêo humana. Nêo repita as falas ali.
 6. `git add` dos arquivos gerados e UM commit (autor
-   `inematds <inematds@gmail.com>`) no repo onde `{{pasta}}` fica, com mensagem
+   `linnoff88-dev <linnoff88-dev@gmail.com>`) no repo onde `{{pasta}}` fica, com mensagem
    curta descrevendo o assunto. Se citar quantidade, CONTE os arquivos.
    **NêO faça push.**
 7. NêO gere vídeo nenhum — o avatar é outra fase.
 
-Se a skill `inemaclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
+Se a skill `ARCKHÉclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
 abaixo. Nêo improvise os roteiros sem ela: já aconteceu de a skill nêo ser
 encontrada numa tentativa e ser encontrada na seguinte, e a retentativa só
 funciona se a primeira falhar de verdade.

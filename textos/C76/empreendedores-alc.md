@@ -32,7 +32,7 @@ A small business invoice with rising numbers crumpled on a desk, next to it a si
 IMAGEM 2 — "Um dólar por hora, Tesla Optimus"
 headline: 1 DÓLAR | POR HORA
 hook: o preço do trabalho braçal está {despencando}
-A humanoid robot working alone on an assembly line at night, factory otherwise empty and dark except for the robot's work light, long exposure motion blur on its arms, cinematic
+A humanoid robot working alone on an assembly line at night, factory otherwise empty and dark except for the robot's work light, long exposure motion blur on its arms, cARCKHÉtic
 
 IMAGEM 3 — "você paga agência, freela, funcionário"
 headline: VOCÊ PAGA | MUITO MAIS

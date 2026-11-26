@@ -48,7 +48,7 @@ Minimalist data visualization on a dark background, one line rising steeply labe
 IMAGEM 4 — "bifurcaçêo de caminho num corredor de servidor" [escolha]
 headline: DUAS ESCOLHAS |UM SÓ CAMINHO CONTA
 hook: o {sistema} nasce da escolha que você nêo faz
-A dim server-room corridor splitting into two paths, one path glowing faintly and leading nowhere visible, the other path narrow but lit end to end, cinematic lighting, symbolic fork, no people.
+A dim server-room corridor splitting into two paths, one path glowing faintly and leading nowhere visible, the other path narrow but lit end to end, cARCKHÉtic lighting, symbolic fork, no people.
 
 IMAGEM 5 — "mêo fechando abas, uma ficando aberta" [alívio negado]
 headline: FECHAR TRINTA E NOVE |PRA CONSTRUIR UMA

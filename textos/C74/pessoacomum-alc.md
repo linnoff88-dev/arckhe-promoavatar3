@@ -50,7 +50,7 @@ Wide shot of a person working calmly at a kitchen table with a laptop, morning l
 IMAGEM 8 — "o caminho existe, gratuito, disponível agora" [motivo para assistir agora]
 headline: DISPONÍVEL | AGORA, DE GRAÇA
 hook: o caminho está aberto {agora}, nêo depois
-Close shot of an open door letting warm light spill into a dark room, symbolic and atmospheric, no text, no logos, cinematic.
+Close shot of an open door letting warm light spill into a dark room, symbolic and atmospheric, no text, no logos, cARCKHÉtic.
 
 IMAGEM 9 — "comenta QUERO aqui embaixo" [engajamento]
 headline: COMENTA | "QUERO" AGORA

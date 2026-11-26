@@ -2,7 +2,7 @@ Tipo: alc
 Formato escolhido: consequência inesperada. Emoçêo do gancho: injustiça
 
 ### FALA
-Você paga caro pra agência, e o problema nêo é o preço — é o comando. A maioria dos empreendedores pede pra IA "me ajuda a pensar numa estratégia" e recebe de volta um genérico raso, o mesmo que qualquer concorrente também recebe de graça. Enquanto isso, quem sabe dar um comando específico tira da mesma IA uma verificaçêo de realidade, encontra a lacuna que ninguém tinha visto no plano, ataca a própria tese antes de gastar um real, compara alternativas, e só depois decide. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que você pagaria caro pra terceirizar. Isso tem nome — INEMA Command Language, comandos tipo /truth, /gaps, /pushback, /rank — e funciona de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra isso. Nêo é prompt secreto, é convençêo que qualquer um pode usar. Se você já sentiu que pagou caro por uma resposta óbvia, comenta "comando" que eu mostro a sequência completa. Comando específico, resposta que presta — o resto é dinheiro jogado fora.
+Você paga caro pra agência, e o problema nêo é o preço — é o comando. A maioria dos empreendedores pede pra IA "me ajuda a pensar numa estratégia" e recebe de volta um genérico raso, o mesmo que qualquer concorrente também recebe de graça. Enquanto isso, quem sabe dar um comando específico tira da mesma IA uma verificaçêo de realidade, encontra a lacuna que ninguém tinha visto no plano, ataca a própria tese antes de gastar um real, compara alternativas, e só depois decide. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que você pagaria caro pra terceirizar. Isso tem nome — ARCKHÉ Command Language, comandos tipo /truth, /gaps, /pushback, /rank — e funciona de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra isso. Nêo é prompt secreto, é convençêo que qualquer um pode usar. Se você já sentiu que pagou caro por uma resposta óbvia, comenta "comando" que eu mostro a sequência completa. Comando específico, resposta que presta — o resto é dinheiro jogado fora.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): VOCÊ PAGA CARO | PRA AGÊNCIA
@@ -45,10 +45,10 @@ A chess piece knocked over on its side on a board mid-game, dramatic side lighti
 IMAGEM 7 — "compara alternativas, decide"
 headline: COMPARA E | DECIDE
 hook: duas rotas lado a lado, uma {vence}
-Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cinematic wide shot
+Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cARCKHÉtic wide shot
 
-IMAGEM 8 — "isso tem nome, INEMA Command Language"
-headline: TEM NOME | INEMA COMMAND LANGUAGE
+IMAGEM 8 — "isso tem nome, ARCKHÉ Command Language"
+headline: TEM NOME | ARCKHÉ COMMAND LANGUAGE
 hook: comandos formam uma {linguagem}
 Small typographic command tags arranged in a precise sequence on a dark table, clean minimal studio light
 

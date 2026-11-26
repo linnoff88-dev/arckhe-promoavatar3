@@ -25,7 +25,7 @@ CTA (fecho): comenta 1 ou 2
 IMAGEM 1 — "Você tem quinze anos de" [gatilho ATENÇêO]
 headline: QUINZE ANOS DE CARREIRA | ULTRAPASSADO EM MESES
 hook: {experiência} nêo é mais a mesma vantagem de antes
-A senior professional's office desk with a framed diploma on the wall, but the desk chair sits empty and slightly pushed back, phone face-down, coffee gone cold — the room feels paused, someone stepped away and hasn't caught up. Cinematic, cool light, quiet unease.
+A senior professional's office desk with a framed diploma on the wall, but the desk chair sits empty and slightly pushed back, phone face-down, coffee gone cold — the room feels paused, someone stepped away and hasn't caught up. CARCKHÉtic, cool light, quiet unease.
 
 IMAGEM 2 — "Nêo é sorte. Ele usa" [gatilho]
 headline: NêO É SORTE | É FERRAMENTA QUE VOCÊ IGNORA

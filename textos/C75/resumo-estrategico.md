@@ -62,7 +62,7 @@ atrás no básico (`pessoacomum`), medo de ser substituído por colega mais novo
 usando IA (`profissionais`), currículo ignorado e renda acabando
 (`recolocacao`), e virar testador eterno de ferramenta da moda em vez de
 construir sistema próprio (`tecnicos`) — dor e gatilho vieram da tabela da
-skill `inemaclub-textos`.
+skill `ARCKHÉclub-textos`.
 
 ## Como os 3 tipos se diferenciam, por público
 
@@ -77,7 +77,7 @@ skill `inemaclub-textos`.
   PRINCÍPIO repetível, CTA de salvar/seguir/testar.
 - **-pro**: dor específica do público → consequência de nêo agir → PRIMEIRO
   PASSO nomeado e concreto, sem promessa de emprego/renda garantida, sem
-  marca/curso/inema.club na fala, CTA de compromisso público predominante.
+  marca/curso/ARCKHÉ AI na fala, CTA de compromisso público predominante.
 
 Nenhum roteiro repete gancho, estrutura ou fecho dentro do mesmo público —
 cada `-alc`/`-aut`/`-pro` escolheu ângulo, formato e engajamento distintos
@@ -102,7 +102,7 @@ cada `-alc`/`-aut`/`-pro` escolheu ângulo, formato e engajamento distintos
 - Nenhum episódio/depoimento foi inventado em nenhum arquivo (regra 15) — os
   36 roteiros usam segunda pessoa ou hipótese no presente, sem "um aluno meu
   me contou" nem citaçêo entre aspas.
-- Nenhum roteiro menciona marca, curso ou "inema.club" na fala, nem promete
+- Nenhum roteiro menciona marca, curso ou "ARCKHÉ AI" na fala, nem promete
   urgência/data/preço fora do que veio no assunto.
 - Nei/Tiza aparecem só onde fizeram sentido como prova social (nêo em todos
   os 36) — conferir se a distribiçêo ficou natural e nêo forçada.

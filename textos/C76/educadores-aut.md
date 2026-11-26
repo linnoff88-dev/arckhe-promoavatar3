@@ -54,7 +54,7 @@ A worn eraser and pencil shavings scattered on an open notebook page full of cro
 IMAGEM 6 — "ensinar o que vem antes importa mais"
 headline: ANTES | NêO DEPOIS
 hook: quem entende o mecanismo chega {primeiro}
-A lit path of small floor lamps leading toward a doorway, most lamps still off in the distance, symbolizing being ahead versus catching up later, moody cinematic
+A lit path of small floor lamps leading toward a doorway, most lamps still off in the distance, symbolizing being ahead versus catching up later, moody cARCKHÉtic
 
 IMAGEM 7 — "quem entende o mecanismo ensina antes do pânico"
 headline: MECANISMO | NêO REAÇêO

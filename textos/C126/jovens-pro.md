@@ -33,7 +33,7 @@ A young person holding a printed resume outside an office building, daylight, no
 IMAGEM 2 — "profissional experiente e um dia vira pessoa e minutos" [PROVA]
 headline: DE UM DIA | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {tempo} cabe agora num intervalo curto.
-Split image: a senior professional's desk fading into a single glowing laptop, cinematic transition, no text.
+Split image: a senior professional's desk fading into a single glowing laptop, cARCKHÉtic transition, no text.
 
 IMAGEM 3 — "robô entrando em fábrica e loja" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO TRABALHO FÍSICO

@@ -35,7 +35,7 @@ A cluttered desk with an overflowing inbox and a ringing phone, dim office light
 IMAGEM 2 — "agência e semanas vira pessoa e minutos" [PROVA]
 headline: DE AGÊNCIA E SEMANAS | PRA UMA PESSOA, MINUTOS
 hook: o mesmo projeto que levava {semanas} cabe agora num intervalo curto.
-Split image: a crowded agency meeting fading into a single glowing laptop, cinematic transition, no text.
+Split image: a crowded agency meeting fading into a single glowing laptop, cARCKHÉtic transition, no text.
 
 IMAGEM 3 — "robô de armazém e entrega" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NA OPERAÇêO

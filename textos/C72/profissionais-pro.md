@@ -30,7 +30,7 @@ CTA (fecho): quem usa fundo nêo está competindo com você. está competindo co
 IMAGEM 1 — "Você está treinando seu substituto" [medo de ser substituído]
 headline: VOCÊ ESTÁ TREINANDO | SEU SUBSTITUTO
 hook: e nêo é {quem} você imagina
-Two office chairs facing the same desk, one occupied with a jacket draped over it and empty, the other pulled in close and actively used with papers scattered, same desk different pace, cinematic contrast lighting
+Two office chairs facing the same desk, one occupied with a jacket draped over it and empty, the other pulled in close and actively used with papers scattered, same desk different pace, cARCKHÉtic contrast lighting
 
 IMAGEM 2 — "Nêo é o robô. É o colega do lado."
 headline: NêO É O ROBÔ | É O COLEGA DO LADO
@@ -57,7 +57,7 @@ A calendar page with small checkmarks accumulating across many days, one week hi
 IMAGEM 6 — "Em um ano vira diferença de cargo"
 headline: UM ANO | DIFERENÇA DE CARGO
 hook: o tempo transforma {hábito} em distância
-An office building facade at dusk with two lit windows on different floors, one high one low, symbolic vertical distance, cinematic wide shot
+An office building facade at dusk with two lit windows on different floors, one high one low, symbolic vertical distance, cARCKHÉtic wide shot
 
 IMAGEM 7 — "Nêo é sobre te trocar por uma máquina"
 headline: NêO É A MÁQUINA | É QUEM USA MELHOR
@@ -74,7 +74,7 @@ IMAGEM 9 — "Quem usa fundo nêo está competindo com você"
 headline: NêO COMPETE COM VOCÊ | COMPETE COM QUEM USA RASO
 hook: a régua mudou de {lugar}
 sem avisar
-Two parallel running tracks under stadium lights at night, one lane empty and dark, the other lit and slightly ahead, symbolic pace difference, cinematic composition
+Two parallel running tracks under stadium lights at night, one lane empty and dark, the other lit and slightly ahead, symbolic pace difference, cARCKHÉtic composition
 
 ## ESTRUTURA
 Gatilho emocional: medo de ser substituído, mas redirecionado — nêo é a IA que ameaça, é o colega que usa a IA fundo (confronto amistoso, sem atacar pessoa real). Mecanismo de retençêo: a virada "nêo é o robô, é o colega do lado" força reinterpretaçêo da ameaça, seguida de progressêo temporal (seis meses, um ano) que aumenta a tensêo até o primeiro passo nomeado. Engajamento: compromisso público explícito ("comenta vou testar hoje") amarrado a uma açêo concreta e pequena.

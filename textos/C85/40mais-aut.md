@@ -32,7 +32,7 @@ A torn paper map showing only half the territory, the other half blank and unmar
 IMAGEM 2 — "escreve um prompt melhor" [contraste conceito]
 headline: PROMPT MELHOR | RESULTADO ERRADO
 hook: a chave gira suave, mas a porta é {a errada}
-A perfectly cut key sliding smoothly into an ornate lock, the door behind it opening onto a brick wall instead of a room, jarring visual contrast, cinematic lighting, no text visible
+A perfectly cut key sliding smoothly into an ornate lock, the door behind it opening onto a brick wall instead of a room, jarring visual contrast, cARCKHÉtic lighting, no text visible
 
 IMAGEM 3 — "dois profissionais usam o mesmo prompt" [comparaçêo]
 headline: MESMO PROMPT | RESULTADOS OPOSTOS
@@ -42,7 +42,7 @@ Two identical desks side by side, same laptop model open on each showing the sam
 IMAGEM 4 — "resolve o problema errado, rápido" [erro]
 headline: RÁPIDO NêO É | O MESMO QUE CERTO
 hook: correr {na direçêo errada} só chega mais rápido no lugar errado
-A runner sprinting at full speed on a track that visibly forks, taking the wrong branch at full velocity while a signpost he passed lies fallen on the ground, motion blur, cinematic wide shot, no text visible
+A runner sprinting at full speed on a track that visibly forks, taking the wrong branch at full velocity while a signpost he passed lies fallen on the ground, motion blur, cARCKHÉtic wide shot, no text visible
 
 IMAGEM 5 — "já sabia qual dor ia atacar" [método]
 headline: A DOR VEM ANTES | DO PROMPT
@@ -67,7 +67,7 @@ A row of outdated tech devices fading into transparency toward one end while a s
 IMAGEM 9 — "Guarda esse princípio" [síntese]
 headline: FERRAMENTA SE APRENDE | EM UMA TARDE
 hook: {entender gente} levou seus anos todos pra construir
-A single sturdy oak tree with deep visible roots beside a fast-growing thin sapling, both under the same sky, roots exposed in cross-section view, cinematic natural light, no text visible
+A single sturdy oak tree with deep visible roots beside a fast-growing thin sapling, both under the same sky, roots exposed in cross-section view, cARCKHÉtic natural light, no text visible
 
 IMAGEM 10 — "Salva esse vídeo" [engajamento]
 headline: SALVA ANTES | DO PRÓXIMO PROMPT

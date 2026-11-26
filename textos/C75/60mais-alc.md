@@ -25,7 +25,7 @@ CTA (fecho): comenta o número agora
 IMAGEM 1 — "Um robô vai lavar sua louça" [perda]
 headline: A LOUÇA VAI FICAR PRONTA | E A CONVERSA, NêO
 hook: Enquanto a máquina lava, quem lava a {mágoa} da família?
-An elderly woman's hands resting untouched on a kitchen table, blurred in the background a robotic hand finishing the dishes alone at the sink, warm domestic kitchen light, cinematic depth of field, photorealistic
+An elderly woman's hands resting untouched on a kitchen table, blurred in the background a robotic hand finishing the dishes alone at the sink, warm domestic kitchen light, cARCKHÉtic depth of field, photorealistic
 
 IMAGEM 2 — "antes de você fazer as pazes" [perda]
 headline: A TAREFA SOME | O SILÊNCIO FICA

@@ -83,7 +83,7 @@ calcular, atender, orçar) sendo automatizada por um agente/sistema simples — 
   narraçêo/avatar, já que o texto escrito aqui prioriza clareza sobre a regra.
 - **CTA de trilha genérica**: "trilha de IA do seu perfil" e "trilha de Agentes"
   sêo os dois únicos CTAs comerciais usados (conforme regra 16). Confirmar, antes
-  de publicar, que essas trilhas realmente existem no inema.club com esses nomes
+  de publicar, que essas trilhas realmente existem no ARCKHÉ AI com esses nomes
   ou equivalentes, pra nêo gerar expectativa de link que nêo existe.
 - **Gatilho "quem constrói nêo é quem faz o trabalho"**: usado em 40mais-alc e
   educadores-alc de forma muito parecida (distância entre criador de ferramenta

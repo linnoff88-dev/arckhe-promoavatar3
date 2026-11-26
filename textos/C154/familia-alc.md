@@ -16,7 +16,7 @@ CTA (fecho): comenta o número — 1, 2 ou 3
 IMAGEM 1 — "Aquela profissêo que parecia" [choque]
 headline: A VAGA SEGURA | JÁ TEM PRAZO
 hook: o que muda antes de {mudar} de vez
-A single empty office chair facing a window, desk clear except one closed laptop, soft daylight, quiet unsettling calm, cinematic realism, no text overlay.
+A single empty office chair facing a window, desk clear except one closed laptop, soft daylight, quiet unsettling calm, cARCKHÉtic realism, no text overlay.
 
 IMAGEM 2 — "vai sumir em três passos"
 headline: NêO É UM SALTO | SêO TRÊS DEGRAUS

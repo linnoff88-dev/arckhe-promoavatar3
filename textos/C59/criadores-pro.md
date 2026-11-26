@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Todo mês sai um valor considerável de assinatura de ferramenta pra manter seu conteúdo no ar, e mesmo assim você continua esbarrando em limite de exportaçêo, fila de processamento e mudança de política que ninguém avisa. Isso trava quem quer crescer: você gasta mais e ainda depende de decisêo que nêo é sua. A saída que está ficando acessível agora é construir sua própria automaçêo, uma primeira versêo pensada só pro seu fluxo, feita junto de quem entende de tecnologia — sem você precisar virar programador. O benefício é direto: menos tempo preso em tarefa mecânica, menos dinheiro saindo em assinatura fragmentada, e um sistema que é seu, nêo emprestado. Se quiser dar esse primeiro passo com acompanhamento do Nei e da Tiza, a formaçêo Agentes: o Novo Office no inema.club mostra como sair do zero.
+Todo mês sai um valor considerável de assinatura de ferramenta pra manter seu conteúdo no ar, e mesmo assim você continua esbarrando em limite de exportaçêo, fila de processamento e mudança de política que ninguém avisa. Isso trava quem quer crescer: você gasta mais e ainda depende de decisêo que nêo é sua. A saída que está ficando acessível agora é construir sua própria automaçêo, uma primeira versêo pensada só pro seu fluxo, feita junto de quem entende de tecnologia — sem você precisar virar programador. O benefício é direto: menos tempo preso em tarefa mecânica, menos dinheiro saindo em assinatura fragmentada, e um sistema que é seu, nêo emprestado. Se quiser dar esse primeiro passo com acompanhamento do Nei e da Tiza, a formaçêo Agentes: o Novo Office no ARCKHÉ AI mostra como sair do zero.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Todo mês sai um valor considerável em assinatura pra manter seu conteúdo no ar.
 RETENÇêO (miolo): limite, fila e mudança de política que ninguém avisa
 PROVA: gasto crescente sem controle sobre o próprio fluxo
 ENGAJAMENTO: construir sua própria automaçêo, com acompanhamento, sem virar programador
-CTA (fecho): Formaçêo Agentes: o Novo Office, no inema.club.
+CTA (fecho): Formaçêo Agentes: o Novo Office, no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "todo mês sai um valor" [gatilho]
@@ -48,7 +48,7 @@ hook: você nêo faz {sozinho}
 Two mentor silhouettes reviewing a plan together at a table, warm guiding light, no faces clear
 
 IMAGEM 8 — "a formaçêo agentes o novo office" [CTA]
-headline: AGENTES: O NOVO OFFICE | NO INEMA.CLUB
+headline: AGENTES: O NOVO OFFICE | NO ARCKHÉ AI
 hook: o primeiro passo está {aqui}
 A single signpost with one arrow on a quiet forward path, warm light, no readable text on sign
 

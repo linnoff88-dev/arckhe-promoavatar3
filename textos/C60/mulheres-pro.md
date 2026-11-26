@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Toda semana tem aquela tarefa que rouba suas horas, se repete sempre igual e ainda custa caro pro seu trabalho ou pro seu negócio. A consequência nêo é só cansaço: é menos tempo pra crescer, menos autonomia, e a sensaçêo de estar sempre correndo atrás enquanto outras empresas já usam inteligência artificial pra fazer o mesmo serviço mais rápido e mais barato. Isso nêo é falta de competência sua — é que juntar o conhecimento da sua área com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinha. Por isso o INEMA Club existe: você entra com o que já sabe da sua profissêo, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês transformam essa tarefa em automaçêo de verdade, usada dentro do seu próprio trabalho. O resultado é mais autonomia, mais produtividade e novas oportunidades se abrindo. Na sua área, o que você consegue transformar antes que alguém transforme por você? A trilha de IA do seu perfil no inema.club é o próximo passo.
+Toda semana tem aquela tarefa que rouba suas horas, se repete sempre igual e ainda custa caro pro seu trabalho ou pro seu negócio. A consequência nêo é só cansaço: é menos tempo pra crescer, menos autonomia, e a sensaçêo de estar sempre correndo atrás enquanto outras empresas já usam inteligência artificial pra fazer o mesmo serviço mais rápido e mais barato. Isso nêo é falta de competência sua — é que juntar o conhecimento da sua área com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinha. Por isso o ARCKHÉ Club existe: você entra com o que já sabe da sua profissêo, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês transformam essa tarefa em automaçêo de verdade, usada dentro do seu próprio trabalho. O resultado é mais autonomia, mais produtividade e novas oportunidades se abrindo. Na sua área, o que você consegue transformar antes que alguém transforme por você? A trilha de IA do seu perfil no ARCKHÉ AI é o próximo passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Toda semana tem uma tarefa que rouba suas horas e se repete sempre igual.
 RETENÇêO (miolo): menos tempo pra crescer, menos autonomia, sempre correndo atrás
 PROVA: juntar conhecimento da área com quem entende de tecnologia sempre pareceu complicado sozinha
 ENGAJAMENTO: mais autonomia, mais produtividade, novas oportunidades se abrindo
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "toda semana tem aquela tarefa" [gatilho]
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE COMPETÊNCIA SUA
 hook: era {juntar as pontas} que parecia difícil
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition, no people
 
-IMAGEM 5 — "o INEMA Club existe" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ Club existe" [soluçêo nomeada]
 headline: SEU CONHECIMENTO | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a well-used notebook and a small modern tablet, placed side by side on a workbench, complementary contrast
@@ -49,8 +49,8 @@ An open window with warm daylight pouring over a calm, spacious desk, inviting c
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: sua experiência vira {ferramenta} em inema.club
+hook: sua experiência vira {ferramenta} em ARCKHÉ AI
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com prova social explícita (acompanhamento do Nei e da Tiza) e CTA fixo pra trilha do inema.club, sem prometer emprego ou renda garantida. Difere do -alc (sem soluçêo, sem CTA comercial, termina em pergunta aberta) e do -aut (ensina o método passo a passo sem vender).
+Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com prova social explícita (acompanhamento do Nei e da Tiza) e CTA fixo pra trilha do ARCKHÉ AI, sem prometer emprego ou renda garantida. Difere do -alc (sem soluçêo, sem CTA comercial, termina em pergunta aberta) e do -aut (ensina o método passo a passo sem vender).

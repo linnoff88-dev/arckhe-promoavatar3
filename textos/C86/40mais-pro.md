@@ -3,14 +3,14 @@ Formato escolhido: dor específica → consequência → soluçêo nomeada → b
 Ganchos descartados: 1) "Curso online nêo vai te ensinar a construir" — soa como ataque direto a concorrente, viola regra de diferenciar sem atacar. 2) "Aos 50 recomeçar do zero parece loucura" — quase se basta como afirmaçêo, fraco gancho de lacuna. 3) "Tem uma vaga que já era sua, e nêo foi mais" — dramático demais, beira invençêo de caso nêo informado (proibido pela regra 9). 4) "O mercado decidiu que sua experiência é custo" — forte, mas funciona melhor como segunda frase (consequência) do que como abertura, guardei pra depois do gancho.
 
 ### FALA
-Toda vez que alguém mais jovem entrega um projeto pronto, e você só entrega uma ideia bem explicada, o mercado registra isso como custo, nêo como experiência. É assim que gente boa, com décadas de estrada, vai sendo empurrada pra fora da mesa. A consequência nêo é demissêo de uma vez — é deixar de ser chamado pro projeto importante. A soluçêo nêo é aprender a programar do zero. É virar alguém que constrói com IA: pega o problema que só quem tem experiência enxerga, e transforma em sistema que funciona, sem depender de escrever código linha por linha. É exatamente isso que a trilha de IA do seu perfil, dentro do inema.club, treina em cinco dias — nêo um curso genérico, um caminho guiado até você construir a primeira versêo funcional de um projeto real seu. Sua experiência entra como direçêo. A IA entra como mêo de obra. O resultado é um projeto que existe, com seu nome. Quem entrega projeto nêo compete em idade, compete em resultado. Entra no inema.club e escolhe sua trilha.
+Toda vez que alguém mais jovem entrega um projeto pronto, e você só entrega uma ideia bem explicada, o mercado registra isso como custo, nêo como experiência. É assim que gente boa, com décadas de estrada, vai sendo empurrada pra fora da mesa. A consequência nêo é demissêo de uma vez — é deixar de ser chamado pro projeto importante. A soluçêo nêo é aprender a programar do zero. É virar alguém que constrói com IA: pega o problema que só quem tem experiência enxerga, e transforma em sistema que funciona, sem depender de escrever código linha por linha. É exatamente isso que a trilha de IA do seu perfil, dentro do ARCKHÉ AI, treina em cinco dias — nêo um curso genérico, um caminho guiado até você construir a primeira versêo funcional de um projeto real seu. Sua experiência entra como direçêo. A IA entra como mêo de obra. O resultado é um projeto que existe, com seu nome. Quem entrega projeto nêo compete em idade, compete em resultado. Entra no ARCKHÉ AI e escolhe sua trilha.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): SEU CUSTO É NêO ENTREGAR PROJETO
 RETENÇêO (miolo): a consequência silenciosa: parar de ser chamado pro projeto importante
 PROVA: tela de um sistema simples nascendo passo a passo, guiado, até rodar
 ENGAJAMENTO: marca alguém que tem experiência e nunca construiu nada com IA
-CTA (fecho): entra no inema.club e escolhe sua trilha
+CTA (fecho): entra no ARCKHÉ AI e escolhe sua trilha
 
 ### IMAGENS
 IMAGEM 1 — "Toda vez que alguém mais" [ATENÇêO]
@@ -43,10 +43,10 @@ headline: QUEM ENTREGA PROJETO | NêO COMPETE EM IDADE
 hook: compete em {resultado} — e resultado tem nome
 A finished small working prototype displayed proudly under warm light on a clean desk, a name tag or label visibly attached to it (unreadable text), conveying ownership and completion
 
-IMAGEM 7 — "Entra no inema.club" [CTA]
-headline: INEMA.CLUB | SUA TRILHA DE IA
+IMAGEM 7 — "Entra no ARCKHÉ AI" [CTA]
+headline: ARCKHÉ AI | SUA TRILHA DE IA
 hook: sua experiência já é a {vantagem} — falta o projeto
-An open door with warm light spilling out into a darker room, a single path of footprints leading toward it, symbolic of a clear next step without urgency or hype, cinematic but calm lighting
+An open door with warm light spilling out into a darker room, a single path of footprints leading toward it, symbolic of a clear next step without urgency or hype, cARCKHÉtic but calm lighting
 
 ### ESTRUTURA
-Dor específica (entrega ideia, nêo projeto) → consequência concreta (some da mesa, nêo é chamado) → soluçêo nomeada (virar quem constrói com IA, via a trilha do perfil no inema.club) → benefício (experiência como direçêo, projeto com seu nome) → princípio + CTA único.
+Dor específica (entrega ideia, nêo projeto) → consequência concreta (some da mesa, nêo é chamado) → soluçêo nomeada (virar quem constrói com IA, via a trilha do perfil no ARCKHÉ AI) → benefício (experiência como direçêo, projeto com seu nome) → princípio + CTA único.

@@ -45,7 +45,7 @@ A hand placing a chip on a table without looking at the outcome, confident postu
 IMAGEM 4 — "Na comissêo o risco virou seu" [RETENÇêO]
 headline: Risco seu agora | vende ou nêo recebe
 hook: produzir deixou de garantir {pagamento}
-A single figure filming content alone in a small room at night, laptop glow the only light source, empty chair beside them, cinematic realism
+A single figure filming content alone in a small room at night, laptop glow the only light source, empty chair beside them, cARCKHÉtic realism
 
 IMAGEM 5 — "Adivinha qual está sumindo" [RETENÇêO]
 headline: Uma das duas | está desaparecendo

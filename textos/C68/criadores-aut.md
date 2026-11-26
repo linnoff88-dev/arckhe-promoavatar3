@@ -29,7 +29,7 @@ CTA (fecho): salva e testa o teu na cabeça
 IMAGEM 1 — "Você paga uma assinatura de IA" [gatilho ATENÇêO]
 headline: A ASSINATURA CANCELOU | O QUE SOBRA DE VOCÊ?
 hook: sem a {ferramenta}, o que fica em pé?
-A credit card lying face-down next to a laptop showing a canceled-subscription confirmation screen glowing faintly in a dim room, the rest of the desk otherwise completely bare. Cinematic, cold blue light, quiet unease.
+A credit card lying face-down next to a laptop showing a canceled-subscription confirmation screen glowing faintly in a dim room, the rest of the desk otherwise completely bare. CARCKHÉtic, cold blue light, quiet unease.
 
 IMAGEM 2 — "pergunta o que sobra de você" [gatilho RETENÇêO]
 headline: O TESTE DE UMA PERGUNTA | QUE NINGUÉM FAZ

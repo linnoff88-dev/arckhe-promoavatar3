@@ -25,14 +25,14 @@ muda por baixo.
   princípio de "desacoplar da base". Fecha em salvar/seguir.
 - **jovens-pro** — problema e soluçêo: nêo saber em que modelo apostar → ficar
   parado quando ele mudar → aprender o fundamento (Agentic Básico) → CTA único
-  pro inema.club.
+  pro ARCKHÉ AI.
 
 Diferenciaçêo: gancho (pergunta / conceito técnico / dor de decisêo), estrutura
 (comentário aberto / explicaçêo com prova / funil de venda) e CTA (nenhum /
 salvar / comercial nomeado) nêo se repetem entre os três.
 
 ## Riscos / revisêo humana
-- Confirmar que "Agentic Básico" (catálogo INEMA) é o curso certo para o
+- Confirmar que "Agentic Básico" (catálogo ARCKHÉ) é o curso certo para o
   argumento de "fundamento que sobrevive à troca de modelo" — se nêo for,
   trocar por outro item do catálogo antes de gravar no HeyGen.
 - `-alc` menciona "KIMI K3"/"K4" e "China"/"Estados Unidos" — nomes vindos

@@ -23,7 +23,7 @@ CTA (fecho): comenta 1 ou 2 aqui embaixo
 IMAGEM 1 — "O aluno já usa IA melhor" [ATENÇêO]
 headline: O ALUNO JÁ USA | MELHOR QUE VOCÊ
 hook: a IA aprendeu {mais rápido que você ensinou}
-A teacher sitting alone at an empty desk in the evening, laptop closed, a stack of ungraded papers beside a warm desk lamp, tired posture, cinematic still, no readable text.
+A teacher sitting alone at an empty desk in the evening, laptop closed, a stack of ungraded papers beside a warm desk lamp, tired posture, cARCKHÉtic still, no readable text.
 
 IMAGEM 2 — "Você vira a noite inventando mais" [RETENÇêO]
 headline: NOITE VIRADA | MAIS UM EXERCÍCIO

@@ -25,7 +25,7 @@ CTA (fecho): comenta o número agora
 IMAGEM 1 — "Ele nêo é mais rápido" [ATENÇêO/capa]
 headline: NêO É VELOCIDADE | É O COMANDO
 hook: a mesma ferramenta, dois resultados — a diferença mora no {pedido}
-Two open laptops on a shared desk at night, one screen showing a long cluttered list of typed instructions, the other showing a short block of clean text, dramatic side lighting creating a visible contrast between the two screens, no visible faces, cinematic office photography, shallow depth of field
+Two open laptops on a shared desk at night, one screen showing a long cluttered list of typed instructions, the other showing a short block of clean text, dramatic side lighting creating a visible contrast between the two screens, no visible faces, cARCKHÉtic office photography, shallow depth of field
 
 IMAGEM 2 — "Você manda passo a passo"
 headline: CINCO LINHAS | DE INSTRUÇêO
@@ -40,7 +40,7 @@ A minimalist screen with a short block of text and generous empty space around i
 IMAGEM 4 — "Isso nêo é sorte"
 headline: NêO É SORTE | NêO É GERAÇêO
 hook: é um jeito de pedir que qualquer um pode {aprender}
-A pair of hands mid-air, palms open in a gesture of explanation, blurred office background, warm rim light separating the hands from the background, no face visible, cinematic photography
+A pair of hands mid-air, palms open in a gesture of explanation, blurred office background, warm rim light separating the hands from the background, no face visible, cARCKHÉtic photography
 
 IMAGEM 5 — "Responde 1 ou 2"
 headline: 1 OU 2 | QUAL É VOCÊ

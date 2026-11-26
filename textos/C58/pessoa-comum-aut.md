@@ -30,7 +30,7 @@ Three small index cards laid out in a row on a table, each with a single short m
 IMAGEM 4 — "se você consegue descrever" [conceito]
 headline: TRÊS FRASES CLARAS | = CANDIDATO A AUTOMAÇêO
 hook: a clareza que {revela o caminho}
-A single beam of light cutting through a foggy room, illuminating a clear path, cinematic
+A single beam of light cutting through a foggy room, illuminating a clear path, cARCKHÉtic
 
 IMAGEM 5 — "nêo algo enorme" [alívio]
 headline: NêO ALGO ENORME | UMA PRIMEIRA VERSêO

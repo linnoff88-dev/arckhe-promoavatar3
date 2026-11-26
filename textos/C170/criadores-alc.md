@@ -50,7 +50,7 @@ A well-organized archive drawer sliding open smoothly, contents neatly labeled b
 IMAGEM 8 — "prompt de terceiro, o canal"
 headline: ENQUANTO VOCÊ GARIMPA | ELE JÁ PASSOU DISSO
 hook: {tempo garimpando} é tempo nêo construindo
-A person digging with a small shovel in a large open field while another figure in the distance has already built a structure, wide cinematic shot.
+A person digging with a small shovel in a large open field while another figure in the distance has already built a structure, wide cARCKHÉtic shot.
 
 IMAGEM 9 — "que te ultrapassa já parou"
 headline: O CANAL QUE TE ULTRAPASSA | JÁ TEM SISTEMA

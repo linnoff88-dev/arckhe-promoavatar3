@@ -5,18 +5,18 @@ Formato escolhido: bastidor de sistema
 Você acha que sabe por que seu concorrente posta todo dia e você nêo. Provavelmente sabe só metade.
 A metade que você conhece é: ele tem tempo, ou tem equipe.
 A metade que falta é essa: existe um sistema rodando sozinho, gerando o vídeo, sem ninguém sentado editando.
-Chama Inemaccbot. Ele produz o vídeo pronto pra postar, do jeito que uma agenda de conteúdo precisa: todo dia, sem parar.
+Chama ARCKHÉccbot. Ele produz o vídeo pronto pra postar, do jeito que uma agenda de conteúdo precisa: todo dia, sem parar.
 Isso muda a lógica inteira de quem posta pra vender ou pra virar referência: você para de competir por tempo disponível e passa a competir por constância.
-Com o Nei e a Tiza acompanhando a comunidade, esse sistema está aberto e gratuito no inema.club.
+Com o Nei e a Tiza acompanhando a comunidade, esse sistema está aberto e gratuito no ARCKHÉ AI.
 Salva esse vídeo antes de sair da tela, porque essa é a peça que muda o jogo pra quem gera conteúdo com objetivo de negócio.
 O princípio fica assim: constância vence talento isolado. Quem automatiza a constância, ganha o jogo do feed.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): você sabe só metade do motivo dele postar todo dia
 RETENÇêO (miolo): a metade que falta é o sistema rodando sem ninguém editando
-PROVA: o Inemaccbot produzindo o vídeo pronto, sem intervençêo manual
+PROVA: o ARCKHÉccbot produzindo o vídeo pronto, sem intervençêo manual
 ENGAJAMENTO: salva esse vídeo antes de sair da tela
-CTA (fecho): o Inemaccbot está grátis no inema.club, testa
+CTA (fecho): o ARCKHÉccbot está grátis no ARCKHÉ AI, testa
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que sabe por que" [provocaçêo]
@@ -34,9 +34,9 @@ headline: RODANDO SOZINHO | SEM NINGUÉM EDITANDO
 hook: a produçêo acontece sem {mêo humana}
 A conveyor belt in a small workshop moving finished wooden boxes forward with no worker in the frame, warm factory lighting, no embedded text.
 
-IMAGEM 4 — "Chama Inemaccbot. Ele produz o vídeo pronto" [nomeaçêo]
-headline: TEM NOME | INEMACCBOT
-hook: o sistema por trás da constância se chama {Inemaccbot}
+IMAGEM 4 — "Chama ARCKHÉccbot. Ele produz o vídeo pronto" [nomeaçêo]
+headline: TEM NOME | ARCKHÉCCBOT
+hook: o sistema por trás da constância se chama {ARCKHÉccbot}
 A labeled machine control panel with a single glowing green light indicating "running", industrial but clean aesthetic, no embedded text.
 
 IMAGEM 5 — "Isso muda a lógica inteira" [princípio]
@@ -60,4 +60,4 @@ hook: o modelo mental que fica: {repetiçêo} supera talento
 A single steady drop of water carving a visible groove into a stone surface over time, macro shot, no embedded text.
 
 ## ESTRUTURA
-Bastidor de sistema: expõe o mecanismo escondido por trás de quem posta todo dia, nomeia o Inemaccbot como a peça, fecha com princípio reutilizável. Diferença dos outros dois deste público: aqui há ensino e prova, marca aparece leve, sem estrutura de dor→soluçêo comercial explícita.
+Bastidor de sistema: expõe o mecanismo escondido por trás de quem posta todo dia, nomeia o ARCKHÉccbot como a peça, fecha com princípio reutilizável. Diferença dos outros dois deste público: aqui há ensino e prova, marca aparece leve, sem estrutura de dor→soluçêo comercial explícita.

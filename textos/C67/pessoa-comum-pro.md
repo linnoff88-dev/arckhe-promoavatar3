@@ -50,12 +50,12 @@ A small blank index card placed where a thick stack of papers used to be, the ou
 IMAGEM 6 — "comenta aqui embaixo vou testar" [engajamento]
 headline: TOPA TESTAR? | COMENTA AGORA
 hook: quem mais está preso no {textêo de outro}?
-A single comment bubble icon glowing above a phone screen in an otherwise dark room, inviting composition, cinematic lighting, photorealistic
+A single comment bubble icon glowing above a phone screen in an otherwise dark room, inviting composition, cARCKHÉtic lighting, photorealistic
 
 IMAGEM 7 — "quem ensina demais para de" [fecho]
 headline: ENSINAR DEMAIS | É PARAR DE SER OUVIDO
 hook: o limite entre {ajudar} e atrapalhar
-An empty clean desk at dusk with a single glowing screen, no papers in frame, quiet and resolved, wide cinematic shot, photorealistic
+An empty clean desk at dusk with a single glowing screen, no papers in frame, quiet and resolved, wide cARCKHÉtic shot, photorealistic
 
 ### ESTRUTURA
 Gancho usa perda (o que era seu virou prejuízo) -> retençêo mostra a consequência de continuar -> prova é a açêo simples e nomeada (três perguntas, sem textêo) -> engajamento pede compromisso público no comentário -> fecho fica em aberto como princípio. Serve à direçêo porque termina numa açêo que a pessoa faz sozinha hoje, sem prometer resultado.

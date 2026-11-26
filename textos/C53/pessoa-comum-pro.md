@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Se hoje sua empresa só usa IA pra responder pergunta solta no chat, ela tá deixando tempo e dinheiro na mesa. Porque toda semana alguém reensina a mesma coisa pra IA, do zero, de novo. Enquanto isso, empresas que saem na frente estêo construindo uma inteligência própria: um agente central que carrega o jeito de trabalhar da empresa guardado em skills — o passo a passo de vendas, de atendimento, de conteúdo — tudo reaproveitável, com controle de quem pode acessar o quê. Isso nêo é usar mais IA. É parar de perder o que a empresa já sabe fazer. Com o Nei e a Tiza junto, dá pra montar essa base sem precisar ser especialista em tecnologia. Vai na trilha de IA do seu perfil no inema.club e começa a construir a inteligência da sua empresa.
+Se hoje sua empresa só usa IA pra responder pergunta solta no chat, ela tá deixando tempo e dinheiro na mesa. Porque toda semana alguém reensina a mesma coisa pra IA, do zero, de novo. Enquanto isso, empresas que saem na frente estêo construindo uma inteligência própria: um agente central que carrega o jeito de trabalhar da empresa guardado em skills — o passo a passo de vendas, de atendimento, de conteúdo — tudo reaproveitável, com controle de quem pode acessar o quê. Isso nêo é usar mais IA. É parar de perder o que a empresa já sabe fazer. Com o Nei e a Tiza junto, dá pra montar essa base sem precisar ser especialista em tecnologia. Vai na trilha de IA do seu perfil no ARCKHÉ AI e começa a construir a inteligência da sua empresa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Sua empresa tá perdendo isso"
 RETENÇêO: a diferença entre reensinar toda semana e guardar o conhecimento de vez
 PROVA: a cadeia Pessoas → Agente central → Skills → Sistemas → Ações lado a lado com o ciclo de reensinar toda semana
 ENGAJAMENTO: marca alguém que ainda usa IA só pra perguntar
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Se hoje sua empresa só" [ATENÇêO]
@@ -53,4 +53,4 @@ hook: o próximo passo depois do {mito}
 An open path of stepping stones leading from a cluttered desk toward a bright organized workspace in the distance, realistic symbolic photography, warm inviting light
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — expõe o custo de reensinar a IA toda semana, nomeia a inteligência própria com skills como patrimônio, fecha com CTA único pra trilha do inema.club.
+Fórmula: problema e soluçêo — expõe o custo de reensinar a IA toda semana, nomeia a inteligência própria com skills como patrimônio, fecha com CTA único pra trilha do ARCKHÉ AI.

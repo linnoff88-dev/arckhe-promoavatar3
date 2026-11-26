@@ -32,7 +32,7 @@ Two office chairs side by side, one with a worn leather briefcase underneath unt
 IMAGEM 2 — "chega alguém de 24 anos" [medo de ficar pra trás]
 headline: MENOS TEMPO | MAIS AÇêO
 hook: a idade nunca foi o {critério}
-A single office key left on an empty desk while in the background a door is already closing halfway, motion blur on the door, symbolizing opportunity passing, cinematic side angle
+A single office key left on an empty desk while in the background a door is already closing halfway, motion blur on the door, symbolizing opportunity passing, cARCKHÉtic side angle
 
 IMAGEM 3 — "nêo sabe mais, decide sem pedir licença" [orgulho ferido]
 headline: NêO É SABER MAIS | É AGIR SEM PEDIR

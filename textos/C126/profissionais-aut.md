@@ -40,7 +40,7 @@ A cluttered office desk with paperwork stacked high, documentary style, no text.
 IMAGEM 3 — "uma pessoa, minutos" [PROVA]
 headline: AGORA É | UMA PESSOA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de quem usa a ferramenta certa.
-A professional working calmly at a minimalist desk with one glowing screen, cinematic contrast, no text.
+A professional working calmly at a minimalist desk with one glowing screen, cARCKHÉtic contrast, no text.
 
 IMAGEM 4 — "robôs entrando em fábrica e operaçêo" [RETENÇêO]
 headline: A PRÓXIMA | ETAPA JÁ COMEÇOU

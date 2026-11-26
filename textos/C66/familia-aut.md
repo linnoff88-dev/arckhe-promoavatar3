@@ -24,7 +24,7 @@ CTA (fecho): guarda a regra: menos instruçêo, mais intençêo
 IMAGEM 1 — "A IA ficou mais esperta" [ATENÇêO/capa]
 headline: A IA FICOU MAIS ESPERTA | VOCÊ NêO MUDOU O JEITO
 hook: seu jeito de {pedir} ficou pra trás
-Close-up of an adult's hand mid-air over a laptop keyboard, frozen in hesitation, a long shadow of a checklist visible on the desk beside it, moody directional light, cinematic realism, no text visible on any surface
+Close-up of an adult's hand mid-air over a laptop keyboard, frozen in hesitation, a long shadow of a checklist visible on the desk beside it, moody directional light, cARCKHÉtic realism, no text visible on any surface
 
 IMAGEM 2 — "pro estagiário você dá passo a passo"
 headline: PASSO A PASSO | É PRA QUEM NêO SABE
@@ -44,7 +44,7 @@ Before-and-after flat lay: left side a dense stack of printed pages, right side 
 IMAGEM 5 — "modelo forte precisa de intençêo, nêo manual"
 headline: MODELO FORTE PRECISA | DE INTENÇêO, NêO MANUAL
 hook: trocar {instruçêo} por intençêo muda o resultado
-Minimalist desk scene, a single lit lamp over one blank sheet of paper and a pen, everything else in soft darkness, symbolic clarity, cinematic contrast, no text on paper
+Minimalist desk scene, a single lit lamp over one blank sheet of paper and a pen, everything else in soft darkness, symbolic clarity, cARCKHÉtic contrast, no text on paper
 
 IMAGEM 6 — "você é estagiário, 2 anos, ou 20 anos" [ENGAJAMENTO]
 headline: QUAL DOS TRÊS | É VOCÊ HOJE

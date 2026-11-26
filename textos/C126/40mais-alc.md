@@ -46,7 +46,7 @@ A crowded meeting table with five empty chairs and stacks of paper folders, warm
 IMAGEM 3 — "uma pessoa, minutos" [PROVA]
 headline: AGORA É | UMA TELA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de uma pessoa só.
-A single laptop glowing on an otherwise empty desk at night, the empty chairs from before now out of focus in the background, cinematic contrast, no text.
+A single laptop glowing on an otherwise empty desk at night, the empty chairs from before now out of focus in the background, cARCKHÉtic contrast, no text.
 
 IMAGEM 4 — "essa inteligência ganhando braço" [RETENÇêO]
 headline: E O PRÓXIMO | PASSO JÁ COMEÇOU

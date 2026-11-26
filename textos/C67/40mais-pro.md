@@ -27,7 +27,7 @@ CTA (fecho): comenta o que você troca essa semana
 IMAGEM 1 — "Imagina esse gestor de 48" [gatilho ATENÇêO]
 headline: 30 ANOS DE CRITÉRIO | PROMPT DE ESTAGIÁRIO
 hook: ele esconde o que mais vale: seu {julgamento}
-A senior-looking office chair with a worn, cracked leather armrest showing decades of use, positioned in front of a screen displaying a wall of tiny dense numbered text instructions, the chair dwarfed by the sheer volume of text. Cinematic contrast between worn wisdom and overwhelming instruction.
+A senior-looking office chair with a worn, cracked leather armrest showing decades of use, positioned in front of a screen displaying a wall of tiny dense numbered text instructions, the chair dwarfed by the sheer volume of text. CARCKHÉtic contrast between worn wisdom and overwhelming instruction.
 
 IMAGEM 2 — "Ele acha que está sendo" [gatilho]
 headline: CUIDADO OU | MEDO DISFARÇADO?

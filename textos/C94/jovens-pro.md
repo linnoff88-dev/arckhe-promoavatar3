@@ -31,37 +31,37 @@ CTA (fecho): comenta o compromisso agora
 IMAGEM 1 — "Ficar só assistindo tem um preço" [medo de ficar pra trás]
 headline: ASSISTIR TEM UM PREÇO
 hook: ninguém te mostra a {conta}
-An hourglass with sand turning into scattered video play buttons instead of falling normally, dim warm light, cinematic photo, no embedded text
+An hourglass with sand turning into scattered video play buttons instead of falling normally, dim warm light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "Alguém está errando e corrigindo" [consequência]
 headline: ENQUANTO VOCÊ GUARDA | ALGUÉM CORRIGE
 hook: erro vira {progresso}
-Two parallel hands, one scrolling a phone passively, one adjusting a small mechanism actively, split warm and cool light, cinematic
+Two parallel hands, one scrolling a phone passively, one adjusting a small mechanism actively, split warm and cool light, cARCKHÉtic
 
 IMAGEM 3 — "O primeiro trabalho vai pedir prática" [perda]
 headline: O PRIMEIRO TRABALHO | PEDE PRÁTICA
 hook: prática que ainda nêo foi {ganha}
-An empty toolbox with one worn tool missing its outline dust mark, warm spotlight, cinematic close-up
+An empty toolbox with one worn tool missing its outline dust mark, warm spotlight, cARCKHÉtic close-up
 
 IMAGEM 4 — "Nêo é sobre correr" [alívio]
 headline: NêO É CORRER | É NêO ADIAR
 hook: o primeiro {toque} importa
-A single warm light switch being flipped in a dark room, gentle glow spreading, cinematic composition
+A single warm light switch being flipped in a dark room, gentle glow spreading, cARCKHÉtic composition
 
 IMAGEM 5 — "Escolhe uma coisa pequena" [primeiro passo nomeado]
 headline: UMA COISA PEQUENA | HOJE
 hook: começa pelo {menor} pedaço
-A tiny seed being planted by hand in warm soil under soft golden light, cinematic macro shot
+A tiny seed being planted by hand in warm soil under soft golden light, cARCKHÉtic macro shot
 
 IMAGEM 6 — "Vou tentar hoje" [compromisso público]
 headline: COMENTA "VOU TENTAR HOJE"
 hook: diga em voz {alta}
-A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cinematic
+A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cARCKHÉtic
 
 IMAGEM 7 — "Quem começa pequeno chega inteiro" [fecho repetível]
 headline: COMEÇAR PEQUENO | CHEGAR INTEIRO
 hook: pequenos passos {somam} amanhê
-A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot
+A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cARCKHÉtic wide shot
 
 ## ESTRUTURA
 Gancho nomeia custo de só assistir, mostra consequência concreta pro primeiro emprego, fecha com passo nomeado de hoje e pedido de compromisso público no comentário.

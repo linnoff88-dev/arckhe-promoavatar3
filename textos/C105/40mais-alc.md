@@ -31,7 +31,7 @@ CTA (fecho): quem verifica nêo é descartável — é o freio que falta
 IMAGEM 1 — "Falam que sua experiência virou peso morto" [gatilho: injustiça]
 headline: EXPERIÊNCIA | VIROU PESO?
 hook: a resposta certa nêo é {velocidade}, é {desconfiança}
-A pair of reading glasses resting on top of a thick, worn leather notebook, both placed on a desk next to a sleek modern laptop that is slightly pushed to the side, dramatic side lighting, shallow depth of field, cinematic still life photography
+A pair of reading glasses resting on top of a thick, worn leather notebook, both placed on a desk next to a sleek modern laptop that is slightly pushed to the side, dramatic side lighting, shallow depth of field, cARCKHÉtic still life photography
 
 IMAGEM 2 — "É o contrário" [virada]
 headline: É O CONTRÁRIO
@@ -41,7 +41,7 @@ A single weathered hand with visible age spots placed firmly on a stack of impor
 IMAGEM 3 — "banco gigante de Wall Street montou um checklist" [prova]
 headline: UM BANCO GIGANTE | CRIOU UM FREIO
 hook: até {Wall Street} desconfia da IA sozinha
-A massive imposing bank building facade at dusk with a single small lit window, contrast between scale of institution and one human presence, cinematic architecture photography
+A massive imposing bank building facade at dusk with a single small lit window, contrast between scale of institution and one human presence, cARCKHÉtic architecture photography
 
 IMAGEM 4 — "VAULT: verificar antes de confiar" [prova]
 headline: VERIFICAR | ANTES DE CONFIAR

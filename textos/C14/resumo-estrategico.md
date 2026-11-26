@@ -29,8 +29,8 @@ cobrar entre 10% e 20% do valor gerado no primeiro ano; apresentar três
 opções de proposta; dividir o pagamento por etapas; nêo dar desconto sem
 reduzir escopo; separar manutençêo de novas funcionalidades; deixar
 API/nuvem/infraestrutura na conta do cliente; medir o resultado antes e
-depois. Documentaçêo completa na área TDS, dentro da comunidade inema.vip e
-inema.pro.
+depois. Documentaçêo completa na área TDS, dentro da comunidade ARCKHÉ.vip e
+ARCKHÉ.pro.
 
 ## Alvos gerados (12 públicos × 3 tipos)
 
@@ -88,7 +88,7 @@ convite ao comentário; o `-aut` ensina um princípio concreto e fecha em
 salvar/seguir, sem venda direta; o `-pro` liga a dor específica do público à
 soluçêo nomeada (método de precificaçêo por valor, documentado na área TDS)
 e fecha com CTA comercial único, sem inventar URL — só a referência em prosa
-"área TDS, dentro da comunidade inema.vip e inema.pro".
+"área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro".
 
 ## Riscos / revisêo humana
 
@@ -100,7 +100,7 @@ e fecha com CTA comercial único, sem inventar URL — só a referência em pros
   tom soa apropriado pro público adulto que decide sobre a formaçêo do filho
   (é o pai/mêe assistindo, nêo o filho).
 - **TDS**: nenhuma URL foi usada, conforme instruçêo — os roteiros `-pro`
-  citam só "a área TDS, dentro da comunidade inema.vip e inema.pro" em
+  citam só "a área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro" em
   prosa. Confirmar antes de gravar que esse é o nome e a localizaçêo
   corretos da área no momento da publicaçêo.
 - Percentual "10% a 20% do benefício do primeiro ano" aparece implícito nos

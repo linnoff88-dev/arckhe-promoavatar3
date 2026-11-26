@@ -40,7 +40,7 @@ Close-up of a dashboard interface showing many completed task cards in green and
 IMAGEM 6 — "o trabalho de verdade dele virou" [gatilho miolo final]
 headline: DESENHAR E REVISAR | ESSE É O TRABALHO NOVO
 hook: quem só copia resposta, só {opera}
-Young professional leaning back relaxed while multiple task panels glow and complete in the background unattended, confident posture, warm cinematic lighting, realistic
+Young professional leaning back relaxed while multiple task panels glow and complete in the background unattended, confident posture, warm cARCKHÉtic lighting, realistic
 
 IMAGEM 7 — "guarda essa regra" [gatilho ENGAJAMENTO/CTA]
 headline: OPERADOR RESPONDE | DIRETOR DESENHA

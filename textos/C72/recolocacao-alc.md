@@ -26,7 +26,7 @@ An overflowing digital inbox folder icon rendered as a physical bulging manila f
 IMAGEM 3 — "A pessoa que recruta nêo lê currículo, ela escaneia"
 headline: NINGUÉM LÊ | SÓ ESCANEIA
 hook: um olhar rápido decide em {segundos} se você passa ou nêo
-Close up of a hand quickly flipping through a thick stack of paper resumes at high speed, motion blur on the pages, tired office desk background, no readable words visible, cinematic shallow depth of field
+Close up of a hand quickly flipping through a thick stack of paper resumes at high speed, motion blur on the pages, tired office desk background, no readable words visible, cARCKHÉtic shallow depth of field
 
 IMAGEM 4 — "tem gente que pega o mesmo currículo seu"
 headline: MESMO PONTO | CAMINHOS DIFERENTES

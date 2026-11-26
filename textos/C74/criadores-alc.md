@@ -20,12 +20,12 @@ Close on a laptop screen glowing in a dim room, abstract flowing nodes connectin
 IMAGEM 2 — "Presta atençêo nos próximos segundos" [pertencimento]
 headline: OLHA ISSO | ACONTECENDO AGORA
 hook: um {sistema} se montando sozinho na tela
-Medium shot of a person leaning forward toward a laptop, focused expression, soft blue glow reflecting on face, shallow depth of field, cinematic lighting, no text overlays.
+Medium shot of a person leaning forward toward a laptop, focused expression, soft blue glow reflecting on face, shallow depth of field, cARCKHÉtic lighting, no text overlays.
 
 IMAGEM 3 — "Isso aqui na tela é" [alívio negado]
 headline: SEM PROGRAMADOR | SEM CÓDIGO
 hook: {peça por peça} até virar um sistema inteiro
-Abstract visual of glowing geometric blocks assembling into a connected network, floating in dark space, soft particles drifting, cinematic depth, no text, no lettering.
+Abstract visual of glowing geometric blocks assembling into a connected network, floating in dark space, soft particles drifting, cARCKHÉtic depth, no text, no lettering.
 
 IMAGEM 4 — "Quem fez isso nêo é" [injustiça]
 headline: NêO PRECISA SER | ENGENHEIRO PRA ISSO
@@ -40,7 +40,7 @@ Close-up of footprints or a simple path metaphor, stepping stones leading forwar
 IMAGEM 6 — "A pergunta nêo é se" [medo de ficar pra trás]
 headline: A PERGUNTA | É OUTRA
 hook: alguém já te mostrou o {caminho} certo?
-Split lighting portrait, half in shadow half in warm light, contemplative expression, symbolic of a choice, cinematic mood, no text.
+Split lighting portrait, half in shadow half in warm light, contemplative expression, symbolic of a choice, cARCKHÉtic mood, no text.
 
 IMAGEM 7 — "Se ninguém te mostrou ainda" [pertencimento]
 headline: NINGUÉM TE | MOSTROU AINDA?

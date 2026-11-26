@@ -42,7 +42,7 @@ A single distinct colorful profile silhouette standing out from a row of gray on
 IMAGEM 5 — "a ferramenta nêo cria sua identidade" [PROVA]
 headline: FERRAMENTA AMPLIFICA | NêO CRIA
 hook: ela amplia o que você já {definiu}
-An amplifier or megaphone shape made of light, projecting a sharp defined signal outward, cinematic abstract visual, no embedded text.
+An amplifier or megaphone shape made of light, projecting a sharp defined signal outward, cARCKHÉtic abstract visual, no embedded text.
 
 IMAGEM 6 — "Salva esse vídeo antes de abrir" [ENGAJAMENTO]
 headline: SALVA | ANTES DE BAIXAR MAIS UM APP

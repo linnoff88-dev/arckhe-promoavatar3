@@ -22,17 +22,17 @@ CTA: escreve isso hoje, antes do próximo chat
 IMAGEM 1 — "Sua experiência de vinte anos virou" [injustiça]
 headline: 20 ANOS | VIRARAM UMA LINHA
 hook: sem {registro}, a experiência nêo conta pra IA
-A thick worn resume folder shrunk down to a single sticky note pinned on a corkboard, cinematic contrast lighting, no embedded text
+A thick worn resume folder shrunk down to a single sticky note pinned on a corkboard, cARCKHÉtic contrast lighting, no embedded text
 
 IMAGEM 2 — "a IA continua tratando você como" [orgulho ferido]
 headline: TRATADA COMO | INICIANTE
 hook: ninguém contou o {registro} do seu ofício pra ela
-A senior craftsman's hands beside a beginner's hands, both holding identical unlabeled tools, cinematic even light
+A senior craftsman's hands beside a beginner's hands, both holding identical unlabeled tools, cARCKHÉtic even light
 
 IMAGEM 3 — "escreva antes as regras do seu" [confronto amistoso]
 headline: ESCREVA ANTES | AS REGRAS DO SEU OFÍCIO
 hook: o {registro} muda o ponto de partida
-An open notebook with a short handwritten list being placed next to a keyboard, cinematic warm desk light, no embedded text
+An open notebook with a short handwritten list being placed next to a keyboard, cARCKHÉtic warm desk light, no embedded text
 
 ## ESTRUTURA
 Gancho por injustiça (experiência ignorada) sem prometer emprego; direçêo liga

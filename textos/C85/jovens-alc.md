@@ -27,7 +27,7 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "Você decorou o prompt errado" [medo de ficar pra trás]
 headline: O PROMPT QUE VOCÊ | DECOROU JÁ MUDOU
 hook: Enquanto você treinava o comando perfeito, o {modelo} por trás dele já era outro
-A cracked smartphone screen showing a chat interface mid-fade, text dissolving into static, dramatic side lighting, tight crop, unsettling stillness, no visible logos, cinematic realism
+A cracked smartphone screen showing a chat interface mid-fade, text dissolving into static, dramatic side lighting, tight crop, unsettling stillness, no visible logos, cARCKHÉtic realism
 
 IMAGEM 2 — "Todo mundo da sua idade tá correndo"
 headline: TODO MUNDO CAÇANDO | A MESMA COISA

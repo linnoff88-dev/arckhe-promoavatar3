@@ -2,20 +2,20 @@ Tipo: promocional
 Formato escolhido: erro e correçêo
 
 ### FALA
-Você tá gastando com ferramenta o que devia gastar montando o seu próprio sistema. Esse é o erro que trava criador de conteúdo: assinatura em cima de assinatura, cada uma resolvendo um pedaço, e a produçêo continua lenta e cara. A correçêo é simples de entender e possível de fazer sem virar programador. Você identifica o que mais custa e mais se repete na sua produçêo, junta isso com quem entende de IA, e transforma em uma fábrica de conteúdo que você controla, sem depender de dez assinaturas. É isso que a Formaçêo em Automaçêo Estratégica com IA, no inema.club, ensina a montar — sua primeira versêo funcional, no seu ritmo. Acessa a Formaçêo em Automaçêo Estratégica com IA no inema.club agora.
+Você tá gastando com ferramenta o que devia gastar montando o seu próprio sistema. Esse é o erro que trava criador de conteúdo: assinatura em cima de assinatura, cada uma resolvendo um pedaço, e a produçêo continua lenta e cara. A correçêo é simples de entender e possível de fazer sem virar programador. Você identifica o que mais custa e mais se repete na sua produçêo, junta isso com quem entende de IA, e transforma em uma fábrica de conteúdo que você controla, sem depender de dez assinaturas. É isso que a Formaçêo em Automaçêo Estratégica com IA, no ARCKHÉ AI, ensina a montar — sua primeira versêo funcional, no seu ritmo. Acessa a Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI agora.
 
 ## SOBREPOSIÇÕES
 ATENÇêO (0–2s): VOCÊ TÁ GASTANDO | NO LUGAR ERRADO
 RETENÇêO (miolo): o erro que trava todo criador de conteúdo
 PROVA: lista de assinaturas caras virando um único fluxo automatizado
 ENGAJAMENTO: reconhecimento do gasto mensal empilhado
-CTA (fecho): acessa a Formaçêo em Automaçêo Estratégica com IA no inema.club
+CTA (fecho): acessa a Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você tá gastando no lugar errado"
 headline: VOCÊ TÁ GASTANDO | NO LUGAR ERRADO
 hook: o {erro} que trava todo criador
-A stack of subscription invoices scattered messily across a creator's desk next to a laptop, cinematic photography, no text in scene
+A stack of subscription invoices scattered messily across a creator's desk next to a laptop, cARCKHÉtic photography, no text in scene
 
 IMAGEM 2 — "assinatura em cima de assinatura"
 headline: PRODUÇêO LENTA | E CARA
@@ -32,10 +32,10 @@ headline: SUA FÁBRICA | SEM DEZ ASSINATURAS
 hook: um {sistema} seu, no controle
 A checklist of scattered separate subscription tasks being crossed out and merging into one clean connected workflow diagram, editorial photography, no text in scene
 
-IMAGEM 5 — "Formaçêo em Automaçêo Estratégica com IA no inema.club"
+IMAGEM 5 — "Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI"
 headline: FORMAÇêO EM AUTOMAÇêO | ESTRATÉGICA COM IA
 hook: sua primeira {versêo funcional} começa aqui
-A single warmly lit open pathway leading toward a bright horizon, clean and inviting, symbolic of a guided next step, cinematic wide shot, no text in scene
+A single warmly lit open pathway leading toward a bright horizon, clean and inviting, symbolic of a guided next step, cARCKHÉtic wide shot, no text in scene
 
 ## ESTRUTURA
-Erro e correçêo: nomeia o erro (pagar ferramentas empilhadas), nomeia a correçêo (juntar conhecimento próprio com quem entende de IA), prova com a lista de assinaturas virando fluxo único, fecha com CTA único pro inema.club.
+Erro e correçêo: nomeia o erro (pagar ferramentas empilhadas), nomeia a correçêo (juntar conhecimento próprio com quem entende de IA), prova com a lista de assinaturas virando fluxo único, fecha com CTA único pro ARCKHÉ AI.

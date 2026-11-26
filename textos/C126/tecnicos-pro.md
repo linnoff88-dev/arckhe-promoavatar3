@@ -33,7 +33,7 @@ A desk with too many browser tabs open reflected on a screen, dim light, no text
 IMAGEM 2 — "profissional e um dia vira pessoa e minutos" [PROVA]
 headline: DE UM DIA | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {tempo} cabe agora num intervalo curto.
-Split image: a cluttered technical desk fading into a single glowing laptop, cinematic transition, no text.
+Split image: a cluttered technical desk fading into a single glowing laptop, cARCKHÉtic transition, no text.
 
 IMAGEM 3 — "robô entrando em fábrica e linha" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NA LINHA

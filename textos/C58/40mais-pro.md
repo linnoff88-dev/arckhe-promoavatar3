@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você tem anos de profissêo e ainda perde horas toda semana numa tarefa que já devia estar automática. Isso nêo é falta de competência sua — é porque até pouco tempo atrás, resolver isso exigia contratar programador, gastar alto e esperar meses. E quem tem experiência de sobra pra saber o que precisa ser resolvido raramente tem tempo ou vontade de virar programador nessa fase da carreira. O resultado: o conhecimento fica preso na sua cabeça, e a tarefa chata continua consumindo seu tempo. Hoje existe um caminho mais direto: juntar sua experiência de profissêo com quem entende de IA, e construir uma primeira versêo de automaçêo pra essa tarefa específica — dentro do seu próprio negócio, sem precisar vender pra ninguém. Isso significa menos tempo perdido no que já é repetitivo e mais tempo na parte da profissêo que só você sabe fazer bem. Se quiser dar o primeiro passo, a trilha de IA do seu perfil no inema.club é por onde começar.
+Você tem anos de profissêo e ainda perde horas toda semana numa tarefa que já devia estar automática. Isso nêo é falta de competência sua — é porque até pouco tempo atrás, resolver isso exigia contratar programador, gastar alto e esperar meses. E quem tem experiência de sobra pra saber o que precisa ser resolvido raramente tem tempo ou vontade de virar programador nessa fase da carreira. O resultado: o conhecimento fica preso na sua cabeça, e a tarefa chata continua consumindo seu tempo. Hoje existe um caminho mais direto: juntar sua experiência de profissêo com quem entende de IA, e construir uma primeira versêo de automaçêo pra essa tarefa específica — dentro do seu próprio negócio, sem precisar vender pra ninguém. Isso significa menos tempo perdido no que já é repetitivo e mais tempo na parte da profissêo que só você sabe fazer bem. Se quiser dar o primeiro passo, a trilha de IA do seu perfil no ARCKHÉ AI é por onde começar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Trinta anos de profissêo e ainda perdendo horas numa tarefa que devia ser automática.
 RETENÇêO (miolo): experiência de sobra, tempo de sobra pra virar programador é que falta
 PROVA: o conhecimento fica preso, a tarefa chata continua consumindo tempo
 ENGAJAMENTO: menos tempo no repetitivo, mais tempo no que só você sabe fazer
-CTA (fecho): Trilha de IA do seu perfil no inema.club.
+CTA (fecho): Trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "anos de profissêo e ainda" [gatilho]
@@ -49,8 +49,8 @@ An open window with warm daylight pouring over an empty desk, calm and spacious,
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: o primeiro passo está em {inema.club}
+hook: o primeiro passo está em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward on a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com a soluçêo explicitamente nomeada (juntar experiência de profissêo com quem entende de IA para construir uma primeira versêo) e CTA fixo pra trilha do inema.club. Difere do -alc (sem soluçêo, sem CTA comercial) e do -aut (que ensina sem vender, fecha em princípio).
+Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com a soluçêo explicitamente nomeada (juntar experiência de profissêo com quem entende de IA para construir uma primeira versêo) e CTA fixo pra trilha do ARCKHÉ AI. Difere do -alc (sem soluçêo, sem CTA comercial) e do -aut (que ensina sem vender, fecha em princípio).

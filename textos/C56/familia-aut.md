@@ -4,19 +4,19 @@ Formato escolhido: demonstraçêo
 ### FALA
 Você acha que ensinar seu filho sobre IA é sentar do lado dele mostrando um aplicativo. É só metade.
 A outra metade é mostrar, na prática, como se posiciona, como se gera conteúdo, como se constrói presença hoje.
-Existe uma ferramenta que faz isso na frente dele: o Inemaccbot. Ele produz vídeo e postagem sozinho, todo dia, sem ediçêo manual.
+Existe uma ferramenta que faz isso na frente dele: o ARCKHÉccbot. Ele produz vídeo e postagem sozinho, todo dia, sem ediçêo manual.
 Você senta com seu filho, mostra o sistema funcionando, e ele entende na prática o que é constância digital antes de qualquer aula sobre isso.
 Isso vale mais do que explicar em teoria, porque ele vê o resultado saindo, pronto, na tela.
-Com o Nei e a Tiza acompanhando a comunidade, esse sistema está aberto e gratuito no inema.club.
+Com o Nei e a Tiza acompanhando a comunidade, esse sistema está aberto e gratuito no ARCKHÉ AI.
 Salva esse vídeo pra assistir com seu filho depois.
 O princípio que fica: quem aprende fazendo junto, entende antes de quem só ouve falar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): ensinar IA sentando do lado do app é só metade do trabalho
 RETENÇêO (miolo): a outra metade é mostrar constância digital na prática
-PROVA: o Inemaccbot gerando vídeo e postagem sozinho na tela
+PROVA: o ARCKHÉccbot gerando vídeo e postagem sozinho na tela
 ENGAJAMENTO: salva esse vídeo pra assistir com seu filho depois
-CTA (fecho): o Inemaccbot está grátis no inema.club, mostra pra ele
+CTA (fecho): o ARCKHÉccbot está grátis no ARCKHÉ AI, mostra pra ele
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que ensinar seu filho sobre IA" [provocaçêo]
@@ -30,8 +30,8 @@ hook: o que falta é mostrar o {processo} funcionando
 A workshop bench with half-finished wooden project on one side and a completed piece on the other, natural light, no embedded text.
 
 IMAGEM 3 — "Existe uma ferramenta que faz isso" [nomeaçêo]
-headline: TEM NOME | INEMACCBOT
-hook: o sistema que demonstra na prática se chama {Inemaccbot}
+headline: TEM NOME | ARCKHÉCCBOT
+hook: o sistema que demonstra na prática se chama {ARCKHÉccbot}
 A small robot toy actively placing blocks into a structure by itself on a table, no hands visible, soft light, no embedded text.
 
 IMAGEM 4 — "Você senta com seu filho, mostra" [cena familiar]
@@ -60,4 +60,4 @@ hook: a experiência compartilhada acelera o {aprendizado}
 Two sets of hands, one adult and one child-sized, working together on the same small project on a table, warm light, no embedded text.
 
 ## ESTRUTURA
-Demonstraçêo: mostra o Inemaccbot como ferramenta de ensino prático pra formar o filho em presença digital, com o pai/mêe mediando, fecha com princípio de aprendizagem compartilhada. Diferença dos outros dois deste público: aqui a formaçêo do filho é o centro, com prova de uso lado a lado, sem estrutura comercial direta.
+Demonstraçêo: mostra o ARCKHÉccbot como ferramenta de ensino prático pra formar o filho em presença digital, com o pai/mêe mediando, fecha com princípio de aprendizagem compartilhada. Diferença dos outros dois deste público: aqui a formaçêo do filho é o centro, com prova de uso lado a lado, sem estrutura comercial direta.

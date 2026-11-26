@@ -15,7 +15,7 @@ CTA (fecho): salva esse vídeo antes de decidir qualquer coisa
 IMAGEM 1 — "digitando me ajuda a pensar" [consequência: repetiçêo vazia]
 headline: A CENTÉSIMA VEZ
 hook: pedir ajuda de novo nêo muda o {resultado}
-Extreme close-up of a cursor blinking endlessly in an empty text field on a dark laptop screen, late night home office, tired reflection faintly visible in the screen glass, cinematic realism, no readable text
+Extreme close-up of a cursor blinking endlessly in an empty text field on a dark laptop screen, late night home office, tired reflection faintly visible in the screen glass, cARCKHÉtic realism, no readable text
 
 IMAGEM 2 — "olha a diferença" [virada de formato]
 headline: A DIFERENÇA
@@ -30,12 +30,12 @@ A level tool resting on a wooden plank to check if it is perfectly horizontal, w
 IMAGEM 4 — "segundo, achar as lacunas" [passo 2]
 headline: 2. ACHAR LACUNAS
 hook: o que você nêo {viu} ainda
-Aerial view of a stone bridge with one section visibly missing, misty valley below, dramatic morning light, sense of an unfinished path, cinematic landscape photography
+Aerial view of a stone bridge with one section visibly missing, misty valley below, dramatic morning light, sense of an unfinished path, cARCKHÉtic landscape photography
 
 IMAGEM 5 — "terceiro, atacar a própria tese" [passo 3]
 headline: 3. ATACAR A TESE
 hook: fazer a ideia {resistir} antes de gastar tempo nela
-A single lit candle standing against a strong gust of wind blowing from one side, dark background, dramatic tension between light and force, cinematic still life
+A single lit candle standing against a strong gust of wind blowing from one side, dark background, dramatic tension between light and force, cARCKHÉtic still life
 
 IMAGEM 6 — "quarto, comparar alternativas" [passo 4]
 headline: 4. COMPARAR
@@ -45,7 +45,7 @@ Three different keys of different shapes laid out neatly on a dark velvet surfac
 IMAGEM 7 — "quinto passo, ela recomenda" [passo 5, prova/decisêo]
 headline: 5. RECOMENDAR
 hook: só depois de tudo isso vem a {decisêo}
-A single road sign at a crossroads in open countryside at golden hour, one direction clearly more traveled and worn, sense of a decision finally made, cinematic landscape
+A single road sign at a crossroads in open countryside at golden hour, one direction clearly more traveled and worn, sense of a decision finally made, cARCKHÉtic landscape
 
 IMAGEM 8 — "comunidade paga de médicos" [elemento demonstrável concreto]
 headline: EXEMPLO REAL
@@ -55,7 +55,7 @@ Stack of medical charts and a stethoscope neatly arranged on a clean desk beside
 IMAGEM 9 — "modelos seguem instruçêo bem o bastante" [princípio técnico]
 headline: A IA SEGUE. VOCÊ COMANDA.
 hook: o {combinado} se mantém do início ao fim
-A precisely calibrated metronome mid-swing on a wooden piano, consistent rhythm implied by motion blur, warm studio lighting, sense of steady discipline, cinematic still life
+A precisely calibrated metronome mid-swing on a wooden piano, consistent rhythm implied by motion blur, warm studio lighting, sense of steady discipline, cARCKHÉtic still life
 
 IMAGEM 10 — "nêo é prompt secreto, é sequência" [princípio final]
 headline: NêO É SEGREDO. É SEQUÊNCIA.

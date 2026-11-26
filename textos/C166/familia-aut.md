@@ -15,7 +15,7 @@ CTA: guarda esse vídeo pra rever com seu filho
 IMAGEM 1 — "Existem duas formas de"
 headline: SÓ UMA DESSAS | VALE O FUTURO
 hook: uma bifurcaçêo entre {obedecer} e {comandar}
-A path splitting into two directions inside a school corridor, one side dim and narrow, the other bright and open, symbolic fork composition, cinematic realistic photography, no text overlays
+A path splitting into two directions inside a school corridor, one side dim and narrow, the other bright and open, symbolic fork composition, cARCKHÉtic realistic photography, no text overlays
 
 IMAGEM 2 — "perguntar uma coisa de cada vez"
 headline: PERGUNTAR E | COPIAR NA MêO
@@ -25,7 +25,7 @@ A student alone at a desk typing a single question into a glowing chat window, f
 IMAGEM 3 — "montar um time de agentes"
 headline: MONTAR O TIME | QUE TRABALHA SOZINHO
 hook: vários fluxos rodando ao mesmo tempo sob {um comando}
-A control desk with several monitors displaying parallel automated task flows updating simultaneously, no person shown, cool ambient light, cinematic realism
+A control desk with several monitors displaying parallel automated task flows updating simultaneously, no person shown, cool ambient light, cARCKHÉtic realism
 
 IMAGEM 4 — "aluno que aprende a montar a equipe"
 headline: RESOLVER UMA CONTA | OU MONTAR A EQUIPE
@@ -40,7 +40,7 @@ Close-up of a hand sorting sticky notes into two columns on a table, morning lig
 IMAGEM 6 — "quem sabe dirigir, comanda"
 headline: QUEM DIRIGE, | COMANDA
 hook: uma cadeira central voltada pra várias telas de {controle}
-A single chair facing a wide array of softly lit control screens in a quiet room, symbolic of oversight and direction, cinematic realism, no text overlays
+A single chair facing a wide array of softly lit control screens in a quiet room, symbolic of oversight and direction, cARCKHÉtic realism, no text overlays
 
 ### ESTRUTURA
 Mini-aula demonstrada: contraste ensinado passo a passo (perguntar vs. dirigir), com exemplo escolar concreto (uma conta vs. montar a equipe) fazendo o papel de prova sem precisar declarar "eu sou especialista". A emoçêo é clareza prática pra quem educa; termina em princípio repetível ("quem só pergunta obedece, quem dirige comanda"), diferente do gancho de choque do -alc e sem repetir a estrutura de confronto.

@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Tem uma pergunta que ronda todo mundo depois que se aposenta: e agora, pra onde vai tudo o que eu aprendi a vida inteira? A consequência de nêo responder isso é passar os próximos anos com décadas de experiência guardadas numa gaveta, enquanto o tempo livre vira peso em vez de propósito. Isso nêo é falta de valor no que você sabe — é que ninguém te mostrou como transformar experiência de vida em algo que roda sozinho, sem você precisar entender de tecnologia. Por isso o INEMA Club existe pra esse momento: você entra com décadas de vivência, um especialista te acompanha, com o Nei e a Tiza junto, e juntos vocês transformam isso numa consultoria, num serviço ou numa fonte de renda que usa IA pra fazer o trabalho pesado. O resultado é o mesmo conhecimento que você já tem, rodando com muito menos esforço seu. Sua experiência nêo é passado — é ativo. E a trilha de IA do seu perfil no inema.club é onde ela começa a virar isso.
+Tem uma pergunta que ronda todo mundo depois que se aposenta: e agora, pra onde vai tudo o que eu aprendi a vida inteira? A consequência de nêo responder isso é passar os próximos anos com décadas de experiência guardadas numa gaveta, enquanto o tempo livre vira peso em vez de propósito. Isso nêo é falta de valor no que você sabe — é que ninguém te mostrou como transformar experiência de vida em algo que roda sozinho, sem você precisar entender de tecnologia. Por isso o ARCKHÉ Club existe pra esse momento: você entra com décadas de vivência, um especialista te acompanha, com o Nei e a Tiza junto, e juntos vocês transformam isso numa consultoria, num serviço ou numa fonte de renda que usa IA pra fazer o trabalho pesado. O resultado é o mesmo conhecimento que você já tem, rodando com muito menos esforço seu. Sua experiência nêo é passado — é ativo. E a trilha de IA do seu perfil no ARCKHÉ AI é onde ela começa a virar isso.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): E agora, pra onde vai tudo o que eu aprendi a vida inteira?
 RETENÇêO (miolo): décadas de experiência guardadas numa gaveta, tempo livre virando peso
 PROVA: ninguém te mostrou como transformar experiência em algo que roda sozinho
 ENGAJAMENTO: o mesmo conhecimento que você já tem, rodando com muito menos esforço
-CTA (fecho): a trilha de IA do seu perfil no inema.club.
+CTA (fecho): a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "pra onde vai tudo o que eu aprendi" [gatilho]
@@ -32,7 +32,7 @@ headline: FALTAVA MOSTRAR | COMO TRANSFORMAR EXPERIÊNCIA EM ALGO QUE RODA
 hook: sem precisar entender de {tecnologia}
 An old compass resting beside a simple modern tablet on a wooden table, complementary contrast, warm light
 
-IMAGEM 5 — "o INEMA Club junta as pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ Club junta as pontas" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + ACOMPANHAMENTO PRA TRANSFORMAR EM CONSULTORIA
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast
@@ -54,8 +54,8 @@ An open window with warm daylight pouring over a calm, spacious desk, inviting c
 
 IMAGEM 9 — "a trilha de IA do seu perfil" [cta]
 headline: SUA EXPERIÊNCIA NêO É PASSADO | É ATIVO
-hook: a trilha do seu perfil em {inema.club}
+hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor específica do público 60+ (o vazio pós-aposentadoria, experiência "engavetada") → consequência (tempo livre virando peso) → soluçêo nomeada (INEMA Club transformando vivência em consultoria/serviço/renda, com prova social Nei e Tiza) → benefício (mesmo conhecimento, menos esforço) → CTA único na trilha do inema.club. Diferente do -alc (sem soluçêo comercial, fecha em comentário) e do -aut (ensina o princípio com exemplos, sem vender, fecha em salvar).
+Dor específica do público 60+ (o vazio pós-aposentadoria, experiência "engavetada") → consequência (tempo livre virando peso) → soluçêo nomeada (ARCKHÉ Club transformando vivência em consultoria/serviço/renda, com prova social Nei e Tiza) → benefício (mesmo conhecimento, menos esforço) → CTA único na trilha do ARCKHÉ AI. Diferente do -alc (sem soluçêo comercial, fecha em comentário) e do -aut (ensina o princípio com exemplos, sem vender, fecha em salvar).

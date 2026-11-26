@@ -15,7 +15,7 @@ CTA: comenta "vou delegar uma" agora
 IMAGEM 1 — "toda vez que você pergunta" [injustiça]
 headline: VOCÊ PAGA | DUAS VEZES O MESMO TEMPO
 hook: perguntar cobra {tempo} duas vezes
-A single hourglass with sand flowing on a kitchen counter beside an unfinished task, warm evening light, cinematic still life, no text overlay
+A single hourglass with sand flowing on a kitchen counter beside an unfinished task, warm evening light, cARCKHÉtic still life, no text overlay
 
 IMAGEM 2 — "hábito mais caro que ninguém"
 headline: PARECE RÁPIDO | MAS NêO ENTREGA PRONTO
@@ -25,7 +25,7 @@ A half-finished document on a table with a coffee cup gone cold beside it, dim w
 IMAGEM 3 — "jornada dupla nêo afina ela"
 headline: A JORNADA | NêO AFINA, EMPILHA
 hook: cada tarefa nêo delegada vira {peso}
-A small stack of folded laundry beside an even taller stack of paperwork on the same chair, warm dim light, cinematic composition
+A small stack of folded laundry beside an even taller stack of paperwork on the same chair, warm dim light, cARCKHÉtic composition
 
 IMAGEM 4 — "pegar uma coisa que você"
 headline: COMEÇA POR UMA | TAREFA DA SEMANA
@@ -40,7 +40,7 @@ A short handwritten list with four lines on paper, pen resting on top, warm dire
 IMAGEM 6 — "autonomia de renda começa antes"
 headline: AUTONOMIA COMEÇA | ANTES DO DINHEIRO ENTRAR
 hook: quem decide o que delega, decide o {tempo}
-A single door slightly ajar with warm light spilling through the gap into a dark room, cinematic composition, no people
+A single door slightly ajar with warm light spilling through the gap into a dark room, cARCKHÉtic composition, no people
 
 IMAGEM 7 — "vou delegar uma essa semana" [engajamento]
 headline: COMENTA | "VOU DELEGAR UMA"

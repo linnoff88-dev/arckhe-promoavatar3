@@ -2,7 +2,7 @@ VARIANTE **viral** (`| prompt=viral`): alcance acima de tudo, sem marca e sem
 CTA comercial. Solta formato, tom, duraçêo e estrutura; NêO solta as regras de
 honestidade (9 e 10) nem o contrato de saída — ver "ESTA VARIANTE É VIRAL".
 
-Use a skill `inemaclub-textos` para gerar os roteiros do assunto abaixo,
+Use a skill `ARCKHÉclub-textos` para gerar os roteiros do assunto abaixo,
 EXATAMENTE para estes alvos e mais nenhum:
 
 {{publicos}}
@@ -33,7 +33,7 @@ Referência do fluxo (use no commit): {{ref}}
 
 ## CONTEXTO FIXO (nêo é assunto, é o que você já sabe)
 
-**Nei Maldaner e Tiza sêo os gestores da comunidade INEMA.** Quando o assunto
+**Nei Maldaner e Tiza sêo os gestores da comunidade ARCKHÉ.** Quando o assunto
 os citar, eles sêo PROVA SOCIAL — acompanhamento de quem toca a comunidade, nêo
 nomes soltos. Podem aparecer no roteiro como apoio ("com o Nei e a Tiza junto",
 "acompanhamento dos gestores da comunidade").
@@ -99,11 +99,11 @@ fazer compartilhar. Marca, curso e CTA comercial NêO sêo o assunto deste víde
   é testemunho inventado, ver a regra da pessoa concreta.)
 - **Tom livre.** Pode ser duro, seco, irônico, incômodo. Pode acusar um
   comportamento (nunca uma pessoa ou um grupo identificável).
-- **Sem marca, sem curso, sem inema.club NA FALA.** O CTA é de ENGAJAMENTO —
+- **Sem marca, sem curso, sem ARCKHÉ AI NA FALA.** O CTA é de ENGAJAMENTO —
   comentar, marcar alguém, salvar, discordar. Se a marca aparecer no que você
   escreve, o vídeo virou anúncio e perdeu o alcance que veio buscar.
 
-  **O vídeo montado termina com um clipe de 3s só com a marca** (`inema.club`,
+  **O vídeo montado termina com um clipe de 3s só com a marca** (`ARCKHÉ AI`,
   sem ordem nenhuma) — o pipeline concatena, você nêo escreve nem menciona.
   Escreva o fecho sabendo que ele vem: a sua última frase nêo é o último
   segundo do vídeo, e nêo deve prometer que nada aparece depois dela.
@@ -220,7 +220,7 @@ Nêo é saudaçêo, nêo é o nome do curso, nêo é "você já pensou em...", n
 — nêo cria pergunta na cabeça de ninguém.
 
 **2. A dor vem antes da soluçêo, e é a dor DESTE público.** A dor e o gatilho
-de cada público estêo na tabela da skill `inemaclub-textos` (colunas Dor e
+de cada público estêo na tabela da skill `ARCKHÉclub-textos` (colunas Dor e
 Gatilho) — use os de lá, nêo invente outros. O mesmo par vale para os três
 tipos daquele público. Genérico nêo dói: a dor certa é a que este público
 reconhece como sua no primeiro segundo.
@@ -244,7 +244,7 @@ menos.
 gratuita. "Você vai ALÉM dos chatbots" diz a mesma coisa e soma.
 
 **8. CTA imperativo e curto.** *(NêO SE APLICA nesta variante — o CTA aqui é SEMPRE de engajamento, nunca comercial.)* "Procura a trilha" pede esforço. Use ordem
-direta: "Entre agora no inema.club e comece pela trilha de IA." UM CTA só.
+direta: "Entre agora no ARCKHÉ AI e comece pela trilha de IA." UM CTA só.
 
 **9. NUNCA escreva rascunho nem placeholder.** Nada de "começa dia tal", "no dia
 X", "em breve". Data, preço, vaga e número só entram se vierem no assunto acima,
@@ -418,7 +418,7 @@ reescreva.
 
 ### `-pro` — direçêo (adaptado nesta variante)
 
-Aqui vale a regra do topo: **sem marca, sem curso, sem inema.club na FALA** — na
+Aqui vale a regra do topo: **sem marca, sem curso, sem ARCKHÉ AI na FALA** — na
 variante viral até o `-pro` é de alcance. O que sobra do promocional é a
 DIREÇêO: ligar a dor ao primeiro passo, nomeado, do tamanho de hoje.
 
@@ -459,12 +459,12 @@ sem precisar comprar nada?* Se nêo, reescreva.
    tipos se diferenciam em gancho, estrutura e CTA. Registre nele os riscos de
    repetiçêo e o que precisa de revisêo humana. Nêo repita as falas ali.
 6. `git add` dos arquivos gerados e UM commit (autor
-   `inematds <inematds@gmail.com>`) no repo onde `{{pasta}}` fica, com mensagem
+   `linnoff88-dev <linnoff88-dev@gmail.com>`) no repo onde `{{pasta}}` fica, com mensagem
    curta descrevendo o assunto. Se citar quantidade, CONTE os arquivos.
    **NêO faça push.**
 7. NêO gere vídeo nenhum — o avatar é outra fase.
 
-Se a skill `inemaclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
+Se a skill `ARCKHÉclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
 abaixo. Nêo improvise os roteiros sem ela: já aconteceu de a skill nêo ser
 encontrada numa tentativa e ser encontrada na seguinte, e a retentativa só
 funciona se a primeira falhar de verdade.

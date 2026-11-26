@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Correçêo, plano de aula, material de apoio — a sobrecarga do professor é real, e o medo de ficar defasado em tecnologia só piora a sensaçêo de estar sempre correndo atrás. O resultado é cansaço acumulado e menos tempo pra pensar na aula em si, que era pra ser a parte boa do trabalho. Mas o conhecimento pedagógico que você tem, sobre como ensinar, sobre como aquele aluno aprende, nêo é substituível por nenhum app genérico — ele só precisa de apoio técnico pra virar processo mais leve. A soluçêo é juntar seu método com alguém que entende de tecnologia e construir uma primeira versêo de apoio pensado pro seu jeito de dar aula, nêo um sistema pronto que ignora sua realidade. O benefício é recuperar tempo pra ensinar de verdade, com menos trabalho repetitivo pesando. Se quiser um caminho com acompanhamento do Nei e da Tiza, a trilha de IA do seu perfil no inema.club é o primeiro passo.
+Correçêo, plano de aula, material de apoio — a sobrecarga do professor é real, e o medo de ficar defasado em tecnologia só piora a sensaçêo de estar sempre correndo atrás. O resultado é cansaço acumulado e menos tempo pra pensar na aula em si, que era pra ser a parte boa do trabalho. Mas o conhecimento pedagógico que você tem, sobre como ensinar, sobre como aquele aluno aprende, nêo é substituível por nenhum app genérico — ele só precisa de apoio técnico pra virar processo mais leve. A soluçêo é juntar seu método com alguém que entende de tecnologia e construir uma primeira versêo de apoio pensado pro seu jeito de dar aula, nêo um sistema pronto que ignora sua realidade. O benefício é recuperar tempo pra ensinar de verdade, com menos trabalho repetitivo pesando. Se quiser um caminho com acompanhamento do Nei e da Tiza, a trilha de IA do seu perfil no ARCKHÉ AI é o primeiro passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Correçêo, plano de aula, material — a sobrecarga do professor é real.
 RETENÇêO (miolo): o medo de ficar defasado piora a sensaçêo de correr atrás
 PROVA: conhecimento pedagógico nêo é substituível, só precisa de apoio técnico
 ENGAJAMENTO: juntar método de ensino com quem entende de tecnologia
-CTA (fecho): Trilha de IA do seu perfil, no inema.club.
+CTA (fecho): Trilha de IA do seu perfil, no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "correçêo, plano de aula, material" [gatilho]
@@ -49,7 +49,7 @@ An open hand releasing a small paper boat into calm water, symbolic of relief, s
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: com acompanhamento dos gestores, em {inema.club}
+hook: com acompanhamento dos gestores, em {ARCKHÉ AI}
 A single signpost with one arrow on a quiet forward path, warm light, no readable text on sign
 
 ## ESTRUTURA

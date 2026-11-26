@@ -53,4 +53,4 @@ hook: aplica {no seu próximo projeto}
 A single bookmark tucked into a closed notebook, ready to reopen, warm reading light, no text
 
 ## ESTRUTURA
-Conceito explicado: autoridade demonstrada por uma hierarquia clara e testável (ferramenta / agente / sistema) com uma régua prática pra se autoavaliar, nêo declarada. Termina em princípio que fica e CTA de salvar — diferente do -alc (que nomeia o erro comum, sem ensinar a hierarquia) e do -pro (que nomeia curso e chama pro inema.club).
+Conceito explicado: autoridade demonstrada por uma hierarquia clara e testável (ferramenta / agente / sistema) com uma régua prática pra se autoavaliar, nêo declarada. Termina em princípio que fica e CTA de salvar — diferente do -alc (que nomeia o erro comum, sem ensinar a hierarquia) e do -pro (que nomeia curso e chama pro ARCKHÉ AI).

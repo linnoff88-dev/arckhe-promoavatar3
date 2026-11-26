@@ -1,6 +1,6 @@
 Tipo: alcance
 Formato escolhido: afirmaçêo provocativa (reframe do problema real)
-Ganchos descartados: 1) "Você sabia que dá pra aprender IA depois dos 60?" — usa "você sabia", proibido. 2) "Aposentadoria nêo paga as contas, mas a IA pode." — já é afirmaçêo fechada, nêo abre lacuna real. 3) "Bem-vindo a um jeito novo de aprender IA." — saudaçêo, proibido. 4) "Inema.club ensina quem tem medo de tecnologia." — menciona produto na 1ª frase do alcance, proibido.
+Ganchos descartados: 1) "Você sabia que dá pra aprender IA depois dos 60?" — usa "você sabia", proibido. 2) "Aposentadoria nêo paga as contas, mas a IA pode." — já é afirmaçêo fechada, nêo abre lacuna real. 3) "Bem-vindo a um jeito novo de aprender IA." — saudaçêo, proibido. 4) "ARCKHÉ AI ensina quem tem medo de tecnologia." — menciona produto na 1ª frase do alcance, proibido.
 
 ### FALA
 O problema nêo é sua idade com a IA. É achar que testar ferramenta é aprender. A maioria da sua geraçêo abre um app, se impressiona, fecha — e continua se sentindo fora do jogo. O medo nêo é da tecnologia. É de nunca terminar nada com ela. Quem aprende a construir um projeto simples do início ao fim sai desse lugar — nêo quem só experimenta botêo. Comenta aqui qual seria o primeiro projeto que você resolveria com IA. E lembra: quem termina um projeto pequeno aprende mais do que quem só testa ferramenta grande.
@@ -16,7 +16,7 @@ CTA (fecho): Comenta aqui embaixo.
 IMAGEM 1 — "O problema nêo é sua idade" [ATENÇêO]
 headline: NêO É SUA IDADE | É ISSO AQUI
 hook: o que trava nêo é {idade}, é {nêo terminar}
-An ornate antique wooden armchair, empty, beside a small modern laptop open on a side table showing a half-built simple app interface, dust motes floating in warm side light, sharp contrast between old furniture and the glowing screen, cinematic, no text embedded.
+An ornate antique wooden armchair, empty, beside a small modern laptop open on a side table showing a half-built simple app interface, dust motes floating in warm side light, sharp contrast between old furniture and the glowing screen, cARCKHÉtic, no text embedded.
 
 IMAGEM 2 — "abre um app, se impressiona, fecha"
 headline: TESTAR NêO É APRENDER

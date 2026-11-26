@@ -20,7 +20,7 @@ Referência: `C#7`. O `promoavatar` é `A#`, o `promoclub` é `P#`.
 
 ## Por que é um repo separado, e nêo uma opçêo do promoavatar
 
-O motor (`~/projetos/inemaccbot`) resolve `flow.json` na raiz do repo de domínio
+O motor (`~/projetos/ARCKHÉccbot`) resolve `flow.json` na raiz do repo de domínio
 (`src/dominio/registry-fluxos.ts`), e o `prompt` é campo fixo da fase dentro da
 definiçêo congelada. **Um repo = um fluxo.** Uma flag `--modo=3versoes` exigiria
 mudar o bot para atender um domínio — o inverso da regra do README dele.

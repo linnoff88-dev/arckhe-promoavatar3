@@ -31,42 +31,42 @@ CTA (fecho): comenta agora o compromisso
 IMAGEM 1 — "Adiar organizar sua IA custa mais do que organizar ela." [alívio negado (o conforto que engana)]
 headline: SEM DONO | TEM UM CUSTO
 hook: ninguém mostra essa {responsável} até estourar
-An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cinematic photo, no embedded text
+An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "Bruno vive isso agora" [identificaçêo]
 headline: UMA CENA REAL
 hook: a falta de {responsável} pesa todo dia
-A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cinematic photo
+A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cARCKHÉtic photo
 
 IMAGEM 3 — "a IA segue sem ninguém responsável" [perda do que já é seu]
 headline: SEM RESPONSÁVEL | O RISCO CRESCE
 hook: toda semana sem {responsável} custa mais
-Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cinematic wide shot
+Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cARCKHÉtic wide shot
 
 IMAGEM 4 — "nêo é montar dez agentes de uma vez" [alívio negado (o conforto que engana)]
 headline: NêO É MONTAR TUDO | É NêO ADIAR
 hook: o primeiro passo cabe numa {responsável}
-A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cinematic composition
+A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cARCKHÉtic composition
 
 IMAGEM 5 — "escolhe uma IA e escreve a funçêo dela" [medo de ficar para trás]
 headline: UMA FICHA | HOJE
 hook: começa pelo menor pedaço da {responsável}
-A tiny seed being planted by hand in warm soil under soft golden light, cinematic macro shot, no embedded text
+A tiny seed being planted by hand in warm soil under soft golden light, cARCKHÉtic macro shot, no embedded text
 
 IMAGEM 6 — "o que ela nêo pode fazer sozinha" [orgulho ferido]
 headline: O LIMITE | TAMBÉM VAI NA FICHA
 hook: sem limite escrito nêo existe {responsável}
-A single lit window standing out among many dark ones on a building facade at night, cinematic wide shot
+A single lit window standing out among many dark ones on a building facade at night, cARCKHÉtic wide shot
 
 IMAGEM 7 — "comenta qual IA vai documentar" [compromisso público]
 headline: COMENTA SUA ESCOLHA
 hook: diga em voz alta sua {responsável}
-A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cinematic close-up
+A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cARCKHÉtic close-up
 
 IMAGEM 8 — "quem dá cargo controla, quem solta torce" [fecho repetível]
 headline: CARGO CONTROLA | SOLTO SÓ TORCE
 hook: a {responsável} sólida nêo se perde
-A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot, no embedded text
+A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cARCKHÉtic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho nomeia o custo de deixar IA sem dono, mostra a consequência concreta pra Bruno, fecha com passo nomeado de hoje e compromisso público no comentário.

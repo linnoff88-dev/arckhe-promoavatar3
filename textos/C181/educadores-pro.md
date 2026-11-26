@@ -22,17 +22,17 @@ CTA: escreve a regra da turma antes da próxima tarefa
 IMAGEM 1 — "Você virou fiscal de cola em" [orgulho ferido]
 headline: VIROU FISCAL | EM VEZ DE PROFESSOR
 hook: sem {regra} clara, o papel muda sem você escolher
-A teacher's chair pushed away from the desk, facing a row of student desks instead of the blackboard, cinematic dramatic light, no embedded text
+A teacher's chair pushed away from the desk, facing a row of student desks instead of the blackboard, cARCKHÉtic dramatic light, no embedded text
 
 IMAGEM 2 — "sem uma regra clara, o aluno" [injustiça]
 headline: SEM REGRA CLARA | NINGUÉM SABE O LIMITE
 hook: {regra} escrita evita a caça ao erro
-An unlit exit sign next to a clearly lit one in the same hallway, cinematic contrast light, no embedded text
+An unlit exit sign next to a clearly lit one in the same hallway, cARCKHÉtic contrast light, no embedded text
 
 IMAGEM 3 — "antes da próxima tarefa, escreva a" [pertencimento]
 headline: ESCREVA A REGRA | ANTES DA TAREFA
 hook: {regra} antes da entrega muda o resultado
-A single rulebook page being pinned to a classroom wall, cinematic warm light, no embedded text
+A single rulebook page being pinned to a classroom wall, cARCKHÉtic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por orgulho ferido (virar fiscal) sem culpar o aluno; direçêo liga dor →

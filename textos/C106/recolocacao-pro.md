@@ -65,12 +65,12 @@ A hand crossing out one line on a printed page with a pen and writing a new one 
 IMAGEM 8 — "Comenta o resultado que você vai colocar" [ENGAJAMENTO]
 headline: Qual resultado vai virar sua frase?
 hook: escrever em público é o primeiro passo pra {sair da pilha}
-A single sheet of paper being lifted slightly out of a stack, catching brighter light than the rest, shallow depth of field, cinematic realism, no text overlay
+A single sheet of paper being lifted slightly out of a stack, catching brighter light than the rest, shallow depth of field, cARCKHÉtic realism, no text overlay
 
 IMAGEM 9 — "Parar de mandar currículo igual ao de todo mundo" [FECHO]
 headline: Sair da pilha | nêo exige mais experiência
 hook: exige uma frase que ninguém mais tem igual à {sua}
-A wide shot of a grey uniform crowd of papers scattered on the floor with one paper standing upright, lit warmer, symbolic still life, cinematic realism, no text overlay
+A wide shot of a grey uniform crowd of papers scattered on the floor with one paper standing upright, lit warmer, symbolic still life, cARCKHÉtic realism, no text overlay
 
 ### ESTRUTURA
 

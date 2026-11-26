@@ -5,17 +5,17 @@ Formato escolhido: problema e soluçêo
 Você paga assinatura de três ferramentas e ainda perde horas editando.
 No fim do mês, o custo some e o conteúdo continua irregular.
 Isso trava seu crescimento, porque quem some do feed nêo constrói autoridade nenhuma.
-O Inemaccbot resolve isso de um jeito direto: ele gera o vídeo e a postagem sozinho, todo dia, de graça.
+O ARCKHÉccbot resolve isso de um jeito direto: ele gera o vídeo e a postagem sozinho, todo dia, de graça.
 Você para de pagar ferramenta cara e passa a ter uma fábrica de conteúdo rodando por trás.
 Com o Nei e a Tiza dando o acompanhamento da comunidade, o caminho fica menos sozinho.
-Baixa o Inemaccbot no inema.club.
+Baixa o ARCKHÉccbot no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): você paga 3 ferramentas e ainda edita sozinho
 RETENÇêO (miolo): o custo some, o conteúdo continua irregular
-PROVA: Inemaccbot gerando vídeo e postagem sozinho, de graça
+PROVA: ARCKHÉccbot gerando vídeo e postagem sozinho, de graça
 ENGAJAMENTO: comenta quantas ferramentas você já assinou pra isso
-CTA (fecho): baixa o Inemaccbot grátis no inema.club
+CTA (fecho): baixa o ARCKHÉccbot grátis no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você paga assinatura de três" [capa-provocaçêo]
@@ -33,8 +33,8 @@ headline: SEM POSTAR | SEM AUTORIDADE
 hook: quem some do feed perde {espaço}
 A growth chart on paper with the line flattening and fading into blank space, torn edge, dim lighting, no text
 
-IMAGEM 4 — "O Inemaccbot resolve isso" [soluçêo nomeada]
-headline: O INEMACCBOT | RESOLVE DIRETO
+IMAGEM 4 — "O ARCKHÉccbot resolve isso" [soluçêo nomeada]
+headline: O ARCKHÉCCBOT | RESOLVE DIRETO
 hook: uma soluçêo {nomeada}, nêo genérica
 A single glowing machine on a workbench standing out among several dusty broken tools around it, warm focused spotlight, no text
 
@@ -53,10 +53,10 @@ headline: ACOMPANHAMENTO | DOS GESTORES DA COMUNIDADE
 hook: caminho com {suporte}, nêo sozinho
 Two mentor silhouettes standing beside the running machine on the workbench, supportive warm light, no faces detailed, no text
 
-IMAGEM 8 — "Baixa o Inemaccbot" [CTA]
-headline: BAIXA GRÁTIS | NO INEMA.CLUB
+IMAGEM 8 — "Baixa o ARCKHÉccbot" [CTA]
+headline: BAIXA GRÁTIS | NO ARCKHÉ AI
 hook: o próximo passo é só {baixar}
 A hand reaching to press a large download button glowing softly on a clean surface, warm amber light, decisive close-up, no text
 
 ## ESTRUTURA
-Problema e soluçêo: dor específica (custo + irregularidade) → consequência (sumir do feed) → Inemaccbot nomeado → benefício → CTA comercial direto — vs o -alc sem marca e o -aut que ensina o mecanismo sem vender de frente.
+Problema e soluçêo: dor específica (custo + irregularidade) → consequência (sumir do feed) → ARCKHÉccbot nomeado → benefício → CTA comercial direto — vs o -alc sem marca e o -aut que ensina o mecanismo sem vender de frente.

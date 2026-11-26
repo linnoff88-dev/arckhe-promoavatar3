@@ -3,14 +3,14 @@ Formato escolhido: dor → consequência → soluçêo nomeada → benefício �
 Ganchos descartados: 1) "Agência cobra caro e entrega devagar demais" — já se basta, nêo abre lacuna. 2) "Seu concorrente nêo é mais esperto, é mais rápido" — bom mas vago sobre o porquê, prefiro versêo mais concreta. 3) "A conta da agência chega, o resultado nêo" — forte, mas quase repete estrutura do -alc (concorrente x você). 4) "Freela some no meio do projeto, de novo" — dor real, mas foca em pessoa terceirizada, nêo na raiz (falta de domínio próprio).
 
 ### FALA
-A fatura da agência chega todo mês, o projeto ainda nêo. Enquanto isso, seu concorrente já cortou custo de operaçêo e está vendendo mais rápido que você. A raiz do problema nêo é falta de dinheiro pra contratar. É depender de terceiro pra algo que você poderia construir com as próprias mêos. Existe uma trilha de IA no seu perfil, dentro do inema.club, feita pra isso: em cinco dias você constrói a primeira versêo funcional de um projeto real do seu negócio — um atendimento automatizado, um processo de vendas, o que fizer mais sentido pra você. Nêo é o sistema completo. É a base que já reduz custo e já vende enquanto você aprende o resto. Quem constrói o próprio projeto nêo depende mais de fatura de agência pra crescer. Acesse a trilha de IA do seu perfil no inema.club.
+A fatura da agência chega todo mês, o projeto ainda nêo. Enquanto isso, seu concorrente já cortou custo de operaçêo e está vendendo mais rápido que você. A raiz do problema nêo é falta de dinheiro pra contratar. É depender de terceiro pra algo que você poderia construir com as próprias mêos. Existe uma trilha de IA no seu perfil, dentro do ARCKHÉ AI, feita pra isso: em cinco dias você constrói a primeira versêo funcional de um projeto real do seu negócio — um atendimento automatizado, um processo de vendas, o que fizer mais sentido pra você. Nêo é o sistema completo. É a base que já reduz custo e já vende enquanto você aprende o resto. Quem constrói o próprio projeto nêo depende mais de fatura de agência pra crescer. Acesse a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): A FATURA chega, o projeto nêo
 RETENÇêO (miolo): a raiz do problema nêo é dinheiro — é o quê?
 PROVA: tela de um processo de vendas automatizado nascendo, passo a passo
 ENGAJAMENTO: marca aqui quem ainda paga agência pra fazer o que dá pra construir
-CTA (fecho): acesse a trilha de IA do seu perfil no inema.club.
+CTA (fecho): acesse a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### IMAGENS
 IMAGEM 1 — "A fatura da agência chega todo" [ATENÇêO]
@@ -21,7 +21,7 @@ An overflowing stack of unpaid-looking invoice envelopes on a desk next to a lap
 IMAGEM 2 — "seu concorrente já cortou custo de" [RETENÇêO]
 headline: ENQUANTO ISSO | ELE JÁ CORTOU CUSTO
 hook: o que seu {concorrente} fez que você ainda nêo fez
-Two identical small storefronts side by side, one with a long line of customers and a delivery scooter parked outside, the other empty with lights dim, same street, cinematic realism
+Two identical small storefronts side by side, one with a long line of customers and a delivery scooter parked outside, the other empty with lights dim, same street, cARCKHÉtic realism
 
 IMAGEM 3 — "depender de terceiro pra algo que" [RETENÇêO]
 headline: DEPENDER DE TERCEIRO | É A RAIZ DO PROBLEMA
@@ -39,9 +39,9 @@ hook: por que a {primeira versêo} já muda o jogo
 A small sturdy foundation block of a building under construction, standing alone and solid on the construction site, cranes and unfinished structure blurred behind it, golden hour light
 
 IMAGEM 6 — "Acesse a trilha de IA do" [CTA]
-headline: SUA TRILHA DE IA | NO INEMA.CLUB
+headline: SUA TRILHA DE IA | NO ARCKHÉ AI
 hook: pare de pagar fatura, comece a {construir}
 A single open doorway with warm light spilling out onto a dark path, an invoice envelope torn and discarded on the ground just outside the doorway, inviting warm interior beyond
 
 ### ESTRUTURA
-Dor específica (fatura de agência sem resultado) → consequência (concorrente cortando custo e vendendo mais) → soluçêo nomeada (trilha de IA do inema.club, construir em vez de depender) → benefício (primeira versêo funcional em 5 dias, já reduz custo) → CTA único com princípio final repetível.
+Dor específica (fatura de agência sem resultado) → consequência (concorrente cortando custo e vendendo mais) → soluçêo nomeada (trilha de IA do ARCKHÉ AI, construir em vez de depender) → benefício (primeira versêo funcional em 5 dias, já reduz custo) → CTA único com princípio final repetível.

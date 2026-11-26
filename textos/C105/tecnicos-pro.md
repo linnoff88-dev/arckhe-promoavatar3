@@ -39,7 +39,7 @@ Calm dashboard on a monitor showing all green status indicators in a row, serene
 IMAGEM 4 — "toma uma decisêo errada com dado de cliente"
 headline: SEMANA 4 | ERRO SILENCIOSO
 hook: sem {log} pra olhar, ninguém percebe a tempo
-Same dashboard now with one indicator flashing red among the green ones, nobody in frame looking at it, empty office chair, tense negative space, cinematic realism
+Same dashboard now with one indicator flashing red among the green ones, nobody in frame looking at it, empty office chair, tense negative space, cARCKHÉtic realism
 
 IMAGEM 5 — "quem assina isso é você"
 headline: A ASSINATURA | É SUA

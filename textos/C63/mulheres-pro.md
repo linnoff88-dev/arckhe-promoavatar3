@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: desejo e próximo passo
 
 ### FALA
-Trabalho, casa, filho, e ainda sobra pra você aprender uma coisa nova? Eu sei que parece impossível. Mas o que te sobrecarrega hoje pode ser justamente o que te dá tempo amanhê, se você souber usar IA do jeito certo — nêo pra substituir seu pensamento, pra multiplicar sua produtividade. Continuar fazendo tudo do jeito manual, sozinha, sem método, é o que mantém você presa na mesma rotina apertada. A trilha de IA do seu perfil no inema.club existe exatamente pra isso: te ensinar a usar IA de um jeito prático, direto pra rotina de quem já tem pouco tempo sobrando, pra você ganhar autonomia, produtividade e abrir espaço pra oportunidade nova, sem depender só do salário ou da renda de outra pessoa. Acessa a trilha de IA do seu perfil no inema.club.
+Trabalho, casa, filho, e ainda sobra pra você aprender uma coisa nova? Eu sei que parece impossível. Mas o que te sobrecarrega hoje pode ser justamente o que te dá tempo amanhê, se você souber usar IA do jeito certo — nêo pra substituir seu pensamento, pra multiplicar sua produtividade. Continuar fazendo tudo do jeito manual, sozinha, sem método, é o que mantém você presa na mesma rotina apertada. A trilha de IA do seu perfil no ARCKHÉ AI existe exatamente pra isso: te ensinar a usar IA de um jeito prático, direto pra rotina de quem já tem pouco tempo sobrando, pra você ganhar autonomia, produtividade e abrir espaço pra oportunidade nova, sem depender só do salário ou da renda de outra pessoa. Acessa a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): SOBRA TEMPO | PRA MAIS ALGO?
 RETENÇêO (miolo): de "sobrecarga sem saída" pra "método que devolve tempo"
 PROVA: contraste entre fazer tudo manual sozinha e usar IA com método pra ganhar autonomia
 ENGAJAMENTO: reconhecer que o jeito manual está te prendendo
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Trabalho, casa, filho, e ainda" [mulheres]
@@ -48,9 +48,9 @@ hook: renda e decisêo próprias começam com {um passo}
 A woman standing independently in front of an open window with morning light, confident calm posture, no embedded text
 
 IMAGEM 8 — "acessa a trilha de IA"
-headline: ACESSA A TRILHA | NO INEMA.CLUB
+headline: ACESSA A TRILHA | NO ARCKHÉ AI
 hook: o próximo passo é {simples e seu}
 Close-up of a phone screen showing a simple learning path interface, warm ambient light, no legible text, no embedded text
 
 ## ESTRUTURA
-Desejo e próximo passo: nomeia a sobrecarga real, mostra a consequência de continuar no manual sem método, apresenta a trilha de IA do seu perfil como soluçêo nomeada, entrega benefício de autonomia e produtividade, fecha com UM CTA direto pro inema.club.
+Desejo e próximo passo: nomeia a sobrecarga real, mostra a consequência de continuar no manual sem método, apresenta a trilha de IA do seu perfil como soluçêo nomeada, entrega benefício de autonomia e produtividade, fecha com UM CTA direto pro ARCKHÉ AI.

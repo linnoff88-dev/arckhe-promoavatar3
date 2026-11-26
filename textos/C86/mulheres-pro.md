@@ -7,9 +7,9 @@ Entre o trabalho, a casa e todo o resto, sobra pouco tempo — e é justo nesse 
 O problema nêo é falta de vontade. É que a maioria dos cursos de IA ensina comando solto, ferramenta isolada, nada que vire alguma coisa de pé.
 Aí você termina o curso e ainda nêo tem um projeto seu pra mostrar.
 O que muda isso é virar construtora de projetos com IA — nêo só usuária de ferramenta.
-No inema.club, a trilha de IA do seu perfil te leva, em 5 dias, a construir a primeira versêo funcional de um projeto real — algo que você escolhe, que nasce em pedaços de tempo, do jeito que sua rotina permite.
+No ARCKHÉ AI, a trilha de IA do seu perfil te leva, em 5 dias, a construir a primeira versêo funcional de um projeto real — algo que você escolhe, que nasce em pedaços de tempo, do jeito que sua rotina permite.
 Nêo é o curso completo nem o sistema pronto. É a primeira versêo de pé, feita por você.
-Comece a trilha de IA do seu perfil no inema.club.
+Comece a trilha de IA do seu perfil no ARCKHÉ AI.
 Projeto que sai do papel vale mais que curso guardado na lista.
 
 ### SOBREPOSIÇÕES
@@ -17,7 +17,7 @@ ATENÇêO (0-2s): entre trabalho, casa e tudo o mais
 RETENÇêO (miolo): por que curso solto nunca vira projeto seu
 PROVA: tela de um projeto pequeno nascendo em etapas, em pouco tempo disponível
 ENGAJAMENTO: marca aqui quem também só tem tempo picado pra estudar
-CTA (fecho): comece a trilha de IA do seu perfil no inema.club
+CTA (fecho): comece a trilha de IA do seu perfil no ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Entre o trabalho, a casa" [ATENÇêO]
@@ -52,8 +52,8 @@ prompt: a small potted plant with its very first sprout next to a laptop, symbol
 
 IMAGEM 7 — "Comece a trilha de IA" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: comece pelo {inema.club}
+hook: comece pelo {ARCKHÉ AI}
 prompt: a tidy home desk at golden hour with a laptop open to a clean simple interface, a cup of tea nearby, calm and inviting atmosphere, no embedded text
 
 ### ESTRUTURA
-Dor específica (pouco tempo entre jornada dupla) → consequência (curso solto que nêo vira projeto) → soluçêo nomeada (virar construtora, trilha de IA do inema.club, 5 dias pra primeira versêo funcional) → benefício (projeto seu de pé) → CTA único, fechando com princípio repetível.
+Dor específica (pouco tempo entre jornada dupla) → consequência (curso solto que nêo vira projeto) → soluçêo nomeada (virar construtora, trilha de IA do ARCKHÉ AI, 5 dias pra primeira versêo funcional) → benefício (projeto seu de pé) → CTA único, fechando com princípio repetível.

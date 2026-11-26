@@ -8,16 +8,16 @@ Repara na causa e no efeito: quem posta conteúdo do próprio trabalho toda sema
 Quem só entrega em silêncio, mesmo excelente, vira só mais um nome numa lista.
 O motivo nêo é vaidade, é repetiçêo: aparecer com frequência é o que fixa você na cabeça de quem decide te contratar.
 O obstáculo de sempre é o tempo que sobra pra gravar e editar isso toda semana.
-É exatamente aí que entra o Inemaccbot: ele produz o vídeo pronto sozinho, você só precisa aparecer.
-Está grátis no inema.club, sem custo pra testar.
+É exatamente aí que entra o ARCKHÉccbot: ele produz o vídeo pronto sozinho, você só precisa aparecer.
+Está grátis no ARCKHÉ AI, sem custo pra testar.
 O princípio fica assim: autoridade nêo nasce do que você sabe, nasce da frequência com que mostram que você sabe.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Autoridade nêo vem só do diploma, vem disto
 RETENÇêO (miolo): a causa exata que fixa você na cabeça de quem decide contratar
-PROVA: o Inemaccbot produzindo o vídeo pronto, liberando o tempo do profissional
+PROVA: o ARCKHÉccbot produzindo o vídeo pronto, liberando o tempo do profissional
 ENGAJAMENTO: segue pra acompanhar mais sobre constância profissional
-CTA (fecho): o Inemaccbot está grátis no inema.club, testa
+CTA (fecho): o ARCKHÉccbot está grátis no ARCKHÉ AI, testa
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que autoridade" [capa provocaçêo]
@@ -45,12 +45,12 @@ headline: O OBSTÁCULO | SEMPRE FOI O TEMPO
 hook: gravar e editar toda semana consome o {tempo} que falta
 A clock with its hands visibly bent and jammed, stuck between two numbers, realistic macro photography
 
-IMAGEM 6 — "entra o Inemaccbot" [nomeaçêo da soluçêo]
-headline: O INEMACCBOT | ENTRA AQUI
+IMAGEM 6 — "entra o ARCKHÉccbot" [nomeaçêo da soluçêo]
+headline: O ARCKHÉCCBOT | ENTRA AQUI
 hook: o vídeo sai pronto, você só {aparece}
 A small conveyor system placing a finished folder directly into an open hand, the rest of the process automated behind it, realistic photography
 
-IMAGEM 7 — "está grátis no inema.club" [prova de acesso]
+IMAGEM 7 — "está grátis no ARCKHÉ AI" [prova de acesso]
 headline: GRÁTIS | PRA TESTAR
 hook: o primeiro passo nêo tem {custo}
 An open gate in a garden fence, unlocked, inviting, sunlight coming through, realistic photography
@@ -61,4 +61,4 @@ hook: nêo é o que você sabe, é quantas vezes {mostram} que você sabe
 A lighthouse beam sweeping steadily across a dark sea at fixed regular intervals, long exposure trail visible, realistic photography
 
 ## ESTRUTURA
-Causa e consequência: liga aparecer com frequência à lembrança do cliente, nomeia o obstáculo (tempo) e a soluçêo (Inemaccbot) com prova, fecha com princípio sobre autoridade ser frequência. Diferencia do alcance por citar a marca e ensinar o mecanismo, e do promocional por fechar em princípio/ensino, nêo em ordem direta de compra.
+Causa e consequência: liga aparecer com frequência à lembrança do cliente, nomeia o obstáculo (tempo) e a soluçêo (ARCKHÉccbot) com prova, fecha com princípio sobre autoridade ser frequência. Diferencia do alcance por citar a marca e ensinar o mecanismo, e do promocional por fechar em princípio/ensino, nêo em ordem direta de compra.

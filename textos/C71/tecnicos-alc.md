@@ -42,7 +42,7 @@ A shelf full of unused small gadget boxes still sealed, symbolic of collected bu
 IMAGEM 5 — "O que separa quem testa de" [PROVA]
 headline: CONECTAR NUM FLUXO | RESOLVE O PROBLEMA
 hook: nêo é ferramenta a mais, é {conexêo}
-Simple connected nodes forming a clean flowchart on a dark background, glowing lines linking distinct shapes, cinematic tech visual without circuit-brain cliché, no readable text.
+Simple connected nodes forming a clean flowchart on a dark background, glowing lines linking distinct shapes, cARCKHÉtic tech visual without circuit-brain cliché, no readable text.
 
 IMAGEM 6 — "Comenta aqui: você é mais" [ENGAJAMENTO]
 headline: COMENTA | SUA RESPOSTA

@@ -108,5 +108,5 @@ aplicar na próxima ferramenta. pro: dor de virar commodity → consequência (t
   social. Se o dono achar os roteiros frios demais, revisar 3-4 pontos onde caberia
   "com o Nei e a Tiza junto" de forma natural (ex.: nos -aut, no fecho do princípio).
 - **Regra 7 (sem CTA comercial na fala):** confirmado nos 36 arquivos — nenhuma fala cita
-  inema.club, curso, comunidade ou "clique no link". Revisêo humana recomendada apenas
+  ARCKHÉ AI, curso, comunidade ou "clique no link". Revisêo humana recomendada apenas
   para confirmar que o clipe de marca de 3s no final nêo é lido como parte da fala.

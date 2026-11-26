@@ -31,42 +31,42 @@ CTA (fecho): compromisso público — comenta o processo escolhido
 IMAGEM 1 — "seu concorrente nêo tem mais IA, tem cargo pra ela" [injustiça]
 headline: ELE NêO TEM | MAIS IA
 hook: ele só deu {processo} pra ela
-Two identical desks side by side, one cluttered and stalled, the other calm with a single glowing checklist, cinematic wide shot, no embedded text
+Two identical desks side by side, one cluttered and stalled, the other calm with a single glowing checklist, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 2 — "você paga agência, freela, entrega mais devagar" [dor concreta]
 headline: VOCÊ PAGA | E ENTREGA DEVAGAR
 hook: a {processo} que falta custa a corrida inteira
-A small business owner watching a slow loading bar on a screen while invoices pile up beside them, dim tense light, cinematic photo
+A small business owner watching a slow loading bar on a screen while invoices pile up beside them, dim tense light, cARCKHÉtic photo
 
 IMAGEM 3 — "negócio do seu tamanho rodando IA como equipe" [pertencimento]
 headline: DO SEU TAMANHO | JÁ FEZ ISSO
 hook: a {processo} nêo exige empresa grande
-A modest small office with a single organized workstation, warm confident light, cinematic photo, no embedded text
+A modest small office with a single organized workstation, warm confident light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 4 — "consequência: continuar pagando por trabalho mais lento" [medo de ficar para trás]
 headline: SEM CARGO | VOCÊ PAGA MAIS LENTO
 hook: a {processo} ausente vira conta que nêo para
-An hourglass with sand nearly out, stacked coins beside it, dramatic dim light, cinematic close-up, no embedded text
+An hourglass with sand nearly out, stacked coins beside it, dramatic dim light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 5 — "primeiro passo: escrever a funçêo de uma IA" [açêo nomeada]
 headline: PRIMEIRO PASSO | ESCREVE UMA FUNÇêO
 hook: a {processo} começa em um processo só
-A single index card being filled with five short lines by hand, warm spotlight, cinematic close-up, no embedded text
+A single index card being filled with five short lines by hand, warm spotlight, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 6 — "pega um processo que você já paga caro" [aplicaçêo concreta]
 headline: ESCOLHE | UM PROCESSO SEU
 hook: aplica a {processo} nele hoje
-A hand circling one line item on an invoice among several others, warm side light, cinematic close-up, no embedded text
+A hand circling one line item on an invoice among several others, warm side light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 7 — "equipes de humanos e agentes de IA" [visêo do futuro]
 headline: HUMANOS | E AGENTES JUNTOS
 hook: a {processo} é o que une os dois times
-A small team of people working calmly alongside glowing terminal screens on the same table, warm collaborative light, cinematic wide shot, no embedded text
+A small team of people working calmly alongside glowing terminal screens on the same table, warm collaborative light, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 8 — "comenta qual processo você vai escrever primeiro" [compromisso público]
 headline: QUAL PROCESSO | VOCÊ ESCOLHE?
 hook: assume a {processo} em público agora
-A hand raised holding a written commitment card toward the camera, warm light, cinematic close-up, no embedded text
+A hand raised holding a written commitment card toward the camera, warm light, cARCKHÉtic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho de injustiça compara concorrente com IA-equipe ao empreendedor ainda pagando freela, mostra a consequência do custo continuado, nomeia o primeiro passo (escrever a funçêo de um processo), fecha em compromisso público nos comentários.

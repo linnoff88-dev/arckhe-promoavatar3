@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Hoje seu negócio provavelmente roda assim: operaçêo manual, equipe repetindo a mesma tarefa todo dia, e vendas dependendo de plataforma de terceiro que você nêo controla. Isso custa caro e deixa você sempre um passo atrás de quem já automatizou. A transformaçêo nêo é trocar seu negócio inteiro — é pegar o que mais custa e mais se repete e transformar em sistema próprio, automaçêo que trabalha por você e canal de vendas que você nêo aluga de ninguém. É isso que a trilha de IA do seu perfil no inema.club ensina a construir, passo a passo, dentro do seu negócio real. Acessa agora e começa pela tarefa que mais custa hoje.
+Hoje seu negócio provavelmente roda assim: operaçêo manual, equipe repetindo a mesma tarefa todo dia, e vendas dependendo de plataforma de terceiro que você nêo controla. Isso custa caro e deixa você sempre um passo atrás de quem já automatizou. A transformaçêo nêo é trocar seu negócio inteiro — é pegar o que mais custa e mais se repete e transformar em sistema próprio, automaçêo que trabalha por você e canal de vendas que você nêo aluga de ninguém. É isso que a trilha de IA do seu perfil no ARCKHÉ AI ensina a construir, passo a passo, dentro do seu negócio real. Acessa agora e começa pela tarefa que mais custa hoje.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): SEU NEGÓCIO RODA CARO DEMAIS HOJE
 RETENÇêO (miolo): um passo atrás de quem já automatizou
 PROVA: operaçêo manual dependente de terceiro ao lado de um sistema próprio rodando sozinho
 ENGAJAMENTO: identifica agora a tarefa que mais custa no seu negócio
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club agora
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI agora
 
 ## IMAGENS
 IMAGEM 1 — "Hoje seu negócio provavelmente"
@@ -43,7 +43,7 @@ hook: propriedade real do seu {próprio negócio}
 A simple owned sales dashboard on a laptop next to a physical storefront key, warm confident light, no on-screen text
 
 IMAGEM 7 — "trilha de IA do seu"
-headline: A TRILHA DO SEU PERFIL | NO INEMA.CLUB
+headline: A TRILHA DO SEU PERFIL | NO ARCKHÉ AI
 hook: construída pro seu {negócio real}
 A laptop on a business desk showing a clean course path interface, coffee cup beside it, inviting warm light, no on-screen text
 
@@ -53,4 +53,4 @@ hook: o primeiro passo é {agora}
 A confident business owner closing a laptop with a relieved expression, evening light, sense of control regained, no on-screen text
 
 ## ESTRUTURA
-Situaçêo atual e transformaçêo: descreve o estado atual caro e dependente, mostra a consequência de ficar parado, apresenta a transformaçêo nomeada (trilha de IA do perfil no inema.club) e fecha com CTA único e imperativo.
+Situaçêo atual e transformaçêo: descreve o estado atual caro e dependente, mostra a consequência de ficar parado, apresenta a transformaçêo nomeada (trilha de IA do perfil no ARCKHÉ AI) e fecha com CTA único e imperativo.

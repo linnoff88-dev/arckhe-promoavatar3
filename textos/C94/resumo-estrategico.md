@@ -2,12 +2,12 @@
 
 ## ESSÊNCIA (o que o assunto afirma, fielmente, antes de qualquer opiniêo)
 
-O INEMA.club é apresentado como uma plataforma gratuita, **sem cadastro**, para
+O ARCKHÉ AI é apresentado como uma plataforma gratuita, **sem cadastro**, para
 aprender IA de forma **prática** — nêo "ouvir falar de IA", mas aprender a
 criar, automatizar, construir e usar IA no mundo real. A mensagem institucional
 do assunto é: democratizar o acesso à IA prática, sem barreira, sem promessa
 milagrosa, para quem quer aprender a fazer coisas reais. O posicionamento
-central que o texto propõe: "INEMA.club nêo vende IA. Ensina você a usar IA." E
+central que o texto propõe: "ARCKHÉ AI nêo vende IA. Ensina você a usar IA." E
 a frase de campanha mais forte do próprio assunto: "O mundo está aprendendo IA.
 Você pode começar agora. Grátis. Sem cadastro."
 
@@ -18,7 +18,7 @@ nêo é conteúdo institucional de "sobre nós" — é convite direto a agir ago
 
 ## Assunto (resumo)
 
-Reposicionamento de mensagem do INEMA.club: a promessa nêo é "compre algo", é
+Reposicionamento de mensagem do ARCKHÉ AI: a promessa nêo é "compre algo", é
 "venha aprender aqui, de graça, sem cadastro, sem enrolaçêo". Núcleo: acesso
 livre ao conhecimento necessário para nêo ficar para trás na era da IA.
 
@@ -42,9 +42,9 @@ sobreposições da maioria dos roteiros.
 
 ## Decisêo de variante: por que a marca nêo aparece na fala
 
-A regra da variante viral proíbe "inema.club", curso e marca na FALA em
+A regra da variante viral proíbe "ARCKHÉ AI", curso e marca na FALA em
 qualquer um dos três tipos — inclusive o `-pro`, que aqui também é de alcance
-puro. Isso criava tensêo com um assunto que É sobre o INEMA.club. A saída:
+puro. Isso criava tensêo com um assunto que É sobre o ARCKHÉ AI. A saída:
 cada roteiro ataca o COMPORTAMENTO por trás da mensagem — a barreira artificial
 entre "aprender IA de verdade" e "só ouvir falar de IA", ou o hábito de esperar
 comprar algo pra começar — sem nomear a marca. O clipe de encerramento com a

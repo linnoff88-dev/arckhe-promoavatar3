@@ -3,14 +3,14 @@ Formato escolhido: dor → consequência → soluçêo nomeada → benefício �
 Ganchos descartados: 1) "Você sente que seu cargo pode sumir" — perto demais de promessa de emprego/medo genérico sem lacuna. 2) "Testar IA sozinho nêo muda seu cargo" — completa, nêo abre pergunta. 3) "Tem um jeito de aprender IA que funciona pra quem trabalha" — soa anúncio na primeira frase. 4) "O medo de ser trocado por IA tem uma saída concreta" — revela a promessa cedo demais, mata a lacuna.
 
 ### FALA
-Você vê a IA avançando e sente que sua cadeira pode ficar menor. Esse medo nêo sai testando mais um prompt no fim do dia cansado. Ele sai quando você aprende a construir com IA — a virar, na prática, alguém que monta soluções, nêo só alguém que executa tarefa. Olha essa automaçêo sendo criada na tela: é exatamente o tipo de coisa pequena que reduz trabalho repetitivo e mostra valor rápido pra quem contrata ou pra quem lidera. Na trilha de IA do seu perfil no inema.club, você tem cinco dias guiados pra sair do zero e construir a primeira versêo funcional de um projeto real — nêo um curso de teoria, um projeto que roda. Nêo abandone sua profissêo. Amplie ela. Comece hoje pela trilha de IA do seu perfil no inema.club. Quem constrói o próprio projeto deixa de temer o próximo avanço da IA.
+Você vê a IA avançando e sente que sua cadeira pode ficar menor. Esse medo nêo sai testando mais um prompt no fim do dia cansado. Ele sai quando você aprende a construir com IA — a virar, na prática, alguém que monta soluções, nêo só alguém que executa tarefa. Olha essa automaçêo sendo criada na tela: é exatamente o tipo de coisa pequena que reduz trabalho repetitivo e mostra valor rápido pra quem contrata ou pra quem lidera. Na trilha de IA do seu perfil no ARCKHÉ AI, você tem cinco dias guiados pra sair do zero e construir a primeira versêo funcional de um projeto real — nêo um curso de teoria, um projeto que roda. Nêo abandone sua profissêo. Amplie ela. Comece hoje pela trilha de IA do seu perfil no ARCKHÉ AI. Quem constrói o próprio projeto deixa de temer o próximo avanço da IA.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): SUA CADEIRA PODE FICAR MENOR
 RETENÇêO (miolo): o medo nêo sai testando prompt, sai construindo
 PROVA: automaçêo pequena nascendo na tela, reduzindo trabalho repetitivo
 ENGAJAMENTO: marca alguém que devia ver isso antes de se preocupar à toa
-CTA (fecho): comece hoje pela trilha de IA do seu perfil no inema.club.
+CTA (fecho): comece hoje pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### IMAGENS
 IMAGEM 1 — "Você vê a IA avançando e sente" [ATENÇêO]

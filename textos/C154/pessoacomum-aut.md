@@ -31,7 +31,7 @@ A small first step of a wooden staircase isolated in darkness, spotlight only on
 IMAGEM 3 — "No nível 2 ela executa"
 headline: NÍVEL 2 | EXECUTA SOZINHA
 hook: a tarefa {inteira} sem pedir ajuda
-A pair of gears turning by themselves on an office desk with no hands touching them, cinematic close-up, photorealistic.
+A pair of gears turning by themselves on an office desk with no hands touching them, cARCKHÉtic close-up, photorealistic.
 
 IMAGEM 4 — "Do começo ao fim"
 headline: DO COMEÇO | AO FIM, SOZINHA

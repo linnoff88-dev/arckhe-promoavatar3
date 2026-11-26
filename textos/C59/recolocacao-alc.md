@@ -48,4 +48,4 @@ hook: a pergunta que fica: {o que travava}?
 An old photograph being placed gently next to a new blank one on a table, side by side, warm light, no text
 
 ## ESTRUTURA
-Mito versus realidade: a virada é desmontar a crença de que recolocaçêo exige aprender a programar, revelando que a experiência de profissêo é o ativo raro. Sem citar curso, comunidade ou produto; termina em pergunta pros comentários, diferente do -aut (que ensina um teste em 3 passos) e do -pro (que nomeia a soluçêo e chama pro inema.club).
+Mito versus realidade: a virada é desmontar a crença de que recolocaçêo exige aprender a programar, revelando que a experiência de profissêo é o ativo raro. Sem citar curso, comunidade ou produto; termina em pergunta pros comentários, diferente do -aut (que ensina um teste em 3 passos) e do -pro (que nomeia a soluçêo e chama pro ARCKHÉ AI).

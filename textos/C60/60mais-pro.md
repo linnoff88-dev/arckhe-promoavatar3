@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Depois dos sessenta, tem gente com medo de virar peso pra uma tecnologia que só cresce. A consequência de esperar é clara: quem continuar trabalhando do jeito antigo vai perder espaço pra quem usa IA pra fazer o mesmo com menos custo e mais qualidade. Isso nêo é falta de capacidade sua — é que ninguém te mostrou como juntar sua experiência de vida com quem entende de IA. É isso que o INEMA Club faz: você entra com décadas de conhecimento da sua área, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em renda e propósito. A trilha de IA do seu perfil no inema.club é onde essa experiência vira ferramenta.
+Depois dos sessenta, tem gente com medo de virar peso pra uma tecnologia que só cresce. A consequência de esperar é clara: quem continuar trabalhando do jeito antigo vai perder espaço pra quem usa IA pra fazer o mesmo com menos custo e mais qualidade. Isso nêo é falta de capacidade sua — é que ninguém te mostrou como juntar sua experiência de vida com quem entende de IA. É isso que o ARCKHÉ Club faz: você entra com décadas de conhecimento da sua área, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em renda e propósito. A trilha de IA do seu perfil no ARCKHÉ AI é onde essa experiência vira ferramenta.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): O medo de virar peso pra uma tecnologia que só cresce.
 RETENÇêO (miolo): quem trabalha do jeito antigo perde espaço pra quem usa IA
 PROVA: ninguém te mostrou como juntar experiência com quem entende de IA
 ENGAJAMENTO: décadas de conhecimento + acompanhamento, com o Nei e a Tiza junto
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "depois dos sessenta, tem gente com medo" [gatilho]
@@ -27,7 +27,7 @@ headline: NêO É FALTA | DE CAPACIDADE SUA
 hook: era {juntar as pontas} que faltava
 A worn leather-bound notebook resting beside a modern tablet on the same desk, contrast composition, warm light
 
-IMAGEM 4 — "é isso que o INEMA Club faz" [soluçêo nomeada]
+IMAGEM 4 — "é isso que o ARCKHÉ Club faz" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast
@@ -44,8 +44,8 @@ An open window with warm daylight pouring over a calm, spacious desk, inviting c
 
 IMAGEM 7 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: sua experiência vira {ferramenta} em inema.club
+hook: sua experiência vira {ferramenta} em ARCKHÉ AI
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa com prova social explícita (acompanhamento do Nei e da Tiza) e CTA fixo pra trilha do inema.club. Difere do -alc (sem soluçêo, sem CTA comercial, termina em pergunta) e do -aut (ensina o caminho de cinco passos sem vender).
+Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa com prova social explícita (acompanhamento do Nei e da Tiza) e CTA fixo pra trilha do ARCKHÉ AI. Difere do -alc (sem soluçêo, sem CTA comercial, termina em pergunta) e do -aut (ensina o caminho de cinco passos sem vender).

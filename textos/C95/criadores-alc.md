@@ -42,7 +42,7 @@ prompt: close-up of two identical smartphones side by side on a desk, one showin
 IMAGEM 3 — "Ele parou de fazer cada vídeo do zero" [medo]
 headline: ELE PAROU DE COMEÇAR | DO ZERO TODA VEZ
 hook: enquanto você escreve tudo, ele já parte do {rascunho}
-prompt: overhead shot of a desk split by a hard shadow line, left half covered in crumpled paper drafts and a blank notebook, right half showing a single printed storyboard sheet already filled with sketches and a cup of coffee still steaming, cinematic side light, photorealistic, no text visible on paper, no lightbulbs
+prompt: overhead shot of a desk split by a hard shadow line, left half covered in crumpled paper drafts and a blank notebook, right half showing a single printed storyboard sheet already filled with sketches and a cup of coffee still steaming, cARCKHÉtic side light, photorealistic, no text visible on paper, no lightbulbs
 
 IMAGEM 4 — "Pede pra um sistema montar o rascunho" [medo]
 headline: O RASCUNHO SAI PRONTO | ANTES DE VOCÊ ABRIR O EDITOR

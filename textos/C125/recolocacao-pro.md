@@ -60,7 +60,7 @@ A wall calendar with Friday circled in red marker, a small sticky note beside it
 IMAGEM 8 — "Terceiriza sua sobrevivência" [alívio negado]
 headline: SEGURANÇA DE VERDADE | NêO VEM DE UM SIM SÓ
 hook: mesmo empregado, {inseguro} — a raiz do problema
-A person standing at a large window looking out at a city skyline at dusk, reflective and still, cinematic wide shot, no text overlay
+A person standing at a large window looking out at a city skyline at dusk, reflective and still, cARCKHÉtic wide shot, no text overlay
 
 ### ESTRUTURA
 Gatilho emocional: injustiça na primeira frase (a vaga te ignora e ensina algo que você nêo ouve).

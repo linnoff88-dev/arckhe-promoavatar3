@@ -15,7 +15,7 @@ CTA (fecho): salva esse vídeo antes de esquecer o primeiro passo
 IMAGEM 1 — "Você nêo precisa virar"
 headline: NêO PRECISA | VIRAR PROGRAMADOR
 hook: {três passos} bastam pra ampliar sua profissêo
-A professional at a desk closing a laptop showing complex code, looking relieved and confident instead, warm natural light, cinematic realism, no text in scene
+A professional at a desk closing a laptop showing complex code, looking relieved and confident instead, warm natural light, cARCKHÉtic realism, no text in scene
 
 IMAGEM 2 — "Primeiro: olhe pro seu trabalho"
 headline: PASSO 1 | O QUE MAIS PESA
@@ -25,7 +25,7 @@ A handwritten-style list on a notepad with three items being circled by a pen, w
 IMAGEM 3 — "Segundo: junte esse conhecimento"
 headline: PASSO 2 | DUAS CABEÇAS, UM SISTEMA
 hook: {sua experiência} mais {tecnologia} formam a dupla certa
-Two people from different professional backgrounds sitting together at a table, one with industry documents, one with a laptop showing diagrams, collaborative energy, cinematic realism, no text in scene
+Two people from different professional backgrounds sitting together at a table, one with industry documents, one with a laptop showing diagrams, collaborative energy, cARCKHÉtic realism, no text in scene
 
 IMAGEM 4 — "Terceiro: transforme essas tarefas"
 headline: PASSO 3 | O FLUXO RODANDO SOZINHO
@@ -35,7 +35,7 @@ An abstract flow of glowing connected nodes forming a smooth pipeline above a de
 IMAGEM 5 — "Isso nêo é abandonar"
 headline: NêO É ABANDONAR | É AMPLIAR
 hook: {a mesma profissêo}, um alcance maior
-A tree with strong roots growing new branches reaching upward into light, symbolic of growth without losing origin, cinematic, no text in scene
+A tree with strong roots growing new branches reaching upward into light, symbolic of growth without losing origin, cARCKHÉtic, no text in scene
 
 IMAGEM 6 — "Salva esse vídeo"
 headline: SALVA AGORA | ANTES DE ESQUECER

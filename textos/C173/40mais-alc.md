@@ -31,42 +31,42 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "o silêncio depois da reuniêo" [vergonha de já ter percebido e nêo ter feito nada]
 headline: O SILÊNCIO | DEPOIS DA REUNIêO
 hook: ninguém disse nada, mas todo mundo sentiu a {experiência}
-A mid-40s professional sitting quietly at the end of a long meeting table, others already leaving the room, warm dim office light, cinematic photo, no embedded text
+A mid-40s professional sitting quietly at the end of a long meeting table, others already leaving the room, warm dim office light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "o estagiário resolveu em dez minutos" [medo de ficar pra trás]
 headline: DEZ MINUTOS | CONTRA UM DIA INTEIRO
 hook: a diferença nêo é idade, é {comando}
-A young person typing quickly at a laptop with a satisfied expression, an older colleague watching from a distance, cinematic office scene
+A young person typing quickly at a laptop with a satisfied expression, an older colleague watching from a distance, cARCKHÉtic office scene
 
 IMAGEM 3 — "sua experiência nêo é o problema" [orgulho ferido]
 headline: SUA EXPERIÊNCIA | NêO É O PROBLEMA
 hook: falta o {comando}, nêo a bagagem
-A weathered leather toolbox full of well-used tools sitting untouched on a shelf, soft warm light, cinematic still life
+A weathered leather toolbox full of well-used tools sitting untouched on a shelf, soft warm light, cARCKHÉtic still life
 
 IMAGEM 4 — "você comanda gente todo dia" [pertencimento]
 headline: VOCÊ JÁ SABE | COMANDAR GENTE
 hook: falta aplicar o mesmo {comando} na IA
-A hand writing clear instructions on a whiteboard, organized and confident posture, warm office light, cinematic medium shot
+A hand writing clear instructions on a whiteboard, organized and confident posture, warm office light, cARCKHÉtic medium shot
 
 IMAGEM 5 — "funçêo, entrada, regra, ferramenta, autonomia, meta" [alívio negado]
 headline: FUNÇêO | ENTRADA | REGRA | META
 hook: sem isso, a IA decide sem o seu {comando}
-A single index card with clear handwritten fields pinned neatly to a corkboard, dramatic focused light, cinematic close-up, no embedded text
+A single index card with clear handwritten fields pinned neatly to a corkboard, dramatic focused light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 6 — "a IA solta decide sozinha" [injustiça]
 headline: SEM REGRA, | ELA DECIDE SOZINHA
 hook: quem perde o {comando} perde o resultado
-An unattended machine on a factory line running with no operator nearby, dim industrial light, cinematic wide shot
+An unattended machine on a factory line running with no operator nearby, dim industrial light, cARCKHÉtic wide shot
 
 IMAGEM 7 — "responde 1 ou 2" [medo de ficar pra trás]
 headline: RESPONDE | 1 OU 2
 hook: diga se você já testou o {comando}
-A hand hovering between two glowing numbered markers on a table, warm spotlight, cinematic composition, no embedded text
+A hand hovering between two glowing numbered markers on a table, warm spotlight, cARCKHÉtic composition, no embedded text
 
 IMAGEM 8 — "quem sabe gerenciar gente sabe gerenciar IA" [fecho repetível]
 headline: SE VOCÊ COMANDA GENTE | VOCÊ COMANDA IA
 hook: só falta usar o {comando} que você já tem
-Two hands, one older one younger, both steadily guiding the same steering wheel together, warm cinematic light, no embedded text
+Two hands, one older one younger, both steadily guiding the same steering wheel together, warm cARCKHÉtic light, no embedded text
 
 ## ESTRUTURA
 Cena hipotética em segunda pessoa (reuniêo onde o público fica em silêncio) que reformula a dor como falta de comando, nêo falta de valor, vira escolha binária 1/2, fecha com a ideia repetível de que quem sabe gerenciar gente sabe gerenciar IA.

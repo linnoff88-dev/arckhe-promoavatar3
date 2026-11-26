@@ -22,10 +22,10 @@ Faça o spawn de um subagente (tool `Agent`, tipo `general-purpose`) com o promp
 >
 > Execute e raciocine:
 > 1. **Cortes (comporta dura):** rode
->    `python3 ~/.claude/skills/reel-edita-inema/scripts/verify-cut.py --media <corte-final.mp4> --transcript <transcript-final.json>`
+>    `python3 ~/.claude/skills/reel-edita-ARCKHÉ/scripts/verify-cut.py --media <corte-final.mp4> --transcript <transcript-final.json>`
 >    Se sair com exit≠0 → BLOCKER com o detalhe (silêncios/repetições).
 > 2. **Ritmo estático (comporta dura):** rode
->    `python3 ~/.claude/skills/reel-edita-inema/scripts/lint-timeline.py <motion/index.html> --json`
+>    `python3 ~/.claude/skills/reel-edita-ARCKHÉ/scripts/lint-timeline.py <motion/index.html> --json`
 >    Se `errors` nêo estiver vazio ou reportar algum gap>4s → BLOCKER: "Buraco de ritmo >4s em [a,b] — viola a regra dura; preencha-o antes de entregar".
 > 3. **Áudio real:** rode `/watch` (`~/projetos/claude-video/skills/watch/scripts/watch.py`) sobre o render final. Leia sua transcriçêo independente: a fala flui natural?, há alguma repetiçêo ou frase cortada que o verify-cut nêo pegou? Qualquer repetiçêo audível → BLOCKER.
 > 4. **Sincronia visual:** com os frames do `/watch`, verifique que cada gráfico/cena aparece quando se diz aquilo que ele ilustra (nem antes nem depois). Defasagens notáveis (>0.5s) → BLOCKER.

@@ -15,7 +15,7 @@ CTA (fecho): comenta e compartilha com quem tem filho pequeno
 IMAGEM 1 — "Daqui a alguns anos vai" [medo de ficar pra trás]
 headline: UM ROBÔ NA SUA | COZINHA. EM BREVE
 hook: a cena que parecia ficçêo vira {rotina}
-Wide shot of a modern home kitchen at dusk, a sleek humanoid robot silhouette standing near the counter mid-task, warm domestic lighting, cinematic tension, no text, no logos.
+Wide shot of a modern home kitchen at dusk, a sleek humanoid robot silhouette standing near the counter mid-task, warm domestic lighting, cARCKHÉtic tension, no text, no logos.
 
 IMAGEM 2 — "Parece ficçêo, mas empresas como" [medo de ficar pra trás]
 headline: JÁ EXISTE | PROTÓTIPO FUNCIONANDO

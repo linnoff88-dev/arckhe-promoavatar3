@@ -30,7 +30,7 @@ Professional finishing a routine task quickly, checking it off a list, neutral o
 IMAGEM 4 — "Ampliar a funçêo é outra"
 headline: AMPLIAR A FUNÇêO | É OUTRA COISA
 hook: o ganho real está em trocar de {papel}, nêo de ritmo
-Professional standing up from the desk, walking toward a group in discussion, transition motion, warm cinematic light, photographic realism
+Professional standing up from the desk, walking toward a group in discussion, transition motion, warm cARCKHÉtic light, photographic realism
 
 IMAGEM 5 — "avaliar o caso difícil, decidir"
 headline: AVALIAR O CASO DIFÍCIL | DECIDIR O CAMINHO
@@ -50,7 +50,7 @@ Professional confidently negotiating across a table with another person, engaged
 IMAGEM 8 — "categoria de profissional — na"
 headline: OUTRA CATEGORIA | NA MESMA PROFISSêO
 hook: o título continua igual, o {papel} muda
-Professional standing taller, leading a small group discussion around a table, confident posture, warm cinematic light, photographic realism
+Professional standing taller, leading a small group discussion around a table, confident posture, warm cARCKHÉtic light, photographic realism
 
 IMAGEM 9 — "quem usa IA pra decidir"
 headline: QUEM DECIDE MAIS | NêO É SUBSTITUÍVEL

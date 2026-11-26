@@ -21,7 +21,7 @@ Overhead shot on a cluttered desk: three separate small physical app-icon blocks
 IMAGEM 2 — "É trocar de ferramenta toda" [RETENÇêO]
 headline: TROCAR NêO É EVOLUIR
 hook: trocar de app toda semana é andar em {círculo}, nêo pra frente
-Split single frame, hard vertical seam down the middle: left half a chaotic desk with disconnected gadgets and a spinning arrow motif scratched into the wood; right half the same desk, now empty except one small conveyor-belt toy model running clean and lit. Same lighting both sides, cinematic contrast.
+Split single frame, hard vertical seam down the middle: left half a chaotic desk with disconnected gadgets and a spinning arrow motif scratched into the wood; right half the same desk, now empty except one small conveyor-belt toy model running clean and lit. Same lighting both sides, cARCKHÉtic contrast.
 
 IMAGEM 3 — "Por isso você paga caro" [RETENÇêO]
 headline: TRÊS APPS. NENHUM RESULTADO.
@@ -36,7 +36,7 @@ Overhead macro of a miniature physical assembly line built from cardboard and wo
 IMAGEM 5 — "Ferramenta isolada custa caro" [CTA/fecho]
 headline: PROCESSO MULTIPLICA
 hook: o que sobra depois de montar {o encadeamento certo}
-Wide shot pulling back from the same small assembly-line model now complete and running, revealing it sits on a table dwarfed by a tall stack of discarded, unopened app-subscription boxes behind it — scale contrast between the tiny working system and the pile of unused purchases, cinematic rim light.
+Wide shot pulling back from the same small assembly-line model now complete and running, revealing it sits on a table dwarfed by a tall stack of discarded, unopened app-subscription boxes behind it — scale contrast between the tiny working system and the pile of unused purchases, cARCKHÉtic rim light.
 
 ### ESTRUTURA
-Erro comum (trocar de ferramenta) → virada (o que de fato separa quem cresce) → prova visual do processo nascendo → convite de comentário, sem tocar em curso ou marca — puro alcance, pensado pra quem nêo conhece o inema.club.
+Erro comum (trocar de ferramenta) → virada (o que de fato separa quem cresce) → prova visual do processo nascendo → convite de comentário, sem tocar em curso ou marca — puro alcance, pensado pra quem nêo conhece o ARCKHÉ AI.

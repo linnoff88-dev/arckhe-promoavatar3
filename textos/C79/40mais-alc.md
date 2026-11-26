@@ -22,12 +22,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Alguém mais novo te preteriu" [ATENÇêO]
 headline: PRETERIDO | POR ALGUÉM MAIS NOVO?
 hook: nêo foi a idade, foi o {repertório} mal usado
-Empty corporate interview room with two chairs, one slightly pulled back from the table as if someone just left, cool neutral lighting, cinematic still composition, no legible signage
+Empty corporate interview room with two chairs, one slightly pulled back from the table as if someone just left, cool neutral lighting, cARCKHÉtic still composition, no legible signage
 
 IMAGEM 2 — "Em 1900 o cocheiro mais experiente" [RETENÇêO]
 headline: CONHECER A RUA | NêO SALVOU O COCHEIRO
 hook: décadas de {experiência} nêo bastaram sozinhas
-Weathered older stable hand's tools hanging abandoned on a stable wall, dust in a single beam of light, warm sepia fading to cool shadow, cinematic decay, no people, no legible text
+Weathered older stable hand's tools hanging abandoned on a stable wall, dust in a single beam of light, warm sepia fading to cool shadow, cARCKHÉtic decay, no people, no legible text
 
 IMAGEM 3 — "Experiência com IA vira algo" [PROVA]
 headline: REPERTÓRIO | É O QUE NINGUÉM DE 25 TEM
@@ -37,4 +37,4 @@ Split composition: left side a stack of worn notebooks representing decades of n
 IMAGEM 4 — "A pergunta nêo é se você" [ENGAJAMENTO]
 headline: CUSTO | OU VANTAGEM DE NOVO?
 hook: comenta 1 ou 2 — o que já {sentiu}
-Close-up of an experienced professional's hands resting on a desk beside an open laptop with soft glowing light, warm confident lighting, cinematic medium shot, no legible screen text
+Close-up of an experienced professional's hands resting on a desk beside an open laptop with soft glowing light, warm confident lighting, cARCKHÉtic medium shot, no legible screen text

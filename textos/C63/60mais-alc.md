@@ -15,7 +15,7 @@ CTA (fecho): Comenta e compartilha com quem também tá pensando nisso.
 IMAGEM 1 — "Daqui a dez anos, quem vai" [capa]
 headline: DAQUI A 10 ANOS | QUEM ESTARÁ MELHOR
 hook: {experiência} nêo expira, {passividade} sim
-Split composition, left side a pair of weathered hands resting idle on a table, right side the same hands writing in a notebook with warm light, soft cinematic contrast, no text embedded, muted amber and slate tones, photographic realism
+Split composition, left side a pair of weathered hands resting idle on a table, right side the same hands writing in a notebook with warm light, soft cARCKHÉtic contrast, no text embedded, muted amber and slate tones, photographic realism
 
 IMAGEM 2 — "A gente cresceu ouvindo que"
 headline: A REGRA ANTIGA | JÁ NêO SEGURA MAIS

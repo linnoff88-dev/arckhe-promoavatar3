@@ -35,7 +35,7 @@ A simple whiteboard sketch showing connected boxes representing an automated con
 IMAGEM 5 — "ter um sistema seu, que você controla"
 headline: UM SISTEMA SEU | QUE VOCÊ CONTROLA
 hook: menos {dependência}, mais controle
-A single organized clean desk setup with one monitor, calm and confident atmosphere, contrasted subtly with clutter fading in the background, cinematic photography, no text in scene
+A single organized clean desk setup with one monitor, calm and confident atmosphere, contrasted subtly with clutter fading in the background, cARCKHÉtic photography, no text in scene
 
 IMAGEM 6 — "testa montar o primeiro pedaço essa semana"
 headline: TESTA ESSA | SEMANA

@@ -21,7 +21,7 @@ CTA (fecho): comenta o degrau. sem enrolaçêo
 IMAGEM 1 — "Tem uma vaga que ninguém" [gatilho: medo de ficar pra trás]
 headline: A VAGA QUE | NINGUÉM TOMA
 hook: só uma funçêo continua sendo {sua}
-An empty office chair facing a desk with three overlapping translucent silhouettes stacked behind it, each silhouette progressively more solid — first a floating page of text, second a geometric task icon, third a humanoid outline — moody blue-grey lighting, cinematic depth of field, no visible screens or brand logos.
+An empty office chair facing a desk with three overlapping translucent silhouettes stacked behind it, each silhouette progressively more solid — first a floating page of text, second a geometric task icon, third a humanoid outline — moody blue-grey lighting, cARCKHÉtic depth of field, no visible screens or brand logos.
 
 IMAGEM 2 — "Hoje um texto de IA já"
 headline: DEGRAU 1 | O TEXTO

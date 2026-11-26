@@ -36,4 +36,4 @@ prompt: Close-up of a computer screen showing a workflow diagram being built nod
 IMAGEM 5 — "Quem constrói vira insubstituível" [ENGAJAMENTO]
 headline: CONSTRUIR | OU SER SUBSTITUÍDO
 hook: só uma dessas escolhas te deixa {parado}
-prompt: A single wooden chair facing two doors in an empty room, one door slightly open revealing light and motion blur suggesting movement forward, the other door closed and covered in dust, symmetrical composition, cinematic lighting, no embedded text
+prompt: A single wooden chair facing two doors in an empty room, one door slightly open revealing light and motion blur suggesting movement forward, the other door closed and covered in dust, symmetrical composition, cARCKHÉtic lighting, no embedded text

@@ -20,7 +20,7 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Sua mêe pergunta: qual profissêo" [ATENÇêO]
 headline: QUAL PROFISSêO | VOCÊ VAI ESCOLHER?
 hook: a pergunta certa nêo é "qual" — é {quando}
-Young person sitting at a kitchen table at night, laptop closed in front of them, city lights visible through the window behind, contemplative posture, soft warm interior light contrasted with cool blue outside, cinematic realism, no text or signage in frame
+Young person sitting at a kitchen table at night, laptop closed in front of them, city lights visible through the window behind, contemplative posture, soft warm interior light contrasted with cool blue outside, cARCKHÉtic realism, no text or signage in frame
 
 IMAGEM 2 — "Em 1900 ninguém nascia motorista" [RETENÇêO]
 headline: A PROFISSêO NASCEU | JUNTO COM O CARRO
@@ -35,5 +35,5 @@ Split-frame concept: left side an empty old stable, right side a modern garage w
 IMAGEM 4 — "Quem espera ela existir primeiro" [ENGAJAMENTO]
 headline: JÁ VIU UMA PROFISSêO | SEM NOME AINDA?
 hook: comenta antes que ela vire {comum}
-Close-up of young hands typing fast on a laptop keyboard in a dim room, screen glow reflecting on face out of focus in background, sense of urgency and focus, cinematic shallow depth of field, no visible text on screen
+Close-up of young hands typing fast on a laptop keyboard in a dim room, screen glow reflecting on face out of focus in background, sense of urgency and focus, cARCKHÉtic shallow depth of field, no visible text on screen
 

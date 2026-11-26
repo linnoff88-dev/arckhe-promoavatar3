@@ -40,7 +40,7 @@ An empty piggy bank turned upside down on a table, a few coins scattered beside 
 IMAGEM 6 — "isso mudou" [virada]
 headline: ISSO MUDOU
 hook: a porta que estava {trancada} abriu
-A single door standing open in an otherwise closed corridor, light spilling through the gap, cinematic, no text
+A single door standing open in an otherwise closed corridor, light spilling through the gap, cARCKHÉtic, no text
 
 IMAGEM 7 — "quem já passou pela profissêo inteira" [reforço]
 headline: SABE ALGO QUE NENHUM JÚNIOR SABE

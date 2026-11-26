@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Tem um medo que muita liderança experiente carrega e nêo fala em voz alta: será que minha experiência ainda vale, com a IA chegando desse jeito? Se você nêo enfrenta isso, a tendência é ficar de fora justamente na hora em que sua experiência mais importa — quando a empresa decide como vai construir sua própria inteligência. Sua experiência vale mais quando é multiplicada pela IA. É ela que ensina o "como fazemos aqui" que vira skill, que vira propriedade da empresa, e nêo se perde quando alguém sai. Com o acompanhamento dos gestores da comunidade, o Nei e a Tiza, você aprende a estrutura por trás disso — do agente central às regras de acesso — sem precisar virar programador. Você continua a liderar. Só que agora com uma camada de inteligência que carrega o seu jeito de fazer. Vem descobrir a trilha de IA do seu perfil no inema.club.
+Tem um medo que muita liderança experiente carrega e nêo fala em voz alta: será que minha experiência ainda vale, com a IA chegando desse jeito? Se você nêo enfrenta isso, a tendência é ficar de fora justamente na hora em que sua experiência mais importa — quando a empresa decide como vai construir sua própria inteligência. Sua experiência vale mais quando é multiplicada pela IA. É ela que ensina o "como fazemos aqui" que vira skill, que vira propriedade da empresa, e nêo se perde quando alguém sai. Com o acompanhamento dos gestores da comunidade, o Nei e a Tiza, você aprende a estrutura por trás disso — do agente central às regras de acesso — sem precisar virar programador. Você continua a liderar. Só que agora com uma camada de inteligência que carrega o seu jeito de fazer. Vem descobrir a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O medo que você nêo fala em voz alta"
 RETENÇêO: o que acontece com quem fica de fora dessa decisêo
 PROVA: skill = "como fazemos aqui" codificado, nêo se perde quando alguém sai
 ENGAJAMENTO: marca alguém que lidera e ainda nêo parou pra pensar nisso
-CTA (fecho): a trilha de IA do seu perfil no inema.club
+CTA (fecho): a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Tem um medo que muita liderança" [ATENÇêO]

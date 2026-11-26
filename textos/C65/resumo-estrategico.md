@@ -62,7 +62,7 @@ errado") virando pertencimento/vantagem geracional na segunda metade da fala.
 **Engajamento:** escolha binária declarada (1 = ainda escreve prompt gigante /
 2 = já aprendeu a pedir direto), falada e escrita ao mesmo tempo.
 
-**CTA:** só de engajamento — sem marca, sem inema.club na fala, conforme a
+**CTA:** só de engajamento — sem marca, sem ARCKHÉ AI na fala, conforme a
 regra do topo da variante viral. O clipe final de 3s com a marca é anexado
 pelo pipeline, nêo escrito aqui.
 

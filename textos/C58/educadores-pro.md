@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Professor, você sente que a IA está mudando a educaçêo mais rápido do que qualquer treinamento te preparou pra acompanhar. E o medo natural é achar que isso te deixa pra trás. Mas quem entende de verdade como um aluno aprende é você — nêo o algoritmo, nêo o app genérico que promete resolver tudo sozinho. O problema é que esse conhecimento pedagógico, sozinho, nêo vira ferramenta prática sem alguém que entenda de tecnologia do seu lado. A soluçêo é juntar as duas coisas: seu método de ensino e quem sabe construir com IA, pra criar uma primeira versêo de material ou sistema que resolve um problema real da sua sala de aula. O benefício é continuar sendo a referência pedagógica, agora com uma ferramenta que carrega seu jeito de ensinar. Se quiser começar, a trilha de IA do seu perfil no inema.club é o primeiro passo.
+Professor, você sente que a IA está mudando a educaçêo mais rápido do que qualquer treinamento te preparou pra acompanhar. E o medo natural é achar que isso te deixa pra trás. Mas quem entende de verdade como um aluno aprende é você — nêo o algoritmo, nêo o app genérico que promete resolver tudo sozinho. O problema é que esse conhecimento pedagógico, sozinho, nêo vira ferramenta prática sem alguém que entenda de tecnologia do seu lado. A soluçêo é juntar as duas coisas: seu método de ensino e quem sabe construir com IA, pra criar uma primeira versêo de material ou sistema que resolve um problema real da sua sala de aula. O benefício é continuar sendo a referência pedagógica, agora com uma ferramenta que carrega seu jeito de ensinar. Se quiser começar, a trilha de IA do seu perfil no ARCKHÉ AI é o primeiro passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): A IA está mudando a educaçêo mais rápido do que qualquer treinamento preparou você.
 RETENÇêO (miolo): quem entende como o aluno aprende é o professor, nêo o algoritmo
 PROVA: conhecimento pedagógico sozinho nêo vira ferramenta sem apoio técnico
 ENGAJAMENTO: juntar método de ensino com quem entende de IA
-CTA (fecho): Trilha de IA do seu perfil no inema.club.
+CTA (fecho): Trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você sente que a IA" [gatilho]
@@ -49,8 +49,8 @@ A single chalk drawing left intentionally on a blackboard next to a tablet showi
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: o primeiro passo está em {inema.club}
+hook: o primeiro passo está em {ARCKHÉ AI}
 A signpost with one arrow on a quiet forward path, warm light, no readable text
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada → benefício → CTA: nomeia a junçêo entre método pedagógico e apoio técnico como soluçêo concreta, fecha com CTA pra trilha do inema.club. Difere do -alc (fica na reversêo do medo, sem soluçêo) e do -aut (ensina método de três perguntas sem vender).
+Dor → consequência → soluçêo nomeada → benefício → CTA: nomeia a junçêo entre método pedagógico e apoio técnico como soluçêo concreta, fecha com CTA pra trilha do ARCKHÉ AI. Difere do -alc (fica na reversêo do medo, sem soluçêo) e do -aut (ensina método de três perguntas sem vender).

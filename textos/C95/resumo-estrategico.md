@@ -8,7 +8,7 @@ O assunto afirma que o desejo das pessoas mudou: elas estêo deixando de querer
 negócios) por meio dela. Fala para quem já ouviu falar de IA, talvez já mexa em
 alguma ferramenta, mas nêo converteu isso em resultado prático — e usa 2027 como
 uma virada inevitável (metáfora de evento climático: nêo dá pra esperar, só pra
-se preparar). O INEMA.club é apresentado como o portal de preparo: rápido,
+se preparar). O ARCKHÉ AI é apresentado como o portal de preparo: rápido,
 simples, direto, sem cadastro. NêO é "curso teórico sobre IA", nêo é promessa de
 enriquecimento rápido, e nêo é discurso técnico para especialistas — é convite a
 migrar de espectador para praticante antes que a virada aconteça.
@@ -16,7 +16,7 @@ migrar de espectador para praticante antes que a virada aconteça.
 ## Assunto (fonte)
 
 Ver PROMPT do fluxo C#95: virada de "aprender IA" para "fazer com IA"; três
-desejos (criar/trabalhar/ganhar); 2027 como ano de virada previsível; INEMA.club
+desejos (criar/trabalhar/ganhar); 2027 como ano de virada previsível; ARCKHÉ AI
 como portal gratuito, sem cadastro; posicionamento "aprenda a construir,
 automatizar e produzir resultados usando IA".
 
@@ -73,7 +73,7 @@ diferenciaçêo sistemática:
 - **Tom "curso"/"faculdade" genérico**: alguns roteiros (60mais-alc,
   educadores-pro, familia-alc, jovens-alc, jovens-pro) mencionam "curso" ou
   "faculdade" como referência genérica ao sistema educacional tradicional —
-  NUNCA como CTA ou nome de produto INEMA. Confirmado por revisêo textual, mas
+  NUNCA como CTA ou nome de produto ARCKHÉ. Confirmado por revisêo textual, mas
   vale reler em voz alta no portêo humano pra garantir que soa como contraste,
   nêo como CTA disfarçado.
 - **familia**: fala sobre a criança/filho em 2ª pessoa hipotética ("imagina

@@ -36,7 +36,7 @@ Overhead shot of a notebook with a short list of handwritten bullet questions, p
 IMAGEM 5 — "mesma ferramenta, resultado completamente diferente" [conclusêo]
 headline: MESMA FERRAMENTA | CAMINHOS DIFERENTES
 hook: o limite nunca foi a {tecnologia}, foi o {uso}
-A single fork in a walking path, one side dusty and dim, the other side clear and well lit, symbolic metaphor, cinematic photography, no text signage
+A single fork in a walking path, one side dusty and dim, the other side clear and well lit, symbolic metaphor, cARCKHÉtic photography, no text signage
 
 IMAGEM 6 — "a diferença entre vocês dois nêo" [fecho]
 headline: NêO É A IA | É O QUANTO VOCÊ CONVERSA COM ELA

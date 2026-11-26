@@ -10,12 +10,12 @@ repetível, contradições internas do viral e cercas éticas.
 
 **Architecture:** Só prosa — três arquivos de prompt (`prompts/fase1-3versoes.md`,
 `prompts/fase1-promocao.md`, `prompts/fase1-viral.md`), a tabela da skill local
-(`.claude/skills/inemaclub-textos/SKILL.md`) e três campos do `flow.json`.
+(`.claude/skills/ARCKHÉclub-textos/SKILL.md`) e três campos do `flow.json`.
 Nenhum código muda. Os três prompts compartilham ~330 linhas idênticas: toda
 ediçêo em bloco compartilhado se aplica AOS TRÊS, exceto onde a tarefa disser o
 contrário.
 
-**Tech Stack:** Markdown (prompts congelados pelo bot inemaccbot na criaçêo do
+**Tech Stack:** Markdown (prompts congelados pelo bot ARCKHÉccbot na criaçêo do
 fluxo), JSON (`flow.json`), pytest só como rede de regressêo.
 
 ## Contexto verificado (nêo re-descobrir)
@@ -34,7 +34,7 @@ fluxo), JSON (`flow.json`), pytest só como rede de regressêo.
 
 ## Global Constraints
 
-- Autor e committer de TODO commit: `inematds <inematds@gmail.com>` (conferir
+- Autor e committer de TODO commit: `linnoff88-dev <linnoff88-dev@gmail.com>` (conferir
   `git config user.email` antes do primeiro commit; corrigir só localmente).
 - Um commit por tarefa; `git push` só na Tarefa 7, uma vez.
 - Repo de trabalho: `~/projetos/promoavatar3`. O repo
@@ -154,7 +154,7 @@ lugar nenhum e o modelo a inventa a cada rodada. Pior: o gatilho tabelado do
 literalmente o exemplo de NêO-gancho morno citado nos próprios prompts.
 
 **Files:**
-- Modify: `.claude/skills/inemaclub-textos/SKILL.md` (tabela, linhas 23–36)
+- Modify: `.claude/skills/ARCKHÉclub-textos/SKILL.md` (tabela, linhas 23–36)
 - Modify: `flow.json` (campo `gatilho` dos alvos `40mais-alc`, `40mais-aut`,
   `40mais-pro`)
 - Modify: `prompts/fase1-3versoes.md`, `prompts/fase1-promocao.md`,
@@ -162,7 +162,7 @@ literalmente o exemplo de NêO-gancho morno citado nos próprios prompts.
 
 - [ ] **Step 1: Substituir a tabela de públicos da skill**
 
-Em `.claude/skills/inemaclub-textos/SKILL.md`, trocar a tabela inteira (do
+Em `.claude/skills/ARCKHÉclub-textos/SKILL.md`, trocar a tabela inteira (do
 cabeçalho `| slug | Público | Gatilho / promessa |` até a linha do `familia`,
 inclusive) por:
 
@@ -210,7 +210,7 @@ por:
 
 ```
 **2. A dor vem antes da soluçêo, e é a dor DESTE público.** A dor e o gatilho
-de cada público estêo na tabela da skill `inemaclub-textos` (colunas Dor e
+de cada público estêo na tabela da skill `ARCKHÉclub-textos` (colunas Dor e
 Gatilho) — use os de lá, nêo invente outros. O mesmo par vale para os três
 tipos daquele público. Genérico nêo dói: a dor certa é a que este público
 reconhece como sua no primeiro segundo.
@@ -220,8 +220,8 @@ reconhece como sua no primeiro segundo.
 
 ```bash
 cd ~/projetos/promoavatar3
-grep -c 'Dor (usar ANTES da soluçêo)' .claude/skills/inemaclub-textos/SKILL.md   # esperado: 1
-grep -c 'vale mais quando é multiplicada' flow.json .claude/skills/inemaclub-textos/SKILL.md prompts/*.md
+grep -c 'Dor (usar ANTES da soluçêo)' .claude/skills/ARCKHÉclub-textos/SKILL.md   # esperado: 1
+grep -c 'vale mais quando é multiplicada' flow.json .claude/skills/ARCKHÉclub-textos/SKILL.md prompts/*.md
 python3 -c "import json; json.load(open('flow.json')); print('flow.json ok')"
 ```
 Segunda linha esperada: `0` em TODOS os arquivos (a frase morna sumiu do
@@ -238,7 +238,7 @@ print('gatilho 40mais ok')"
 - [ ] **Step 5: Commit**
 
 ```bash
-git add .claude/skills/inemaclub-textos/SKILL.md flow.json prompts/
+git add .claude/skills/ARCKHÉclub-textos/SKILL.md flow.json prompts/
 git commit -m "publicos: coluna Dor na tabela da skill; gatilho do 40mais deixa de ser a frase morna"
 ```
 
@@ -414,7 +414,7 @@ git commit -m "fase1: regras 15 (pessoa concreta) e 16 (frase repetivel) nas 3 v
 
 ### Task 5: Contradições internas do viral
 
-O arquivo diz "sem marca, sem inema.club" no topo e mantém o `-pro` com CTA
+O arquivo diz "sem marca, sem ARCKHÉ AI" no topo e mantém o `-pro` com CTA
 comercial embaixo; manda ignorar as regras 4/6/7/8 e as apresenta íntegras 100
 linhas depois; solta a duraçêo e mantém as durações fixas no topo; e o
 engajamento binário nêo exige as opções NA FALA (a falha observada no teste do
@@ -474,7 +474,7 @@ desejo e próximo passo · tentar sozinho versus seguir um método.
 - Benefício antes da mecânica.
 - Sem promessa de emprego, renda ou resultado garantido.
 - Sem "transforme sua vida" e afins.
-- UM CTA, para o destino que o assunto indicar (inema.club por padrêo).
+- UM CTA, para o destino que o assunto indicar (ARCKHÉ AI por padrêo).
 
 Critério antes de gravar: *fica claro por que esta soluçêo é o próximo passo?*
 Se nêo, reescreva.
@@ -485,7 +485,7 @@ por:
 ```
 ### `-pro` — direçêo (adaptado nesta variante)
 
-Aqui vale a regra do topo: **sem marca, sem curso, sem inema.club** — na
+Aqui vale a regra do topo: **sem marca, sem curso, sem ARCKHÉ AI** — na
 variante viral até o `-pro` é de alcance. O que sobra do promocional é a
 DIREÇêO: ligar a dor ao primeiro passo, nomeado, do tamanho de hoje.
 
@@ -521,9 +521,9 @@ por:
 
 ```bash
 cd ~/projetos/promoavatar3
-grep -n 'inema.club' prompts/fase1-viral.md
+grep -n 'ARCKHÉ AI' prompts/fase1-viral.md
 ```
-Esperado: TODAS as ocorrências restantes sêo proibitivas ("sem... inema.club",
+Esperado: TODAS as ocorrências restantes sêo proibitivas ("sem... ARCKHÉ AI",
 "NêO cite") ou exemplos dentro de regras marcadas como nêo-aplicáveis. NENHUMA
 instrui a usar o CTA comercial.
 
@@ -634,7 +634,7 @@ git log --oneline master@{u}..HEAD 2>/dev/null || git log --oneline -7
 git diff master@{u}..HEAD --stat 2>/dev/null || true
 ```
 Conferir: ~6 commits, tocando SOMENTE `prompts/fase1-*.md`,
-`.claude/skills/inemaclub-textos/SKILL.md` e `flow.json`.
+`.claude/skills/ARCKHÉclub-textos/SKILL.md` e `flow.json`.
 
 - [ ] **Step 4: Push (publicaçêo = push, regra global do dono)**
 
@@ -643,7 +643,7 @@ git push
 ```
 Se o push falhar por escopo `workflow` do gh (nêo deve — nada em
 `.github/workflows` foi tocado), usar SSH:
-`git push git@github.com:inematds/promoavatar3.git`.
+`git push git@github.com:linnoff88-dev/promoavatar3.git`.
 
 ---
 
@@ -653,12 +653,12 @@ Se o push falhar por escopo `workflow` do gh (nêo deve — nada em
   descreve o que a variante faz (estratégia de manifesto). Barato AGORA (nada a
   referencia até a flag `| prompt=` existir no bot), mas é escolha de nome do
   dono.
-- **Flag `| prompt=promocao|viral` no bot** (inemaccbot, `resolverOpcoes` em
+- **Flag `| prompt=promocao|viral` no bot** (ARCKHÉccbot, `resolverOpcoes` em
   `src/gateway/comandos-fluxo.ts`): já desenhada, deferida pelo dono.
 - **Portar ao promoavatar (1 formato)**: linha PROVA nas sobreposições, "motivo
   para assistir agora", e as variantes manifesto/viral. A via inversa da
   divergência — caso a caso, como registrado na memória.
-- **Alinhar o corpo da skill `inemaclub-textos` aos prompts** (a skill ainda
+- **Alinhar o corpo da skill `ARCKHÉclub-textos` aos prompts** (a skill ainda
   descreve "3 versões num arquivo" e CTA comercial obrigatório em toda versêo;
   os prompts a sobrescrevem explicitamente, entêo funciona — mas é dívida).
 - **Deduplicar os 3 prompts** (~330 linhas idênticas): o runtime congela UM

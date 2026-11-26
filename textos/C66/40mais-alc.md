@@ -34,7 +34,7 @@ A worn leather office chair sitting empty under harsh fluorescent light in a cor
 IMAGEM 2 — "cinquenta e dois anos, entrevista, procuramos alguém mais adaptável"
 headline: 52 ANOS | "MAIS ADAPTÁVEL"
 hook: a palavra que sempre esconde a {idade}
-Close-up of two hands resting on a closed folder on a glass office table, one hand slightly clenched, warm skin tone contrasted against cold blue office lighting, tension in the posture, no faces visible, cinematic, no text embedded
+Close-up of two hands resting on a closed folder on a glass office table, one hand slightly clenched, warm skin tone contrasted against cold blue office lighting, tension in the posture, no faces visible, cARCKHÉtic, no text embedded
 
 IMAGEM 3 — "ele escrevia um parágrafo inteiro pra pedir uma coisa simples"
 headline: PASSO 1, PASSO 2, PASSO 3

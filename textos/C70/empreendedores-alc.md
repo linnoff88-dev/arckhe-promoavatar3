@@ -22,7 +22,7 @@ CTA (fecho): comenta e marca o sócio que ainda espera a agência responder
 IMAGEM 1 — "Daqui a 2 anos, alguém vai" [medo de ficar pra trás]
 headline: EM 2 ANOS | ISSO SOME
 hook: a fatura da agência {continua chegando} enquanto o resultado atrasa
-A small business owner stares at an invoice on a cluttered desk, the paper casting a long shadow across a calendar with dates crossed out in red marker, empty chair beside him where an assistant used to sit, late afternoon light through blinds, cinematic realism, shallow depth of field
+A small business owner stares at an invoice on a cluttered desk, the paper casting a long shadow across a calendar with dates crossed out in red marker, empty chair beside him where an assistant used to sit, late afternoon light through blinds, cARCKHÉtic realism, shallow depth of field
 
 IMAGEM 2 — "Imagina o seu concorrente hoje" [injustiça]
 headline: MESMA VERBA | VELOCIDADE DIFERENTE

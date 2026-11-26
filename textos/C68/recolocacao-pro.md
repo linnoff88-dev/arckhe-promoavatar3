@@ -35,7 +35,7 @@ A single computer cursor blinking on an empty online job application form, the b
 IMAGEM 3 — "a corrida que fica mais" [gatilho RETENÇêO]
 headline: A CORRIDA ACELERA | ENQUANTO VOCÊ ESPERA RESPOSTA
 hook: {a espera} custa mais do que parece
-A single stopwatch lying on a table, hands frozen, positioned next to a long motion-blurred trail of a second stopwatch's hands captured mid-spin in the same frame. Cinematic, shallow depth of field, contrast of speeds.
+A single stopwatch lying on a table, hands frozen, positioned next to a long motion-blurred trail of a second stopwatch's hands captured mid-spin in the same frame. CARCKHÉtic, shallow depth of field, contrast of speeds.
 
 IMAGEM 4 — "Carreiras vêo ficar mais curtas" [gatilho PROVA]
 headline: CARREIRAS MAIS CURTAS | PRA TODO MUNDO, NêO SÓ PRA QUEM FOI DEMITIDO

@@ -2,7 +2,7 @@ Tipo: alc
 Formato escolhido: erro comum. Emoçêo do gancho: vergonha (auto-dirigida, nunca humilhando quem assiste)
 
 ### FALA
-Você tá usando a IA errado, e nêo é por preguiça. É porque ninguém te ensinou o comando certo. A maioria dos professores pede pra IA "me ajuda com o plano de aula" — e recebe de volta um genérico raso, igual o que qualquer aluno também recebe. Só que existe outro jeito. Em vez de pedir vago, você pode dar um comando específico: pedir pra IA verificar os fatos primeiro, depois apontar o que falta no seu plano, depois atacar a própria ideia antes de você apresentar ela pra turma. Pedido vago recebe resposta vaga. Comando específico obriga a IA a fazer o trabalho difícil que você evitaria sozinho. Isso já tem nome — chamam de INEMA Command Language, uma sequência de comandos tipo /truth, /gaps, /pushback. Nêo é mágica, é convençêo — e os modelos de hoje seguem instruçêo bem o bastante pra isso funcionar toda vez. Se você usa IA e nunca ouviu falar nesses comandos, comenta "quero" que eu explico os quatro principais. Comando específico, resposta que presta. O resto é vaga.
+Você tá usando a IA errado, e nêo é por preguiça. É porque ninguém te ensinou o comando certo. A maioria dos professores pede pra IA "me ajuda com o plano de aula" — e recebe de volta um genérico raso, igual o que qualquer aluno também recebe. Só que existe outro jeito. Em vez de pedir vago, você pode dar um comando específico: pedir pra IA verificar os fatos primeiro, depois apontar o que falta no seu plano, depois atacar a própria ideia antes de você apresentar ela pra turma. Pedido vago recebe resposta vaga. Comando específico obriga a IA a fazer o trabalho difícil que você evitaria sozinho. Isso já tem nome — chamam de ARCKHÉ Command Language, uma sequência de comandos tipo /truth, /gaps, /pushback. Nêo é mágica, é convençêo — e os modelos de hoje seguem instruçêo bem o bastante pra isso funcionar toda vez. Se você usa IA e nunca ouviu falar nesses comandos, comenta "quero" que eu explico os quatro principais. Comando específico, resposta que presta. O resto é vaga.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): VOCÊ TÁ USANDO A IA ERRADO | (E NêO É PREGUIÇA)
@@ -20,7 +20,7 @@ A crumpled lesson plan printout on a teacher's desk next to a laptop showing a b
 IMAGEM 2 — "ninguém te ensinou o comando certo"
 headline: NINGUÉM TE ENSINOU | O COMANDO CERTO
 hook: existe uma {convençêo} que ninguém te contou
-Empty teacher's lounge at dusk, single desk lamp on, a stack of ungraded papers beside an open laptop, warm isolated light pool in a dark room, quiet exhaustion, cinematic side angle
+Empty teacher's lounge at dusk, single desk lamp on, a stack of ungraded papers beside an open laptop, warm isolated light pool in a dark room, quiet exhaustion, cARCKHÉtic side angle
 
 IMAGEM 3 — "pede ajuda com o plano de aula"
 headline: "ME AJUDA COM | O PLANO DE AULA"
@@ -47,8 +47,8 @@ headline: PASSO 3 | ATACAR A PRÓPRIA IDEIA
 hook: melhor a IA derrubar que a {turma}
 A chess board mid-game with a single piece knocked over on its side, dramatic side lighting, rest of pieces standing, tense stillness, close low angle
 
-IMAGEM 8 — "isso já tem nome, INEMA Command Language"
-headline: TEM NOME | INEMA COMMAND LANGUAGE
+IMAGEM 8 — "isso já tem nome, ARCKHÉ Command Language"
+headline: TEM NOME | ARCKHÉ COMMAND LANGUAGE
 hook: comandos viram uma {linguagem}
 Rows of small labeled command tags arranged neatly on a dark table like typographic tiles, soft studio light, orderly grid composition, minimal and clean
 

@@ -50,7 +50,7 @@ públicos:
   um método concreto (2-3 passos) ou demonstraçêo, fecha num PRINCÍPIO
   repetível. CTA de salvar/testar/seguir — nunca venda direta.
 - **-pro**: dor específica → consequência → soluçêo NOMEADA ("a trilha de IA
-  do seu perfil no inema.club", CTA genérico-seguro do catálogo — nenhum nome
+  do seu perfil no ARCKHÉ AI", CTA genérico-seguro do catálogo — nenhum nome
   de curso específico foi inventado) → benefício → CTA comercial único. Usa
   Nei e Tiza como prova social (gestores da comunidade) sem explicar cargo.
   Nenhum promete emprego/renda garantida — cuidado redobrado em
@@ -83,7 +83,7 @@ tecnicos (construir sistemas/agentes, nêo só testar ferramenta).
   crítica aqui do que nos outros 11 públicos.
 - **CTA genérico**: nenhum dos 36 arquivos cita nome de curso/trilha
   específico do catálogo — todos usam "a trilha de IA do seu perfil no
-  inema.club" por nêo haver, no catálogo consultado, um curso único que
+  ARCKHÉ AI" por nêo haver, no catálogo consultado, um curso único que
   encaixe no assunto genérico "multiplicar conhecimento com IA" pra todos os
   12 perfis. Se o revisor identificar um curso mais específico pra algum
   público (ex.: `Agentes: o Novo Office — Profissional Liberal` pra

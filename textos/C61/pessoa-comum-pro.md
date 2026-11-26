@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Você usa IA de vez em quando, do jeito preguiçoso, e sente que está deixando dinheiro e tempo na mesa sem saber exatamente como pegar. A consequência é que enquanto você fica no básico, gente comum, sem ser programador e sem entender tudo de tecnologia, já está usando IA pra atender mais cliente, cobrar menos tempo repetitivo e organizar o próprio negócio sozinha. Isso nêo é porque essas pessoas sêo mais espertas — é que ninguém nunca te mostrou o caminho certo, só ficou te empurrando ferramenta sem contexto. Por isso existe a trilha de IA do seu perfil no inema.club: o Nei e a Tiza guiam você a partir do que você já sabe fazer, nêo do que você teria que aprender do zero, pra transformar seu conhecimento em algo que roda mais rápido, mais barato e sozinho. O resultado é o mesmo conhecimento que você já tem, agora multiplicado. Comece pela trilha de IA do seu perfil no inema.club.
+Você usa IA de vez em quando, do jeito preguiçoso, e sente que está deixando dinheiro e tempo na mesa sem saber exatamente como pegar. A consequência é que enquanto você fica no básico, gente comum, sem ser programador e sem entender tudo de tecnologia, já está usando IA pra atender mais cliente, cobrar menos tempo repetitivo e organizar o próprio negócio sozinha. Isso nêo é porque essas pessoas sêo mais espertas — é que ninguém nunca te mostrou o caminho certo, só ficou te empurrando ferramenta sem contexto. Por isso existe a trilha de IA do seu perfil no ARCKHÉ AI: o Nei e a Tiza guiam você a partir do que você já sabe fazer, nêo do que você teria que aprender do zero, pra transformar seu conhecimento em algo que roda mais rápido, mais barato e sozinho. O resultado é o mesmo conhecimento que você já tem, agora multiplicado. Comece pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você usa IA do jeito preguiçoso e sente que está deixando algo na mesa.
 RETENÇêO (miolo): enquanto isso, gente comum já atende mais cliente e organiza o negócio sozinha
 PROVA: uma pessoa sozinha fazendo atendimento, conteúdo e organizaçêo ao mesmo tempo, no lugar de uma equipe
 ENGAJAMENTO: o mesmo conhecimento que você já tem, agora multiplicado
-CTA (fecho): Comece pela trilha de IA do seu perfil no inema.club.
+CTA (fecho): Comece pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você usa IA do jeito preguiçoso" [gatilho]
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE ESFORÇO SEU
 hook: era faltar o {caminho}, nêo a vontade
 A single unlit lamp on a desk, cord unplugged and coiled beside it, waiting to be connected, minimal composition
 
-IMAGEM 5 — "a trilha de IA do seu perfil no inema.club" [soluçêo nomeada]
+IMAGEM 5 — "a trilha de IA do seu perfil no ARCKHÉ AI" [soluçêo nomeada]
 headline: A TRILHA DO | SEU PERFIL
 hook: guiado a partir do que você {já sabe}
 A signpost with one clear arrow pointing forward along a quiet daylight path, no readable text, warm morning light
@@ -54,8 +54,8 @@ A single seed beside a small handful of seeds grown into thriving plants, growth
 
 IMAGEM 9 — "a trilha de IA do seu perfil" [CTA]
 headline: COMECE PELA | TRILHA DO SEU PERFIL
-hook: em {inema.club}
+hook: em {ARCKHÉ AI}
 An open door with warm daylight pouring through onto a simple welcoming path, inviting composition, no readable text
 
 ## ESTRUTURA
-Dor (uso preguiçoso, sensaçêo de perder tempo/dinheiro) → consequência (gente comum já saiu na frente sem ser tech) → alívio (nêo é falta de esforço, é falta de caminho) → soluçêo nomeada (trilha de IA do seu perfil no inema.club, com prova social Nei e Tiza) → benefício (mesmo conhecimento multiplicado) → CTA único e comercial. Diferente do -alc (sem produto, fecha em comentário) e do -aut (ensina o método sem vender, fecha em salvar/testar) — este é o único com soluçêo nomeada e CTA comercial.
+Dor (uso preguiçoso, sensaçêo de perder tempo/dinheiro) → consequência (gente comum já saiu na frente sem ser tech) → alívio (nêo é falta de esforço, é falta de caminho) → soluçêo nomeada (trilha de IA do seu perfil no ARCKHÉ AI, com prova social Nei e Tiza) → benefício (mesmo conhecimento multiplicado) → CTA único e comercial. Diferente do -alc (sem produto, fecha em comentário) e do -aut (ensina o método sem vender, fecha em salvar/testar) — este é o único com soluçêo nomeada e CTA comercial.

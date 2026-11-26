@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você produz sozinho, todos os dias, e mesmo assim sente que está devendo pro algoritmo. Cada vídeo parado é uma ideia que morreu esperando tempo que nêo sobrou. Isso cansa antes de qualquer resultado aparecer. O problema nêo é você, é criar sem estrutura nenhuma por trás. Existe um caminho pra isso: a trilha de IA do seu perfil no inema.club organiza seu processo de criaçêo com acompanhamento dos gestores da comunidade, o Nei e a Tiza, junto com quem também está criando. Você continua sendo a voz. A estrutura é que deixa de faltar. Entra na trilha de IA do seu perfil no inema.club.
+Você produz sozinho, todos os dias, e mesmo assim sente que está devendo pro algoritmo. Cada vídeo parado é uma ideia que morreu esperando tempo que nêo sobrou. Isso cansa antes de qualquer resultado aparecer. O problema nêo é você, é criar sem estrutura nenhuma por trás. Existe um caminho pra isso: a trilha de IA do seu perfil no ARCKHÉ AI organiza seu processo de criaçêo com acompanhamento dos gestores da comunidade, o Nei e a Tiza, junto com quem também está criando. Você continua sendo a voz. A estrutura é que deixa de faltar. Entra na trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você está devendo pro algoritmo"
 RETENÇêO: por que criar sozinho cansa antes de dar certo
 PROVA: trilha de IA do perfil, acompanhamento dos gestores da comunidade
 ENGAJAMENTO: comenta se você também cria sozinho todo dia
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você produz sozinho, todos os dias" [ATENÇêO]
@@ -35,7 +35,7 @@ A single brick standing alone without mortar or wall around it, sturdy but isola
 IMAGEM 5 — "Existe um caminho pra isso" [soluçêo nomeada]
 headline: A TRILHA DE IA | DO SEU PERFIL
 hook: um caminho feito pra quem já {produz}
-A single clear path illuminated among tall grass at dusk, footprints leading forward, cinematic wide shot
+A single clear path illuminated among tall grass at dusk, footprints leading forward, cARCKHÉtic wide shot
 
 IMAGEM 6 — "acompanhamento dos gestores da comunidade" [PROVA]
 headline: ACOMPANHAMENTO | DOS GESTORES DA COMUNIDADE
@@ -48,9 +48,9 @@ hook: o que muda é o {suporte}, nêo a autoria
 A single microphone on a stand, its cable trailing off into a well-organized cable management system instead of a tangled mess, studio lighting
 
 IMAGEM 8 — "Entra na trilha de IA do seu perfil" [CTA]
-headline: ENTRA NA TRILHA | NO INEMA.CLUB
+headline: ENTRA NA TRILHA | NO ARCKHÉ AI
 hook: comece pelo seu {perfil} de criador
 A single open door at the end of a softly lit hallway, warm light spilling through, inviting perspective shot
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — nomeia o cansaço de criar sozinho sem estrutura, aponta a trilha de IA do perfil no inema.club com acompanhamento dos gestores como caminho concreto, fechando em CTA único.
+Fórmula: problema e soluçêo — nomeia o cansaço de criar sozinho sem estrutura, aponta a trilha de IA do perfil no ARCKHÉ AI com acompanhamento dos gestores como caminho concreto, fechando em CTA único.

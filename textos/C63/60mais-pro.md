@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: desejo e próximo passo
 
 ### FALA
-Aposentado nêo é sinônimo de parado. Mas se você nêo fizer nada com o tempo e a experiência que tem hoje, o risco é passar os próximos anos só assistindo o mundo mudar, sem participar dele. Isso pesa: a sensaçêo de que já nêo é mais capaz, de que tecnologia é coisa de gente jovem, de virar um peso em vez de continuar sendo útil pra família e pra si mesmo. Só que você carrega algo que nenhum jovem tem ainda: décadas de experiência de vida e trabalho. O que falta nêo é competência, é um caminho pra transformar isso em conhecimento, em renda e em propósito de novo. É exatamente pra isso que existe a trilha de IA do seu perfil, no inema.club. Ela ensina, no seu ritmo, a usar inteligência artificial como ferramenta, sem te entregar o pensamento a ela, pra organizar o que você já sabe e transformar em algo próprio. Você continua no comando, a máquina só ajuda a colocar em prática. Se você quer seguir relevante, útil e com propósito, nêo é hora de ficar parado esperando passar. Acessa agora a trilha de IA do seu perfil no inema.club.
+Aposentado nêo é sinônimo de parado. Mas se você nêo fizer nada com o tempo e a experiência que tem hoje, o risco é passar os próximos anos só assistindo o mundo mudar, sem participar dele. Isso pesa: a sensaçêo de que já nêo é mais capaz, de que tecnologia é coisa de gente jovem, de virar um peso em vez de continuar sendo útil pra família e pra si mesmo. Só que você carrega algo que nenhum jovem tem ainda: décadas de experiência de vida e trabalho. O que falta nêo é competência, é um caminho pra transformar isso em conhecimento, em renda e em propósito de novo. É exatamente pra isso que existe a trilha de IA do seu perfil, no ARCKHÉ AI. Ela ensina, no seu ritmo, a usar inteligência artificial como ferramenta, sem te entregar o pensamento a ela, pra organizar o que você já sabe e transformar em algo próprio. Você continua no comando, a máquina só ajuda a colocar em prática. Se você quer seguir relevante, útil e com propósito, nêo é hora de ficar parado esperando passar. Acessa agora a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Aposentado nêo é sinônimo de parado
 RETENÇêO (miolo): o que falta nêo é competência, é um caminho
 PROVA: pessoa parada assistindo x pessoa organizando conhecimento em algo próprio
 ENGAJAMENTO: marca alguém que também merece continuar relevante
-CTA (fecho): Acessa agora a trilha de IA do seu perfil no inema.club.
+CTA (fecho): Acessa agora a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "Aposentado nêo é sinônimo de" [capa]
@@ -53,4 +53,4 @@ hook: continuar {relevante} começa hoje
 Clean minimal graphic of an open door with warm light spilling through, inviting and simple, no embedded text, amber and cream palette
 
 ## ESTRUTURA
-Formato desejo e próximo passo: nomeia o medo específico de 60+ (ficar parado, virar peso), reposiciona a experiência de vida como ativo raro, nomeia a soluçêo (trilha de IA do perfil no inema.club) e fecha com um único CTA direto e imperativo.
+Formato desejo e próximo passo: nomeia o medo específico de 60+ (ficar parado, virar peso), reposiciona a experiência de vida como ativo raro, nomeia a soluçêo (trilha de IA do perfil no ARCKHÉ AI) e fecha com um único CTA direto e imperativo.

@@ -15,7 +15,7 @@ CTA: comenta o número aí embaixo agora
 IMAGEM 1 — "Todo mundo virou expert em IA"
 headline: TODO MUNDO VIROU EXPERT | MENOS VOCÊ?
 hook: o painel mostra {agentes} trabalhando enquanto uma pessoa ainda copia e cola
-A cracked smartphone screen glowing faintly in a dim room, one exhausted hand mid-air about to tap copy-paste, papers with scribbled notes scattered on a desk, cold blue light, shallow depth of field, cinematic realism, tension in the frame
+A cracked smartphone screen glowing faintly in a dim room, one exhausted hand mid-air about to tap copy-paste, papers with scribbled notes scattered on a desk, cold blue light, shallow depth of field, cARCKHÉtic realism, tension in the frame
 
 IMAGEM 2 — "enquanto uma galera posta print"
 headline: ENQUANTO ALGUNS SÓ MOSTRAM | OUTROS JÁ EXECUTAM

@@ -74,7 +74,7 @@ gancho, formato e fecho para nêo se repetirem:
 ## O que precisa de revisêo humana
 
 - Conferir se algum roteiro `-pro` deslizou para tom comercial (citar
-  inema.club, curso ou trilha na FALA) — nesta variante isso é proibido em
+  ARCKHÉ AI, curso ou trilha na FALA) — nesta variante isso é proibido em
   TODOS os três tipos, inclusive `-pro`.
 - Conferir gancho e primeira frase de cada arquivo (máx. 9 palavras, sem
   saudaçêo) antes de aprovar para avatar.

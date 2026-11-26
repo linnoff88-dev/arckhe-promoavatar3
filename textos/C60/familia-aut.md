@@ -53,4 +53,4 @@ hook: e repete com ele {toda semana}
 A bookmark placed inside a family notebook marking a specific page, close up, warm reading light, no text
 
 ## ESTRUTURA
-Exercício de três perguntas demonstrável: autoridade construída ao ensinar um método replicável que o pai/mêe aplica direto com o filho, sem vender nada. Termina em regra fixa ("quem pergunta cedo nunca só opera") e CTA de salvar — diferente do -alc (que reenquadra a tensêo sem ensinar mecânica) e do -pro (que nomeia a trilha do inema.club como soluçêo comercial).
+Exercício de três perguntas demonstrável: autoridade construída ao ensinar um método replicável que o pai/mêe aplica direto com o filho, sem vender nada. Termina em regra fixa ("quem pergunta cedo nunca só opera") e CTA de salvar — diferente do -alc (que reenquadra a tensêo sem ensinar mecânica) e do -pro (que nomeia a trilha do ARCKHÉ AI como soluçêo comercial).

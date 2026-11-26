@@ -22,7 +22,7 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "A profissêo que você tá" [ATENÇêO]
 headline: VAI EXISTIR | QUANDO VOCÊ FORMAR?
 hook: a pergunta que {ninguém faz no vestibular}
-A young person standing at a fork in an empty road at dusk, one path lit and clear, the other foggy and undefined, cinematic wide shot, no readable text.
+A young person standing at a fork in an empty road at dusk, one path lit and clear, the other foggy and undefined, cARCKHÉtic wide shot, no readable text.
 
 IMAGEM 2 — "Imagina você, com dezoito anos" [RETENÇêO]
 headline: DEZOITO ANOS | ESCOLHENDO HOJE
@@ -32,12 +32,12 @@ A young person's hand filling out a university application form on a desk, a sma
 IMAGEM 3 — "enquanto o mercado que vai te" [RETENÇêO]
 headline: SENDO INVENTADO | AGORA MESMO
 hook: o mercado de daqui a cinco anos {ainda nêo existe}
-An unfinished building under construction at dusk with scaffolding and a few lights on, symbolic of something still being built, cinematic, no readable text.
+An unfinished building under construction at dusk with scaffolding and a few lights on, symbolic of something still being built, cARCKHÉtic, no readable text.
 
 IMAGEM 4 — "Ninguém te avisou que a escolha" [PROVA]
 headline: NêO É A MAIS SEGURA | É A MAIS ADAPTÁVEL
 hook: a escolha certa {muda de forma}
-A tree bending flexibly in strong wind without breaking, contrasted with a rigid pole nearby, symbolic of adaptability, cinematic natural lighting, no text.
+A tree bending flexibly in strong wind without breaking, contrasted with a rigid pole nearby, symbolic of adaptability, cARCKHÉtic natural lighting, no text.
 
 IMAGEM 5 — "O medo de escolher errado trava" [PROVA]
 headline: O MEDO | TRAVA MAIS QUE O ERRO

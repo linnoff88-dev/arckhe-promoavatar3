@@ -49,7 +49,7 @@ Split composition, left half a tired human hand repeating a manual task at a des
 IMAGEM 4 — "resultado pousando em bandeja sem intervençêo" [alívio]
 headline: SAÍDA |ONDE O RESULTADO POUSA SOZINHO
 hook: o {resultado} chega sem passar de novo pela sua mêo
-Close-up of a document or file materializing softly into a tray or folder on a dark desk, gentle glow, nobody's hand present in frame, quiet finality, minimalist and cinematic.
+Close-up of a document or file materializing softly into a tray or folder on a dark desk, gentle glow, nobody's hand present in frame, quiet finality, minimalist and cARCKHÉtic.
 
 IMAGEM 5 — "ferramentas trocando de lugar ao redor do mesmo esqueleto fixo" [prova conceitual]
 headline: TROCA A FERRAMENTA |O ESQUELETO CONTINUA DE PÉ

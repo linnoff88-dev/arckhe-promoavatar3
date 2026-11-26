@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Você perdeu o emprego ou quer mudar de área, e o mercado hoje nêo olha pra quem some do feed. Enquanto você espera a vaga certa aparecer, tem gente postando vídeo todo dia e virando a primeira lembrança na cabeça de quem contrata. Continuar sem postar nêo é neutro — é ficar invisível enquanto o outro constrói nome. É aí que entra o Inemaccbot: ele produz o vídeo e o texto sozinho, todo dia, sem você precisar gravar, editar ou lembrar de publicar. Você ganha presença constante sem virar refém da produçêo. O Inemaccbot é gratuito, tá no inema.club e no inema.pro. Baixa agora e começa a aparecer.
+Você perdeu o emprego ou quer mudar de área, e o mercado hoje nêo olha pra quem some do feed. Enquanto você espera a vaga certa aparecer, tem gente postando vídeo todo dia e virando a primeira lembrança na cabeça de quem contrata. Continuar sem postar nêo é neutro — é ficar invisível enquanto o outro constrói nome. É aí que entra o ARCKHÉccbot: ele produz o vídeo e o texto sozinho, todo dia, sem você precisar gravar, editar ou lembrar de publicar. Você ganha presença constante sem virar refém da produçêo. O ARCKHÉccbot é gratuito, tá no ARCKHÉ AI e no ARCKHÉ.pro. Baixa agora e começa a aparecer.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): PERDEU O EMPREGO? O FEED TAMBÉM TE ESQUECE
 RETENÇêO (miolo): quem posta todo dia vira a primeira lembrança
-PROVA: Inemaccbot produzindo vídeo e texto sozinho, todo dia
+PROVA: ARCKHÉccbot produzindo vídeo e texto sozinho, todo dia
 ENGAJAMENTO: salva esse vídeo antes de fechar o app
-CTA (fecho): baixa o Inemaccbot grátis no inema.club
+CTA (fecho): baixa o ARCKHÉccbot grátis no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você perdeu o emprego ou" [gancho, capa]
@@ -33,7 +33,7 @@ hook: {parar} de aparecer também é uma escolha, só que silenciosa
 A single candle slowly melting down to nothing next to three other candles still burning tall, dramatic side lighting, symbolic passage of time
 
 IMAGEM 5 — "É aí que entra o" [virada, soluçêo nomeada]
-headline: O INEMACCBOT | ENTRA AQUI
+headline: O ARCKHÉCCBOT | ENTRA AQUI
 hook: um {sistema} que assume a produçêo por você
 A small automated machine arm placing a finished package gently onto a shelf in a quiet workshop, warm light, sense of quiet reliability
 
@@ -47,9 +47,9 @@ headline: PRESENÇA CONSTANTE | SEM VIRAR REFÉM
 hook: presença sem depender do seu {tempo} livre
 A single lit window glowing steadily among a row of dark windows at night, symbolizing constant presence, calm wide shot
 
-IMAGEM 8 — "O Inemaccbot é gratuito, tá" [prova + cta]
-headline: GRÁTIS | NO INEMA.CLUB
-hook: o {inema.club} guarda o acesso sem custo
+IMAGEM 8 — "O ARCKHÉccbot é gratuito, tá" [prova + cta]
+headline: GRÁTIS | NO ARCKHÉ AI
+hook: o {ARCKHÉ AI} guarda o acesso sem custo
 An open door at the end of a dim hallway with warm light pouring through, a welcome mat visible but unmarked, inviting and simple
 
 IMAGEM 9 — "Baixa agora e começa a" [cta final]
@@ -58,4 +58,4 @@ hook: o primeiro passo é só {baixar}
 A single download arrow icon rendered as a physical carved stone object resting on a wooden table, warm spotlight, no other text or icons
 
 ## ESTRUTURA
-Situaçêo atual e transformaçêo: parte da dor de sumir do mercado, mostra a consequência de continuar parado, nomeia o Inemaccbot como soluçêo e fecha com benefício antes da mecânica — diferencia do alcance por vender abertamente e do autoridade por nêo ensinar, só ligar dor a soluçêo com CTA comercial direto.
+Situaçêo atual e transformaçêo: parte da dor de sumir do mercado, mostra a consequência de continuar parado, nomeia o ARCKHÉccbot como soluçêo e fecha com benefício antes da mecânica — diferencia do alcance por vender abertamente e do autoridade por nêo ensinar, só ligar dor a soluçêo com CTA comercial direto.

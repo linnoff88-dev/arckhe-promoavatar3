@@ -32,7 +32,7 @@ A professional's hand adding a new tool icon shape to an existing toolbox, warm 
 IMAGEM 3 — "Quem ignora isso continua fazendo" [RETENÇêO]
 headline: MANUAL | ENQUANTO O MERCADO ACELERA
 hook: a distância que {cresce em silêncio}
-A single person walking slowly while a blurred fast-motion crowd passes by around them, symbolic of falling behind, cinematic lighting, no readable text.
+A single person walking slowly while a blurred fast-motion crowd passes by around them, symbolic of falling behind, cARCKHÉtic lighting, no readable text.
 
 IMAGEM 4 — "O primeiro passo nêo é dominar" [PROVA]
 headline: NêO É DOMINAR TUDO | É UMA TAREFA

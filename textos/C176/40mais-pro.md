@@ -15,17 +15,17 @@ CTA: volta aqui e conta se funcionou
 IMAGEM 1 — "Vinte anos de experiência" [perda do que já é seu]
 headline: A VAGA FOI | PRO MAIS JOVEM
 hook: a {experiência} nêo perdeu, mudou de forma
-An old framed diploma cracked in the corner hanging slightly crooked on a dark wall, warm dim light, cinematic realism, no text overlay
+An old framed diploma cracked in the corner hanging slightly crooked on a dark wall, warm dim light, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "vira peça de museu"
 headline: PARADA NO TEMPO | VIRA PEÇA DE MUSEU
 hook: sem uso, a {experiência} enfeita a parede
-A glass display case with an old typewriter inside, dust on the glass, warm museum lighting, shallow focus, cinematic
+A glass display case with an old typewriter inside, dust on the glass, warm museum lighting, shallow focus, cARCKHÉtic
 
 IMAGEM 3 — "quem aprendeu a dar missêo"
 headline: TRABALHO DE TRÊS | FEITO POR UM
 hook: dar {missêo} multiplica o que uma pessoa entrega
-Three empty desk chairs lined up but only one desk lamp lit, warm amber light, cinematic wide shot
+Three empty desk chairs lined up but only one desk lamp lit, warm amber light, cARCKHÉtic wide shot
 
 IMAGEM 4 — "pega uma tarefa que delegaria"
 headline: ESCOLHE UMA | TAREFA HOJE
@@ -45,7 +45,7 @@ A folded paper airplane next to a sealed envelope on a wooden desk, warm directi
 IMAGEM 7 — "comenta qual tarefa você vai delegar" [engajamento]
 headline: DIZ AQUI | QUAL TAREFA
 hook: escreve seu {compromisso} nos comentários
-An open notebook with one blank ruled line highlighted by a spotlight, dark background, cinematic minimal
+An open notebook with one blank ruled line highlighted by a spotlight, dark background, cARCKHÉtic minimal
 
 ## ESTRUTURA
 Gatilho emocional: perda do que já é seu — a experiência, tratada como custo pelo mercado, é o que a pessoa mais teme ver desvalorizada. Formato: dor específica (vaga perdida pro mais jovem) → consequência (ficar pra trás rápido, nêo devagar) → primeiro passo nomeado (escrever uma tarefa como missêo hoje). Retençêo reconhece o desconforto real sem vitimizar. Engajamento por compromisso público (nomear a tarefa da semana) porque obriga a pessoa a sair do "vou pensar" pro "vou fazer". Difere do 40mais-alc (orgulho ferido, currículo, auto-classificaçêo) e do 40mais-aut (medo de ficar pra trás, passo a passo dos 5 elementos, escolha binária) por gancho, cena e fecho.

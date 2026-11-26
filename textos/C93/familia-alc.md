@@ -36,7 +36,7 @@ Overhead shot of an open school notebook full of handwritten math formulas, a sm
 IMAGEM 2 — "relógio derretendo sobre livros" [urgência sem número]
 headline: O MUNDO | MUDOU DE VELOCIDADE
 hook: a escola ainda ensina no ritmo de {ontem}
-Surreal still life of a stack of old textbooks with a melting clock draped over them, dust particles floating in warm afternoon light, cinematic depth of field, no text embedded
+Surreal still life of a stack of old textbooks with a melting clock draped over them, dust particles floating in warm afternoon light, cARCKHÉtic depth of field, no text embedded
 
 IMAGEM 3 — "criança decorando vs tela resolvendo" [contraste]
 headline: DECORAR | OU PENSAR
@@ -56,7 +56,7 @@ Abstract conceptual photo of gears made of warm human silhouettes turning alongs
 IMAGEM 6 — "porta entreaberta pra futuro" [orgulho ferido]
 headline: A CARREIRA | QUE VAI SUMIR
 hook: seu filho pode estar mirando numa {porta fechada}
-A slightly open door revealing a bright unfamiliar landscape beyond a dim familiar office corridor, symbolic of career transition, cinematic contrast, no text embedded
+A slightly open door revealing a bright unfamiliar landscape beyond a dim familiar office corridor, symbolic of career transition, cARCKHÉtic contrast, no text embedded
 
 IMAGEM 7 — "mêo escrevendo pergunta" [engajamento]
 headline: RESPONDE AQUI | DECORAR OU PENSAR

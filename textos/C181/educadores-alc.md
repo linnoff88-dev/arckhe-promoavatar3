@@ -22,22 +22,22 @@ CTA: comenta sua resposta
 IMAGEM 1 — "O problema nêo é o aluno" [injustiça]
 headline: NêO É O ALUNO | USANDO IA
 hook: o {critério} que falta nêo é do aluno, é da regra
-A classroom desk with a closed exam booklet next to an open notebook full of handwritten grading notes, cinematic warm light, no embedded text
+A classroom desk with a closed exam booklet next to an open notebook full of handwritten grading notes, cARCKHÉtic warm light, no embedded text
 
 IMAGEM 2 — "o mito é achar que o jeito" [vergonha auto-dirigida]
 headline: PROIBIR | NêO É O CAMINHO
 hook: sem {critério}, proibir só empurra o problema
-A padlock hanging open on an unlocked door left slightly ajar, cinematic dramatic light, no embedded text
+A padlock hanging open on an unlocked door left slightly ajar, cARCKHÉtic dramatic light, no embedded text
 
 IMAGEM 3 — "a diferença entre o professor que" [pertencimento]
 headline: FISCAL DE COLA | OU PROFESSOR QUE ENSINA?
 hook: {critério} dado antes muda o papel do professor
-Two identical red pens, one worn down to a stub from crossing out, the other beside a neat rubric card, cinematic side light, no embedded text
+Two identical red pens, one worn down to a stub from crossing out, the other beside a neat rubric card, cARCKHÉtic side light, no embedded text
 
 IMAGEM 4 — "você já tentou dar critério pra" [confronto amistoso]
 headline: JÁ TENTOU DAR | CRITÉRIO ANTES?
 hook: {critério} antes da tarefa muda o resultado
-An empty rubric sheet placed face up on a teacher's desk under a desk lamp, cinematic focused light, no embedded text
+An empty rubric sheet placed face up on a teacher's desk under a desk lamp, cARCKHÉtic focused light, no embedded text
 
 ## ESTRUTURA
 Gancho por injustiça (culpa recai no aluno) via mito vs realidade; retençêo troca

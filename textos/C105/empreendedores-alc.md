@@ -29,7 +29,7 @@ CTA (fecho): comenta agora
 IMAGEM 1 — "Agente de IA em quantas" [orgulho ferido]
 headline: EMPREENDEDOR VICIADO EM | "AGENTE DE IA"
 hook: cada {ferramenta} nova é um custo que ninguém audita
-Close on a small business owner's hands hovering over a laptop trackpad, dozens of app icons cluttering the screen behind blurred glass, cold blue monitor light on face, tense posture, shot from a low angle suggesting weight of decision, cinematic shallow depth of field
+Close on a small business owner's hands hovering over a laptop trackpad, dozens of app icons cluttering the screen behind blurred glass, cold blue monitor light on face, tense posture, shot from a low angle suggesting weight of decision, cARCKHÉtic shallow depth of field
 
 IMAGEM 2 — "Regra clara, sempre igual" [alívio negado]
 headline: TEM REGRA FIXA? | NêO PRECISA DE AGENTE
@@ -39,7 +39,7 @@ A simple mechanical gear turning a straightforward conveyor belt in a small work
 IMAGEM 3 — "Precisa interpretar e decidir" [pertencimento]
 headline: SÓ AQUI ENTRA IA | DE VERDADE
 hook: interpretar é o único lugar onde {IA} paga a conta
-A person's silhouette reading a stack of loose papers under a single desk lamp, deep shadows, thoughtful pause mid-gesture, warm amber light contrasting cold background, cinematic mood
+A person's silhouette reading a stack of loose papers under a single desk lamp, deep shadows, thoughtful pause mid-gesture, warm amber light contrasting cold background, cARCKHÉtic mood
 
 IMAGEM 4 — "Token todo mês por nada" [injustiça]
 headline: PAGANDO TOKEN | POR TRÊS PASSOS

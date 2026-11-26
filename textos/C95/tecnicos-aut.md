@@ -50,7 +50,7 @@ A small home desk contrasted in the same frame with a blurred, distant image of 
 IMAGEM 5 — "2027 vai separar dois tipos de técnico"
 headline: DOIS CAMINHOS | UM SÓ CONTINUA VIÁVEL
 hook: o {caminho} que some e o que {fica}
-A fork in an empty road at dusk, one path leading toward a cluster of scattered discarded gadgets and cables on the ground, the other path clear and leading toward a single glowing simple structure in the distance, moody cinematic lighting, no signage or text.
+A fork in an empty road at dusk, one path leading toward a cluster of scattered discarded gadgets and cables on the ground, the other path clear and leading toward a single glowing simple structure in the distance, moody cARCKHÉtic lighting, no signage or text.
 
 IMAGEM 6 — "responde aqui, sim ou nêo, você já montou"
 headline: SIM OU NêO | VOCÊ JÁ CONSTRUIU UM SISTEMA SOZINHO

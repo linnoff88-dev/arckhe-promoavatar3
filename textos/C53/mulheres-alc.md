@@ -46,7 +46,7 @@ A well-organized control room switchboard with clearly labeled colored levers, e
 IMAGEM 5 — "autonomia real nêo é fazer tudo sozinha"
 headline: SOZINHA NêO | ACOMPANHADA SIM
 hook: autonomia de verdade tem {estrutura} por trás, nêo {solidêo}
-A woman walking confidently on a narrow bridge that is actually supported by a hidden lattice of structural cables visible only from this low angle, cloudy sky, sense of support and momentum, cinematic wide shot
+A woman walking confidently on a narrow bridge that is actually supported by a hidden lattice of structural cables visible only from this low angle, cloudy sky, sense of support and momentum, cARCKHÉtic wide shot
 
 IMAGEM 6 — "qual decisêo hoje passa por gente demais"
 headline: SUA VEZ | DE RESPONDER

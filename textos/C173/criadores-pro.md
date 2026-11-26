@@ -32,42 +32,42 @@ CTA (fecho): comenta qual das três você organiza essa semana, publicamente
 IMAGEM 1 — "Pagando ferramenta cara pra fazer o trabalho errado" [vergonha]
 headline: FERRAMENTA CARA | TRABALHO ERRADO
 hook: o problema nêo é o {gasto}
-A stack of premium software invoices fanned out on a desk beside an unfinished half-edited video timeline, dim editing light, cinematic photo, no embedded text
+A stack of premium software invoices fanned out on a desk beside an unfinished half-edited video timeline, dim editing light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "ela faz tudo ao mesmo tempo, sem ordem" [injustiça]
 headline: TUDO AO MESMO TEMPO | SEM ORDEM
 hook: {gasto} sem cargo vira ruído
-A single control panel with every switch flipped on at once, overwhelming glow, cinematic close-up
+A single control panel with every switch flipped on at once, overwhelming glow, cARCKHÉtic close-up
 
 IMAGEM 3 — "o próximo ano igual a esse" [medo de ficar pra trás]
 headline: MESMO RITMO | MESMO CANAL
 hook: sem mudar o {gasto}, nada muda
-A calendar with twelve identical repeating entries, dim desk light, cinematic overhead shot, no embedded text
+A calendar with twelve identical repeating entries, dim desk light, cARCKHÉtic overhead shot, no embedded text
 
 IMAGEM 4 — "escolhe uma tarefa e escreve o cargo" [alívio negado]
 headline: ESCOLHE UMA | ESCREVE O CARGO
 hook: o {gasto} vira investimento com o cargo certo
-A single index card being filled out under focused desk light, everything else blurred out, cinematic close-up
+A single index card being filled out under focused desk light, everything else blurred out, cARCKHÉtic close-up
 
 IMAGEM 5 — "nêo é usar mais IA, é dar cargo" [orgulho ferido]
 headline: NêO É MAIS IA | É CARGO CERTO
 hook: {gasto} maior nêo resolve sozinho
-A small precise tool placed beside a large pile of unused oversized tools, cinematic side-by-side composition
+A small precise tool placed beside a large pile of unused oversized tools, cARCKHÉtic side-by-side composition
 
 IMAGEM 6 — "escolhe: pauta, roteiro ou ediçêo" [pertencimento]
 headline: PAUTA | ROTEIRO | EDIÇêO
 hook: escolha sua {gasto} inteligente
-Three labeled doors side by side in a dim hallway, soft light from underneath each, cinematic wide shot, no embedded text
+Three labeled doors side by side in a dim hallway, soft light from underneath each, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 7 — "comenta qual você organiza essa semana" [injustiça]
 headline: QUAL VOCÊ ORGANIZA | ESSA SEMANA?
 hook: diga em público sua {gasto} nova
-A hand about to sign a public pledge board visible to a small crowd, warm spotlight, cinematic composition
+A hand about to sign a public pledge board visible to a small crowd, warm spotlight, cARCKHÉtic composition
 
 IMAGEM 8 — "quem escreve o cargo primeiro sai do lugar primeiro" [fecho repetível]
 headline: ESCREVE O CARGO | SAI DO LUGAR
 hook: {gasto} bem definido é o que move
-A single runner already in motion past a group still standing at the starting line, cinematic dynamic shot, no embedded text
+A single runner already in motion past a group still standing at the starting line, cARCKHÉtic dynamic shot, no embedded text
 
 ## ESTRUTURA
 Dor (pagar ferramenta sem resultado) → consequência de nêo agir (próximo ano igual) → primeiro passo nomeado e concreto (escrever o cargo de uma tarefa só) → CTA de compromisso público escolhendo entre pauta, roteiro ou ediçêo.

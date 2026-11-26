@@ -45,7 +45,7 @@ An empty wooden stable stall with hay still scattered on the floor and a halter 
 IMAGEM 5 — "A corrida que empurra isso" [gatilho]
 headline: NINGUÉM PARA A CORRIDA SOZINHO | MAS VOCÊ ESCOLHE ENTRAR
 hook: você decide se {corre} ou só {assiste}
-A wide shot of a highway on-ramp at dusk, traffic already merging and moving fast in the main lanes, one car still parked motionless on the shoulder near the entrance with hazard lights on. The choice is visually obvious. Cinematic, dramatic sky.
+A wide shot of a highway on-ramp at dusk, traffic already merging and moving fast in the main lanes, one car still parked motionless on the shoulder near the entrance with hazard lights on. The choice is visually obvious. CARCKHÉtic, dramatic sky.
 
 IMAGEM 6 — "O primeiro passo nêo é" [gatilho]
 headline: NêO É MAIS UMA FERRAMENTA | É UM LUGAR SEU

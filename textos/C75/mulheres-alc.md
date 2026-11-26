@@ -32,7 +32,7 @@ IMAGEM 2 — "Isso nêo é truque" [autoridade]
 headline: robôs domésticos
 já existem
 hook: treinado pra fazer o que é {trabalho}
-Photorealistic humanoid robot standing in a modern kitchen, wiping a countertop with a cloth, natural daylight through window, clean domestic setting, no visible logos or text, cinematic composition
+Photorealistic humanoid robot standing in a modern kitchen, wiping a countertop with a cloth, natural daylight through window, clean domestic setting, no visible logos or text, cARCKHÉtic composition
 
 IMAGEM 3 — "fazer o que hoje é" [dor]
 headline: a jornada dupla

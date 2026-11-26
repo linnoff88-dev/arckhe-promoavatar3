@@ -22,12 +22,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Você testou mais uma ferramenta" [ATENÇêO]
 headline: TESTOU MAIS UMA | FERRAMENTA ESSA SEMANA
 hook: e a de semana passada, onde {ficou}
-Desktop screen with dozens of browser tabs open representing forgotten trials, dim room lit by monitor glow, cinematic close shot, no legible tab titles or text
+Desktop screen with dozens of browser tabs open representing forgotten trials, dim room lit by monitor glow, cARCKHÉtic close shot, no legible tab titles or text
 
 IMAGEM 2 — "Em 1900 o cocheiro conhecia" [RETENÇêO]
 headline: CONHECER O CAVALO | NêO SALVOU O COCHEIRO
 hook: dominar a ferramenta velha nêo impede a {virada}
-Empty early 1900s horse stable interior, dust particles in a single light beam, abandoned harness hanging on the wall, muted sepia cinematic tone, no people, no legible text
+Empty early 1900s horse stable interior, dust particles in a single light beam, abandoned harness hanging on the wall, muted sepia cARCKHÉtic tone, no people, no legible text
 
 IMAGEM 3 — "Quem só testa vira substituível" [PROVA]
 headline: ABAS ESQUECIDAS | VS SISTEMA RODANDO
@@ -37,4 +37,4 @@ Split-frame: left side a cluttered desktop with abandoned trial windows fading t
 IMAGEM 4 — "A diferença nêo é curiosidade" [ENGAJAMENTO]
 headline: VOCÊ TESTA | OU VOCÊ CONSTRÓI?
 hook: responde 1 ou 2 — o que {sobra} depois da aba fechar
-Close-up of a hand closing a laptop lid with a faint glow still visible from a running background process, dramatic side lighting, cinematic tension, no legible screen text
+Close-up of a hand closing a laptop lid with a faint glow still visible from a running background process, dramatic side lighting, cARCKHÉtic tension, no legible screen text

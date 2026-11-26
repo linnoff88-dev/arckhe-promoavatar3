@@ -15,7 +15,7 @@ CTA: comenta agora qual dos dois é você
 IMAGEM 1 — "achar que usar IA é" [medo de ficar pra trás]
 headline: USAR IA | NêO É SÓ PERGUNTAR
 hook: perguntar é só a {ponta} do que dá pra fazer
-A single small tip of an iceberg-shaped object visible above a dark reflective table surface, the rest hidden in shadow below, cinematic lighting, no text overlay
+A single small tip of an iceberg-shaped object visible above a dark reflective table surface, the rest hidden in shadow below, cARCKHÉtic lighting, no text overlay
 
 IMAGEM 2 — "mito quem usa bem IA"
 headline: MITO | É PRA QUEM ENTENDE DE TECNOLOGIA
@@ -35,7 +35,7 @@ Two hands exchanging a small folded note across a wooden table, warm rim light, 
 IMAGEM 5 — "ninguém te mostrou que dá"
 headline: NINGUÉM TE MOSTROU | ISSO ATÉ AGORA
 hook: faltou alguém explicar o {caminho}
-A single closed door with warm light leaking from underneath in a dark hallway, cinematic contrast, no text
+A single closed door with warm light leaking from underneath in a dark hallway, cARCKHÉtic contrast, no text
 
 IMAGEM 6 — "tratar a IA como alguém"
 headline: TRATAR COMO | QUEM TRABALHA PRA VOCÊ

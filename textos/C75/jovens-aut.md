@@ -30,7 +30,7 @@ Extreme close-up of a robotic humanoid hand mid-motion in a kitchen, dramatic co
 IMAGEM 2 — "aprende observando vídeo de gente" [revelaçêo]
 headline: ELE APRENDE | OLHANDO VÍDEO
 hook: o mesmo jeito que você aprende, só que em {escala}
-Wide shot of multiple video screens showing people doing household tasks, faint reflection on a robotic sensor lens, cool cinematic tones, photorealistic, 9:16
+Wide shot of multiple video screens showing people doing household tasks, faint reflection on a robotic sensor lens, cool cARCKHÉtic tones, photorealistic, 9:16
 
 IMAGEM 3 — "reproduz o movimento" [demonstraçêo]
 headline: NêO É CÓDIGO | É IMITAÇêO

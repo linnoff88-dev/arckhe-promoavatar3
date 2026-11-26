@@ -15,7 +15,7 @@ CTA: comenta e compartilha com quem ainda terceiriza tudo
 IMAGEM 1 — "concorrente cortou a agência" [perda do que já é seu]
 headline: ELE CORTOU CUSTO | E NINGUÉM NOTOU
 hook: o corte nêo afetou o {resultado}
-A pair of scissors resting beside a cut invoice on a dark wooden desk, warm side light, shallow depth of field, cinematic realism, no text overlay
+A pair of scissors resting beside a cut invoice on a dark wooden desk, warm side light, shallow depth of field, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "nêo achou IA mágica"
 headline: NêO É FERRAMENTA | MÁGICA NENHUMA
@@ -40,7 +40,7 @@ A neatly folded checklist card beside a coffee cup on a desk, warm lamp light, s
 IMAGEM 6 — "mesma coisa que funcionário novo"
 headline: A LÓGICA JÁ ERA | SUA DE GESTêO
 hook: gerenciar virou gerenciar {agentes}
-An empty office chair facing a small desk with a closed laptop, warm light through blinds, dust motes floating, cinematic composition
+An empty office chair facing a small desk with a closed laptop, warm light through blinds, dust motes floating, cARCKHÉtic composition
 
 IMAGEM 7 — "continua pagando por trabalho delegável"
 headline: PAGAR DE NOVO | POR TRABALHO JÁ DELEGÁVEL

@@ -20,7 +20,7 @@ An older person's hands holding an old family photo album, warm nostalgic light,
 IMAGEM 2 — "medo de que a tecnologia já passou"
 headline: "JÁ PASSOU | POR MIM?"
 hook: o {medo} de ficar pra trás é real, mas nêo é sentença final
-A person looking at a fast-moving digital billboard from a park bench, calm posture despite the motion blur around them, cinematic contrast.
+A person looking at a fast-moving digital billboard from a park bench, calm posture despite the motion blur around them, cARCKHÉtic contrast.
 
 IMAGEM 3 — "se você nêo mexer nela, vira certeza"
 headline: SEM AGIR | VIRA CERTEZA

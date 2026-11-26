@@ -15,7 +15,7 @@ CTA (fecho): nenhum CTA comercial
 IMAGEM 1 — "Você deu acesso de ferramenta" [ATENÇêO]
 headline: SUPERUSUÁRIO | SEM SABER
 hook: seu {agente} tem chave mestra e ninguém percebeu
-A single master key left hanging in an open server room door lock at night, the door slightly ajar revealing rows of blinking server racks inside, cold blue light spilling out, dramatic wide angle, shallow depth of field, cinematic tension
+A single master key left hanging in an open server room door lock at night, the door slightly ajar revealing rows of blinking server racks inside, cold blue light spilling out, dramatic wide angle, shallow depth of field, cARCKHÉtic tension
 
 IMAGEM 2 — "A maioria nêo pensa" [RETENÇêO]
 headline: TESTAR NêO É | CONSTRUIR

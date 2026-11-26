@@ -28,7 +28,7 @@ CTA (fecho): guarda o princípio: automaçêo pro fato, IA pra interpretar
 IMAGEM 1 — "usado por ela?" [medo de ficar pra trás]
 headline: VOCÊ USA A IA | OU ELA TE USA?
 hook: a pergunta que separa {controle} de {dependência}
-Cinematic close-up of a professional's face half-lit by a laptop screen glow, expression of quiet unease, dark moody office background, high contrast lighting, editorial photography
+CARCKHÉtic close-up of a professional's face half-lit by a laptop screen glow, expression of quiet unease, dark moody office background, high contrast lighting, editorial photography
 
 IMAGEM 2 — "toda afirmaçêo que a IA te dá"
 headline: V | VERIFICAR

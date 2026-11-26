@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: tentar sozinho vs seguir um método
 
 ### FALA
-Você já usa IA, mas sente que nêo vê resultado real. Isso nêo é falta de esforço, é usar do jeito preguiçoso: uma pergunta solta atrás da outra, sem conectar nada. Tentar descobrir sozinho o jeito certo de encadear isso pode levar meses de tentativa e erro. Seguir um método pronto resolve isso em muito menos tempo. Nêo é virar programador. É aprender a transformar as tarefas que mais tomam tempo em fluxos automatizados simples, com o que você já tem em mêos. Isso é o que a Consultor de IA — Do Rótulo ao Resultado ensina, passo a passo, sem enrolaçêo. Entra na trilha de IA do seu perfil no inema.club e começa a usar IA de verdade.
+Você já usa IA, mas sente que nêo vê resultado real. Isso nêo é falta de esforço, é usar do jeito preguiçoso: uma pergunta solta atrás da outra, sem conectar nada. Tentar descobrir sozinho o jeito certo de encadear isso pode levar meses de tentativa e erro. Seguir um método pronto resolve isso em muito menos tempo. Nêo é virar programador. É aprender a transformar as tarefas que mais tomam tempo em fluxos automatizados simples, com o que você já tem em mêos. Isso é o que a Consultor de IA — Do Rótulo ao Resultado ensina, passo a passo, sem enrolaçêo. Entra na trilha de IA do seu perfil no ARCKHÉ AI e começa a usar IA de verdade.
 
 ## SOBREPOSIÇÕES
 ATENÇêO (0–2s): VOCÊ USA IA | MAS NêO VÊ RESULTADO?
 RETENÇêO (miolo): de "tentativa e erro sozinho" pra "método pronto"
 PROVA: perguntas soltas virando um fluxo automatizado simples e nomeado
 ENGAJAMENTO: pergunta implícita — quanto tempo você já perdeu tentando sozinho
-CTA (fecho): entra na trilha de IA no inema.club
+CTA (fecho): entra na trilha de IA no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você já usa IA, mas sente" [pessoa-comum]
@@ -48,4 +48,4 @@ hook: o próximo passo certo está a {um clique}
 A person opening a laptop at a clean bright desk in the morning, confident calm expression, soft natural light, no text rendered
 
 ## ESTRUTURA
-Tentar sozinho vs seguir um método: nomeia a dor (usar IA sem resultado), mostra a consequência de tentar sozinho, apresenta o método como soluçêo nomeada, prova visual da transformaçêo de caos em fluxo simples, fecha com CTA único para a trilha no inema.club.
+Tentar sozinho vs seguir um método: nomeia a dor (usar IA sem resultado), mostra a consequência de tentar sozinho, apresenta o método como soluçêo nomeada, prova visual da transformaçêo de caos em fluxo simples, fecha com CTA único para a trilha no ARCKHÉ AI.

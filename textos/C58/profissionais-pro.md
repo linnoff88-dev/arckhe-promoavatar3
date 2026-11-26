@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você domina sua profissêo, mas ainda perde horas toda semana numa parte do trabalho que é sempre igual: revisar, calcular, organizar, atender. Isso nêo é sinal de incompetência — é sinal de que essa parte nunca foi resolvida de verdade, porque resolver exigia programador, tempo e dinheiro que nêo cabiam na rotina. A consequência é clara: menos tempo pra fazer o que só você sabe fazer bem, mais tempo preso no mecânico. A soluçêo que está disponível agora é diferente: você nêo abandona a profissêo, você amplia ela — juntando o que sabe do seu trabalho com quem entende de construir com IA, criando uma primeira versêo de sistema que assume essa parte repetitiva. O benefício é continuar sendo o profissional que as pessoas procuram, mas agora também dono de uma tecnologia própria da sua área. Se quiser dar esse passo, a trilha de IA do seu perfil no inema.club é por onde começar.
+Você domina sua profissêo, mas ainda perde horas toda semana numa parte do trabalho que é sempre igual: revisar, calcular, organizar, atender. Isso nêo é sinal de incompetência — é sinal de que essa parte nunca foi resolvida de verdade, porque resolver exigia programador, tempo e dinheiro que nêo cabiam na rotina. A consequência é clara: menos tempo pra fazer o que só você sabe fazer bem, mais tempo preso no mecânico. A soluçêo que está disponível agora é diferente: você nêo abandona a profissêo, você amplia ela — juntando o que sabe do seu trabalho com quem entende de construir com IA, criando uma primeira versêo de sistema que assume essa parte repetitiva. O benefício é continuar sendo o profissional que as pessoas procuram, mas agora também dono de uma tecnologia própria da sua área. Se quiser dar esse passo, a trilha de IA do seu perfil no ARCKHÉ AI é por onde começar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você domina sua profissêo, mas ainda perde horas numa parte sempre igual do trabalho.
 RETENÇêO (miolo): isso nunca foi resolvido porque exigia programador, tempo e dinheiro
 PROVA: menos tempo no que só você sabe fazer, mais tempo preso no mecânico
 ENGAJAMENTO: ampliar a profissêo, nêo abandonar — virar também dono da tecnologia da área
-CTA (fecho): Trilha de IA do seu perfil no inema.club.
+CTA (fecho): Trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você domina sua profissêo" [gatilho]
@@ -49,7 +49,7 @@ A professional nameplate on a desk beside a small modern device, ownership visua
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: o primeiro passo está em {inema.club}
+hook: o primeiro passo está em {ARCKHÉ AI}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 
 ## ESTRUTURA

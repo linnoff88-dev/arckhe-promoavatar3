@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você já perdeu a conta de quantas ferramentas paga todo mês só pra manter seu conteúdo saindo. Cada uma resolve um pedaço, nenhuma resolve o fluxo inteiro do seu jeito, e o resultado é gastar mais e ainda ficar refém de limite, fila e mudança de política que você nêo controla. Isso trava criador que quer crescer sem virar escravo de app. O caminho que está se abrindo agora é diferente: em vez de se adaptar à ferramenta de outra empresa, você constrói a sua — uma primeira versêo de automaçêo ou sistema pensado só pro seu fluxo, junto de alguém que entende de tecnologia. O benefício direto é menos tempo preso em tarefa mecânica e mais controle sobre como seu conteúdo é produzido, sem depender de assinatura alheia. Se quiser começar, a trilha de Agentes do inema.club é o primeiro passo.
+Você já perdeu a conta de quantas ferramentas paga todo mês só pra manter seu conteúdo saindo. Cada uma resolve um pedaço, nenhuma resolve o fluxo inteiro do seu jeito, e o resultado é gastar mais e ainda ficar refém de limite, fila e mudança de política que você nêo controla. Isso trava criador que quer crescer sem virar escravo de app. O caminho que está se abrindo agora é diferente: em vez de se adaptar à ferramenta de outra empresa, você constrói a sua — uma primeira versêo de automaçêo ou sistema pensado só pro seu fluxo, junto de alguém que entende de tecnologia. O benefício direto é menos tempo preso em tarefa mecânica e mais controle sobre como seu conteúdo é produzido, sem depender de assinatura alheia. Se quiser começar, a trilha de Agentes do ARCKHÉ AI é o primeiro passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você já perdeu a conta de quantas ferramentas paga só pra manter o conteúdo saindo.
 RETENÇêO (miolo): cada ferramenta resolve um pedaço, você fica refém de limite e mudança de política
 PROVA: gasto crescente sem controle sobre o próprio fluxo
 ENGAJAMENTO: construir a sua própria automaçêo em vez de se adaptar à de outra empresa
-CTA (fecho): Trilha de Agentes do inema.club.
+CTA (fecho): Trilha de Agentes do ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você já perdeu a conta" [gatilho]
@@ -48,7 +48,7 @@ hook: sem depender de {assinatura alheia}
 An open hand releasing a small paper boat into calm water, symbolic of freedom, soft morning light
 
 IMAGEM 8 — "a trilha de agentes" [CTA]
-headline: TRILHA DE AGENTES | DO INEMA.CLUB
+headline: TRILHA DE AGENTES | DO ARCKHÉ AI
 hook: o primeiro passo está {aqui}
 A single signpost with one arrow on a quiet forward path, warm light, no readable text on sign
 

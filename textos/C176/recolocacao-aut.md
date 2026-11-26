@@ -15,7 +15,7 @@ CTA: comenta o número do passo agora
 IMAGEM 1 — "Quatro passos pra transformar procura" [alívio negado]
 headline: PROCURA TRAVADA | TEM SAÍDA EM 4 PASSOS
 hook: sair do travado começa por {ordem}, nêo sorte
-A single door slightly ajar showing warm light beyond a dim hallway, shallow depth of field, cinematic realism, no text overlay
+A single door slightly ajar showing warm light beyond a dim hallway, shallow depth of field, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "diga o resultado que quer"
 headline: PASSO 1 | DIGA O RESULTADO
@@ -40,12 +40,12 @@ A magnifying glass resting on top of a printed document on a dark desk, warm spo
 IMAGEM 6 — "diferente de perguntar e copiar"
 headline: NêO É PERGUNTAR | É DAR TRABALHO
 hook: dar trabalho e cobrar {resultado} muda o jogo
-A hand pushing a folded note across a desk toward an out-of-frame recipient, warm directional light, shallow depth of field, cinematic
+A hand pushing a folded note across a desk toward an out-of-frame recipient, warm directional light, shallow depth of field, cARCKHÉtic
 
 IMAGEM 7 — "mesma lógica de gerenciar gente"
 headline: VOCÊ JÁ | SABE FAZER ISSO
 hook: gerenciar gente virou gerenciar {agentes}
-An empty office chair facing a tidy desk with a closed laptop, warm afternoon light through blinds, no people visible, cinematic still
+An empty office chair facing a tidy desk with a closed laptop, warm afternoon light through blinds, no people visible, cARCKHÉtic still
 
 IMAGEM 8 — "comenta o número do passo agora" [engajamento]
 headline: QUAL PASSO | VOCÊ AINDA NêO FAZIA?

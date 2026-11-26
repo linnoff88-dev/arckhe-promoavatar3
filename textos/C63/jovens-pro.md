@@ -2,20 +2,20 @@ Tipo: promocional
 Formato escolhido: oportunidade e caminho
 
 ### FALA
-Você tá com medo de escolher uma profissêo que pode nem existir daqui a alguns anos. Faz sentido esse medo — e ignorar ele é que seria burrice. Mas tem um jeito de virar esse medo a seu favor: em vez de correr atrás de uma profissêo que já existe e já tá lotada, você pode começar uma que ainda tá nascendo agora. Trabalhar com inteligência artificial nêo é mais coisa de quem programa há dez anos. É uma porta que se abriu recentemente, e quem entra cedo aprende junto com o campo crescendo — sem precisar competir com gente que já tem quinze anos de currículo, porque ninguém tem quinze anos de currículo nisso ainda. É exatamente esse o caminho que a trilha de IA do seu perfil no inema.club foi feita pra abrir: ensinar você a usar essas ferramentas de um jeito que já vira prática, já vira algo pra mostrar. Nêo é promessa de emprego garantido, é o primeiro passo real. Entra no inema.club e começa sua trilha hoje.
+Você tá com medo de escolher uma profissêo que pode nem existir daqui a alguns anos. Faz sentido esse medo — e ignorar ele é que seria burrice. Mas tem um jeito de virar esse medo a seu favor: em vez de correr atrás de uma profissêo que já existe e já tá lotada, você pode começar uma que ainda tá nascendo agora. Trabalhar com inteligência artificial nêo é mais coisa de quem programa há dez anos. É uma porta que se abriu recentemente, e quem entra cedo aprende junto com o campo crescendo — sem precisar competir com gente que já tem quinze anos de currículo, porque ninguém tem quinze anos de currículo nisso ainda. É exatamente esse o caminho que a trilha de IA do seu perfil no ARCKHÉ AI foi feita pra abrir: ensinar você a usar essas ferramentas de um jeito que já vira prática, já vira algo pra mostrar. Nêo é promessa de emprego garantido, é o primeiro passo real. Entra no ARCKHÉ AI e começa sua trilha hoje.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Medo de escolher uma profissêo que pode sumir?
 RETENÇêO (miolo): e se você começasse algo que ainda tá nascendo?
 PROVA: currículo em branco competindo de igual pra igual num campo novo
 ENGAJAMENTO: comenta se você já pensou em trabalhar com IA
-CTA (fecho): Entra no inema.club e começa sua trilha hoje
+CTA (fecho): Entra no ARCKHÉ AI e começa sua trilha hoje
 
 ## IMAGENS
 IMAGEM 1 — "Você tá com medo de escolher" [tensêo]
 headline: MEDO DE ESCOLHER | A PROFISSêO ERRADA?
 hook: e se o {medo} apontasse o caminho certo?
-Young person standing before several closed doors in a dim corridor, one door slightly open with light spilling out, cinematic tension, photorealistic
+Young person standing before several closed doors in a dim corridor, one door slightly open with light spilling out, cARCKHÉtic tension, photorealistic
 
 IMAGEM 2 — "Faz sentido esse medo"
 headline: O MEDO FAZ | SENTIDO
@@ -47,10 +47,10 @@ headline: NêO É PROMESSA | É O PRIMEIRO PASSO
 hook: o {passo} de hoje muda o de amanhê
 A single footprint in fresh sand leading toward a bright horizon, wide shot, warm morning light, photorealistic
 
-IMAGEM 8 — "Entra no inema.club"
+IMAGEM 8 — "Entra no ARCKHÉ AI"
 headline: COMECE SUA TRILHA | HOJE
 hook: o {início} nêo espera
 Young person smiling softly while closing a laptop, warm inviting light, medium shot, photorealistic
 
 ## ESTRUTURA
-Formato oportunidade e caminho: nomeia a dor (medo de escolher profissêo que some), reenquadra como oportunidade (começar algo nascendo em vez de competir em algo lotado), nomeia a soluçêo (trilha de IA do inema.club) e fecha com CTA único e direto.
+Formato oportunidade e caminho: nomeia a dor (medo de escolher profissêo que some), reenquadra como oportunidade (começar algo nascendo em vez de competir em algo lotado), nomeia a soluçêo (trilha de IA do ARCKHÉ AI) e fecha com CTA único e direto.

@@ -44,7 +44,7 @@ A single glass of water being poured into two different containers simultaneousl
 IMAGEM 4 — "ela responde texto bonito" [ainda faz tudo manual]
 headline: TEXTO BONITO | TRABALHO CONTINUA MANUAL
 hook: um {texto} pronto nêo é a mesma coisa que uma {tarefa} pronta
-A polished printed page lying on top of a messy pile of unfinished paperwork and sticky notes, the shiny page reflects light while everything underneath is crumpled and disorganized, close-up macro shot, cinematic shadow.
+A polished printed page lying on top of a messy pile of unfinished paperwork and sticky notes, the shiny page reflects light while everything underneath is crumpled and disorganized, close-up macro shot, cARCKHÉtic shadow.
 
 IMAGEM 5 — "ela vai lá, pesquisa, decide" [entrega pronto]
 headline: VOCÊ DÁ O OBJETIVO | ELA FAZ O RESTO

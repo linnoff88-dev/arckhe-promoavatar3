@@ -15,7 +15,7 @@ CTA (fecho): comenta aí embaixo
 IMAGEM 1 — "Você escolheu sua profissêo com medo" [medo de ficar pra trás]
 headline: VOCÊ ESCOLHEU | COM MEDO DE ERRAR
 hook: a decisêo que definiu tudo foi tomada com {medo}, nêo com clareza
-young person standing at a literal fork in an empty road at dusk, two paths fading into fog, no signage, tense body language, cinematic wide shot, no text overlay
+young person standing at a literal fork in an empty road at dusk, two paths fading into fog, no signage, tense body language, cARCKHÉtic wide shot, no text overlay
 
 IMAGEM 2 — "O problema nêo é qual profissêo" [alívio negado]
 headline: O PROBLEMA NêO É | A PROFISSêO

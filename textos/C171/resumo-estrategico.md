@@ -86,5 +86,5 @@ roteiros -aut.
 - Nenhum roteiro cita número, prazo ou vaga específica que nêo veio do
   assunto — checar manualmente antes de aprovar.
 - CTA de todos os 36 é engajamento (comentário/salvar), sem marca nem
-  inema.club na fala, conforme a variante viral — confirmar que o clipe de
+  ARCKHÉ AI na fala, conforme a variante viral — confirmar que o clipe de
   fechamento (3s, só a marca) está configurado no pipeline de render.

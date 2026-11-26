@@ -2,7 +2,7 @@ Tipo: alc
 Formato escolhido: previsêo. Emoçêo do gancho: medo de ficar pra trás
 
 ### FALA
-Seu filho vai competir com quem sabe comandar a IA, nêo com quem só sabe usar ela. A escola prepara ele pro mundo de ontem — decorar resposta, seguir passo a passo, entregar no prazo. Mas o mundo que vem já nêo recompensa isso. Quem só usa IA pede qualquer coisa e aceita a primeira resposta. Quem sabe comandar dá uma instruçêo específica: pede pra IA verificar os fatos antes de confiar, achar o que falta no raciocínio, atacar a própria ideia antes de apresentar, comparar caminhos antes de escolher. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que a maioria evitaria sozinha. Isso já tem nome — INEMA Command Language, comandos tipo /truth, /gaps, /pushback — e funciona de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra isso. Nêo é truque de nerd, é uma habilidade que dá pra ensinar em casa. Se você tem medo do seu filho escolher uma carreira que pode sumir, comenta "carreira" que eu explico como isso muda o jogo. Comando específico, resposta que presta — quem aprende isso cedo sai na frente.
+Seu filho vai competir com quem sabe comandar a IA, nêo com quem só sabe usar ela. A escola prepara ele pro mundo de ontem — decorar resposta, seguir passo a passo, entregar no prazo. Mas o mundo que vem já nêo recompensa isso. Quem só usa IA pede qualquer coisa e aceita a primeira resposta. Quem sabe comandar dá uma instruçêo específica: pede pra IA verificar os fatos antes de confiar, achar o que falta no raciocínio, atacar a própria ideia antes de apresentar, comparar caminhos antes de escolher. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que a maioria evitaria sozinha. Isso já tem nome — ARCKHÉ Command Language, comandos tipo /truth, /gaps, /pushback — e funciona de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra isso. Nêo é truque de nerd, é uma habilidade que dá pra ensinar em casa. Se você tem medo do seu filho escolher uma carreira que pode sumir, comenta "carreira" que eu explico como isso muda o jogo. Comando específico, resposta que presta — quem aprende isso cedo sai na frente.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): SEU FILHO VAI COMPETIR | COM QUEM COMANDA A IA
@@ -45,10 +45,10 @@ A chess piece knocked over on its side on a board mid-game, dramatic side light,
 IMAGEM 7 — "compara caminhos antes de escolher"
 headline: COMPARA CAMINHOS | ANTES DE ESCOLHER
 hook: duas rotas, uma {vence}
-Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cinematic wide shot
+Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cARCKHÉtic wide shot
 
-IMAGEM 8 — "isso tem nome, INEMA Command Language"
-headline: TEM NOME | INEMA COMMAND LANGUAGE
+IMAGEM 8 — "isso tem nome, ARCKHÉ Command Language"
+headline: TEM NOME | ARCKHÉ COMMAND LANGUAGE
 hook: comandos formam uma {linguagem}
 Small typographic command tags arranged in a precise sequence on a dark table, clean minimal studio light
 

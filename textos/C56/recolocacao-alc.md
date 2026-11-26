@@ -15,7 +15,7 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "Todo mundo te diz pra" [gancho, capa]
 headline: SEU CURRÍCULO | JÁ NêO TE ACHA
 hook: enquanto você poli o {currículo}, o feed já escolheu outra pessoa
-A stack of printed résumés spilling out of an overflowing trash bin on a sidewalk at dusk, while a smartphone lying nearby glows with a stream of tiny video-thumbnail icons rising into the air like sparks, wide shot, cinematic contrast, no readable text on any surface
+A stack of printed résumés spilling out of an overflowing trash bin on a sidewalk at dusk, while a smartphone lying nearby glows with a stream of tiny video-thumbnail icons rising into the air like sparks, wide shot, cARCKHÉtic contrast, no readable text on any surface
 
 IMAGEM 2 — "Ninguém te diz que currículo" [virada]
 headline: QUEM TE ACHA | HOJE É OUTRA COISA

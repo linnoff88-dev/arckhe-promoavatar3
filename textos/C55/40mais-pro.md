@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Você tem vinte, trinta anos de experiência guardados numa cabeça só — e boa parte disso nunca virou nada que alguém possa ver, buscar ou reconhecer. Continua assim, e daqui a cinco anos essa experiência ainda vai estar só na sua cabeça, enquanto gente mais nova, com menos estrada mas mais visibilidade, ocupa o espaço que devia ser seu. O que muda isso nêo é aprender do zero. É organizar o que você já sabe com Inteligência Artificial como multiplicador — transformar sua experiência em conteúdo, método, posicionamento, algo que o mundo consegue enxergar e reconhecer. É isso que a comunidade do INEMA existe pra fazer, com o Nei e a Tiza acompanhando de perto. Você nêo começa do zero. Começa do que já construiu. Vai até a trilha de Inteligência Artificial do seu perfil no inema.club e dá o primeiro passo.
+Você tem vinte, trinta anos de experiência guardados numa cabeça só — e boa parte disso nunca virou nada que alguém possa ver, buscar ou reconhecer. Continua assim, e daqui a cinco anos essa experiência ainda vai estar só na sua cabeça, enquanto gente mais nova, com menos estrada mas mais visibilidade, ocupa o espaço que devia ser seu. O que muda isso nêo é aprender do zero. É organizar o que você já sabe com Inteligência Artificial como multiplicador — transformar sua experiência em conteúdo, método, posicionamento, algo que o mundo consegue enxergar e reconhecer. É isso que a comunidade do ARCKHÉ existe pra fazer, com o Nei e a Tiza acompanhando de perto. Você nêo começa do zero. Começa do que já construiu. Vai até a trilha de Inteligência Artificial do seu perfil no ARCKHÉ AI e dá o primeiro passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Sua experiência está presa numa cabeça só"
 RETENÇêO: o que acontece se isso continuar do jeito que está
 PROVA: experiência organizada com IA vira conteúdo, método, posicionamento
 ENGAJAMENTO: pensa em quanto do que você sabe ainda nêo é visível
-CTA (fecho): vai até a trilha de Inteligência Artificial do seu perfil no inema.club
+CTA (fecho): vai até a trilha de Inteligência Artificial do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você tem vinte, trinta anos" [ATENÇêO]
@@ -20,7 +20,7 @@ A dense archive room with rows of unlabeled filing boxes stacked to the ceiling,
 IMAGEM 2 — "nunca virou nada que alguém" [dor concreta]
 headline: NINGUÉM VÊ | O QUE VOCÊ SABE
 hook: conhecimento que nêo {aparece} nêo conta
-A closed vault door slightly ajar, warm light leaking from a small gap, the rest of the room in shadow, cinematic composition
+A closed vault door slightly ajar, warm light leaking from a small gap, the rest of the room in shadow, cARCKHÉtic composition
 
 IMAGEM 3 — "daqui a cinco anos essa experiência" [consequência]
 headline: DAQUI 5 ANOS | AINDA NA CABEÇA?
@@ -53,9 +53,9 @@ hook: começa do que você já {construiu}
 A strong stone foundation with a new modern structure being built directly on top of it, construction site, golden hour, wide angle
 
 IMAGEM 9 — "Vai até a trilha de Inteligência" [CTA]
-headline: SUA TRILHA | NO INEMA.CLUB
+headline: SUA TRILHA | NO ARCKHÉ AI
 hook: o primeiro passo é dar o {clique}
 A single clear path made of stepping stones leading toward a bright open doorway of light in the distance, inviting composition, warm tones
 
 ## ESTRUTURA
-Fórmula: situaçêo atual e transformaçêo — mostra a experiência acumulada e invisível, projeta a consequência de manter isso parado, nomeia a soluçêo (organizar com IA como multiplicador) e fecha com CTA único para a trilha do inema.club.
+Fórmula: situaçêo atual e transformaçêo — mostra a experiência acumulada e invisível, projeta a consequência de manter isso parado, nomeia a soluçêo (organizar com IA como multiplicador) e fecha com CTA único para a trilha do ARCKHÉ AI.

@@ -14,14 +14,14 @@ quem carrega tudo.
 Com acompanhamento dos gestores da comunidade, o Nei e a Tiza, você aprende a
 construir isso no seu contexto, nêo só a usar ferramenta.
 Se você quer crescer com autonomia de verdade, entra na trilha de IA do seu
-perfil no inema.club.
+perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você prova duas vezes mais e ainda é o gargalo"
 RETENÇêO: o que muda quando o "como você faz" vira skill, nêo fica só na sua cabeça
 PROVA: a mesma pergunta feita por CEO, estagiário e cliente recebendo respostas diferentes por política de acesso
 ENGAJAMENTO: marca alguém que também toca tudo sozinha
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "você toca o time sozinha" [ATENÇêO]

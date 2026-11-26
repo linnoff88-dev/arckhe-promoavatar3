@@ -95,7 +95,7 @@ Padrêo geral seguido pelos 36 roteiros:
 - Todos os 36 têm seçêo IMAGENS com headline + hook por segmento (6–9 imagens
   cada) — revisar antes de gerar render, é o portêo do `preparar.py` (regra
   11b) e também a curadoria visual real do reel.
-- Nenhum dos 36 arquivos usa marca, CTA comercial ou mençêo ao inema.club na
+- Nenhum dos 36 arquivos usa marca, CTA comercial ou mençêo ao ARCKHÉ AI na
   FALA, incluindo os `-pro` — correto para a variante viral. Confirmar no
   portêo humano que o clipe de encerramento aplicado pelo pipeline é o de
   marca simples (sem "saiba mais"), como a variante exige.

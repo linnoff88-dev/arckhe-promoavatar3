@@ -22,22 +22,22 @@ CTA: comenta se você já guarda alguma regra fixa
 IMAGEM 1 — "Todo prompt que você escreve de" [injustiça]
 headline: CADA PROMPT NOVO | É TEMPO PERDIDO
 hook: sem {regra} fixa, o tempo nunca acumula
-A stopwatch reset to zero lying next to a pile of identical crumpled drafts, cinematic desk light, no embedded text
+A stopwatch reset to zero lying next to a pile of identical crumpled drafts, cARCKHÉtic desk light, no embedded text
 
 IMAGEM 2 — "a causa nêo é o modelo" [alívio negado]
 headline: NêO É O MODELO | É A REGRA QUE FALTA
 hook: sem {regra} escrita, o mesmo erro volta
-A single loose screw rolling away from an otherwise assembled mechanism, cinematic macro, no embedded text
+A single loose screw rolling away from an otherwise assembled mechanism, cARCKHÉtic macro, no embedded text
 
 IMAGEM 3 — "guarda num arquivo só as três" [pertencimento]
 headline: 3 REGRAS | GUARDADAS NUM SÓ LUGAR
 hook: {regra} fixa poupa a correçêo de sempre
-A single labeled folder standing out among unlabeled ones on a shelf, cinematic side light, no embedded text
+A single labeled folder standing out among unlabeled ones on a shelf, cARCKHÉtic side light, no embedded text
 
 IMAGEM 4 — "você corrige a mesma coisa toda" [confronto amistoso]
 headline: CORRIGE A MESMA | COISA TODA SEMANA?
 hook: {regra} escrita uma vez resolve pra sempre
-A red correction mark repeated on three separate identical pages fanned out, cinematic overhead light, no embedded text
+A red correction mark repeated on three separate identical pages fanned out, cARCKHÉtic overhead light, no embedded text
 
 ## ESTRUTURA
 Gancho por injustiça (tempo perdido reescrevendo) via causa e consequência; ensina

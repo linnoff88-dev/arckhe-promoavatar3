@@ -15,7 +15,7 @@ CTA: comenta 1 ou 2 agora
 IMAGEM 1 — "Sua agência nêo está devagar"
 headline: SUA AGÊNCIA | NêO ESTÁ DEVAGAR
 hook: o gargalo nêo é o mercado, é o {método}
-Close on a small business owner's desk at night, laptop screen glowing, papers stacked high on both sides, exhausted posture leaning over a single monitor, warm desk lamp casting long shadows, cinematic realism, shallow depth of field
+Close on a small business owner's desk at night, laptop screen glowing, papers stacked high on both sides, exhausted posture leaning over a single monitor, warm desk lamp casting long shadows, cARCKHÉtic realism, shallow depth of field
 
 IMAGEM 2 — "ela só ainda usa uma pessoa"
 headline: UM TIME INTEIRO | FEITO POR UMA PESSOA

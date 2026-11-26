@@ -48,4 +48,4 @@ hook: a pergunta que fica: {testar ou construir}
 A single toolbox open on a workbench with tools neatly arranged, ready to be used, morning light, no text
 
 ## ESTRUTURA
-Erro comum: a virada é nomear a confusêo entre testar ferramenta e construir sistema, e mostrar que o mercado paga por quem constrói. Sem citar curso, comunidade ou produto; termina em pergunta que provoca comentário, diferente do -aut (que ensina a diferença entre ferramenta, agente e sistema) e do -pro (que nomeia curso e chama pro inema.club).
+Erro comum: a virada é nomear a confusêo entre testar ferramenta e construir sistema, e mostrar que o mercado paga por quem constrói. Sem citar curso, comunidade ou produto; termina em pergunta que provoca comentário, diferente do -aut (que ensina a diferença entre ferramenta, agente e sistema) e do -pro (que nomeia curso e chama pro ARCKHÉ AI).

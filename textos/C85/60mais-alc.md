@@ -15,7 +15,7 @@ CTA (fecho): responde aí embaixo
 IMAGEM 1 — "Ninguém te contou o que" [choque]
 headline: O QUE A IA | REALMENTE PREMIA
 hook: enquanto todos caçam o {prompt}, a régua mudou de lugar sem avisar
-Wide shot, a cracked smartphone screen lying face-up on a wooden kitchen table, glowing chat interface visible through the crack, morning light, shallow depth of field, cinematic realism, no visible text on screen
+Wide shot, a cracked smartphone screen lying face-up on a wooden kitchen table, glowing chat interface visible through the crack, morning light, shallow depth of field, cARCKHÉtic realism, no visible text on screen
 
 IMAGEM 2 — "Todo mundo caçando o prompt" [comparaçêo]
 headline: TODOS CAÇAM A | FERRAMENTA PERFEITA

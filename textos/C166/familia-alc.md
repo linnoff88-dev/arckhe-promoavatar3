@@ -15,7 +15,7 @@ CTA: comenta agora antes de fechar o vídeo
 IMAGEM 1 — "Seu filho de 12 anos"
 headline: TREINANDO PRA | FUNÇêO ERRADA?
 hook: painel de {futuro} incerto atrás de uma carteira escolar vazia
-A single empty school desk in a dim classroom, late afternoon light through blinds, a backpack on the chair, mood of quiet uncertainty, cinematic photo realism, no text overlays
+A single empty school desk in a dim classroom, late afternoon light through blinds, a backpack on the chair, mood of quiet uncertainty, cARCKHÉtic photo realism, no text overlays
 
 IMAGEM 2 — "quase todo mundo usa IA"
 headline: USAR NêO É | O SUFICIENTE
@@ -25,7 +25,7 @@ Close-up of hands typing on a laptop with a chat interface glowing softly, one p
 IMAGEM 3 — "dirigir vários agentes trabalhando sozinhos"
 headline: A OUTRA HABILIDADE | NINGUÉM ENSINA
 hook: uma mesa de comando com {vários fluxos} correndo ao mesmo tempo
-Wide shot of a modern command desk with multiple large monitors showing parallel data streams and task boards updating automatically, no person visible in frame, cool blue ambient light, cinematic realism
+Wide shot of a modern command desk with multiple large monitors showing parallel data streams and task boards updating automatically, no person visible in frame, cool blue ambient light, cARCKHÉtic realism
 
 IMAGEM 4 — "escola ensina a primeira coisa"
 headline: A ESCOLA ENSINA | O ONTEM
@@ -35,7 +35,7 @@ An old chalkboard in an empty classroom with faded handwriting slowly being eras
 IMAGEM 5 — "é a segunda que vai sobrar"
 headline: A PERGUNTA QUE | FICA
 hook: uma porta entreaberta pro {próximo passo}
-A single door left ajar at the end of a school hallway, light spilling through from the other side, symbolic and open-ended composition, cinematic realism, no text
+A single door left ajar at the end of a school hallway, light spilling through from the other side, symbolic and open-ended composition, cARCKHÉtic realism, no text
 
 ### ESTRUTURA
 Formato de confronto direto: a fala usa uma pergunta provocadora logo na abertura (funçêo errada) e sustenta a lacuna até revelar a distinçêo usar-vs-dirigir. A prova visual reaproveita o contraste do assunto (chat manual vs. painel de agentes) adaptado à vida escolar do filho. A emoçêo é preocupaçêo parental legítima, sem catastrofismo — fecha em pergunta binária de comentário, que é o gatilho de alcance mais forte pra pais.

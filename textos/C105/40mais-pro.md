@@ -28,7 +28,7 @@ CTA (fecho): quem verifica nêo é descartável, é o adulto na sala
 IMAGEM 1 — "você tem 52 anos, vinte e sete de estrada" [gatilho: perda]
 headline: 27 ANOS DE ESTRADA | VALENDO MENOS?
 hook: sua cadeira nêo {encolheu}, o critério mudou
-A vintage leather office chair with visible wear from decades of use, positioned slightly apart from a row of brand new identical chairs, symbolic isolation, cinematic office lighting
+A vintage leather office chair with visible wear from decades of use, positioned slightly apart from a row of brand new identical chairs, symbolic isolation, cARCKHÉtic office lighting
 
 IMAGEM 2 — "cada reuniêo nova é mais um sinal" [dor]
 headline: MAIS UM SINAL

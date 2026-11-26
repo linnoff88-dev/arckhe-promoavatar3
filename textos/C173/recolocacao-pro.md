@@ -33,42 +33,42 @@ CTA (fecho): comenta qual tarefa você vai escrever hoje
 IMAGEM 1 — "o emprego que você perdeu nêo volta" [perda]
 headline: O EMPREGO QUE VOCÊ | PERDEU NêO VOLTA
 hook: a {vaga} já é outra
-A single desk lamp lighting an empty desk at night, a closed laptop beside it, cinematic photo, no embedded text
+A single desk lamp lighting an empty desk at night, a closed laptop beside it, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "currículo roda, resposta nêo vem" [perda]
 headline: CURRÍCULO RODA | RESPOSTA NêO VEM
 hook: a {renda} continua acabando
-A calendar with several days crossed out in red pen, soft window light, cinematic close-up, no embedded text
+A calendar with several days crossed out in red pen, soft window light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 3 — "a vaga nova nêo pede seu passado" [injustiça]
 headline: A VAGA NOVA | NêO PEDE SEU PASSADO
 hook: pede {funçêo} escrita
-A blank onboarding checklist resting beside an old worn resume, warm dim light, cinematic side-by-side composition, no embedded text
+A blank onboarding checklist resting beside an old worn resume, warm dim light, cARCKHÉtic side-by-side composition, no embedded text
 
 IMAGEM 4 — "sete respostas, um cargo pra IA" [prova]
 headline: SETE RESPOSTAS | UM CARGO PRA IA
 hook: cada {regra} é um limite
-Seven small labeled cards arranged in a neat row on a table, warm light, cinematic overhead shot, no embedded text
+Seven small labeled cards arranged in a neat row on a table, warm light, cARCKHÉtic overhead shot, no embedded text
 
 IMAGEM 5 — "recebe, consulta, classifica, recomenda" [prova demonstrada]
 headline: RECEBE | CONSULTA | CLASSIFICA | RECOMENDA
 hook: o {agente} segue o que foi escrito
-A sequence of connected arrows drawn on paper linking four boxes, soft light, cinematic top-down shot, no embedded text
+A sequence of connected arrows drawn on paper linking four boxes, soft light, cARCKHÉtic top-down shot, no embedded text
 
 IMAGEM 6 — "mesmo currículo, mesma vaga antiga" [medo de ficar pra trás]
 headline: MESMO CURRÍCULO | MESMA VAGA ANTIGA
 hook: é competir pelo {cargo} que some
-A single chair facing a closing door with fading light, cinematic wide shot, no embedded text
+A single chair facing a closing door with fading light, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 7 — "o primeiro passo, escreve hoje" [alívio negado]
 headline: O PRIMEIRO PASSO | ESCREVE HOJE
 hook: as sete {respostas} pra uma tarefa sua
-A hand writing on a blank sheet under warm desk light, pen mid-stroke, cinematic close-up, no embedded text
+A hand writing on a blank sheet under warm desk light, pen mid-stroke, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 8 — "comenta a tarefa que você vai escrever" [compromisso público]
 headline: COMENTA A TAREFA | QUE VOCÊ VAI ESCREVER
 hook: antes de fechar o {vídeo}
-A notebook open with a pencil resting on an empty line, warm light, cinematic overhead shot, no embedded text
+A notebook open with a pencil resting on an empty line, warm light, cARCKHÉtic overhead shot, no embedded text
 
 ## ESTRUTURA
 Dor (emprego perdido, renda acabando) leva à consequência (continuar competindo pelo cargo que desaparece ao mandar o mesmo currículo), nomeia o primeiro passo concreto (escrever as sete respostas hoje pra uma tarefa própria) e fecha com CTA de compromisso público no comentário.

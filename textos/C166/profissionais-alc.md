@@ -15,7 +15,7 @@ CTA: comenta seu número e marca quem precisa ver isso
 IMAGEM 1 — "Seu colega mais novo entregou em duas horas"
 headline: 2 HORAS | 1 SEMANA INTEIRA
 hook: painel mostra {diferença} que ninguém te contou
-Split-screen composition: left side shows a tense office worker hunched over a laptop late at night surrounded by paper stacks and empty coffee cups, right side shows a calm younger professional standing back from a glowing multi-panel desk display with tasks completing automatically, cold blue tones on left transitioning to warm amber on right, cinematic office lighting, photorealistic
+Split-screen composition: left side shows a tense office worker hunched over a laptop late at night surrounded by paper stacks and empty coffee cups, right side shows a calm younger professional standing back from a glowing multi-panel desk display with tasks completing automatically, cold blue tones on left transitioning to warm amber on right, cARCKHÉtic office lighting, photorealistic
 
 IMAGEM 2 — "Ele nêo é mais inteligente que você"
 headline: NêO É TALENTO | É MÉTODO
@@ -35,7 +35,7 @@ Wide photorealistic shot of a modern desk setup with multiple monitors displayin
 IMAGEM 5 — "uma mesa de comando com IA rodando"
 headline: MESA DE COMANDO | NêO TECLADO DE OPERADOR
 hook: um dirige {o sistema}, o outro ainda digita sozinho
-Split composition photorealistic: left frame a stressed person typing frantically at a single small screen, right frame a relaxed person standing at a wide curved desk with several ambient screens processing tasks in parallel, dramatic contrast in posture and lighting, cinematic depth
+Split composition photorealistic: left frame a stressed person typing frantically at a single small screen, right frame a relaxed person standing at a wide curved desk with several ambient screens processing tasks in parallel, dramatic contrast in posture and lighting, cARCKHÉtic depth
 
 IMAGEM 6 — "quem no seu escritório já parou"
 headline: A PERGUNTA | NêO É SE, É QUEM

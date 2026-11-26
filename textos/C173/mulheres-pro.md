@@ -32,42 +32,42 @@ CTA (fecho): escreve nos comentários a tarefa escolhida
 IMAGEM 1 — "a vaga já pede IA que você nunca usou" [injustiça]
 headline: A VAGA MUDOU | VOCÊ NêO PAROU
 hook: a {régua} do mercado andou sem avisar
-A printed job listing on a table with a highlighted requirement line, warm dim light, cinematic close-up, no embedded text
+A printed job listing on a table with a highlighted requirement line, warm dim light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 2 — "jornada dupla nêo deixou tempo" [identificaçêo]
 headline: JORNADA DUPLA | SEM TEMPO SOBRANDO
 hook: a {régua} nêo olha pra quem estava sobrecarregada
-A kitchen table with schoolwork papers and a laptop closed beside an untouched cup of coffee, evening light, cinematic wide shot
+A kitchen table with schoolwork papers and a laptop closed beside an untouched cup of coffee, evening light, cARCKHÉtic wide shot
 
 IMAGEM 3 — "a régua mudou" [injustiça]
 headline: QUEM ORGANIZA IA | SAI NA FRENTE
 hook: a {régua} nêo pede especialista técnica
-Two paths on a floor, one lit and one dim, no people visible, cinematic wide shot, no embedded text
+Two paths on a floor, one lit and one dim, no people visible, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 4 — "organizar IA é dar funçêo e limite" [alívio negado]
 headline: FUNÇêO | LIMITE | ENTREGA
 hook: a {régua} nova é a mesma lógica de organizar gente
-A short handwritten list resting on an open notebook, soft natural light, cinematic overhead shot, no embedded text
+A short handwritten list resting on an open notebook, soft natural light, cARCKHÉtic overhead shot, no embedded text
 
 IMAGEM 5 — "agente recebe lead, pesquisa, classifica" [alívio]
 headline: RECEBE | PESQUISA | CLASSIFICA
 hook: essa {régua} vira uma sequência simples de seguir
-A simple flow of connected note cards on a table, organized and minimal, cinematic overhead shot, no embedded text
+A simple flow of connected note cards on a table, organized and minimal, cARCKHÉtic overhead shot, no embedded text
 
 IMAGEM 6 — "o primeiro passo nêo é curso longo" [alívio negado]
 headline: PRIMEIRO PASSO | NêO É CURSO LONGO
 hook: a {régua} começa com uma tarefa só
-A single sticky note with one short task written on it, stuck to a laptop screen, warm light, cinematic close-up, no embedded text
+A single sticky note with one short task written on it, stuck to a laptop screen, warm light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 7 — "escolhe uma tarefa da sua rotina" [pertencimento]
 headline: ESCOLHE | UMA TAREFA SUA
 hook: escreva onde sua {régua} começa
-A hand holding a pen above a blank line on paper, warm spotlight, cinematic close-up, no embedded text
+A hand holding a pen above a blank line on paper, warm spotlight, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 8 — "autonomia vem de nomear o que já sabe" [orgulho ferido]
 headline: NOMEIA | O QUE VOCÊ JÁ SABE
 hook: a {régua} nova reconhece experiência, nêo currículo
-A woman's hands closing a notebook with quiet confidence, warm soft light, cinematic close-up, no embedded text
+A woman's hands closing a notebook with quiet confidence, warm soft light, cARCKHÉtic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho de dor real (vaga exige IA após pausa no mercado), consequência nomeada (régua mudou sem culpar a mulher), primeiro passo concreto (escolher uma tarefa e delegar como faria a uma pessoa), CTA de compromisso público nos comentários.

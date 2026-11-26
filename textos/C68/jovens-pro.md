@@ -45,7 +45,7 @@ A long line of identical sealed envelopes on a conveyor belt, indistinguishable 
 IMAGEM 5 — "A consequência de esperar é" [gatilho PROVA]
 headline: QUEM JÁ TINHA ALCANCE | JÁ ESTAVA NA FRENTE
 hook: enquanto você espera, alguém já {constrói}
-A split frame: on one side a closed door with a long shadow of a waiting line behind it, on the other side an open door with warm light spilling out and a single figure already walking through. Cinematic contrast, symbolic doorway.
+A split frame: on one side a closed door with a long shadow of a waiting line behind it, on the other side an open door with warm light spilling out and a single figure already walking through. CARCKHÉtic contrast, symbolic doorway.
 
 IMAGEM 6 — "vai estar mandando o currículo" [gatilho]
 headline: CURRÍCULO NÚMERO DUZENTOS | ENQUANTO ISSO

@@ -21,7 +21,7 @@ CTA (fecho): comenta a tarefa. essa semana, nêo "algum dia"
 IMAGEM 1 — "Seu concorrente nêo é mais" [gatilho: injustiça]
 headline: O CONCORRENTE MUDOU | DE ARMA
 hook: o mais barato virou o mais {rápido}
-Two small businesses across the street from each other at dusk, one storefront with a faint modern glow and organized window display, the other dim with a stack of unopened boxes visible through the glass, cinematic contrast, no signage text.
+Two small businesses across the street from each other at dusk, one storefront with a faint modern glow and organized window display, the other dim with a stack of unopened boxes visible through the glass, cARCKHÉtic contrast, no signage text.
 
 IMAGEM 2 — "Enquanto você paga agência"
 headline: VOCÊ PAGA | ELE JÁ TESTOU

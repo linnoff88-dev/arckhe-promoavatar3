@@ -30,7 +30,7 @@ A blueprint of an interconnected system diagram spread across a kitchen table at
 IMAGEM 4 — "Quem entender isso primeiro"
 headline: QUEM ENTENDE | DESENHA O CARGO
 hook: nêo competir por vaga, ajudar a criar o {posto}
-A teenager standing at a large drafting table in a home garage workshop, sketching connected boxes and arrows on paper, tools and a small stack of hardware visible in the background, cinematic wide shot, natural light
+A teenager standing at a large drafting table in a home garage workshop, sketching connected boxes and arrows on paper, tools and a small stack of hardware visible in the background, cARCKHÉtic wide shot, natural light
 
 IMAGEM 5 — "E o currículo que ensina isso"
 headline: A ESCOLA AINDA | NêO ENSINA ISSO

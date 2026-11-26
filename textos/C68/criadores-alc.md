@@ -27,7 +27,7 @@ CTA (fecho): responde 1 ou 2 aqui embaixo
 IMAGEM 1 — "Você tem três anos de canal" [gatilho ATENÇêO]
 headline: TRÊS ANOS DE CANAL | TRAVADO NO MESMO NÚMERO
 hook: {tempo} nêo é a mesma coisa que {crescimento}
-A small home studio desk with a ring light and camera pointed at an empty chair, a wall calendar behind it with three full years crossed off in the same tired handwriting, everything slightly dusty from repetition. Cinematic, muted warm light, static and stale mood.
+A small home studio desk with a ring light and camera pointed at an empty chair, a wall calendar behind it with three full years crossed off in the same tired handwriting, everything slightly dusty from repetition. CARCKHÉtic, muted warm light, static and stale mood.
 
 IMAGEM 2 — "Um canal com oito meses de vida" [gatilho]
 headline: OITO MESES | E JÁ TE ULTRAPASSOU
@@ -42,7 +42,7 @@ Close-up of two smartphones lying side by side on a desk, screens showing the ex
 IMAGEM 4 — "Pensa no cavalo e no automóvel" [gatilho PROVA]
 headline: O ESTÁBULO ESVAZIOU | EM POUCOS ANOS
 hook: a {virada} nêo avisa antes de chegar
-A wide shot of an empty, quiet horse stable with hay still fresh on the ground, seen through its open doors across a dirt road from a busy, well-lit gas station full of cars — same era, same light, radically different fate. Cinematic wide angle, golden hour.
+A wide shot of an empty, quiet horse stable with hay still fresh on the ground, seen through its open doors across a dirt road from a busy, well-lit gas station full of cars — same era, same light, radically different fate. CARCKHÉtic wide angle, golden hour.
 
 IMAGEM 5 — "a técnica de editar, de escrever" [gatilho]
 headline: TÉCNICA SE COPIA | EM UMA TARDE

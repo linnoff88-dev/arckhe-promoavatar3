@@ -15,7 +15,7 @@ CTA: "Comenta: conta ponto ou foi descontada?"
 IMAGEM 1 — "Sua experiência nêo é o"
 headline: SUA EXPERIÊNCIA | NêO É O PROBLEMA
 hook: a {experiência} que te descartaram vira a peça que falta
-A cracked hourglass on a desk, sand frozen mid-fall, one hand holding it steady from below while the other half floats broken above — muted office light, cinematic, shallow depth of field, no text in scene.
+A cracked hourglass on a desk, sand frozen mid-fall, one hand holding it steady from below while the other half floats broken above — muted office light, cARCKHÉtic, shallow depth of field, no text in scene.
 
 IMAGEM 2 — "Todo mundo corre atrás do"
 headline: O PROMPT PERFEITO | NêO EXISTE MAIS
@@ -40,7 +40,7 @@ A weathered hand placing a single key precisely into a complex lock mechanism, o
 IMAGEM 6 — "Nêo é quem digita rápido"
 headline: NêO É VELOCIDADE | É CRITÉRIO
 hook: a corrida errada engana quem só olha {velocidade}
-A fast blurred hand typing frantically on a keyboard contrasted with a still, steady hand holding a compass, split composition, cinematic contrast.
+A fast blurred hand typing frantically on a keyboard contrasted with a still, steady hand holding a compass, split composition, cARCKHÉtic contrast.
 
 IMAGEM 7 — "Quem só decora prompt perde pra"
 headline: DECORAR PERDE | PRA QUEM CONSTRÓI

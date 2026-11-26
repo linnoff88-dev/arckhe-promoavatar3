@@ -32,7 +32,7 @@ CTA (fecho): comenta: "de verdade" ou "só assistindo"
 IMAGEM 1 — "Por que o cara mais novo" [orgulho ferido]
 headline: ELE ENTREGA MAIS RÁPIDO | E NINGUÉM SABE POR QUÊ
 hook: a diferença nêo é {talento}
-Split composition: on the left a stack of papers half-finished on a desk under warm dim light, on the right the same desk type but empty and clean with a laptop screen glowing softly, both photographed from the same angle, no text, cinematic office photography, shallow depth of field
+Split composition: on the left a stack of papers half-finished on a desk under warm dim light, on the right the same desk type but empty and clean with a laptop screen glowing softly, both photographed from the same angle, no text, cARCKHÉtic office photography, shallow depth of field
 
 IMAGEM 2 — "Nêo é porque ele é" [comparaçêo]
 headline: NêO É TALENTO | É ROTINA

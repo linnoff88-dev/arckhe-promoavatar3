@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você tá com medo de escolher uma profissêo e ela sumir antes de você nem começar. Isso trava mais gente do que se fala: sem experiência, sem saber qual caminho segue de pé, é fácil ficar parado esperando ter certeza. Só que quem espera a certeza chegar geralmente entra depois de todo mundo, na mesma disputa de sempre. A saída nêo é adivinhar o futuro sozinho: é entrar com o que você já sabe da profissêo que te interessa, se juntar com quem entende de tecnologia e IA, e construir junto uma versêo mais moderna dela — sem precisar virar programador. O benefício é começar a trabalhar de um jeito mais rápido e mais competitivo desde o primeiro dia, em vez de correr atrás depois. Pra dar esse primeiro passo com acompanhamento, o inema.club tem o Prof2030, formaçêo pensada pro profissional do futuro.
+Você tá com medo de escolher uma profissêo e ela sumir antes de você nem começar. Isso trava mais gente do que se fala: sem experiência, sem saber qual caminho segue de pé, é fácil ficar parado esperando ter certeza. Só que quem espera a certeza chegar geralmente entra depois de todo mundo, na mesma disputa de sempre. A saída nêo é adivinhar o futuro sozinho: é entrar com o que você já sabe da profissêo que te interessa, se juntar com quem entende de tecnologia e IA, e construir junto uma versêo mais moderna dela — sem precisar virar programador. O benefício é começar a trabalhar de um jeito mais rápido e mais competitivo desde o primeiro dia, em vez de correr atrás depois. Pra dar esse primeiro passo com acompanhamento, o ARCKHÉ AI tem o Prof2030, formaçêo pensada pro profissional do futuro.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você tem medo de escolher uma profissêo e ela sumir antes de começar.
 RETENÇêO (miolo): entra com o que já sabe, junta com quem entende de tecnologia, constrói versêo moderna da profissêo
 PROVA: quem espera certeza entra depois, na mesma disputa de sempre
 ENGAJAMENTO: começar mais rápido e competitivo desde o primeiro dia
-CTA (fecho): Prof2030, no inema.club.
+CTA (fecho): Prof2030, no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "medo de escolher uma profissêo" [gatilho]
@@ -47,8 +47,8 @@ headline: MAIS RÁPIDO | MAIS COMPETITIVO DESDE O DIA 1
 hook: a largada {adiantada}
 Fresh footprints on untouched sand at sunrise, no other tracks visible, wide shot
 
-IMAGEM 8 — "o inema.club tem o Prof2030" [CTA]
-headline: PROF2030 | NO INEMA.CLUB
+IMAGEM 8 — "o ARCKHÉ AI tem o Prof2030" [CTA]
+headline: PROF2030 | NO ARCKHÉ AI
 hook: o primeiro passo está {aqui}
 A signpost with a single arrow on a quiet forward path, warm light, no readable text
 

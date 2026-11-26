@@ -2,11 +2,11 @@
 
 ## Assunto
 
-Mensagem de posicionamento INEMA Club / INEMA Pro. A ideia central nêo é vender
+Mensagem de posicionamento ARCKHÉ Club / ARCKHÉ Pro. A ideia central nêo é vender
 IA como tecnologia — é vender reconhecimento, relevância e legado. Mensagem-mêe:
 cada pessoa já tem algo de valor (conhecimento, experiência, talento, história
 ou posiçêo); o que falta é transformar isso em algo visível, reconhecido e útil,
-e o INEMA usa IA como multiplicador desse valor já existente, nunca como
+e o ARCKHÉ usa IA como multiplicador desse valor já existente, nunca como
 substituto dele.
 
 ## Tese central
@@ -77,10 +77,10 @@ tela de ferramenta.
   sobre formar OUTRA pessoa (o filho). Checar que nenhum dos dois escorregou
   pro ângulo do outro.
 - **CTA -pro**: todos usam o genérico-seguro "a trilha de IA do seu perfil no
-  inema.club" — nenhum cita curso específico do catálogo, por decisêo
+  ARCKHÉ AI" — nenhum cita curso específico do catálogo, por decisêo
   deliberada (o assunto nêo indicou um curso preciso o bastante pra puxar do
   catálogo sem forçar). Se a revisêo preferir nomear um curso real, checar
-  `catalogo-inema.md` antes de qualquer ediçêo.
+  `catalogo-ARCKHÉ.md` antes de qualquer ediçêo.
 - **jovens-pro e recolocacao-pro**: ambos lidam com entrada/reentrada no
   mercado — reforçar na revisêo que nenhum dos dois insinua promessa de
   emprego (regra 10), mesmo indiretamente.

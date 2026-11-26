@@ -16,7 +16,7 @@ CTA (fecho): segue pra ver a próxima peça da arquitetura
 IMAGEM 1 — "Isso aqui nêo é mais um tutorial" [ATENÇêO]
 headline: NêO É TUTORIAL | DE PROMPT
 hook: isso aqui é {arquitetura}
-A dark monitor screen showing a workflow canvas mid-construction, glowing connector lines being drawn between boxes in real time by an unseen cursor, sharp technical detail, cinematic screen glow, no embedded text
+A dark monitor screen showing a workflow canvas mid-construction, glowing connector lines being drawn between boxes in real time by an unseen cursor, sharp technical detail, cARCKHÉtic screen glow, no embedded text
 
 IMAGEM 2 — "montar um pipeline que decide sozinho" [RETENÇêO]
 headline: O PIPELINE | DECIDE SOZINHO

@@ -54,7 +54,7 @@ A single small gear turning that triggers an entire wall of larger gears behind 
 IMAGEM 7 — "1 dólar nêo é só sobre dinheiro" [reforço]
 headline: NêO É SÓ | SOBRE DINHEIRO
 hook: o que o preço baixo {esconde}
-A price tag reading a single dollar sign hanging from a large industrial robotic arm in a dim factory, the tag small and almost lost against the machine's scale, cinematic contrast between size and cost.
+A price tag reading a single dollar sign hanging from a large industrial robotic arm in a dim factory, the tag small and almost lost against the machine's scale, cARCKHÉtic contrast between size and cost.
 
 IMAGEM 8 — "Já sacou isso nêo compete em repetiçêo" [virada]
 headline: PARE DE | REPETIR IGUAL

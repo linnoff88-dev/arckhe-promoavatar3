@@ -34,7 +34,7 @@ A dense wall of small handwritten numbered instructions on a torn notepad page, 
 IMAGEM 2 — "Tirei skill por skill" [RETENÇêO/corte]
 headline: CORTEI | UMA POR UMA
 hook: sobrou o que a experiência nêo precisa {repetir}
-Close-up of a hand removing sticky notes one by one from a cluttered corkboard, notes falling to the floor, warm desk lamp light, cinematic shallow focus, photographic realism
+Close-up of a hand removing sticky notes one by one from a cluttered corkboard, notes falling to the floor, warm desk lamp light, cARCKHÉtic shallow focus, photographic realism
 
 IMAGEM 3 — "Fiquei com sete linhas" [RETENÇêO/resultado]
 headline: 7 LINHAS | MELHOR RESULTADO
@@ -49,7 +49,7 @@ Split composition: on one side a nervous junior intern reading a long checklist,
 IMAGEM 5 — "Responde 1 ou 2" [ENGAJAMENTO]
 headline: 1 OU 2 | QUAL É VOCÊ
 hook: a resposta revela o tamanho do seu {controle}
-Two empty chairs facing each other under a single spotlight in a dark room, symbolic of a binary choice, moody cinematic lighting, photographic realism
+Two empty chairs facing each other under a single spotlight in a dark room, symbolic of a binary choice, moody cARCKHÉtic lighting, photographic realism
 
 IMAGEM 6 — "Menos instruçêo, mais intençêo" [CTA/fecho]
 headline: MENOS INSTRUÇêO | MAIS INTENÇêO

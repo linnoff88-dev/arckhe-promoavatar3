@@ -31,12 +31,12 @@ CTA (fecho): comenta USAR ou GERENCIAR
 IMAGEM 1 — "seu filho vai competir com quem sabe gerenciar IA" [medo de ficar para trás]
 headline: USAR IA | OU GERENCIAR IA
 hook: seu filho vai precisar da {segunda}
-An empty chair at a modern meeting table between two occupied chairs, warm dim office light, cinematic wide shot, no embedded text
+An empty chair at a modern meeting table between two occupied chairs, warm dim office light, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 2 — "imagina seu filho daqui a dez anos" [identificaçêo]
 headline: DAQUI A DEZ ANOS
 hook: a {reuniêo} já nêo é só de gente
-A young adult sitting at a long table surrounded by empty chairs with soft glowing laptop screens, cinematic office scene
+A young adult sitting at a long table surrounded by empty chairs with soft glowing laptop screens, cARCKHÉtic office scene
 
 IMAGEM 3 — "quem só usa vai travar" [medo de ficar para trás]
 headline: QUEM SÓ USA | TRAVA
@@ -46,7 +46,7 @@ A single hand pressing a button on a plain console while a shadow of a much larg
 IMAGEM 4 — "a mesma lógica de contratar funcionário" [orgulho ferido]
 headline: FUNÇêO | ENTRADA | SAÍDA | LIMITE
 hook: a {reuniêo} do futuro pede essa lógica
-A blank job application form on a wooden desk under warm lamp light, cinematic close-up, no embedded text
+A blank job application form on a wooden desk under warm lamp light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 5 — "nêo se aprende clicando em botêo" [vergonha de já ter percebido e nêo ter feito nada]
 headline: NêO SE APRENDE | CLICANDO EM BOTêO
@@ -56,12 +56,12 @@ A parent and a teenager looking at a notebook full of handwritten notes together
 IMAGEM 6 — "você prepara seu filho pra usar ou pra gerenciar" [injustiça]
 headline: USAR | OU GERENCIAR?
 hook: escolha hoje muda a {reuniêo} de amanhê
-A fork in a quiet path at dusk, one side lit and one side dim, cinematic wide shot, no embedded text
+A fork in a quiet path at dusk, one side lit and one side dim, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 7 — "comenta USAR ou GERENCIAR" [pertencimento]
 headline: COMENTA | USAR OU GERENCIAR
 hook: descubra o lado da {reuniêo} que você escolheu
-A hand hovering between two glowing labeled paths on a table, warm spotlight, cinematic composition, no embedded text
+A hand hovering between two glowing labeled paths on a table, warm spotlight, cARCKHÉtic composition, no embedded text
 
 ## ESTRUTURA
 Gancho de comparaçêo provocativa (usar x gerenciar IA) projetada no futuro do filho, prova pela lógica de contrataçêo de funcionário, fecha em escolha binária de comentário sem repetir o gancho.

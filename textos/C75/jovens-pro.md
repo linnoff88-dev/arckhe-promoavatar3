@@ -28,7 +28,7 @@ Close-up of a young person's hands hesitating over a notebook, undecided posture
 IMAGEM 2 — "aprende assistindo vídeo" [mecanismo]
 headline: ELE APRENDE | SÓ DE OBSERVAR
 hook: o mesmo vídeo que você assiste, ele {aprende}
-Wide shot of video thumbnails of household chores reflected in a robotic sensor, cool cinematic tones, photorealistic, 9:16
+Wide shot of video thumbnails of household chores reflected in a robotic sensor, cool cARCKHÉtic tones, photorealistic, 9:16
 
 IMAGEM 3 — "a mêo carrega peso" [força]
 headline: CARREGA PESO | SEM ESFORÇO

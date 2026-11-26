@@ -28,7 +28,7 @@ CTA (fecho): "Responde 1 ou 2 aí embaixo agora."
 IMAGEM 1 — "A casa nêo descansa quando" [alívio negado]
 headline: A CASA NêO DESCANSA | QUANDO VOCÊ CHEGA
 hook: a {segunda jornada} começa na porta
-prompt: A woman in work clothes stands just inside a doorway at dusk, one hand still on the door handle, the other arm already reaching for a pile of laundry and dishes visible in the hallway behind her, her face caught mid-exhale between two demands, warm interior light meeting cold blue evening light through the open door, cinematic realism, no text in scene
+prompt: A woman in work clothes stands just inside a doorway at dusk, one hand still on the door handle, the other arm already reaching for a pile of laundry and dishes visible in the hallway behind her, her face caught mid-exhale between two demands, warm interior light meeting cold blue evening light through the open door, cARCKHÉtic realism, no text in scene
 
 IMAGEM 2 — "Trabalho o dia todo, chega" [exaustêo]
 headline: DUAS JORNADAS | UM SÓ CORPO

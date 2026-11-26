@@ -20,7 +20,7 @@ Close-up of a young person's face mid-thought, one eyebrow raised, questioning e
 IMAGEM 2 — "A maioria pensa que é pra passar"
 headline: PASSAR NO PROCESSO | NêO BASTA
 hook: e se o {processo} nem existir mais?
-Empty waiting room with rows of chairs, one door left ajar showing darkness beyond, cool tones, cinematic, photorealistic
+Empty waiting room with rows of chairs, one door left ajar showing darkness beyond, cool tones, cARCKHÉtic, photorealistic
 
 IMAGEM 3 — "Presta atençêo nessa diferença"
 headline: DIPLOMA | OU PORTFÓLIO?

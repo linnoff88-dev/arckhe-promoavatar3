@@ -15,7 +15,7 @@ CTA: "Comenta 1 ou 2 agora"
 IMAGEM 1 — "Seu colega mais novo nêo é"
 headline: NêO É O PROMPT | QUE ESTÁ TE ATRASANDO
 hook: o {sistema} em volta da IA importa mais que a frase
-Split composition: left side a single glowing text input box floating alone in dark empty space, isolated and small; right side the same size text box now surrounded by orbiting solid geometric blocks labeled only by shape (no text), connected by thin light lines, dense and structured, dramatic side lighting, cinematic contrast between emptiness and structure
+Split composition: left side a single glowing text input box floating alone in dark empty space, isolated and small; right side the same size text box now surrounded by orbiting solid geometric blocks labeled only by shape (no text), connected by thin light lines, dense and structured, dramatic side lighting, cARCKHÉtic contrast between emptiness and structure
 
 IMAGEM 2 — "Ele parou de decorar frase"
 headline: PAROU DE | DECORAR FRASE
@@ -55,7 +55,7 @@ A sturdy stone bridge standing firm while flood water rushes beneath it, dramati
 IMAGEM 9 — "Comenta 1 ou 2 agora"
 headline: VOCÊ É | 1 OU 2?
 hook: sua resposta revela se você já mudou de {hábito}
-Two identical wooden doors side by side in a dim corridor, one door slightly ajar with warm light spilling out, the other closed and dark, symmetrical composition, cinematic lighting
+Two identical wooden doors side by side in a dim corridor, one door slightly ajar with warm light spilling out, the other closed and dark, symmetrical composition, cARCKHÉtic lighting
 
 ### ESTRUTURA
 Usa afirmaçêo provocativa porque o público profissional reage bem a confronto direto sobre "ficar pra trás" sem soar didático demais. A emoçêo trabalhada é medo de obsolescência mesclado com orgulho ferido (o colega mais novo). A prova visual do prompt sozinho vs. cercado de peças dá o "clique" sem precisar explicar. Auto-classificaçêo funciona bem aqui porque obriga a pessoa a se posicionar publicamente, o que gera mais comentário que pergunta aberta.

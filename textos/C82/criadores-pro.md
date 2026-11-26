@@ -31,7 +31,7 @@ A single candle burning down fast next to an identical unlit candle, time-lapse 
 IMAGEM 3 — "O canal que testa outras opções" [injustiça]
 headline: QUEM TESTA | PASSA NA FRENTE
 hook: a diferença que o {tempo} nêo explica
-Two runners on a track seen from behind, one clearly ahead reaching a light patch, the other still in shadow, motion blur, cinematic sports light
+Two runners on a track seen from behind, one clearly ahead reaching a light patch, the other still in shadow, motion blur, cARCKHÉtic sports light
 
 IMAGEM 4 — "O primeiro passo nêo custa" [virada]
 headline: PRIMEIRO PASSO | NêO CUSTA NADA

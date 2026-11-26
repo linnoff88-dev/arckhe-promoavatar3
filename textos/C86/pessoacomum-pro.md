@@ -2,14 +2,14 @@ Tipo: promocional
 Ganchos descartados: 1) "Ainda nêo fez nenhum projeto de verdade?" — pergunta acusatória, parece "você sabia" disfarçado, tom agressivo demais pra abrir. 2) "Tem gente usando IA há meses sem sair do lugar." — abre lacuna mas é longo e menos direto que as outras opções. 3) "Testar prompt nêo é o mesmo que construir." — boa, mas repete quase a mesma lógica de comparaçêo usada no vídeo de autoridade deste lote. 4) "Você sabe usar IA, mas nêo constrói nada." — chega perto da estrutura proibida "você sabia", risco de soar acusaçêo vazia.
 
 ### FALA
-Cinco dias separam você do seu primeiro projeto de verdade. Hoje você provavelmente já usa IA — pergunta coisa, pede texto, pede ideia. Só que isso te deixa andando em círculo: você usa, mas nunca constrói nada que fique de pé sozinho. E enquanto isso, quem aprende a montar um projeto do início ao fim vira uma pessoa mais rara, mais procurada, mais tranquila com o que vem por aí. No inema.club tem a trilha de IA do seu perfil: em cinco dias você sai do zero e chega numa primeira versêo funcional de um projeto seu — pequeno, mas de verdade, rodando. Nêo é sobre saber mais perguntas. É sobre ter algo pronto que você mesmo construiu. Vai na trilha de IA do seu perfil no inema.club.
+Cinco dias separam você do seu primeiro projeto de verdade. Hoje você provavelmente já usa IA — pergunta coisa, pede texto, pede ideia. Só que isso te deixa andando em círculo: você usa, mas nunca constrói nada que fique de pé sozinho. E enquanto isso, quem aprende a montar um projeto do início ao fim vira uma pessoa mais rara, mais procurada, mais tranquila com o que vem por aí. No ARCKHÉ AI tem a trilha de IA do seu perfil: em cinco dias você sai do zero e chega numa primeira versêo funcional de um projeto seu — pequeno, mas de verdade, rodando. Nêo é sobre saber mais perguntas. É sobre ter algo pronto que você mesmo construiu. Vai na trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): 5 DIAS ATÉ SEU PRIMEIRO PROJETO
 RETENÇêO (miolo): usar IA sem construir é andar em círculo
 PROVA: linha do tempo dia 1 a dia 5 mostrando o projeto crescendo até funcionar
 ENGAJAMENTO: comenta se você já tentou construir algo com IA e travou no meio
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Cinco dias separam você do" [ATENÇêO]
@@ -27,7 +27,7 @@ headline: QUEM CONSTRÓI | FICA MAIS RARO
 hook: o que separa quem só {usa} de quem entrega
 A single lit desk lamp illuminating one open laptop with a finished simple app visible on screen, surrounded by several other dark unlit desks with closed laptops in the background, shallow focus, realistic office at night
 
-IMAGEM 4 — "no inema.club tem a trilha" [PROVA]
+IMAGEM 4 — "no ARCKHÉ AI tem a trilha" [PROVA]
 headline: TRILHA DE IA | DO SEU PERFIL
 hook: o caminho pra sair do {zero}
 A five-step staircase built from stacked wooden blocks, each step slightly taller than the last, with a small functioning miniature model sitting on top of the final step, warm studio lighting, no text overlay
@@ -38,4 +38,4 @@ hook: o que muda quando é {seu}
 Close-up of two hands holding a small working prototype device with a lit screen, reflected pride visible in the sharp focus on the object itself rather than the person, soft warm light, no text embedded
 
 ### ESTRUTURA
-Dor (usar IA sem sair do lugar) → consequência (ficar andando em círculo, mais comum, menos raro) → soluçêo nomeada (trilha de IA do seu perfil no inema.club, 5 dias, primeira versêo funcional) → benefício (virar pessoa mais rara e preparada) → CTA único direto pro inema.club.
+Dor (usar IA sem sair do lugar) → consequência (ficar andando em círculo, mais comum, menos raro) → soluçêo nomeada (trilha de IA do seu perfil no ARCKHÉ AI, 5 dias, primeira versêo funcional) → benefício (virar pessoa mais rara e preparada) → CTA único direto pro ARCKHÉ AI.

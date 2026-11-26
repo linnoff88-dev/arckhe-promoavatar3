@@ -15,7 +15,7 @@ CTA: comenta o número agora
 IMAGEM 1 — "diferença que muda tudo entre" [injustiça]
 headline: USAR IA | NêO É GERENCIAR IA
 hook: a maioria confunde {perguntar} com {delegar}
-A single scale balance on a dark wooden table, one side empty and one side holding a small folded note, dramatic side lighting, cinematic realism, no text overlay
+A single scale balance on a dark wooden table, one side empty and one side holding a small folded note, dramatic side lighting, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "Usar é perguntar como fazer"
 headline: PERGUNTAR | E EXECUTAR VOCÊ MESMO
@@ -35,7 +35,7 @@ Two index cards side by side on a desk, one labeled with a small checkmark drawi
 IMAGEM 5 — "ferramentas — o que ela pode usar"
 headline: FERRAMENTA CERTA | TRABALHO CERTO
 hook: dar a {ferramenta} errada trava o resultado
-A small toolbox open on a wooden bench with a few tools neatly arranged, warm workshop light, shallow depth of field, cinematic
+A small toolbox open on a wooden bench with a few tools neatly arranged, warm workshop light, shallow depth of field, cARCKHÉtic
 
 IMAGEM 6 — "limites — o que ela nêo pode tocar"
 headline: LIMITE CLARO | CONFIANÇA MAIOR

@@ -37,7 +37,7 @@ Close-up of a printed job posting taped to a corkscrew board, a fresh sticky not
 IMAGEM 3 — "Nêo é você que ficou" [gatilho RETENÇêO]
 headline: NêO É VOCÊ | É A VELOCIDADE
 hook: a {corrida} mudou de marcha
-A wristwatch lying on a table with its hands frozen while, in the same frame slightly blurred by long exposure, a second watch beside it shows motion-blurred spinning hands — same table, same light, two completely different speeds. Cinematic, shallow depth of field.
+A wristwatch lying on a table with its hands frozen while, in the same frame slightly blurred by long exposure, a second watch beside it shows motion-blurred spinning hands — same table, same light, two completely different speeds. CARCKHÉtic, shallow depth of field.
 
 IMAGEM 4 — "Pensa nos cavalos. Um dia" [gatilho PROVA]
 headline: O CAVALO CARREGAVA A CIDADE | ATÉ SUMIR EM 20 ANOS

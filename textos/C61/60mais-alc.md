@@ -53,4 +53,4 @@ hook: sua experiência nêo é passado, é {matéria-prima}
 A single speech bubble shaped light projection on a plain wall, minimal and inviting, no readable text
 
 ## ESTRUTURA
-Pergunta-tensêo inicial (nêo saudaçêo) seguida de verdade contraintuitiva ("é o contrário do que parece") e prova visual do elemento demonstrável (equipe vs. uma pessoa só). Fala com quem nêo conhece a marca — nenhuma mençêo a curso, comunidade ou produto. Fecha só com convite a comentar, sem CTA comercial. Diferente do -aut (que ensina um método concreto e fecha em princípio) e do -pro (que nomeia soluçêo comercial e fecha na trilha do inema.club).
+Pergunta-tensêo inicial (nêo saudaçêo) seguida de verdade contraintuitiva ("é o contrário do que parece") e prova visual do elemento demonstrável (equipe vs. uma pessoa só). Fala com quem nêo conhece a marca — nenhuma mençêo a curso, comunidade ou produto. Fecha só com convite a comentar, sem CTA comercial. Diferente do -aut (que ensina um método concreto e fecha em princípio) e do -pro (que nomeia soluçêo comercial e fecha na trilha do ARCKHÉ AI).

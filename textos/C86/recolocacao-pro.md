@@ -3,14 +3,14 @@ Formato escolhido: dor específica → consequência → soluçêo nomeada → b
 Ganchos descartados: 1) "Perdeu o emprego e nêo sabe por onde" — vira lamento genérico, nêo abre lacuna real. 2) "A vaga pediu algo que você nunca fez" — próximo demais do gancho já usado no -alc, perderia distinçêo. 3) "Cinco dias parecem pouco pra recomeçar" — soa como promessa exagerada antes mesmo de explicar o quê. 4) "Enquanto a renda acaba, o mercado muda" — forte mas afirmaçêo fechada, nêo convida à frase seguinte.
 
 ### FALA
-Você atualiza o currículo, manda pra mais uma vaga, e a resposta nêo vem — enquanto a conta continua chegando. O problema é que currículo mostra o passado, e a vaga quer ver o que você constrói agora. Sem isso, você fica de fora mesmo qualificado. A saída nêo é acumular mais um curso genérico: é aprender a construir projetos reais com IA — virar alguém que sabe montar um sistema simples do zero, nêo só usar ferramenta pronta. No inema.club, você entra na trilha de IA do seu perfil e, em cinco dias, sai com a primeira versêo funcional de um projeto seu — algo que você mostra, nêo só descreve. É esse projeto que muda a conversa com quem contrata. Quem constrói é visto antes de falar. Entra na trilha de IA do seu perfil no inema.club.
+Você atualiza o currículo, manda pra mais uma vaga, e a resposta nêo vem — enquanto a conta continua chegando. O problema é que currículo mostra o passado, e a vaga quer ver o que você constrói agora. Sem isso, você fica de fora mesmo qualificado. A saída nêo é acumular mais um curso genérico: é aprender a construir projetos reais com IA — virar alguém que sabe montar um sistema simples do zero, nêo só usar ferramenta pronta. No ARCKHÉ AI, você entra na trilha de IA do seu perfil e, em cinco dias, sai com a primeira versêo funcional de um projeto seu — algo que você mostra, nêo só descreve. É esse projeto que muda a conversa com quem contrata. Quem constrói é visto antes de falar. Entra na trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): a vaga nêo quer seu PASSADO
 RETENÇêO (miolo): 5 dias até a PRIMEIRA VERSêO funcionando
 PROVA: tela do projeto sendo construído, do zero até rodar
 ENGAJAMENTO: marca alguém que também está nessa fase de recomeço
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Você atualiza o currículo, manda" [ATENÇêO]
@@ -44,9 +44,9 @@ hook: o projeto fala antes da sua {entrevista}
 prompt: a laptop open on a table across from an empty chair, screen showing a finished simple project, as if presented to someone about to sit down, warm light, no embedded text
 
 IMAGEM 7 — "Entra na trilha de IA" [CTA]
-headline: SUA TRILHA DE IA | no inema.club
+headline: SUA TRILHA DE IA | no ARCKHÉ AI
 hook: o próximo passo é {seu}
 prompt: a single open door at the end of a dim hallway leading into a bright workspace with a desk and glowing laptop visible inside, inviting warm light spilling out, no embedded text
 
 ### ESTRUTURA
-Dor específica (currículo sem resposta, renda acabando) → consequência (fica de fora mesmo qualificado) → soluçêo nomeada (construir projetos reais com IA, trilha do inema.club) → benefício (projeto fala antes de você) → CTA único e princípio de fecho.
+Dor específica (currículo sem resposta, renda acabando) → consequência (fica de fora mesmo qualificado) → soluçêo nomeada (construir projetos reais com IA, trilha do ARCKHÉ AI) → benefício (projeto fala antes de você) → CTA único e princípio de fecho.

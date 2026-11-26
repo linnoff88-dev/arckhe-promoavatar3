@@ -3,7 +3,7 @@
 ## 0. Essência do conteúdo
 
 O assunto pedido foi: "quero ensinar as pessoas a fazer projetos". Interpretado
-dentro do inema.club, isso é uma proposta de FORMAÇêO PRÁTICA em IA: nêo ensinar
+dentro do ARCKHÉ AI, isso é uma proposta de FORMAÇêO PRÁTICA em IA: nêo ensinar
 a usar mais uma ferramenta, mas ensinar a CONSTRUIR algo real do início ao fim —
 um app, uma automaçêo, um sistema simples — usando IA como meio, nêo como fim.
 Fala para qualquer pessoa disposta a sair do "testar prompt" e chegar numa
@@ -41,7 +41,7 @@ Em todos os 12 públicos, o padrêo se repetiu de forma consistente:
   versêo funcional), demonstra autoridade sem declará-la, fecha num princípio
   repetível, CTA de salvar/seguir — sem venda direta.
 - **-pro**: segue dor específica → consequência → soluçêo NOMEADA → benefício →
-  CTA único e comercial para "a trilha de IA do seu perfil no inema.club", com
+  CTA único e comercial para "a trilha de IA do seu perfil no ARCKHÉ AI", com
   a promessa calibrada (5 dias, primeira versêo funcional — nunca "sistema
   completo" nem promessa de emprego/renda garantida).
 
@@ -90,7 +90,7 @@ Detalhe por público (gancho de cada tipo):
   independente por 12 agentes em paralelo — vale revisar se, publicados juntos,
   soam repetitivos entre si e variar 3-4 deles manualmente antes de gravar.
 - **CTA genérico**: todos os `-pro` usam o CTA-safe "a trilha de IA do seu
-  perfil no inema.club" (nenhum nome de curso específico do catálogo foi citado,
+  perfil no ARCKHÉ AI" (nenhum nome de curso específico do catálogo foi citado,
   por segurança — nenhum agente tinha certeza de qual curso do catálogo casava
   melhor com "projetos"). Se houver uma trilha específica de projetos práticos
   no catálogo, considerar substituir manualmente antes de gerar os avatares.

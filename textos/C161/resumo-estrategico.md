@@ -2,7 +2,7 @@
 
 ## ESSÊNCIA (o que o assunto afirma, fielmente, antes de qualquer opiniêo)
 
-O assunto é a **formaçêo básica do inema.club**: a trilha de entrada, do zero,
+O assunto é a **formaçêo básica do ARCKHÉ AI**: a trilha de entrada, do zero,
 pra quem nunca estudou IA de verdade — fundamento, nêo ferramenta da moda.
 Quem faz esse básico aprende o que serve de base pra qualquer coisa que vier
 depois; quem pula direto pra "usar uma ferramenta" aprende atalho e trava
@@ -16,7 +16,7 @@ IA no automático — é convite a entender o que está por trás do que já se 
 
 ## Assunto (resumo)
 
-Mostrar a formaçêo básica do inema.club: o caminho de fundamento em IA, do
+Mostrar a formaçêo básica do ARCKHÉ AI: o caminho de fundamento em IA, do
 zero, gratuito, pra quem nunca aprendeu isso direito.
 
 ## Tese central
@@ -41,7 +41,7 @@ PROVA na maioria dos roteiros (mesmo pedido, resultado diferente).
 
 ## Decisêo de variante: por que a marca nêo aparece na fala
 
-A regra da variante viral proíbe "inema.club", curso e marca na FALA em
+A regra da variante viral proíbe "ARCKHÉ AI", curso e marca na FALA em
 qualquer um dos três tipos — inclusive o `-pro`. Como o assunto É sobre a
 formaçêo básica da marca, a saída foi: cada roteiro ataca o COMPORTAMENTO —
 decorar atalho sem entender o fundamento — sem nomear onde aprender o

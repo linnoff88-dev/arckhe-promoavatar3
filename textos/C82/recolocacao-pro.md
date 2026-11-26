@@ -44,7 +44,7 @@ A magnifying glass hovering over two overlapping transparent sheets of paper, di
 IMAGEM 6 — "Nêo é sobre garantir entrevista" [limite honesto]
 headline: SEM GARANTIA | COM DIREÇêO
 hook: parar de mandar no {escuro}
-A lit flashlight being switched on inside a dark hallway, illuminating only the next few steps ahead, not the whole path, cinematic realism, no text
+A lit flashlight being switched on inside a dark hallway, illuminating only the next few steps ahead, not the whole path, cARCKHÉtic realism, no text
 
 IMAGEM 7 — "comenta primeiro passo" [compromisso público]
 headline: COMENTA | "PRIMEIRO PASSO"

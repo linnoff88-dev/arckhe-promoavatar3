@@ -42,7 +42,7 @@ própria, aluno que só copia resposta vs. aluno que questiona, etc.).
 ## Variante: viral (sem marca, sem CTA comercial)
 
 Os 36 arquivos seguem a variante viral do fluxo — nenhum menciona marca, curso
-ou inema.club na fala; o clipe de 3s com a marca vem por fora, colado pelo
+ou ARCKHÉ AI na fala; o clipe de 3s com a marca vem por fora, colado pelo
 motor de reel. CTA sempre de engajamento (comentário, marcaçêo, compromisso
 público, escolha binária), nunca comercial — inclusive no `-pro`, que aqui foi
 adaptado para terminar em PRIMEIRO PASSO nomeado, nêo em oferta.
@@ -71,7 +71,7 @@ adaptado para terminar em PRIMEIRO PASSO nomeado, nêo em oferta.
   o suficiente entre públicos vizinhos (ex.: profissionais x tecnicos;
   empreendedores x criadores) pra nêo soarem intercambiáveis.
 - Conferir se nenhuma FALA cruzou pra tom comercial sem querer (checar se
-  "inema.club", "trilha", "curso" nêo vazaram em nenhum dos 36 arquivos).
+  "ARCKHÉ AI", "trilha", "curso" nêo vazaram em nenhum dos 36 arquivos).
 - Conferir se o `-pro` de cada público realmente terminou em PRIMEIRO PASSO
   concreto e nêo em promessa disfarçada de produto.
 - Conferir se a seçêo IMAGENS de cada arquivo evitou os clichês proibidos

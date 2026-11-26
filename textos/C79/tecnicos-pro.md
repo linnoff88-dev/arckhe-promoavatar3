@@ -22,19 +22,19 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Você já é o mais rápido" [ATENÇêO]
 headline: O MAIS RÁPIDO | A APRENDER
 hook: mesmo assim, você sente que pode ser {trocado}
-Close-up of a technical resume printout on a desk with a red circle drawn around one line, dim office lighting, cinematic tension, no legible words visible
+Close-up of a technical resume printout on a desk with a red circle drawn around one line, dim office lighting, cARCKHÉtic tension, no legible words visible
 
 IMAGEM 2 — "Isso acontece porque velocidade" [RETENÇêO]
 headline: TESTAR RÁPIDO | NêO É VALER MAIS
 hook: o próximo modelo testa têo rápido quanto {você}
-Two identical glowing terminal windows side by side, one labeled with a human silhouette icon, one with a simple machine icon, cool symmetrical lighting, cinematic minimal render, no legible text
+Two identical glowing terminal windows side by side, one labeled with a human silhouette icon, one with a simple machine icon, cool symmetrical lighting, cARCKHÉtic minimal render, no legible text
 
 IMAGEM 3 — "O primeiro passo nêo é aprender" [PROVA]
 headline: 1 TAREFA | VIRA 1 AGENTE
 hook: escolha algo que só você sabe fazer {manual}
-Close-up of hands typing code that visually transitions into a simple flowing automated diagram, warm-to-cool color gradient, cinematic macro shot, no legible code or text
+Close-up of hands typing code that visually transitions into a simple flowing automated diagram, warm-to-cool color gradient, cARCKHÉtic macro shot, no legible code or text
 
 IMAGEM 4 — "Isso muda o que você é" [ENGAJAMENTO]
 headline: DE QUEM TESTA | PARA QUEM CONSTRÓI
 hook: comenta qual tarefa você vai {automatizar}
-Technical professional's desk with a whiteboard showing a hand-drawn transition arrow from a scattered sketch to an organized diagram, confident warm lighting, cinematic medium shot, no legible handwriting
+Technical professional's desk with a whiteboard showing a hand-drawn transition arrow from a scattered sketch to an organized diagram, confident warm lighting, cARCKHÉtic medium shot, no legible handwriting

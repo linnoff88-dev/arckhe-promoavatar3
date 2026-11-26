@@ -20,7 +20,7 @@ Extreme close-up of a matte metallic robotic hand gently cradling a single egg o
 IMAGEM 2 — "carrega peso e segura um" [contraste]
 headline: PESO E | FRAGILIDADE
 hook: a mesma {mêo} muda de funçêo em segundos
-Split-composition style single shot: a robotic hand lifting a heavy metal toolbox on one side of the frame transitioning into holding a small delicate object on the other, cinematic gray studio lighting, no text.
+Split-composition style single shot: a robotic hand lifting a heavy metal toolbox on one side of the frame transitioning into holding a small delicate object on the other, cARCKHÉtic gray studio lighting, no text.
 
 IMAGEM 3 — "Nêo é força, é sensor" [correçêo de crença]
 headline: NêO É FORÇA | É SENSOR
@@ -40,7 +40,7 @@ Wide industrial shot of several identical robotic figures standing in a row insi
 IMAGEM 6 — "É um sistema aprendendo em" [virada]
 headline: NêO É UM ROBÔ | É UMA REDE
 hook: o {sistema} cresce em cada casa
-Aerial-style illustration of many small houses at dusk, each with a faint warm light on, suggesting a distributed network without any visible technology icons, soft cinematic tone, no text.
+Aerial-style illustration of many small houses at dusk, each with a faint warm light on, suggesting a distributed network without any visible technology icons, soft cARCKHÉtic tone, no text.
 
 IMAGEM 7 — "o que você ainda vai" [pergunta incômoda]
 headline: O QUE SOBRA | PRA VOCÊ

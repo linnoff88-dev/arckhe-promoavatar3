@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você passou anos construindo um conhecimento que hoje corre o risco de virar peso morto, só porque ninguém te mostrou como usar IA em cima dele. A consequência é séria: enquanto você hesita achando que precisa "aprender tecnologia do zero", gente com metade da sua experiência está usando IA pra atender mais gente, organizar mais rápido e cobrar melhor por menos esforço. Isso nêo é falta de capacidade sua — é que ninguém te explicou que a IA nêo troca o que você sabe, ela multiplica. Por isso a trilha de IA do seu perfil no inema.club existe: você entra com a experiência que já tem, e sai sabendo aplicar IA pra fazer sozinho o que antes precisava de equipe — atendimento, conteúdo, dados, proposta, tudo com o Nei e a Tiza acompanhando o caminho. O resultado é o mesmo conhecimento que você já tinha, agora rendendo mais, com menos esforço repetitivo. Sua experiência vale mais quando é multiplicada pela IA — comece pela trilha de IA do seu perfil no inema.club.
+Você passou anos construindo um conhecimento que hoje corre o risco de virar peso morto, só porque ninguém te mostrou como usar IA em cima dele. A consequência é séria: enquanto você hesita achando que precisa "aprender tecnologia do zero", gente com metade da sua experiência está usando IA pra atender mais gente, organizar mais rápido e cobrar melhor por menos esforço. Isso nêo é falta de capacidade sua — é que ninguém te explicou que a IA nêo troca o que você sabe, ela multiplica. Por isso a trilha de IA do seu perfil no ARCKHÉ AI existe: você entra com a experiência que já tem, e sai sabendo aplicar IA pra fazer sozinho o que antes precisava de equipe — atendimento, conteúdo, dados, proposta, tudo com o Nei e a Tiza acompanhando o caminho. O resultado é o mesmo conhecimento que você já tinha, agora rendendo mais, com menos esforço repetitivo. Sua experiência vale mais quando é multiplicada pela IA — comece pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Anos de conhecimento correndo o risco de virar peso morto.
 RETENÇêO (miolo): enquanto você hesita, gente com metade da sua experiência já usa IA e cobra melhor
 PROVA: tela dividida, uma pessoa só operando atendimento, conteúdo, dados e proposta — o que antes era trabalho de equipe
 ENGAJAMENTO: o mesmo conhecimento que você já tinha, agora rendendo mais
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "anos construindo um conhecimento" [gatilho]
@@ -52,10 +52,10 @@ headline: MESMO CONHECIMENTO | RENDENDO MAIS
 hook: menos esforço, {mais resultado}
 A warm sunlit desk with a single open notebook and calm empty space around it, spacious and inviting
 
-IMAGEM 9 — "a trilha de IA do seu perfil no inema.club" [CTA]
+IMAGEM 9 — "a trilha de IA do seu perfil no ARCKHÉ AI" [CTA]
 headline: SUA EXPERIÊNCIA VALE MAIS | MULTIPLICADA PELA IA
-hook: comece pela trilha do seu perfil em {inema.club}
+hook: comece pela trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet sunlit path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor (conhecimento virando peso morto) → consequência (concorrência com metade da experiência já usando IA) → soluçêo nomeada (trilha de IA do seu perfil no inema.club) → benefício (mesmo conhecimento rendendo mais) → CTA único e comercial, com prova social (Nei e Tiza). Diferente do -alc, que nêo vende nada e fecha em pergunta, e do -aut, que ensina um princípio sem citar produto.
+Dor (conhecimento virando peso morto) → consequência (concorrência com metade da experiência já usando IA) → soluçêo nomeada (trilha de IA do seu perfil no ARCKHÉ AI) → benefício (mesmo conhecimento rendendo mais) → CTA único e comercial, com prova social (Nei e Tiza). Diferente do -alc, que nêo vende nada e fecha em pergunta, e do -aut, que ensina um princípio sem citar produto.

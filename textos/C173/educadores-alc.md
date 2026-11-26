@@ -32,42 +32,42 @@ CTA (fecho): comenta AULA ou SOLTA agora
 IMAGEM 1 — "o aluno já usa IA melhor que muitos professores" [vergonha]
 headline: O ALUNO | JÁ TE PASSOU
 hook: sem {funçêo}, quem manda é quem pergunta melhor
-A messy stack of graded papers on a desk at night lit only by a desk lamp, beside an empty chair, cinematic photo, no embedded text
+A messy stack of graded papers on a desk at night lit only by a desk lamp, beside an empty chair, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "corrige prova até de madrugada" [exaustêo reconhecida]
 headline: NOITE DE PROVA | SEM FIM
 hook: a {funçêo} certa devolve a sua noite
-A tired hand holding a pen over a tall pile of paper exams, warm dim desk light, cinematic close-up
+A tired hand holding a pen over a tall pile of paper exams, warm dim desk light, cARCKHÉtic close-up
 
 IMAGEM 3 — "um estudante pede o resumo pronto em segundos" [injustiça]
 headline: SEGUNDOS | PRA ELE
 hook: a {funçêo} decide quem usa quem
-A teenager's phone screen glowing in a dark classroom, blurred silhouette, cinematic shallow focus, no embedded text
+A teenager's phone screen glowing in a dark classroom, blurred silhouette, cARCKHÉtic shallow focus, no embedded text
 
 IMAGEM 4 — "a diferença é quem sabe dar ordem" [alívio possível]
 headline: NêO É SABER MAIS | É SABER PEDIR
 hook: a {funçêo} muda o comando da sala
-Two hands typing on a keyboard with a small handwritten instruction card propped beside it, soft warm light, cinematic photo
+Two hands typing on a keyboard with a small handwritten instruction card propped beside it, soft warm light, cARCKHÉtic photo
 
 IMAGEM 5 — "você organiza o plano, eu decido o que entra" [orgulho recuperado]
 headline: VOCÊ ORGANIZA | EU DECIDO
 hook: a {funçêo} devolve a autoridade da sala
-A teacher's desk with an open notebook and a small screen showing a draft outline, warm light, cinematic composition, no embedded text
+A teacher's desk with an open notebook and a small screen showing a draft outline, warm light, cARCKHÉtic composition, no embedded text
 
 IMAGEM 6 — "sem funçêo, IA vira atalho e ameaça ao mesmo tempo" [medo de ficar pra trás]
 headline: SEM FUNÇêO | VIRA AMEAÇA
 hook: a {funçêo} separa ferramenta de risco
-An open door between a quiet classroom and a chaotic one, split composition, dim cinematic light, no embedded text
+An open door between a quiet classroom and a chaotic one, split composition, dim cARCKHÉtic light, no embedded text
 
 IMAGEM 7 — "AULA ou SOLTA" [pertencimento]
 headline: AULA OU SOLTA?
 hook: diga sua {funçêo} sem enrolar
-A hand hovering between two glowing labeled buttons on a dark surface, warm spotlight, cinematic shot, no embedded text
+A hand hovering between two glowing labeled buttons on a dark surface, warm spotlight, cARCKHÉtic shot, no embedded text
 
 IMAGEM 8 — "quem manda é quem sabe o que pedir" [fecho repetível]
 headline: QUEM SABE PEDIR | MANDA NA SALA
 hook: a {funçêo} é o novo giz de mestre
-A single steady hand guiding a compass over a map, precise and calm, cinematic macro shot, no embedded text
+A single steady hand guiding a compass over a map, precise and calm, cARCKHÉtic macro shot, no embedded text
 
 ## ESTRUTURA
 Gancho de vergonha reconhecida (aluno usando IA melhor) contrastado com a virada de que o que importa é ter funçêo definida, fecha em escolha binária AULA/SOLTA e frase repetível sobre quem manda na sala.

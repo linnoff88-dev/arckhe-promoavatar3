@@ -20,12 +20,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Você quer autonomia, mas a jornada" [ATENÇêO]
 headline: VOCÊ QUER AUTONOMIA | MAS NêO SOBRA TEMPO
 hook: a jornada dupla nêo deixa nem {pensar}
-A woman juggling a phone call, a child's schoolbag, and a laptop bag at a doorway in the morning, overwhelmed but composed expression, natural morning light, cinematic realism, no readable text
+A woman juggling a phone call, a child's schoolbag, and a laptop bag at a doorway in the morning, overwhelmed but composed expression, natural morning light, cARCKHÉtic realism, no readable text
 
 IMAGEM 2 — "Se você continuar esperando sobrar um" [RETENÇêO]
 headline: ESPERAR O TEMPO SOBRAR | É NêO TER TEMPO NUNCA
 hook: o tempo livre nêo {aparece}, ele é criado
-A still hourglass sitting motionless on a cluttered kitchen table, sand not moving, symbolic stillness, warm domestic lighting, cinematic still life, no readable text
+A still hourglass sitting motionless on a cluttered kitchen table, sand not moving, symbolic stillness, warm domestic lighting, cARCKHÉtic still life, no readable text
 
 IMAGEM 3 — "Quem esperou o carro provar que" [PROVA]
 headline: 2 PESSOAS + 50 AGENTES | VS 10 COMUNS
@@ -35,5 +35,5 @@ Split-frame concept: left side ten women each doing the same repetitive task man
 IMAGEM 4 — "Escreve nos comentários qual tarefa" [ENGAJAMENTO]
 headline: QUAL TAREFA DO SEU DIA | VOCÊ VAI TESTAR?
 hook: escreve nos comentários o seu {compromisso}
-Close-up of a woman's hands writing a short note next to an open laptop at a kitchen table, calm determined expression, soft evening light, cinematic intimacy, no visible readable text
+Close-up of a woman's hands writing a short note next to an open laptop at a kitchen table, calm determined expression, soft evening light, cARCKHÉtic intimacy, no visible readable text
 

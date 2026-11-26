@@ -31,42 +31,42 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "um funcionário invisível" [vergonha de já ter percebido e nêo ter feito nada]
 headline: TEM UM FUNCIONÁRIO | QUE VOCÊ AINDA NêO CONHECE
 hook: ele já trabalha pra você, mas sem {comando}
-An empty chair at a tidy home desk with a soft glowing laptop screen, warm afternoon light through a window, cinematic photo, no embedded text
+An empty chair at a tidy home desk with a soft glowing laptop screen, warm afternoon light through a window, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "nêo é neto mexendo no celular" [identificaçêo]
 headline: NêO É SOBRE | MEXER NO APARELHO
 hook: é sobre dar {comando}, nêo sobre tocar tela
-An older woman's hands resting calmly on a wooden table near a softly lit tablet, warm domestic light, cinematic close-up, no embedded text
+An older woman's hands resting calmly on a wooden table near a softly lit tablet, warm domestic light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 3 — "aprender IA nêo é decorar botêo" [medo de ficar pra trás]
 headline: NêO É DECORAR | BOTêO NENHUM
 hook: é aprender a dar o {comando} certo
-A single glowing button on an otherwise empty wooden desk under warm light, cinematic photo, no embedded text
+A single glowing button on an otherwise empty wooden desk under warm light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 4 — "funçêo, regra e limite" [orgulho ferido]
 headline: FUNÇêO | REGRA | LIMITE
 hook: o mesmo {comando} que você já sabe dar
-An open notebook with a short handwritten list beside a warm reading lamp, cozy home office, cinematic photo, no embedded text
+An open notebook with a short handwritten list beside a warm reading lamp, cozy home office, cARCKHÉtic photo, no embedded text
 
 IMAGEM 5 — "quem já passou a vida orientando gente" [pertencimento]
 headline: VOCÊ JÁ | ORIENTOU GENTE A VIDA TODA
 hook: essa experiência vira {comando} sobre a IA
-An older woman standing confidently in a warm-lit room, arms relaxed, looking forward with calm posture, cinematic portrait, no embedded text
+An older woman standing confidently in a warm-lit room, arms relaxed, looking forward with calm posture, cARCKHÉtic portrait, no embedded text
 
 IMAGEM 6 — "ficou pra trás ou ainda dá tempo" [injustiça]
 headline: FICOU PRA TRÁS | OU AINDA DÁ TEMPO?
 hook: a diferença é só um {comando} escrito
-A clock on a warm-lit wall beside an open window with soft daylight coming in, cinematic photo, no embedded text
+A clock on a warm-lit wall beside an open window with soft daylight coming in, cARCKHÉtic photo, no embedded text
 
 IMAGEM 7 — "comenta 1 ou 2" [alívio negado, tensêo da escolha]
 headline: RESPONDE 1 OU 2 | AGORA
 hook: diga seu {comando} sem ficar em cima do muro
-A hand hovering between two warm glowing numbered markers on a wooden surface, cinematic composition, no embedded text
+A hand hovering between two warm glowing numbered markers on a wooden surface, cARCKHÉtic composition, no embedded text
 
 IMAGEM 8 — "quem sabe orientar gente sabe orientar IA" [fecho repetível, pertencimento]
 headline: QUEM ORIENTA GENTE | ORIENTA IA
 hook: só falta colocar esse {comando} no papel
-A steady warm lamp illuminating an open notebook on a wooden desk, quiet confident atmosphere, cinematic photo, no embedded text
+A steady warm lamp illuminating an open notebook on a wooden desk, quiet confident atmosphere, cARCKHÉtic photo, no embedded text
 
 ## ESTRUTURA
 Cenário hipotético em terceira pessoa cria a lacuna "funcionário invisível", contrasta experiência de vida com medo de tecnologia, vira escolha binária 1/2 e fecha com o princípio repetível de que quem orienta gente sabe orientar IA.

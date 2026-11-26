@@ -66,5 +66,5 @@ Close-up of a hand typing a short comment on a phone screen, the phone slightly 
 ## ESTRUTURA
 Abre com a dor do tempo curto virando tempo mal gasto, sem verificar.
 Miolo escala a consequência até seis meses à frente e nomeia a construçêo em areia.
-Fecha com um primeiro passo concreto pra hoje e pede compromisso público nos comentários, sem marca, curso ou inema.club.
+Fecha com um primeiro passo concreto pra hoje e pede compromisso público nos comentários, sem marca, curso ou ARCKHÉ AI.
 

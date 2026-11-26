@@ -17,7 +17,7 @@ sêÂ£o **trêÂªs** (alcance, autoridade, promocional).
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/promoavatar3/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ReferêÂªncia: `C#7`. O `promoavatar` êÂ© `A#`, o `promoclub` êÂ© `P#` ê¢â¬â o bot recusa
 referêÂªncia com prefixo trocado.
@@ -30,13 +30,13 @@ chat). As decisêÂµes de engenharia e o porquêÂª de cada uma: `CLAUDE.m
 A divisêÂ£o vale para os dois lados e evita a documentaêÂ§êÂ£o em dobro que envelhece
 desencontrada:
 
-| aqui (domêÂ­nio) | no [`inemaccbot`](https://github.com/inematds/inemaccbot) (motor) |
+| aqui (domêÂ­nio) | no [`ARCKHÉccbot`](https://github.com/linnoff88-dev/ARCKHÉccbot) (motor) |
 |---|---|
 | **quem** êÂ© o pêÂºblico (`alvos` no `flow.json`), o gatilho e o fecho de cada um | como uma fila funciona, lease, retomada, portêÂ£o |
 | para **qual canal** vai (`lives2`, `lives22`ê¢â¬Â¦) ê¢â¬â pelo NOME, nunca o caminho | onde esse nome mora no disco |
 | o **prompt** da fase de texto (`prompts/`) | como um prompt de fase êÂ© executado |
 | o **template** de reel (`templates/`) e o motor (`scripts/`) | como a fase `reel.montar` dispara o motor |
-| o `TEMPLATE-AVATAR` e o motor de voz (`engine`, `voice_id`) | as rotas `\| api`, `\| creditos`, `\| estudio` e de que bolso cada uma sai ê¢â â [`docs/rotas-de-avatar.md`](https://github.com/inematds/inemaccbot/blob/master/docs/rotas-de-avatar.md) |
+| o `TEMPLATE-AVATAR` e o motor de voz (`engine`, `voice_id`) | as rotas `\| api`, `\| creditos`, `\| estudio` e de que bolso cada uma sai ê¢â â [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/ARCKHÉccbot/blob/master/docs/rotas-de-avatar.md) |
 | o CTA (`cta/cta-9x16.mp4`) | instalaêÂ§êÂ£o, `.env`, systemd, comandos do chat |
 
 Regra curta: **se muda com o pêÂºblico, êÂ© daqui; se muda com a mêÂ¡quina, êÂ© de lêÂ¡.**
@@ -55,8 +55,8 @@ Regra curta: **se muda com o pêÂºblico, êÂ© daqui; se muda com a mê
 | o vêÂ­deo de CTA | `cta/cta-9x16.mp4` (versionado desde 2026-08-08) |
 
 **Nada aqui tem caminho de mêÂ¡quina.** O que dependia (`localhost:8000` do
-inemaimg, a chave do Groq) virou variêÂ¡vel de ambiente com o mesmo default de
-antes ê¢â¬â `INEMAIMG_HOST`, `INEMAIMG_MODEL`, `GROQ_ENV_PATH`, documentadas no
+ARCKHÉimg, a chave do Groq) virou variêÂ¡vel de ambiente com o mesmo default de
+antes ê¢â¬â `ARCKHÉIMG_HOST`, `ARCKHÉIMG_MODEL`, `GROQ_ENV_PATH`, documentadas no
 `.env.example` do bot. O teste que pega regressêÂ£o êÂ©
 `git grep /home/ -- .` dar zero em arquivo versionado.
 
@@ -67,7 +67,7 @@ quem roda em casa continua na GPU local, sem configurar nada:
 
 | `IMG_PROVEDOR` | quem gera | custo | seed |
 |---|---|---|---|
-| `inemaimg` *(default)* | a GPU local, `flux2-klein` | zero | **respeitado** |
+| `ARCKHÉimg` *(default)* | a GPU local, `flux2-klein` | zero | **respeitado** |
 | `agnes` | API da Agnes AI, `agnes-image-2.1-flash` | **US$ 0**, ~10 s/imagem | **nêÂ£o existe** |
 | `kie`, `fal` | ê¢â¬â | ê¢â¬â | **nêÂ£o implementados**: o script recusa em vez de fingir |
 
@@ -77,7 +77,7 @@ Na VPS: `IMG_PROVEDOR=agnes` e a chave em `IMG_ENV_PATH` (arquivo com
 **Duas coisas mudam ao sair da GPU, e nenhuma tem conserto aqui:**
 
 1. **O determinismo cai.** A Agnes nêÂ£o aceita seed, entêÂ£o a mesma `--seed-key`
-   gera imagem diferente a cada render. SêÂ³ o inemaimg cumpre "mesmo reel, mesma
+   gera imagem diferente a cada render. SêÂ³ o ARCKHÉimg cumpre "mesmo reel, mesma
    imagem" ê¢â¬â inclusive por têÂºnel (`ssh -R 8000:localhost:8000 <vps>`), que êÂ© a
    opêÂ§êÂ£o a considerar se a reprodutibilidade importar mais que a independêÂªncia.
 2. **O tamanho pedido vira sugestêÂ£o.** Medido: pedimos 1088x736 e voltou
@@ -86,7 +86,7 @@ Na VPS: `IMG_PROVEDOR=agnes` e a chave em `IMG_ENV_PATH` (arquivo com
    porque ele compara dimensêÂ£o para decidir reaproveitar.
 
 Detalhe por provedor, com o que foi medido em cada um:
-[`inemaimg/docs/prompt-por-provedor.md`](https://github.com/inematds/inemaimg/blob/main/docs/prompt-por-provedor.md).
+[`ARCKHÉimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/ARCKHÉimg/blob/main/docs/prompt-por-provedor.md).
 
 ## Os trêÂªs tipos, e por que nêÂ£o sêÂ£o trêÂªs variaêÂ§êÂµes
 
@@ -153,7 +153,7 @@ estêÂºdio êÂ© outra coisa, e vem de fora:
 
 A fase `baixar` prefere o `video_url_caption` (o MP4 com a legenda **queimada**)
 quando a HeyGen o devolve preenchido, e cai no `video_url` limpo quando nêÂ£o vem
-(`escolherUrl`, `inemaccbot/src/fila/tarefas/heygen.ts`). Gravou com legenda no
+(`escolherUrl`, `ARCKHÉccbot/src/fila/tarefas/heygen.ts`). Gravou com legenda no
 estêÂºdio, o reel sai com ela; gravou sem, sai sem ê¢â¬â o bot nêÂ£o escolhe.
 
 Duas consequêÂªncias que nenhum cêÂ³digo desfaz: legenda queimada vem enquadrada
@@ -177,7 +177,7 @@ Das quatro fases, **sêÂ³ a de texto usa LLM**. As outras trêÂªs sê�
 
 Medido no promoavatar antes do porte: o custo por vêÂ­deo caiu de **US$ 3,09 para
 US$ 0,18** quando avatar e reel deixaram de ser agente. O detalhamento estêÂ¡ em
-`inemaccbot/docs/custo-por-fase-a19-a29.md`.
+`ARCKHÉccbot/docs/custo-por-fase-a19-a29.md`.
 
 ## O motor do reel mora aqui
 

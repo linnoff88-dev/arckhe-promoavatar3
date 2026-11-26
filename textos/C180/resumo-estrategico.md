@@ -37,7 +37,7 @@ exemplos + feedback + gestêo dos agentes.
 
 ## Por público: como os 3 tipos se diferenciam
 
-Cada público usa a Dor/Gatilho da tabela da skill `inemaclub-textos` como
+Cada público usa a Dor/Gatilho da tabela da skill `ARCKHÉclub-textos` como
 matéria-prima, adaptado pro "jardim" mais relevante daquele público dentro do
 tema. Resumo do ângulo de cada um (gancho/estrutura/CTA variam entre os 3 tipos
 do mesmo público, conforme regra 14):
@@ -117,6 +117,6 @@ comentários.
   por contagem de palavras (~2,5 palavras/segundo) pra ficar dentro de
   25-40s (`alc`), 35-60s (`aut`) e até ~45s (`pro`), mas vale conferir a
   duraçêo real após a primeira geraçêo e ajustar se necessário.
-- Como é variante viral, os 36 vídeos NêO citam marca/curso/inema.club na
+- Como é variante viral, os 36 vídeos NêO citam marca/curso/ARCKHÉ AI na
   fala — confirmar no motor do reel que o clipe final de 3s com a marca está
   configurado corretamente pra esses 36 alvos antes de publicar.

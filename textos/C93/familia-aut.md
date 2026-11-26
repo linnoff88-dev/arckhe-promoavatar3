@@ -42,7 +42,7 @@ Close-up of a teenager's hands typing on a laptop with a glowing creative interf
 IMAGEM 3 — "resposta pronta sumindo" [comportamento]
 headline: QUANDO A RESPOSTA | PRONTA SOME
 hook: o que ele faz nesse momento é {o teste real}
-Conceptual image of a glowing answer bubble dissolving into particles above an open notebook, a young person's silhouette looking at it thoughtfully, cinematic blue tone, no text embedded
+Conceptual image of a glowing answer bubble dissolving into particles above an open notebook, a young person's silhouette looking at it thoughtfully, cARCKHÉtic blue tone, no text embedded
 
 IMAGEM 4 — "calendário e blocos de tempo" [gestêo]
 headline: ORGANIZAR | O PRÓPRIO TEMPO

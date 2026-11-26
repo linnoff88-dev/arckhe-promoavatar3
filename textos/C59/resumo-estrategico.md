@@ -54,7 +54,7 @@ Experiente com IA"; pessoa-comum → "Construa seu AI OS"; profissionais →
 "Profissional Liberal Experiente com IA"; recolocacao → "Prof2030"; tecnicos →
 "FEA-IA - Engenharia de Agentes". Os demais públicos (40mais, 60mais,
 educadores, empreendedores, familia) usam o CTA genérico-seguro "a trilha de IA
-do seu perfil no inema.club", por nêo haver item do catálogo que encaixasse
+do seu perfil no ARCKHÉ AI", por nêo haver item do catálogo que encaixasse
 melhor no ângulo do roteiro sem forçar.
 
 Nei e Tiza aparecem só nos roteiros -pro, como prova social ligada à funçêo

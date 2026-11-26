@@ -31,42 +31,42 @@ CTA (fecho): comenta agora o compromisso
 IMAGEM 1 — "O primeiro passo nêo é ferramenta nova, é papel novo." [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SÓ USAR | TEM UM PREÇO
 hook: ninguém te mostra essa {direçêo}
-An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cinematic photo, no embedded text
+An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "Zé vive isso agora" [identificaçêo]
 headline: UMA CENA REAL
 hook: a {direçêo} que falta pesa todo dia
-A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cinematic photo
+A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cARCKHÉtic photo
 
 IMAGEM 3 — "se continuar, a distância aumenta" [perda do que já é seu]
 headline: A DISTÂNCIA | SÓ AUMENTA
 hook: toda semana sem {direçêo} custa mais
-Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cinematic wide shot
+Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cARCKHÉtic wide shot
 
 IMAGEM 4 — "nêo é virar especialista da noite pro dia" [alívio negado (o conforto que engana)]
 headline: NêO É VIRAR EXPERT | É NêO ADIAR
 hook: o primeiro passo cabe {direçêo}
-A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cinematic composition
+A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cARCKHÉtic composition
 
 IMAGEM 5 — "escolhe uma tarefa que se repete" [medo de ficar para trás]
 headline: UMA TAREFA REAL | HOJE
 hook: começa pelo menor pedaço da {direçêo}
-A tiny seed being planted by hand in warm soil under soft golden light, cinematic macro shot, no embedded text
+A tiny seed being planted by hand in warm soil under soft golden light, cARCKHÉtic macro shot, no embedded text
 
 IMAGEM 6 — "usando IA ou gerenciando IA nela?" [orgulho ferido]
 headline: USANDO | OU GERENCIANDO?
 hook: a pergunta certa já é {direçêo}
-A single lit window standing out among many dark ones on a building facade at night, cinematic wide shot
+A single lit window standing out among many dark ones on a building facade at night, cARCKHÉtic wide shot
 
 IMAGEM 7 — "comenta a tarefa que vai repensar" [compromisso público]
 headline: COMENTA SUA TAREFA
 hook: diga em voz alta sua {direçêo}
-A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cinematic close-up
+A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cARCKHÉtic close-up
 
 IMAGEM 8 — "pensar como gestor chega mais longe" [fecho repetível]
 headline: PENSAR COMO GESTOR | CHEGA MAIS LONGE
 hook: a {direçêo} sólida nêo se perde
-A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot, no embedded text
+A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cARCKHÉtic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho nomeia o custo de adiar o papel de gestor de IA, mostra a consequência concreta pra Zé, fecha com passo nomeado de hoje e compromisso público no comentário.

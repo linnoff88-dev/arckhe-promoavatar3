@@ -31,7 +31,7 @@ A screen recording style shot of a simple lesson-plan document being assembled s
 IMAGEM 4 — "para de competir, passa a ensinar" [ENGAJAMENTO/CTA]
 headline: DEIXE DE COMPETIR | COMECE A ENSINAR
 hook: o professor que muda de lado é o que sai na {frente}
-A teacher's silhouette standing up from a desk covered in exhausted red-pen papers, walking toward a bright doorway where a clean, organized classroom is visible beyond — before-and-after in the same continuous space, cinematic depth, no text embedded.
+A teacher's silhouette standing up from a desk covered in exhausted red-pen papers, walking toward a bright doorway where a clean, organized classroom is visible beyond — before-and-after in the same continuous space, cARCKHÉtic depth, no text embedded.
 
 ### ESTRUTURA
 Identificaçêo direta com a dor (aluno usando IA melhor) → provocaçêo que reposiciona o problema (nêo é talento, é processo) → uma ideia só, sem ensinar tudo → convite de comentário sem qualquer mençêo comercial.

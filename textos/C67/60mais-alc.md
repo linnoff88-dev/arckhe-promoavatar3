@@ -40,7 +40,7 @@ A single index card pinned to a corkboard with only three short handwritten line
 IMAGEM 4 — "Agora essa mesma pessoa senta" [gatilho]
 headline: E AGORA? MANUAL DE NOVO
 hook: o hábito virou {armadilha}
-An open laptop screen showing a dense wall of tiny paragraph blocks stacked endlessly downward like a scroll that never ends, photographed from behind the screen so the text is an abstract blur, a coffee cup going cold beside it, cinematic desaturated tone
+An open laptop screen showing a dense wall of tiny paragraph blocks stacked endlessly downward like a scroll that never ends, photographed from behind the screen so the text is an abstract blur, a coffee cup going cold beside it, cARCKHÉtic desaturated tone
 
 IMAGEM 5 — "escreve um manual gigante, passo 1" [gatilho]
 headline: PASSO 1, PASSO 2, PASSO 3
@@ -60,4 +60,4 @@ Split composition: left side a locksmith's full toolbox overflowing and disorgan
 IMAGEM 8 — "O que você já sabia fazer com gente" [gatilho ENGAJAMENTO]
 headline: VOCÊ JÁ SABIA FAZER ISSO
 hook: e nêo {percebeu}
-A hand pointing toward a distant lit doorway at the end of a long hallway, without walking toward it, symbolizing giving direction rather than walking every step yourself, warm light spilling from the doorway, cinematic depth
+A hand pointing toward a distant lit doorway at the end of a long hallway, without walking toward it, symbolizing giving direction rather than walking every step yourself, warm light spilling from the doorway, cARCKHÉtic depth

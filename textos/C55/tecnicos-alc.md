@@ -45,7 +45,7 @@ A river splitting into many shallow scattered streams on one side of a rock, and
 IMAGEM 7 — "Comenta aqui: quantas ferramentas" [ENGAJAMENTO]
 headline: QUANTAS VIRARAM | PROJETO DE PÉ?
 hook: deixa nos comentários o que ainda está {funcionando}
-An empty workbench with a single spotlight overhead illuminating one finished small machine, tools neatly hung on the wall behind it, inviting negative space, cinematic lighting
+An empty workbench with a single spotlight overhead illuminating one finished small machine, tools neatly hung on the wall behind it, inviting negative space, cARCKHÉtic lighting
 
 ## ESTRUTURA
 Fórmula: consequência inesperada — mostra que o hábito de testar ferramenta sem parar tem um custo invisível (portfólio parado), contrastando com quem consolida menos e aparece mais, fechando com pergunta de comentário.

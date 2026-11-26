@@ -2,7 +2,7 @@ Tipo: aut
 Formato escolhido: demonstraçêo. Emoçêo do gancho: perda
 
 ### FALA
-Toda vez que você pede algo vago pra IA, você perde uma decisêo melhor — e eu vou mostrar exatamente onde. Pega o exemplo de alguém pensando em criar uma comunidade paga. Pedido vago: "me ajuda a criar uma comunidade paga". Resposta: genérica, motivacional, inútil. Agora o comando específico, passo um: verificaçêo de realidade — pede pra IA checar se o mercado que você imagina existe de verdade, com os fatos que sustentam ou derrubam a ideia. Passo dois: comando de lacuna — pede pra ela achar o que falta no seu plano, a ameaça que você nêo tinha visto. Passo três: comando de ataque — pede pra ela atacar a própria tese, achar o furo antes que o mercado ache. Passo quatro: comando de comparaçêo — coloca duas versões da comunidade lado a lado. Passo cinco: comando de decisêo — pede a recomendaçêo final, com base em tudo que apareceu antes. Cinco comandos, cinco camadas que um pedido vago nunca entregaria. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que você evitaria sozinho. Isso é a INEMA Command Language — /truth, /gaps, /pushback, /rank, /decide — e funciona porque os modelos de hoje seguem instruçêo bem o bastante pra manter essa sequência toda vez. Testa isso na sua próxima decisêo de negócio e salva esse vídeo pra usar a ordem certa. Comando específico, resposta que presta — sempre.
+Toda vez que você pede algo vago pra IA, você perde uma decisêo melhor — e eu vou mostrar exatamente onde. Pega o exemplo de alguém pensando em criar uma comunidade paga. Pedido vago: "me ajuda a criar uma comunidade paga". Resposta: genérica, motivacional, inútil. Agora o comando específico, passo um: verificaçêo de realidade — pede pra IA checar se o mercado que você imagina existe de verdade, com os fatos que sustentam ou derrubam a ideia. Passo dois: comando de lacuna — pede pra ela achar o que falta no seu plano, a ameaça que você nêo tinha visto. Passo três: comando de ataque — pede pra ela atacar a própria tese, achar o furo antes que o mercado ache. Passo quatro: comando de comparaçêo — coloca duas versões da comunidade lado a lado. Passo cinco: comando de decisêo — pede a recomendaçêo final, com base em tudo que apareceu antes. Cinco comandos, cinco camadas que um pedido vago nunca entregaria. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que você evitaria sozinho. Isso é a ARCKHÉ Command Language — /truth, /gaps, /pushback, /rank, /decide — e funciona porque os modelos de hoje seguem instruçêo bem o bastante pra manter essa sequência toda vez. Testa isso na sua próxima decisêo de negócio e salva esse vídeo pra usar a ordem certa. Comando específico, resposta que presta — sempre.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): TODA VEZ QUE VOCÊ | PEDE ALGO VAGO
@@ -45,10 +45,10 @@ Two identical scales balanced on a dark table, one side slightly lower under a s
 IMAGEM 7 — "passo cinco, comando de decisêo"
 headline: PASSO 5 | DECISêO
 hook: a recomendaçêo final, {fundamentada}
-A single door standing open with light spilling through into a dark room, symbolic choice made, cinematic framing
+A single door standing open with light spilling through into a dark room, symbolic choice made, cARCKHÉtic framing
 
-IMAGEM 8 — "isso é a INEMA Command Language"
-headline: A INEMA | COMMAND LANGUAGE
+IMAGEM 8 — "isso é a ARCKHÉ Command Language"
+headline: A ARCKHÉ | COMMAND LANGUAGE
 hook: cinco comandos, uma {sequência}
 Small labeled typographic tags arranged in a precise ordered row on a dark table, clean studio light
 

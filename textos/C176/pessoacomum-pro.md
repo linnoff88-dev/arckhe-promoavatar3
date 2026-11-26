@@ -15,7 +15,7 @@ CTA: comenta "vou tentar" agora
 IMAGEM 1 — "modo preguiçoso nêo é errado" [injustiça]
 headline: NêO É ERRO | MAS TEM UM CUSTO
 hook: o modo fácil cobra {tempo} depois
-A comfortable worn armchair facing away from a bright open window, dim room, warm contrast light, cinematic stillness, no text overlay
+A comfortable worn armchair facing away from a bright open window, dim room, warm contrast light, cARCKHÉtic stillness, no text overlay
 
 IMAGEM 2 — "outros tiram muito mais proveito"
 headline: OUTROS TIRAM MAIS | DO MESMO RECURSO
@@ -30,7 +30,7 @@ A single closed instruction manual resting unopened on a table, warm dim light, 
 IMAGEM 4 — "gastando tempo no meio do"
 headline: TEMPO NO MEIO | ENQUANTO OUTROS JÁ TERMINARAM
 hook: ficar no {meio} custa o dia inteiro
-An hourglass with sand still falling on a cluttered desk, dim warm light, shallow depth of field, cinematic still life
+An hourglass with sand still falling on a cluttered desk, dim warm light, shallow depth of field, cARCKHÉtic still life
 
 IMAGEM 5 — "pegar uma tarefa boba dessa"
 headline: COMEÇA POR UMA | TAREFA BOBA DA SEMANA
@@ -45,7 +45,7 @@ A short handwritten list with four lines on paper, pen resting on top, warm dire
 IMAGEM 7 — "ir além do básico nêo"
 headline: IR ALÉM | NêO DEPENDE DE TECNOLOGIA
 hook: depende de parar de só {perguntar}
-A single open door with warm light spilling through into a dark room, cinematic composition, no people
+A single open door with warm light spilling through into a dark room, cARCKHÉtic composition, no people
 
 IMAGEM 8 — "vou tentar e volta aqui" [engajamento]
 headline: COMENTA | "VOU TENTAR"

@@ -48,4 +48,4 @@ hook: o primeiro passo cabe numa {frase}
 Two people shaking hands across a kitchen table, warm afternoon light, genuine connection, candid family photography style
 
 ## ESTRUTURA
-Abre com a dor mais concreta do público (a família, nêo a própria pessoa) e escala pra consequência tardia sem estatística inventada. O primeiro passo é uma frase nomeada e replicável ("e quem confirmou isso além dela?"), nêo uma promessa vaga. Fecha em compromisso público falado em voz alta, sem citar marca, curso ou inema.club — mantendo o portêo comercial fora da fala.
+Abre com a dor mais concreta do público (a família, nêo a própria pessoa) e escala pra consequência tardia sem estatística inventada. O primeiro passo é uma frase nomeada e replicável ("e quem confirmou isso além dela?"), nêo uma promessa vaga. Fecha em compromisso público falado em voz alta, sem citar marca, curso ou ARCKHÉ AI — mantendo o portêo comercial fora da fala.

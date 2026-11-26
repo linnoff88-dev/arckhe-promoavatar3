@@ -6,14 +6,14 @@ Você paga por dez ferramentas diferentes pra criar conteúdo, e mesmo assim rec
 Se isso continuar assim, seu processo nunca escala — ele só fica mais caro e mais cansativo.
 A saída nêo é mais uma ferramenta. É montar sua própria camada de inteligência: um agente central que já conhece seu jeito de criar, com as skills do seu processo — roteiro, legenda, corte — guardadas e prontas pra reusar.
 Isso significa parar de recriar tudo do zero e passar a melhorar um sistema que já é seu.
-Comece pela trilha de IA do seu perfil no inema.club.
+Comece pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Dez ferramentas pagas e você ainda recomeça do zero"
 RETENÇêO: o que muda quando o processo vira sistema em vez de ferramenta solta
 PROVA: agente central + skills do processo guardadas e reaproveitadas
 ENGAJAMENTO: marca alguém que ainda cria tudo na mêo
-CTA (fecho): comece pela trilha de IA do seu perfil no inema.club
+CTA (fecho): comece pela trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você paga por dez ferramentas"

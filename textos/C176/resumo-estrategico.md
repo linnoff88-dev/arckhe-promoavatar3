@@ -83,7 +83,7 @@ Públicos e ângulos (gatilho emocional dominante por tipo):
 - `tecnicos-aut` usa formato de análise de ferramenta GENERALIZADO (sem caso
   específico, já que o assunto nêo trouxe um episódio real) — confirmar que
   nêo soa como estudo de caso inventado.
-- Conferir, arquivo a arquivo, se nenhuma FALA menciona "inema.club", marca
+- Conferir, arquivo a arquivo, se nenhuma FALA menciona "ARCKHÉ AI", marca
   ou produto (proibido nesta variante) e se nenhuma imagem caiu nos clichês
   proibidos (perfil diante de holograma, HUD circular, matrix, cérebro de
   circuitos, robô apertando mêo, lâmpada).

@@ -35,7 +35,7 @@ contrato.
 Estrutura comum: `-alc` assume a opiniêo contrária de forma direta e sem
 suavizar (formato que mais engaja em tema polêmico); `-aut` explica a mecânica
 de POR QUE aberto pode fechar e o que significa "trocar de base sem quebrar";
-`-pro` liga isso à dor de negócio do público e ao inema.club como o lugar que
+`-pro` liga isso à dor de negócio do público e ao ARCKHÉ AI como o lugar que
 ensina fundamento (nêo ferramenta), que é justamente o que sobrevive à troca.
 
 - **pessoa-comum**: alc questiona "você nem sabe que ferramenta seu app usa por
@@ -78,7 +78,7 @@ ensina fundamento (nêo ferramenta), que é justamente o que sobrevive à troca.
   torcer por uma empresa estrangeira continuar gratuita.
 
 CTA comercial (`-pro`) sempre no genérico-seguro "a trilha de IA do seu perfil
-no inema.club", já que nenhum curso do catálogo trata especificamente do tema
+no ARCKHÉ AI", já que nenhum curso do catálogo trata especificamente do tema
 "portabilidade entre modelos de IA".
 
 ## Riscos / revisêo humana

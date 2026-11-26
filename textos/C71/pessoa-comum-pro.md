@@ -22,7 +22,7 @@ CTA (fecho): comenta agora
 IMAGEM 1 — "Se você continuar usando IA do" [ATENÇêO]
 headline: JEITO PREGUIÇOSO | DISTÂNCIA CRESCENDO
 hook: a diferença fica {mais visível}
-Two parallel paths shown from above, one flat and short, the other extending far into the distance, symbolic of growing gap, cinematic lighting, no readable text.
+Two parallel paths shown from above, one flat and short, the other extending far into the distance, symbolic of growing gap, cARCKHÉtic lighting, no readable text.
 
 IMAGEM 2 — "Nêo é sobre aprender programaçêo" [RETENÇêO]
 headline: NêO É PROGRAMAR | É RESOLVER

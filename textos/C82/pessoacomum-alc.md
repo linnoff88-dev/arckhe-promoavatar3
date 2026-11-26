@@ -25,7 +25,7 @@ Close-up macro shot of a massive industrial machine with thousands of blinking c
 IMAGEM 2 — "Enquanto isso, tem gente pedindo" [descoberta]
 headline: TEM GENTE COMPARANDO | TRÊS AO MESMO TEMPO
 hook: enquanto um pergunta uma vez, outro compara {três respostas}
-Three identical desks side by side in a quiet room, three different glowing screens showing different colored results, a single hand reaching to pick the brightest one, cinematic overhead light, no text in scene.
+Three identical desks side by side in a quiet room, three different glowing screens showing different colored results, a single hand reaching to pick the brightest one, cARCKHÉtic overhead light, no text in scene.
 
 IMAGEM 3 — "Você nem sabe que dá" [vergonha]
 headline: A PORTA ESTAVA | ABERTA O TEMPO TODO

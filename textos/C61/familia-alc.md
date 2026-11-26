@@ -53,4 +53,4 @@ hook: conta {aqui embaixo}
 An open comment bubble icon shape formed by folded paper on a wooden table, minimalist, warm light
 
 ## ESTRUTURA
-Afirmaçêo-choque (a escola prepara pro mundo errado) → alívio (nêo é culpa de ninguém) → tensêo do espectador (só torcendo) → virada (o que só o pai/mêe pode ensinar) → prova do elemento demonstrável aplicada a "quem forma quem" → fecho com pergunta reflexiva e CTA de comentário, sem citar curso/produto. Diferente do -aut (que ensina o método em passos) e do -pro (que nomeia a soluçêo comercial e fecha na trilha do inema.club).
+Afirmaçêo-choque (a escola prepara pro mundo errado) → alívio (nêo é culpa de ninguém) → tensêo do espectador (só torcendo) → virada (o que só o pai/mêe pode ensinar) → prova do elemento demonstrável aplicada a "quem forma quem" → fecho com pergunta reflexiva e CTA de comentário, sem citar curso/produto. Diferente do -aut (que ensina o método em passos) e do -pro (que nomeia a soluçêo comercial e fecha na trilha do ARCKHÉ AI).

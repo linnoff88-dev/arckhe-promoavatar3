@@ -2,20 +2,20 @@ Tipo: promocional
 Formato escolhido: desejo e próximo passo
 
 ### FALA
-Você quer recomeçar, mas nêo sabe por onde. E cada dia parado pesa mais na conta e na cabeça. A verdade é que você nêo precisa competir com quem é mais jovem ou mais barato. Precisa de um atalho: pegar o que você já sabe fazer, juntar com inteligência artificial, e usar isso pra oferecer algo que ninguém mais oferece do jeito que você oferece. Esse é o caminho mais curto entre onde você está e onde quer chegar. A gente ensina isso na trilha de IA do seu perfil no inema.club, com o primeiro passo real, nêo uma promessa vaga. Acesse agora e comece seu recomeço hoje.
+Você quer recomeçar, mas nêo sabe por onde. E cada dia parado pesa mais na conta e na cabeça. A verdade é que você nêo precisa competir com quem é mais jovem ou mais barato. Precisa de um atalho: pegar o que você já sabe fazer, juntar com inteligência artificial, e usar isso pra oferecer algo que ninguém mais oferece do jeito que você oferece. Esse é o caminho mais curto entre onde você está e onde quer chegar. A gente ensina isso na trilha de IA do seu perfil no ARCKHÉ AI, com o primeiro passo real, nêo uma promessa vaga. Acesse agora e comece seu recomeço hoje.
 
 ## SOBREPOSIÇÕES
 ATENÇêO (0–2s): QUER RECOMEÇAR, MAS NêO SABE POR ONDE
 RETENÇêO (miolo): o atalho que ninguém te contou ainda
 PROVA: experiência antiga sendo combinada com IA formando um novo caminho
 ENGAJAMENTO: o que você faria diferente se tivesse esse atalho hoje?
-CTA (fecho): acesse a trilha de IA do seu perfil no inema.club
+CTA (fecho): acesse a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você quer recomeçar"
 headline: QUER RECOMEÇAR | MAS NêO SABE POR ONDE
 hook: {cada dia parado} pesa mais do que parece
-A person standing at the edge of a room looking out a window at dawn, suitcase packed nearby, quiet determination, cinematic realism, no text in scene
+A person standing at the edge of a room looking out a window at dawn, suitcase packed nearby, quiet determination, cARCKHÉtic realism, no text in scene
 
 IMAGEM 2 — "cada dia parado pesa mais"
 headline: O TEMPO PARADO | COBRA A CONTA
@@ -25,12 +25,12 @@ A calendar with days crossed off in red, faint shadow of stress over it, dramati
 IMAGEM 3 — "nêo precisa competir com quem é mais jovem"
 headline: NêO É SOBRE | COMPETIR
 hook: {a disputa} nêo é o único caminho
-A figure stepping away from a competitive race track scene toward a calm open path, symbolic contrast, cinematic, no text in scene
+A figure stepping away from a competitive race track scene toward a calm open path, symbolic contrast, cARCKHÉtic, no text in scene
 
 IMAGEM 4 — "Precisa de um atalho"
 headline: EXISTE UM ATALHO | E ELE É REAL
 hook: {experiência} mais {IA} encurtam a distância
-A winding long road overlaid faintly with a short glowing direct path cutting across it, symbolic shortcut, cinematic, no text in scene
+A winding long road overlaid faintly with a short glowing direct path cutting across it, symbolic shortcut, cARCKHÉtic, no text in scene
 
 IMAGEM 5 — "pegar o que você já sabe fazer"
 headline: O QUE VOCÊ SABE | AINDA VALE
@@ -40,12 +40,12 @@ Hands holding an old worn notebook full of notes, warm light highlighting the pa
 IMAGEM 6 — "algo que ninguém mais oferece"
 headline: NINGUÉM MAIS | OFERECE ASSIM
 hook: {a combinaçêo} que só você consegue montar
-A single glowing distinct object standing out among a row of identical gray ones, symbolic of differentiation, cinematic, no text in scene
+A single glowing distinct object standing out among a row of identical gray ones, symbolic of differentiation, cARCKHÉtic, no text in scene
 
 IMAGEM 7 — "a trilha de IA do seu perfil"
 headline: SEU RECOMEÇO | COMEÇA AGORA
 hook: {o primeiro passo real} está pronto pra você
-A bright open doorway with warm light spilling out into a dim hallway, inviting first step, cinematic realism, no text in scene
+A bright open doorway with warm light spilling out into a dim hallway, inviting first step, cARCKHÉtic realism, no text in scene
 
 ## ESTRUTURA
-Desejo (recomeçar) e próximo passo (atalho concreto): nomeia a dor financeira e etária, nomeia a saída sem competir, fecha com CTA único direto pro inema.club.
+Desejo (recomeçar) e próximo passo (atalho concreto): nomeia a dor financeira e etária, nomeia a saída sem competir, fecha com CTA único direto pro ARCKHÉ AI.

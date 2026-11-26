@@ -79,7 +79,7 @@ Macro shot of a glowing letter T with a small open notebook icon overlaid, dark 
 IMAGEM 10 — "aposta, nêo ajuda" [princípio final]
 headline: SEM VERIFICAR | NêO É AJUDA, É APOSTA
 hook: a frase que fica depois do {vídeo acabar}
-Wide symbolic shot of a glowing five-letter VAULT sequence fading into a single balanced scale icon, dark cinematic background, warm amber key light, memorable closing composition, no embedded text
+Wide symbolic shot of a glowing five-letter VAULT sequence fading into a single balanced scale icon, dark cARCKHÉtic background, warm amber key light, memorable closing composition, no embedded text
 
 ## ESTRUTURA
 Abre com cena concreta de erro da IA e consequência real (nota baixa). Reposiciona o problema como hábito ausente, nêo falha técnica. Ensina as 5 letras do VAULT uma a uma com aplicaçêo prática para filho. Fecha com princípio repetível e pergunta de auto-classificaçêo sobre qual letra falta em casa.

@@ -2,7 +2,7 @@ Tipo: aut
 Formato escolhido: conceito explicado. Emoçêo do gancho: pertencimento
 
 ### FALA
-Existe uma diferença entre ensinar seu filho a usar IA e ensinar ele a comandar IA, e é essa diferença que vai decidir quem sai na frente. Deixa eu explicar com um exemplo simples. Imagina seu filho escolhendo entre duas faculdades. Se ele só usa IA, pergunta "qual escolho" e aceita a primeira resposta bonitinha. Se ele aprende a comandar, faz diferente: primeiro pede pra IA verificar os fatos de cada faculdade — mercado, empregabilidade, custo real. Depois pede pra achar a lacuna — o que ele nêo considerou. Depois pede pra atacar a escolha favorita dele, achar o motivo de estar errado antes de decidir. Só entêo pede pra comparar as duas de verdade e recomendar. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que ele evitaria sozinho, sentado com o Nei e a Tiza discutindo essas ideias na comunidade. Isso tem nome — INEMA Command Language, comandos tipo /truth, /gaps, /pushback, /rank — e funciona de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra isso. O princípio fica: quem aprende a comandar decide melhor que quem só pergunta. Salva esse vídeo e ensina esse passo a passo pro seu filho hoje. Comando específico, resposta que presta — sempre.
+Existe uma diferença entre ensinar seu filho a usar IA e ensinar ele a comandar IA, e é essa diferença que vai decidir quem sai na frente. Deixa eu explicar com um exemplo simples. Imagina seu filho escolhendo entre duas faculdades. Se ele só usa IA, pergunta "qual escolho" e aceita a primeira resposta bonitinha. Se ele aprende a comandar, faz diferente: primeiro pede pra IA verificar os fatos de cada faculdade — mercado, empregabilidade, custo real. Depois pede pra achar a lacuna — o que ele nêo considerou. Depois pede pra atacar a escolha favorita dele, achar o motivo de estar errado antes de decidir. Só entêo pede pra comparar as duas de verdade e recomendar. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que ele evitaria sozinho, sentado com o Nei e a Tiza discutindo essas ideias na comunidade. Isso tem nome — ARCKHÉ Command Language, comandos tipo /truth, /gaps, /pushback, /rank — e funciona de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra isso. O princípio fica: quem aprende a comandar decide melhor que quem só pergunta. Salva esse vídeo e ensina esse passo a passo pro seu filho hoje. Comando específico, resposta que presta — sempre.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): USAR IA E COMANDAR IA | NêO SêO A MESMA COISA
@@ -45,7 +45,7 @@ A chess piece knocked over on its side on a board mid-game, dramatic side light,
 IMAGEM 7 — "comando quatro: comparar e recomendar"
 headline: COMANDO 4 | COMPARAR E RECOMENDAR
 hook: só entêo vem a {decisêo}
-Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cinematic wide shot
+Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cARCKHÉtic wide shot
 
 IMAGEM 8 — "com o Nei e a Tiza discutindo na comunidade"
 headline: DISCUTINDO JUNTO | NA COMUNIDADE

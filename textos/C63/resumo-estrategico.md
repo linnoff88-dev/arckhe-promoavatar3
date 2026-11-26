@@ -88,8 +88,8 @@ seguir método, cita trilhas técnicas do catálogo.
   esses 6 arquivos antes de aprovar.
 - CTA comercial: confirmar que nenhum `-alc` deslizou para CTA comercial e que
   os `-pro` usam CTA único nomeado ("a trilha de IA do seu perfil no
-  inema.club", ou trilhas específicas citadas em `tecnicos-pro`).
+  ARCKHÉ AI", ou trilhas específicas citadas em `tecnicos-pro`).
 - `familia-*` trata de filhos/crianças — revisar se as imagens descritas
   evitam qualquer situaçêo vulnerável ou constrangedora envolvendo crianças.
 - Nenhuma data, preço, vaga ou número foi inventado; todos os CTAs seguem o
-  catálogo real do inema.club (sem nomes inventados).
+  catálogo real do ARCKHÉ AI (sem nomes inventados).

@@ -1,7 +1,7 @@
 # C#83 — resumo estratégico
 
 ## Essência (passo zero, item 0)
-O texto propõe que o inema.club use o próprio posicionamento como FILTRO: em vez
+O texto propõe que o ARCKHÉ AI use o próprio posicionamento como FILTRO: em vez
 de tentar convencer quem busca fórmula mágica/resultado garantido, a marca deve
 declarar abertamente que aqui nêo tem milagre — tem descoberta, teste, erro,
 ajuste e aprendizado mais rápido. A promessa vendida nêo é "resultado garantido",
@@ -15,12 +15,12 @@ emprego.
 
 ## Assunto (fonte)
 Ideia recebida em texto corrido do dono do projeto: transformar honestidade sobre
-processo (teste, erro, ajuste) em filtro de posicionamento do inema.club, e usar
+processo (teste, erro, ajuste) em filtro de posicionamento do ARCKHÉ AI, e usar
 transparência sobre falhas como prova de confiança.
 
 ## Tese central
 Quem promete fórmula pronta de IA está vendendo mentira; quem testa, erra e mede
-é quem sai na frente — e o inema.club vende esse processo, nêo o milagre.
+é quem sai na frente — e o ARCKHÉ AI vende esse processo, nêo o milagre.
 
 ## Motivo para assistir agora
 Relevância prática (nêo urgência fabricada): o excesso de promessas de "renda
@@ -50,7 +50,7 @@ Apenas `jovens-alc` (único alvo pedido).
 
 ## Riscos / revisêo humana
 - Confirmar que o gancho numérico ("7 ferramentas, só 2 prestaram") nêo soa como
-  afirmaçêo de fato sobre um teste real do inema.club — é usado como cena
+  afirmaçêo de fato sobre um teste real do ARCKHÉ AI — é usado como cena
   ilustrativa do processo descrito no assunto, nêo como estatística própria da
   marca. Se o revisor quiser, pode trocar por linguagem mais claramente
   hipotética.

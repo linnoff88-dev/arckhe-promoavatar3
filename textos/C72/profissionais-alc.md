@@ -31,7 +31,7 @@ IMAGEM 1 — "Seu colega de 24 anos te ultrapassou" [medo de ficar pra trás]
 headline: ELE TE ULTRAPASSOU | ESSA SEMANA
 hook: a diferença nêo estava no {talento}
 estava em quantas vezes ele perguntou de novo
-A tidy office desk at night, one laptop closed and pushed aside in shadow, another laptop open nearby glowing with an unfinished document on screen, empty coffee cup, contrast between the two workspaces in the same frame, cinematic low light, shallow depth of field
+A tidy office desk at night, one laptop closed and pushed aside in shadow, another laptop open nearby glowing with an unfinished document on screen, empty coffee cup, contrast between the two workspaces in the same frame, cARCKHÉtic low light, shallow depth of field
 
 IMAGEM 2 — "Nêo foi talento. Nêo foi sorte."
 headline: NêO FOI TALENTO | FOI OUTRA COISA
@@ -43,7 +43,7 @@ IMAGEM 3 — "Ele entregou em duas horas. Você levou o dia."
 headline: DUAS HORAS | CONTRA O DIA INTEIRO
 hook: o relógio marcava a mesma tarefa
 só que caminhos {opostos}
-A wall clock in an office showing late afternoon, blurred motion of a person leaving in the background while a chair sits empty in the foreground, sense of time passing, cinematic realism
+A wall clock in an office showing late afternoon, blurred motion of a person leaving in the background while a chair sits empty in the foreground, sense of time passing, cARCKHÉtic realism
 
 IMAGEM 4 — "Os dois usaram a mesma IA."
 headline: MESMA FERRAMENTA | RESULTADO DIFERENTE
@@ -71,7 +71,7 @@ IMAGEM 8 — "Nêo é a ferramenta que separa vocês"
 headline: A DIFERENÇA | NêO É A FERRAMENTA
 hook: é o quanto você pede dela
 antes de {aceitar} a resposta
-Two open laptops on the same desk at dusk, one screen minimized and dim, the other still lit and active, symbolic contrast, cinematic warm and cool lighting mix
+Two open laptops on the same desk at dusk, one screen minimized and dim, the other still lit and active, symbolic contrast, cARCKHÉtic warm and cool lighting mix
 
 ## ESTRUTURA
 Gatilho emocional: medo de ficar pra trás (comparaçêo direta com colega mais novo, sem nomear ninguém específico). Mecanismo de retençêo: a virada vem no meio — "nêo foi talento, nêo foi sorte" — a pessoa precisa da cena seguinte pra entender o que foi. Engajamento: escolha binária nomeada (1 raso / 2 fundo), auto-classificaçêo disfarçada de enquete simples.

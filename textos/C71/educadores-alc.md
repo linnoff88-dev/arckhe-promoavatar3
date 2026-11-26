@@ -22,7 +22,7 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "Você corrige a quinta redaçêo" [ATENÇêO]
 headline: A QUINTA | REDAÇêO IGUAL
 hook: de onde ela {veio}, você já sabe
-A stack of printed essays on a teacher's desk, red pen resting on top, warm desk lamp light, one essay slightly pulled out from the stack, cinematic still, no readable text.
+A stack of printed essays on a teacher's desk, red pen resting on top, warm desk lamp light, one essay slightly pulled out from the stack, cARCKHÉtic still, no readable text.
 
 IMAGEM 2 — "Imagina a professora lendo parágrafos" [RETENÇêO]
 headline: BEM ESCRITO | SEM MARCA NENHUMA

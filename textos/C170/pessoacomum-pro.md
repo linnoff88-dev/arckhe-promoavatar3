@@ -15,7 +15,7 @@ CTA: "Escreve o que você vai testar."
 IMAGEM 1 — "Você vê todo mundo postando"
 headline: TODO MUNDO | POSTANDO RESULTADO INCRÍVEL
 hook: a sensaçêo de ficar de fora do {avanço}
-A person scrolling a phone in a dim room, the screen glow reflecting impressive results while their own laptop nearby shows a blank page, cinematic contrast lighting.
+A person scrolling a phone in a dim room, the screen glow reflecting impressive results while their own laptop nearby shows a blank page, cARCKHÉtic contrast lighting.
 
 IMAGEM 2 — "resultado incrível de IA e"
 headline: E VOCÊ PENSA | QUE SÓ FALTA O PROMPT
@@ -35,12 +35,12 @@ Two identical typed notes side by side, one crisp under warm light, the other fa
 IMAGEM 5 — "que todo mundo parece ter"
 headline: E VOCÊ | NêO
 hook: a comparaçêo alimenta a {frustraçêo}
-A person's silhouette standing outside a lit window looking in at others working comfortably, cinematic wide shot.
+A person's silhouette standing outside a lit window looking in at others working comfortably, cARCKHÉtic wide shot.
 
 IMAGEM 6 — "Só que quanto mais você"
 headline: QUANTO MAIS | VOCÊ PROCURA
 hook: a caçada pelo {prompt perfeito} cansa
-A maze made of stacked papers seen from above, a tiny figure lost inside searching, cinematic top-down shot.
+A maze made of stacked papers seen from above, a tiny figure lost inside searching, cARCKHÉtic top-down shot.
 
 IMAGEM 7 — "procura esse prompt perfeito, mais"
 headline: MAIS VOCÊ SE PERDE | NA FRASE ERRADA
@@ -55,7 +55,7 @@ A single handwritten line on a small notepad beside a laptop, clean and delibera
 IMAGEM 9 — "Faz isso na próxima vez"
 headline: NA PRÓXIMA VEZ | QUE ABRIR O CHAT
 hook: o {hábito} novo começa agora, sem custo
-A laptop glowing softly in a quiet room at night, a single sticky note attached to the screen edge, calm composition, cinematic.
+A laptop glowing softly in a quiet room at night, a single sticky note attached to the screen edge, calm composition, cARCKHÉtic.
 
 ### ESTRUTURA
 Dor-consequência-passo fala direto com o medo de ficar pra trás mesmo no básico, validando a comparaçêo social dolorosa (ver todo mundo postando resultado e se sentir excluído) antes de reformular o problema. A consequência (caçar prompt sem nunca "pegar o jeito") é honesta, sem prometer resultado garantido. O passo é gratuito, imediato e extraído literalmente do assunto. O compromisso público fecha convidando a testar e relatar, dando à pessoa comum uma vitória pequena e verificável.

@@ -5,7 +5,7 @@ Formato escolhido: bastidor de sistema
 Você acha que ediçêo é o seu maior gargalo. Nêo é.
 O gargalo real é repetir o mesmo processo manual toda vez que precisa postar.
 Deixa eu te mostrar o bastidor de um sistema que resolve isso.
-O Inemaccbot recebe o assunto, gera o roteiro, monta o vídeo e entrega pronto.
+O ARCKHÉccbot recebe o assunto, gera o roteiro, monta o vídeo e entrega pronto.
 Sozinho, sem você abrir editor nenhum.
 Isso significa que sua única tarefa vira decidir sobre o quê postar.
 Nêo como editar, nêo como cortar, nêo como legendar.
@@ -18,7 +18,7 @@ ATENÇêO (0–2s): seu gargalo nêo é ediçêo, é repetir o processo
 RETENÇêO (miolo): bastidor do sistema que produz sozinho
 PROVA: fluxo assunto → roteiro → vídeo pronto, sem editor
 ENGAJAMENTO: segue pra ver o próximo bastidor
-CTA (fecho): o Inemaccbot tá grátis no inema.club, testa
+CTA (fecho): o ARCKHÉccbot tá grátis no ARCKHÉ AI, testa
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que ediçêo" [capa-provocaçêo]
@@ -62,5 +62,5 @@ hook: {constância} é o que decide quem cresce
 A steady metronome ticking in sharp focus while a blurred crowd of stalled clocks fades in the background, symbolic of consistency winning, no text
 
 ## ESTRUTURA
-Bastidor de sistema: revela o funcionamento interno do Inemaccbot e fecha num princípio (constância > talento), CTA leve pra testar — vs o -alc que só provoca sem citar marca e o -pro que empurra a dor específica até o CTA comercial direto.
+Bastidor de sistema: revela o funcionamento interno do ARCKHÉccbot e fecha num princípio (constância > talento), CTA leve pra testar — vs o -alc que só provoca sem citar marca e o -pro que empurra a dor específica até o CTA comercial direto.
 

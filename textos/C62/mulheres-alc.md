@@ -30,7 +30,7 @@ Split composition showing a cluttered desk with scattered papers on one side and
 IMAGEM 4 — "empresa que continua no jeito antigo"
 headline: JEITO ANTIGO | PERDENDO ESPAÇO
 hook: quem nêo muda o método fica pra trás, {em casa também}
-Wide shot of an empty old-style office desk fading in shadow contrasted with a bright simple modern workspace beside it, cinematic tone
+Wide shot of an empty old-style office desk fading in shadow contrasted with a bright simple modern workspace beside it, cARCKHÉtic tone
 
 IMAGEM 5 — "menos tempo perdido é mais espaço"
 headline: MAIS ESPAÇO | PRA O QUE IMPORTA

@@ -2,20 +2,20 @@ Tipo: promocional
 Formato escolhido: consequência e prevençêo
 
 ### FALA
-Você construiu uma carreira sólida. Casa, filhos, um patrimônio começando a tomar forma. E ainda assim tem aquele medo, baixinho, de ficar pra trás enquanto tudo muda rápido demais. Esse medo faz sentido. Quem só executa tarefas, sem aprender a usar o que está mudando, fica exposto quando a profissêo, a empresa ou a tecnologia mudam de uma vez. A diferença nêo é ter mais anos de experiência. É saber multiplicar essa experiência com IA antes que ela vire só um currículo antigo. Nei e Tiza acompanham esse processo com quem já tem carreira feita e quer usar a IA sem depender de ninguém pra isso. Nêo é sobre aprender tudo de novo do zero. É sobre pegar o que você já sabe e fazer render mais. A trilha de IA do seu perfil está no inema.club. Vai lá e começa pela sua.
+Você construiu uma carreira sólida. Casa, filhos, um patrimônio começando a tomar forma. E ainda assim tem aquele medo, baixinho, de ficar pra trás enquanto tudo muda rápido demais. Esse medo faz sentido. Quem só executa tarefas, sem aprender a usar o que está mudando, fica exposto quando a profissêo, a empresa ou a tecnologia mudam de uma vez. A diferença nêo é ter mais anos de experiência. É saber multiplicar essa experiência com IA antes que ela vire só um currículo antigo. Nei e Tiza acompanham esse processo com quem já tem carreira feita e quer usar a IA sem depender de ninguém pra isso. Nêo é sobre aprender tudo de novo do zero. É sobre pegar o que você já sabe e fazer render mais. A trilha de IA do seu perfil está no ARCKHÉ AI. Vai lá e começa pela sua.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): você construiu uma carreira sólida, mas o medo continua
 RETENÇêO (miolo): a diferença nêo é ter mais experiência, é multiplicar ela
 PROVA: pessoa 40+ multiplicando experiência com IA em vez de só operar sistema alheio
 ENGAJAMENTO: marca alguém que também já construiu uma carreira e teme ficar pra trás
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "você construiu uma carreira sólida" [gancho com tensêo]
 headline: CARREIRA SÓLIDA | MEDO SILENCIOSO
 hook: o medo de ficar {pra trás}
-Person around 45-50 standing in a comfortable living room, house and family life visible in soft background blur, but expression pensive and slightly worried, warm evening light, cinematic realism, no text visible
+Person around 45-50 standing in a comfortable living room, house and family life visible in soft background blur, but expression pensive and slightly worried, warm evening light, cARCKHÉtic realism, no text visible
 
 IMAGEM 2 — "casa, filhos, um patrimônio começando" [contexto de vida]
 headline: CASA, FILHOS | PATRIMÔNIO EM CONSTRUÇêO
@@ -49,8 +49,8 @@ Person mid-40s at a desk with notebook full of career notes next to an open lapt
 
 IMAGEM 8 — "a trilha de ia do" [CTA]
 headline: SUA TRILHA DE IA | JÁ EXISTE
-hook: {inema.club} do seu jeito
+hook: {ARCKHÉ AI} do seu jeito
 Person standing confidently in a bright home office doorway, warm golden light behind them, open posture as if stepping forward, no text visible
 
 ## ESTRUTURA
-Dor específica de 40+ (carreira construída, medo de ficar pra trás) -> consequência de nêo agir -> soluçêo nomeada (multiplicar experiência com IA, com acompanhamento) -> benefício (aproveitar o que já sabe, nêo recomeçar) -> CTA único para a trilha no inema.club.
+Dor específica de 40+ (carreira construída, medo de ficar pra trás) -> consequência de nêo agir -> soluçêo nomeada (multiplicar experiência com IA, com acompanhamento) -> benefício (aproveitar o que já sabe, nêo recomeçar) -> CTA único para a trilha no ARCKHÉ AI.

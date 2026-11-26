@@ -36,4 +36,4 @@ A minimalist infographic-style scene: ten small identical figures on one side of
 IMAGEM 4 — "A IA nêo substitui esse olhar" [ENGAJAMENTO]
 headline: O CRITÉRIO É SEU | O BOTêO É DELA
 hook: décadas de vivência mais a {ferramenta} certa
-An older person's hand hovering over a glowing button on a modern control panel, warm confident lighting, close-up shot with shallow depth of field, cinematic and empowering mood, no text on the panel
+An older person's hand hovering over a glowing button on a modern control panel, warm confident lighting, close-up shot with shallow depth of field, cARCKHÉtic and empowering mood, no text on the panel

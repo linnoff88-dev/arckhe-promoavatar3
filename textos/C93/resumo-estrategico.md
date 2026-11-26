@@ -101,6 +101,6 @@ Em todos os públicos, os três tipos usam ganchos, formatos e fechos distintos
 - **familia**: risco de o gancho soar como acusaçêo ao pai/mêe em vez de ao
   sistema/ritmo do mundo — os três agentes reportaram ter evitado isso, mas
   vale conferência humana, é o público mais sensível a esse erro.
-- Nenhum arquivo cita marca, curso, "inema.club" ou CTA comercial na fala
+- Nenhum arquivo cita marca, curso, "ARCKHÉ AI" ou CTA comercial na fala
   (checado por grep nos 36 arquivos) — confirmar visualmente que as
   SOBREPOSIÇÕES/CTA também respeitam isso antes do render.

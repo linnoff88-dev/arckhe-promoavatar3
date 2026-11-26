@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: situaçêo e transformaçêo
 
 ### FALA
-Você construiu esse negócio tomando decisêo atrás de decisêo, muitas vezes sozinho, aprendendo com o erro porque nêo tinha outro jeito. Isso tem nome: patrimônio intelectual. Só que hoje ele está guardado do jeito mais frágil possível — na sua memória, sem estrutura, sem forma de crescer sem você. E enquanto isso, negócios menores, mas mais organizados, estêo usando inteligência artificial pra transformar exatamente esse tipo de conhecimento em vantagem — nêo porque sabem mais, mas porque sabem organizar o que sabem. A saída nêo é aprender do zero. É pegar a trajetória que você já tem e dar forma a ela, com apoio de quem já fez essa travessia — com o Nei e a Tiza junto, gestores da comunidade, guiando esse processo. É isso que a trilha de IA do seu perfil no inema.club foi feita pra fazer: transformar sua experiência em ativo, produto e posicionamento reconhecido. Comece pela trilha de IA do seu perfil no inema.club.
+Você construiu esse negócio tomando decisêo atrás de decisêo, muitas vezes sozinho, aprendendo com o erro porque nêo tinha outro jeito. Isso tem nome: patrimônio intelectual. Só que hoje ele está guardado do jeito mais frágil possível — na sua memória, sem estrutura, sem forma de crescer sem você. E enquanto isso, negócios menores, mas mais organizados, estêo usando inteligência artificial pra transformar exatamente esse tipo de conhecimento em vantagem — nêo porque sabem mais, mas porque sabem organizar o que sabem. A saída nêo é aprender do zero. É pegar a trajetória que você já tem e dar forma a ela, com apoio de quem já fez essa travessia — com o Nei e a Tiza junto, gestores da comunidade, guiando esse processo. É isso que a trilha de IA do seu perfil no ARCKHÉ AI foi feita pra fazer: transformar sua experiência em ativo, produto e posicionamento reconhecido. Comece pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Sua trajetória tem nome: patrimônio"
 RETENÇêO: guardado do jeito mais frágil possível — na memória
 PROVA: negócios menores e mais organizados já usam isso como vantagem
 ENGAJAMENTO: comece pela trilha de IA do seu perfil
-CTA (fecho): comece pela trilha de IA do seu perfil no inema.club
+CTA (fecho): comece pela trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você construiu esse negócio tomando" [ATENÇêO]
@@ -20,7 +20,7 @@ A hand-built wooden ship model, clearly assembled piece by piece over time with 
 IMAGEM 2 — "Isso tem nome: patrimônio intelectual" [nomeaçêo]
 headline: PATRIMÔNIO | INTELECTUAL
 hook: o que você sabe tem {valor}, mesmo sem preço
-A single ornate wooden chest, slightly ajar, warm light glowing from inside illuminating dust particles in the air, no visible contents, suggestive of stored value, cinematic lighting
+A single ornate wooden chest, slightly ajar, warm light glowing from inside illuminating dust particles in the air, no visible contents, suggestive of stored value, cARCKHÉtic lighting
 
 IMAGEM 3 — "hoje ele está guardado do jeito" [problema/fragilidade]
 headline: GUARDADO | DO JEITO MAIS FRÁGIL
@@ -54,8 +54,8 @@ A single polished gemstone displayed on a velvet stand under a focused spotlight
 
 IMAGEM 9 — "Comece pela trilha de IA do seu perfil" [CTA]
 headline: COMECE PELA | TRILHA DO SEU PERFIL
-hook: o próximo passo está no {inema.club}
-A single lit path of stepping stones leading toward a warm light in the distance, the first stone closest to camera in sharp focus, inviting and clear direction, cinematic lighting
+hook: o próximo passo está no {ARCKHÉ AI}
+A single lit path of stepping stones leading toward a warm light in the distance, the first stone closest to camera in sharp focus, inviting and clear direction, cARCKHÉtic lighting
 
 ## ESTRUTURA
 Fórmula: situaçêo e transformaçêo — nomeia o patrimônio intelectual já construído, mostra a fragilidade de mantê-lo só na memória, contrasta com quem já organiza esse saber com IA, e fecha com o caminho nomeado (trilha de IA do perfil) e CTA único.

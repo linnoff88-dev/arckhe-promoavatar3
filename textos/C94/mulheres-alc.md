@@ -32,7 +32,7 @@ CTA (fecho): comenta "ouvi falar" ou "já entrei"
 IMAGEM 1 — "porta fechada racha e abre" [perda]
 headline: ACHAVAM QUE VOCÊ | IA FICAR PRA TRÁS
 hook: a porta que {nêo pedia nada}
-A heavy wooden door slightly ajar with warm light spilling through the crack onto a dark hallway floor, no person visible, cinematic contrast, no text embedded.
+A heavy wooden door slightly ajar with warm light spilling through the crack onto a dark hallway floor, no person visible, cARCKHÉtic contrast, no text embedded.
 
 IMAGEM 2 — "duas jornadas puxando ao mesmo tempo" [injustiça]
 headline: ROTINA DUPLA | NêO SOBRA TEMPO

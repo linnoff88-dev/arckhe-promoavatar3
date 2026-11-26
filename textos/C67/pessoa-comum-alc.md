@@ -35,7 +35,7 @@ A phone screen showing a giant wall of pasted text scrolling endlessly into a ch
 IMAGEM 3 — "a IA hoje nêo é mais estagiária" [virada]
 headline: ELA JÁ NêO É | MAIS INICIANTE
 hook: você contratou um {especialista} e nêo avisou ninguém
-Split composition: on one side a junior desk with sticky notes everywhere, on the other side a clean empty desk with a single sheet of paper, hard divide down the middle, cinematic contrast lighting, photorealistic
+Split composition: on one side a junior desk with sticky notes everywhere, on the other side a clean empty desk with a single sheet of paper, hard divide down the middle, cARCKHÉtic contrast lighting, photorealistic
 
 IMAGEM 4 — "profissional assim você nêo fica" [prova]
 headline: MENOS REGRA | MAIS PERGUNTA CERTA
@@ -55,7 +55,7 @@ Two identical phone screens side by side on a table, one buried under crumpled p
 IMAGEM 7 — "a IA nêo ficou mais burra" [fecho]
 headline: A IA NêO MUDOU | A CONFIANÇA MUDOU
 hook: quem parou de confiar foi {você}
-A single clean glowing phone screen on an empty desk at dusk, all the paper gone from frame, calm and minimal, cinematic wide shot, photorealistic
+A single clean glowing phone screen on an empty desk at dusk, all the paper gone from frame, calm and minimal, cARCKHÉtic wide shot, photorealistic
 
 ### ESTRUTURA
 Gancho ataca de frente (erro comum + medo de estar fazendo errado) -> retençêo mostra a cena reconhecível do textêo colado -> prova é o contraste visual textêo vs pergunta simples -> engajamento pede teste real e resposta em comentário -> fecho vira frase que a pessoa repete. Ordem serve ao público leigo porque começa no comportamento dele mesmo, nêo em teoria.

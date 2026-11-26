@@ -15,7 +15,7 @@ CTA (fecho): segue pra nêo perder a sequência
 IMAGEM 1 — "testou pedir revisêo dez vezes" [consequência: esforço sem resultado]
 headline: 10 TENTATIVAS
 hook: e ainda falta {alguma coisa}
-A stack of ten identical crumpled paper balls on a desk beside a laptop, cold office lighting, sense of repeated failed attempts, cinematic realism, no text
+A stack of ten identical crumpled paper balls on a desk beside a laptop, cold office lighting, sense of repeated failed attempts, cARCKHÉtic realism, no text
 
 IMAGEM 2 — "nêo falta teste, falta ordem" [virada de formato]
 headline: NêO FALTA TESTE
@@ -30,7 +30,7 @@ A level tool placed against a door frame checking alignment, workshop lighting, 
 IMAGEM 4 — "passo dois, achar as lacunas" [passo 2]
 headline: 2. ACHAR LACUNAS
 hook: o que {falta} e você nêo percebeu
-A single missing puzzle piece leaving a gap in an otherwise complete image, dramatic side light, sense of an overlooked hole, cinematic still life, no text
+A single missing puzzle piece leaving a gap in an otherwise complete image, dramatic side light, sense of an overlooked hole, cARCKHÉtic still life, no text
 
 IMAGEM 5 — "passo três, atacar como recrutador cético" [passo 3]
 headline: 3. ATACAR COMO RECRUTADOR
@@ -45,7 +45,7 @@ Two nearly identical folders placed side by side on a desk, one slightly thicker
 IMAGEM 7 — "modelos seguem instruçêo bem o bastante" [princípio técnico]
 headline: A ORDEM SE MANTÉM
 hook: sem repetir o {contexto} toda hora
-A metronome swinging with visible motion trail against a dark background, warm studio light, sense of consistent rhythm, cinematic still life, no text
+A metronome swinging with visible motion trail against a dark background, warm studio light, sense of consistent rhythm, cARCKHÉtic still life, no text
 
 IMAGEM 8 — "cada comando resolve uma pergunta" [princípio central]
 headline: 1 COMANDO = 1 PERGUNTA
@@ -55,12 +55,12 @@ Four labeled keys of different shapes hanging in a neat row on a wooden board, w
 IMAGEM 9 — "testa na próxima candidatura" [demonstraçêo/açêo]
 headline: PRÓXIMA CANDIDATURA
 hook: aplica os 4 passos {agora}
-A hand about to click send on an email interface visible only as a soft blurred glow, focused light on the hand, sense of imminent action, cinematic close-up, no readable text
+A hand about to click send on an email interface visible only as a soft blurred glow, focused light on the hand, sense of imminent action, cARCKHÉtic close-up, no readable text
 
 IMAGEM 10 — "segue pra nêo perder a sequência" [CTA salvar/seguir]
 headline: SEGUE PRA NêO PERDER
 hook: a {sequência} completa fica salva aqui
-A bookmark ribbon placed precisely between pages of an open notebook, warm reading light, sense of saving a place to return to, cinematic still life, no text
+A bookmark ribbon placed precisely between pages of an open notebook, warm reading light, sense of saving a place to return to, cARCKHÉtic still life, no text
 
 ### ESTRUTURA
 Passo a passo curto e demonstrado dos 4 comandos aplicados à revisêo de currículo, gancho de alívio negado (já testou e nêo resolveu), fechando em princípio repetível (um comando, uma pergunta, na ordem certa) com CTA de seguir.

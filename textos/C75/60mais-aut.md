@@ -27,7 +27,7 @@ CTA (fecho): guarda o princípio, salva agora
 IMAGEM 1 — "Você acha que robô em casa" [tensêo]
 headline: O QUE VOCÊ ACHA | JÁ MUDOU
 hook: A cozinha de amanhê tem uma {mêo} a mais
-An ordinary home kitchen at dusk, dishes half-washed in the sink, a robotic hand entering frame from the side reaching for a plate, the human owner's silhouette walking away in the background, cinematic tension, photorealistic
+An ordinary home kitchen at dusk, dishes half-washed in the sink, a robotic hand entering frame from the side reaching for a plate, the human owner's silhouette walking away in the background, cARCKHÉtic tension, photorealistic
 
 IMAGEM 2 — "treinado pra fazer o que uma diarista faz" [dor]
 headline: A TAREFA QUE VOCÊ | ADIAVA HOJE

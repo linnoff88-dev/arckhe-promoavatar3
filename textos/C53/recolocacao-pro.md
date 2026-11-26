@@ -9,15 +9,15 @@ As empresas nêo estêo trocando gente por IA. Estêo organizando uma inteligên
 E quem entende esse desenho, mesmo vindo de outra área, vira peça que essas empresas procuram.
 Se você continuar sem entender essa camada, cada vaga nova vai parecer mais distante, nêo mais perto.
 Se você entender, seu histórico anterior vira base — nêo vira peso.
-Pra isso existe a trilha de IA do seu perfil no inema.club, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza.
-Vai pro inema.club e começa pela sua trilha.
+Pra isso existe a trilha de IA do seu perfil no ARCKHÉ AI, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza.
+Vai pro ARCKHÉ AI e começa pela sua trilha.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Sua experiência ainda serve?"
 RETENÇêO: o que muda entre currículo travado e currículo que abre porta
 PROVA: Pessoas → Canais → Agente central → Skills/Tools → Sistemas e dados → Ações
 ENGAJAMENTO: marca alguém que está mudando de área também
-CTA (fecho): vai pro inema.club e começa pela sua trilha
+CTA (fecho): vai pro ARCKHÉ AI e começa pela sua trilha
 
 ## IMAGENS
 IMAGEM 1 — "perdeu o emprego, cansado da área" [ATENÇêO]
@@ -55,10 +55,10 @@ headline: SEU HISTÓRICO | VIRA BASE
 hook: o que pesava nas costas vira {degrau} embaixo dos pés
 A stack of old worn books being used as a stable step stool for someone to reach a higher shelf, realistic photo.
 
-IMAGEM 8 — "trilha de IA no inema.club com Nei e Tiza"
+IMAGEM 8 — "trilha de IA no ARCKHÉ AI com Nei e Tiza"
 headline: SUA TRILHA | COMEÇA AQUI
 hook: {acompanhamento} até o próximo {passo}
 An open trail map on a table with a marked starting point and a highlighted path forward, a compass resting on top, realistic photo, warm natural light.
 
 ## ESTRUTURA
-Fórmula: dor específica (currículo sem vocabulário novo, medo de que a experiência nêo sirva) → consequência (vaga fica mais distante sem entender a camada de inteligência) → soluçêo nomeada (a trilha de IA do perfil no inema.club) → benefício (histórico anterior vira base, nêo peso) → CTA único.
+Fórmula: dor específica (currículo sem vocabulário novo, medo de que a experiência nêo sirva) → consequência (vaga fica mais distante sem entender a camada de inteligência) → soluçêo nomeada (a trilha de IA do perfil no ARCKHÉ AI) → benefício (histórico anterior vira base, nêo peso) → CTA único.

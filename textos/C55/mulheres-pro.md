@@ -2,20 +2,20 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você carrega conhecimento, experiência e talento que ninguém mais tem do seu jeito. E mesmo assim, sente que precisa pedir licença pra ocupar espaço. Isso tem uma consequência real: oportunidades passam, e você nem chega a disputar, porque o que você sabe nunca virou algo que o mundo consegue ver. A soluçêo nêo é acumular mais curso nem mais certificado. É ter um caminho que organize o que você já é, usando inteligência artificial como multiplicador — com o acompanhamento dos gestores da comunidade, Nei e Tiza, junto com você nesse processo. O benefício é direto: mais autonomia, mais produtividade, e reconhecimento que nêo depende de ninguém validar antes. Se você quer transformar o que já sabe em algo visível, começa agora pela trilha de IA do seu perfil no inema.club.
+Você carrega conhecimento, experiência e talento que ninguém mais tem do seu jeito. E mesmo assim, sente que precisa pedir licença pra ocupar espaço. Isso tem uma consequência real: oportunidades passam, e você nem chega a disputar, porque o que você sabe nunca virou algo que o mundo consegue ver. A soluçêo nêo é acumular mais curso nem mais certificado. É ter um caminho que organize o que você já é, usando inteligência artificial como multiplicador — com o acompanhamento dos gestores da comunidade, Nei e Tiza, junto com você nesse processo. O benefício é direto: mais autonomia, mais produtividade, e reconhecimento que nêo depende de ninguém validar antes. Se você quer transformar o que já sabe em algo visível, começa agora pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você pede licença pra ocupar espaço"
 RETENÇêO: a oportunidade que passa sem você nem disputar
 PROVA: acompanhamento dos gestores da comunidade, Nei e Tiza
 ENGAJAMENTO: comenta se isso já aconteceu com você
-CTA (fecho): começa pela trilha de IA do seu perfil no inema.club
+CTA (fecho): começa pela trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você carrega conhecimento, experiência" [ATENÇêO]
 headline: VOCÊ PEDE LICENÇA | PRA OCUPAR ESPAÇO
 hook: seu {talento} nêo precisa de permissêo
-A woman's shadow standing just outside a doorway of light, hesitating at the threshold without stepping in, cinematic contrast, warm interior glow
+A woman's shadow standing just outside a doorway of light, hesitating at the threshold without stepping in, cARCKHÉtic contrast, warm interior glow
 
 IMAGEM 2 — "sente que precisa pedir licença" [dor]
 headline: OCUPAR ESPAÇO | NêO DEVERIA PEDIR LICENÇA
@@ -45,7 +45,7 @@ Two pairs of hands, one guiding the other over an open notebook on a table, warm
 IMAGEM 7 — "mais autonomia, mais produtividade" [benefício]
 headline: AUTONOMIA | E RECONHECIMENTO
 hook: reconhecimento que nêo depende de {aprovaçêo}
-A woman's hand placing a nameplate on a desk that was previously empty, deliberate confident gesture, warm cinematic light
+A woman's hand placing a nameplate on a desk that was previously empty, deliberate confident gesture, warm cARCKHÉtic light
 
 IMAGEM 8 — "começa agora pela trilha de IA" [CTA]
 headline: COMECE PELA TRILHA | DO SEU PERFIL
@@ -53,4 +53,4 @@ hook: o próximo passo é {simples} de dar
 An open laptop on a desk showing a single glowing path line leading forward across the screen, minimalist, warm ambient light, no interface text visible
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — nomeia a dor de pedir licença pra ocupar espaço, mostra a consequência de oportunidades perdidas, apresenta a soluçêo nomeada com prova social (Nei e Tiza) e fecha com CTA único para a trilha de IA no inema.club.
+Fórmula: problema e soluçêo — nomeia a dor de pedir licença pra ocupar espaço, mostra a consequência de oportunidades perdidas, apresenta a soluçêo nomeada com prova social (Nei e Tiza) e fecha com CTA único para a trilha de IA no ARCKHÉ AI.

@@ -47,7 +47,7 @@ Three small stones balanced in a stack on a wooden table, minimal shadow, everyt
 IMAGEM 5 — "A resposta nêo piorou. Melhorou"
 headline: MENOS RUÍDO | MAIS RACIOCÍNIO
 hook: o silêncio abriu espaço pro {pensamento}
-A single lit candle in a completely dark and quiet room, no other objects, soft glow illuminating just enough space around it, cinematic and calm
+A single lit candle in a completely dark and quiet room, no other objects, soft glow illuminating just enough space around it, cARCKHÉtic and calm
 
 IMAGEM 6 — "Modelo fraco, você guia cada passo"
 headline: GUIAR | OU CONFIAR

@@ -2,7 +2,7 @@ Tipo: autoridade (aut)
 Formato escolhido: conceito explicado
 
 ### FALA
-Você acha que legado é deixar uma herança. É só metade da história. Legado de verdade é o que continua ensinando depois que você nêo está mais lá pra explicar. E isso nêo precisa de dinheiro, precisa de organizaçêo. Pensa assim: toda a sua experiência hoje está guardada do jeito mais frágil que existe — na sua memória, solta, sem forma. O primeiro passo pra virar legado é simples: começar a registrar, nem que seja em voz, as decisões que você tomou e por quê. Nêo é escrever um livro. É juntar pedaço por pedaço. Aí sim entra a parte que assusta menos gente do que parece: organizar isso com apoio de inteligência artificial, sem precisar entender de tecnologia nenhuma — só precisa contar o que sabe, que a ferramenta ajuda a estruturar. Uma comunidade como o INEMA Club existe justamente pra isso, com o Nei e a Tiza acompanhando gente que tá começando do zero nessa parte digital. O princípio é este: legado nêo é sobre o que você guardou. É sobre o que você deixou organizado pra alguém continuar. Salva esse vídeo se você tem uma história que merece sair da memória e virar algo real.
+Você acha que legado é deixar uma herança. É só metade da história. Legado de verdade é o que continua ensinando depois que você nêo está mais lá pra explicar. E isso nêo precisa de dinheiro, precisa de organizaçêo. Pensa assim: toda a sua experiência hoje está guardada do jeito mais frágil que existe — na sua memória, solta, sem forma. O primeiro passo pra virar legado é simples: começar a registrar, nem que seja em voz, as decisões que você tomou e por quê. Nêo é escrever um livro. É juntar pedaço por pedaço. Aí sim entra a parte que assusta menos gente do que parece: organizar isso com apoio de inteligência artificial, sem precisar entender de tecnologia nenhuma — só precisa contar o que sabe, que a ferramenta ajuda a estruturar. Uma comunidade como o ARCKHÉ Club existe justamente pra isso, com o Nei e a Tiza acompanhando gente que tá começando do zero nessa parte digital. O princípio é este: legado nêo é sobre o que você guardou. É sobre o que você deixou organizado pra alguém continuar. Salva esse vídeo se você tem uma história que merece sair da memória e virar algo real.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Legado nêo é herança"
@@ -37,7 +37,7 @@ headline: ORGANIZAR COM | APOIO DE IA
 hook: você conta, a ferramenta {estrutura}
 Loose scattered puzzle pieces on one half of a table being gently arranged into a clear pattern on the other half, an unseen hand mid-motion, clean studio lighting
 
-IMAGEM 6 — "Uma comunidade como o INEMA Club" [PROVA social]
+IMAGEM 6 — "Uma comunidade como o ARCKHÉ Club" [PROVA social]
 headline: ACOMPANHAMENTO | DE QUEM JÁ FEZ
 hook: com apoio de quem {orienta} o caminho
 Two chairs positioned close together facing a third chair across a small table, warm lamp light, suggesting guided conversation, cozy composition

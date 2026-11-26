@@ -25,7 +25,7 @@ CTA (fecho): responde 1 ou 2 agora nos comentários
 IMAGEM 1 — "Sua experiência nêo é o problema" [tensêo]
 headline: A EXPERIÊNCIA NêO É O PROBLEMA | O PEDIDO VAGO É
 hook: a resposta que você recebe é do tamanho do {comando} que você dá
-A middle-aged professional's hands resting on a closed laptop at a kitchen table at dusk, unfinished handwritten notes visible beside it, warm lamp light against a darkening window, a sense of a stalled attempt, cinematic still life, no text in scene
+A middle-aged professional's hands resting on a closed laptop at a kitchen table at dusk, unfinished handwritten notes visible beside it, warm lamp light against a darkening window, a sense of a stalled attempt, cARCKHÉtic still life, no text in scene
 
 IMAGEM 2 — "Todo mundo com mais de quarenta ouve"
 headline: "A MÁQUINA TE SUBSTITUI" | MENTIRA

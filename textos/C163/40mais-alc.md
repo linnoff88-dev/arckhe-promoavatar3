@@ -50,7 +50,7 @@ Two identical doors side by side in the same hallway, same paint, same handle st
 IMAGEM 6 — "Quem só pergunta guia a IA"
 headline: QUEM MANDA TRABALHAR | É GUIADO PELO RESULTADO
 hook: uma mêo soltando as rédeas exatamente quando {o resultado} chega sozinho
-Overhead shot of a hand releasing a set of leather reins onto a desk at the exact moment a sealed envelope marked with a wax stamp (no legible text) slides into frame from the side, as if delivered on its own. Warm cinematic light, high contrast, photorealistic, no clichés like robots or holograms.
+Overhead shot of a hand releasing a set of leather reins onto a desk at the exact moment a sealed envelope marked with a wax stamp (no legible text) slides into frame from the side, as if delivered on its own. Warm cARCKHÉtic light, high contrast, photorealistic, no clichés like robots or holograms.
 
 ### ESTRUTURA
 Formato: confronto amistoso via escolha binária nomeada, sem venda, sem marca. Eixo emoçêo: vergonha/orgulho ferido auto-dirigido (você reconhece seu próprio modo de uso, ninguém debocha de ninguém). Eixo retençêo: contraste passo a passo entre "texto pra terminar" e "trabalho pronto", que só fecha sentido na segunda frase. Eixo engajamento: escolha binária 1/2 nomeada na fala e escrita ao mesmo tempo. Essência preservada: migraçêo de "IA que responde" pra "IA que age", com 2027 citado só como horizonte, sem data inventada, sem promessa de emprego/renda.

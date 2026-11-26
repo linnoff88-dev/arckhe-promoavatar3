@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: erro e correçêo
 
 ### FALA
-Você já testou dezenas de ferramentas de IA, mas na hora de montar algo que realmente funcione sozinho, trava. Falta o próximo passo: sair de usuário avançado e virar quem constrói o sistema. Sem isso, você continua dependente de quem sabe montar, mesmo entendendo mais de tecnologia do que a maioria ao seu redor. O caminho é aprender a engenharia por trás dos agentes: como estruturar um objetivo, dar limites, conectar peças que decidem sozinhas. É isso que separa quem testa de quem entrega. Com o FEA-IA - Engenharia de Agentes, no inema.club, você sai do raso de vez e constrói sistemas de verdade — mais rápidos, mais baratos de manter, prontos pra resolver um problema real do início ao fim.
+Você já testou dezenas de ferramentas de IA, mas na hora de montar algo que realmente funcione sozinho, trava. Falta o próximo passo: sair de usuário avançado e virar quem constrói o sistema. Sem isso, você continua dependente de quem sabe montar, mesmo entendendo mais de tecnologia do que a maioria ao seu redor. O caminho é aprender a engenharia por trás dos agentes: como estruturar um objetivo, dar limites, conectar peças que decidem sozinhas. É isso que separa quem testa de quem entrega. Com o FEA-IA - Engenharia de Agentes, no ARCKHÉ AI, você sai do raso de vez e constrói sistemas de verdade — mais rápidos, mais baratos de manter, prontos pra resolver um problema real do início ao fim.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você testa dezenas de ferramentas, mas na hora de montar algo que funcione sozinho, trava.
 RETENÇêO (miolo): falta o próximo passo — de usuário avançado pra quem constrói o sistema
 PROVA: dependente de quem sabe montar, mesmo entendendo mais de tecnologia que a maioria
 ENGAJAMENTO: é isso que separa quem testa de quem entrega
-CTA (fecho): FEA-IA - Engenharia de Agentes, no inema.club.
+CTA (fecho): FEA-IA - Engenharia de Agentes, no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "Você já testou dezenas de ferramentas" [gatilho]
@@ -42,10 +42,10 @@ headline: SEPARA QUEM TESTA | DE QUEM ENTREGA
 hook: o resultado que {funciona sozinho}
 A finished small wooden machine model with visible moving gears, standing alone on a clean table, warm spotlight, no text
 
-IMAGEM 7 — "FEA-IA, no inema.club" [CTA]
+IMAGEM 7 — "FEA-IA, no ARCKHÉ AI" [CTA]
 headline: FEA-IA | ENGENHARIA DE AGENTES
-hook: o caminho está em {inema.club}
+hook: o caminho está em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward on a quiet path, morning light, no readable text
 
 ## ESTRUTURA
-Erro e correçêo: dor específica (trava ao tentar construir sozinho) → consequência (dependência de quem monta) → soluçêo nomeada (FEA-IA - Engenharia de Agentes) → benefício → CTA único pro inema.club. Difere do -alc (que nomeia o erro de testar sem construir, sem CTA comercial) e do -aut (que ensina a hierarquia ferramenta/agente/sistema sem vender).
+Erro e correçêo: dor específica (trava ao tentar construir sozinho) → consequência (dependência de quem monta) → soluçêo nomeada (FEA-IA - Engenharia de Agentes) → benefício → CTA único pro ARCKHÉ AI. Difere do -alc (que nomeia o erro de testar sem construir, sem CTA comercial) e do -aut (que ensina a hierarquia ferramenta/agente/sistema sem vender).

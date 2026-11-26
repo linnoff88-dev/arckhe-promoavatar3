@@ -32,42 +32,42 @@ CTA (fecho): salva esse vídeo e testa nas suas sete respostas
 IMAGEM 1 — "trate a IA como contrataçêo" [vergonha]
 headline: TRATE A IA | COMO CONTRATAÇêO
 hook: sete {respostas} antes de qualquer tarefa
-A blank job offer letter on a desk next to a laptop with a glowing but empty screen, warm office light, cinematic close-up, no embedded text
+A blank job offer letter on a desk next to a laptop with a glowing but empty screen, warm office light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 2 — "quando você contrata alguém" [identificaçêo]
 headline: FUNÇêO | ENTRADA | LIMITE
 hook: as mesmas {respostas} de sempre, com IA
-A short handwritten checklist pinned above a desk, soft daylight, cinematic medium shot, no embedded text
+A short handwritten checklist pinned above a desk, soft daylight, cARCKHÉtic medium shot, no embedded text
 
 IMAGEM 3 — "sete perguntas resolvem" [vergonha]
 headline: SETE PERGUNTAS | RESOLVEM TUDO
 hook: as {respostas} cabem numa folha só
-A single sheet of paper with seven short handwritten lines, resting on a wooden table, soft natural light, cinematic overhead shot
+A single sheet of paper with seven short handwritten lines, resting on a wooden table, soft natural light, cARCKHÉtic overhead shot
 
 IMAGEM 4 — "agente recebe lead, pesquisa, classifica" [alívio]
 headline: RECEBE | PESQUISA | CLASSIFICA
 hook: as {respostas} viram uma sequência clara
-A simple flow of connected cards laid out on a table, minimal and organized, cinematic overhead shot, no embedded text
+A simple flow of connected cards laid out on a table, minimal and organized, cARCKHÉtic overhead shot, no embedded text
 
 IMAGEM 5 — "sabe quando chamar você" [alívio]
 headline: SABE | QUANDO CHAMAR VOCÊ
 hook: essa {resposta} evita decisêo errada sozinha
-A phone lighting up with a notification on a desk beside an open notebook, warm light, cinematic close-up, no embedded text
+A phone lighting up with a notification on a desk beside an open notebook, warm light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 6 — "escreve antes de ligar a IA" [vergonha]
 headline: ESCREVE ANTES | DE LIGAR A IA
 hook: cinco minutos de {resposta} evitam uma semana de retrabalho
-A hand finishing writing on a checklist, closing a pen, warm focused light, cinematic close-up, no embedded text
+A hand finishing writing on a checklist, closing a pen, warm focused light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 7 — "mede e ajusta uma resposta por vez" [orgulho]
 headline: MEDE | E AJUSTA AOS POUCOS
 hook: a {resposta} certa se refina, nêo se acerta de primeira
-A small progress chart drawn by hand on paper next to a cup of tea, calm light, cinematic overhead shot, no embedded text
+A small progress chart drawn by hand on paper next to a cup of tea, calm light, cARCKHÉtic overhead shot, no embedded text
 
 IMAGEM 8 — "IA sem as sete respostas é aposta" [princípio repetível]
 headline: SEM RESPOSTA | É APOSTA
 hook: as sete {respostas} sêo o que separa controle de sorte
-A steady compass resting on an open notebook, calm balanced light, cinematic close-up, no embedded text
+A steady compass resting on an open notebook, calm balanced light, cARCKHÉtic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho de tutorial demonstrado comparando contratar pessoa com "contratar" IA, ensina as sete respostas com o exemplo do agente de leads, fecha com princípio repetível de medir e ajustar, CTA de salvar e testar.

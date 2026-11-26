@@ -36,7 +36,7 @@ CTA (fecho): sistema seu, deixa forte
 IMAGEM 1 — "Testar ferramenta nova te deixa" [choque]
 headline: TESTAR NêO É | ENTENDER
 hook: você testou {ferramenta}, mas o que ficou?
-A cluttered desk covered in dozens of identical glowing app icons scattered loosely like discarded cards, no single one in focus, overwhelming and directionless, cold blue light, shallow depth of field, cinematic photo realism
+A cluttered desk covered in dozens of identical glowing app icons scattered loosely like discarded cards, no single one in focus, overwhelming and directionless, cold blue light, shallow depth of field, cARCKHÉtic photo realism
 
 IMAGEM 2 — "Parece produtivo. Você abre" [reconhecimento]
 headline: PARECE | PRODUTIVO

@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você está se formando ou já se formou numa área e sente que vai entrar na mesma fila de sempre, disputando vaga com milhares de pessoas parecidas com você. Isso nêo é falha sua — é que quase ninguém te mostrou que existe outro caminho além de procurar emprego dentro das profissões que já existem. A funçêo de construir sistemas para outras profissões, usando IA, está nascendo agora, e quem entra cedo nêo compete pela mesma vaga: ajuda a criar a próxima. A soluçêo nêo é abandonar o que você estudou — é aprender a se juntar com quem tem uma profissêo consolidada e ajudar a transformar o conhecimento dela em automações e agentes. O benefício é sair da fila e começar a construir uma primeira versêo de experiência prática nessa funçêo nova, cedo, antes que ela vire disputa também. Se quiser dar esse primeiro passo, a trilha de Agentes do inema.club é por onde começar.
+Você está se formando ou já se formou numa área e sente que vai entrar na mesma fila de sempre, disputando vaga com milhares de pessoas parecidas com você. Isso nêo é falha sua — é que quase ninguém te mostrou que existe outro caminho além de procurar emprego dentro das profissões que já existem. A funçêo de construir sistemas para outras profissões, usando IA, está nascendo agora, e quem entra cedo nêo compete pela mesma vaga: ajuda a criar a próxima. A soluçêo nêo é abandonar o que você estudou — é aprender a se juntar com quem tem uma profissêo consolidada e ajudar a transformar o conhecimento dela em automações e agentes. O benefício é sair da fila e começar a construir uma primeira versêo de experiência prática nessa funçêo nova, cedo, antes que ela vire disputa também. Se quiser dar esse primeiro passo, a trilha de Agentes do ARCKHÉ AI é por onde começar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você sente que vai entrar na mesma fila de sempre, disputando vaga com milhares.
 RETENÇêO (miolo): existe uma funçêo nascendo — construir sistemas para outras profissões com IA
 PROVA: quem entra cedo nêo compete pela vaga, ajuda a criar a próxima
 ENGAJAMENTO: sair da fila e construir experiência prática cedo
-CTA (fecho): Trilha de Agentes do inema.club.
+CTA (fecho): Trilha de Agentes do ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você está se formando" [gatilho]
@@ -48,7 +48,7 @@ hook: uma primeira versêo de {experiência prática}
 A single figure walking through a side gate away from a crowded line, wide shot, symbolic choice
 
 IMAGEM 8 — "a trilha de agentes" [CTA]
-headline: TRILHA DE AGENTES | DO INEMA.CLUB
+headline: TRILHA DE AGENTES | DO ARCKHÉ AI
 hook: o primeiro passo está {aqui}
 A signpost with one arrow on a quiet forward path, warm light, no readable text
 

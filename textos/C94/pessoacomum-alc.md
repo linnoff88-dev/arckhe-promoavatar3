@@ -25,12 +25,12 @@ CTA (fecho): comenta agora
 IMAGEM 1 — "Você usa IA no modo" [vergonha]
 headline: MODO FÁCIL | FICA PARA TRÁS
 hook: o modo {preguiçoso} custa caro
-Wide shot of a cracked smartphone screen lying face up on a cluttered desk, dim blue light, a single blurred generic chat bubble reflected on the broken glass, moody cinematic lighting, shallow depth of field, no visible text, photorealistic
+Wide shot of a cracked smartphone screen lying face up on a cluttered desk, dim blue light, a single blurred generic chat bubble reflected on the broken glass, moody cARCKHÉtic lighting, shallow depth of field, no visible text, photorealistic
 
 IMAGEM 2 — "Pergunta, recebe uma resposta qualquer" [alívio negado]
 headline: PERGUNTOU | E PAROU AÍ
 hook: recebeu a primeira {resposta}
-Close-up of hands typing on a laptop keyboard in a dark room, screen glow out of focus in the background, a coffee cup going cold beside it, tired posture, cinematic realism
+Close-up of hands typing on a laptop keyboard in a dark room, screen glow out of focus in the background, a coffee cup going cold beside it, tired posture, cARCKHÉtic realism
 
 IMAGEM 3 — "copia e segue a vida" [vergonha]
 headline: COPIOU | E NEM OLHOU DE NOVO

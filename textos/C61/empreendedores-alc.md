@@ -48,4 +48,4 @@ hook: marca {esse empreendedor} agora
 A hand pointing gently toward a phone screen resting on a desk, warm light, cropped composition, no readable text on screen
 
 ## ESTRUTURA
-Virada de percepçêo seguida de nomeaçêo concreta (as quatro tarefas) e prova visual antes/depois, sem citar curso, marca ou soluçêo comercial — fala com quem nêo conhece o INEMA ainda, ideia única (custo fixo = pessoas repetindo tarefa), fecha em convite de marcar alguém, nunca em CTA comercial. Diferente do -aut, que ensina o método passo a passo, e do -pro, que nomeia a soluçêo e vende a trilha.
+Virada de percepçêo seguida de nomeaçêo concreta (as quatro tarefas) e prova visual antes/depois, sem citar curso, marca ou soluçêo comercial — fala com quem nêo conhece o ARCKHÉ ainda, ideia única (custo fixo = pessoas repetindo tarefa), fecha em convite de marcar alguém, nunca em CTA comercial. Diferente do -aut, que ensina o método passo a passo, e do -pro, que nomeia a soluçêo e vende a trilha.

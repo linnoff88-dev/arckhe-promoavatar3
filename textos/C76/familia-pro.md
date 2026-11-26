@@ -30,7 +30,7 @@ A parent sitting alone at a kitchen table with an unopened career guide book, ha
 IMAGEM 2 — "ele escolher sem nenhuma informaçêo"
 headline: SEM INFORMAÇêO | NêO É ESCOLHA
 hook: escolher no escuro custa mais {depois}
-A child standing at a crossroads path in near darkness, only one direction faintly lit by distant light, symbolic uncertainty, cinematic wide shot
+A child standing at a crossroads path in near darkness, only one direction faintly lit by distant light, symbolic uncertainty, cARCKHÉtic wide shot
 
 IMAGEM 3 — "trabalho que pode custar um dólar a hora"
 headline: 1 DÓLAR | POR HORA

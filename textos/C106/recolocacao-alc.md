@@ -33,7 +33,7 @@ Split frame, left half a thick stack of printed resumes on a desk under flat off
 IMAGEM 2 — "Nêo é sorte" [ATENÇêO]
 headline: O jogo | MUDOU
 hook: o que abria porta ontem, hoje precisa de {prova}
-Two identical closed doors side by side in a dim hallway, one door slightly ajar with warm light spilling out, cold shadow on the other, shallow depth of field, cinematic realism
+Two identical closed doors side by side in a dim hallway, one door slightly ajar with warm light spilling out, cold shadow on the other, shallow depth of field, cARCKHÉtic realism
 
 IMAGEM 3 — "Cachê fixo virou comissêo" [RETENÇêO]
 headline: Pagamento fixo | virou pagamento por RESULTADO

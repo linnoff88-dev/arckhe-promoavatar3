@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você sabe programar, sabe mexer com IA, mas quando alguém pergunta "qual a arquitetura do seu agente", trava. Porque testar ferramenta nêo ensina a pensar sistema. E sem modelo de arquitetura, todo bot que você monta vira um superusuário disfarçado — sem gateway, sem política, sem auditoria — um risco de segurança esperando pra acontecer. A saída é aprender a projetar as duas cadeias que sustentam um agente de verdade: a de execuçêo, pessoas até ações passando por skills e subagentes, e a de controle, identidade e política antes de qualquer ferramenta ser chamada. Isso é o que separa quem só usa prompt de quem projeta o sistema inteiro. Na trilha de IA do seu perfil no inema.club você monta esse modelo com acompanhamento dos gestores da comunidade, o Nei e a Tiza. Entra na trilha de IA do seu perfil no inema.club.
+Você sabe programar, sabe mexer com IA, mas quando alguém pergunta "qual a arquitetura do seu agente", trava. Porque testar ferramenta nêo ensina a pensar sistema. E sem modelo de arquitetura, todo bot que você monta vira um superusuário disfarçado — sem gateway, sem política, sem auditoria — um risco de segurança esperando pra acontecer. A saída é aprender a projetar as duas cadeias que sustentam um agente de verdade: a de execuçêo, pessoas até ações passando por skills e subagentes, e a de controle, identidade e política antes de qualquer ferramenta ser chamada. Isso é o que separa quem só usa prompt de quem projeta o sistema inteiro. Na trilha de IA do seu perfil no ARCKHÉ AI você monta esse modelo com acompanhamento dos gestores da comunidade, o Nei e a Tiza. Entra na trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você sabe programar. Mas sabe a arquitetura?"
 RETENÇêO: o que separa quem usa prompt de quem projeta o sistema
 PROVA: as duas cadeias lado a lado — execuçêo e controle
 ENGAJAMENTO: marca alguém que só testa ferramenta e nunca constrói
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você sabe programar, sabe mexer" [ATENÇêO]
@@ -43,4 +43,4 @@ hook: o {modelo} de arquitetura, com acompanhamento real
 A finished precisely engineered mechanical structure fully assembled and illuminated on a pedestal in a clean well-lit workshop, every gear connected and turning in sync, sense of completion
 
 ## ESTRUTURA
-Fórmula: dor específica (sabe programar mas trava na arquitetura) → consequência (bot vira superusuário disfarçado, risco de segurança) → soluçêo nomeada (projetar as duas cadeias, execuçêo e controle) → benefício (separa quem usa prompt de quem projeta o sistema) → CTA único pra trilha do inema.club.
+Fórmula: dor específica (sabe programar mas trava na arquitetura) → consequência (bot vira superusuário disfarçado, risco de segurança) → soluçêo nomeada (projetar as duas cadeias, execuçêo e controle) → benefício (separa quem usa prompt de quem projeta o sistema) → CTA único pra trilha do ARCKHÉ AI.

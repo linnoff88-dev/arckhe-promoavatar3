@@ -26,7 +26,7 @@ CTA (fecho): comenta: verifica ou confia direto?
 IMAGEM 1 — "Seu colega mais novo nêo é" [inveja/comparaçêo]
 headline: ELE NêO É MAIS | INTELIGENTE
 hook: a diferença nêo é {conhecimento}, é {verificaçêo}
-Cinematic office scene, two professionals at adjacent desks, one leaning back relaxed and confident, the other visibly tense staring at a laptop screen with a furrowed brow, warm afternoon light through blinds casting long shadows, shallow depth of field, documentary photography style
+CARCKHÉtic office scene, two professionals at adjacent desks, one leaning back relaxed and confident, the other visibly tense staring at a laptop screen with a furrowed brow, warm afternoon light through blinds casting long shadows, shallow depth of field, documentary photography style
 
 IMAGEM 2 — "copia o que a IA escreve"
 headline: COPIAR E COLAR | NêO É TRABALHO
@@ -61,7 +61,7 @@ Wide shot of a tense conference room, one person standing awkwardly while others
 IMAGEM 8 — "ninguém vai perceber que teve IA"
 headline: SÓ VêO VER | SEU TRABALHO BOM
 hook: o processo some, o {resultado} fica
-Confident professional walking out of an office with a relaxed posture, soft golden hour backlight, blurred colleagues in background looking impressed, cinematic wide shot
+Confident professional walking out of an office with a relaxed posture, soft golden hour backlight, blurred colleagues in background looking impressed, cARCKHÉtic wide shot
 
 IMAGEM 9 — "verifica antes de mandar, ou confia direto?"
 headline: VERIFICA | OU CONFIA DIRETO?

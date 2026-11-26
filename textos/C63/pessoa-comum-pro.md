@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: erro e correçêo
 
 ### FALA
-Se você usa IA só pra pedir resposta pronta e copiar, você tá plantando defasagem, nêo evitando ela. O mundo muda rápido demais pra alguém ficar de fora sabendo só o básico, e a sensaçêo de "nêo sei nem por onde começar" só cresce enquanto você adia. O erro nêo é usar IA. É usar ela do jeito preguiçoso. A correçêo é simples: aprender a usar IA pra multiplicar o que você já sabe fazer, nêo pra substituir o que você deveria estar aprendendo. Isso muda o jogo — de alguém que só recebe resposta pra alguém que constrói capacidade de verdade. Pra isso, existe a trilha de IA do seu perfil no inema.club: começa do seu nível, sem enrolaçêo, com o caminho certo pra sair do zero sem se perder. Acessa agora a trilha de IA do seu perfil no inema.club.
+Se você usa IA só pra pedir resposta pronta e copiar, você tá plantando defasagem, nêo evitando ela. O mundo muda rápido demais pra alguém ficar de fora sabendo só o básico, e a sensaçêo de "nêo sei nem por onde começar" só cresce enquanto você adia. O erro nêo é usar IA. É usar ela do jeito preguiçoso. A correçêo é simples: aprender a usar IA pra multiplicar o que você já sabe fazer, nêo pra substituir o que você deveria estar aprendendo. Isso muda o jogo — de alguém que só recebe resposta pra alguém que constrói capacidade de verdade. Pra isso, existe a trilha de IA do seu perfil no ARCKHÉ AI: começa do seu nível, sem enrolaçêo, com o caminho certo pra sair do zero sem se perder. Acessa agora a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Usar IA errado tá te deixando pra trás
 RETENÇêO (miolo): o erro nêo é usar IA, é usar do jeito preguiçoso
 PROVA: pedir resposta pronta e copiar vs. usar a IA pra aprender e multiplicar capacidade
 ENGAJAMENTO: pensa: qual dos dois jeitos você usa hoje?
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "você tá plantando defasagem"
@@ -53,9 +53,9 @@ hook: começa do seu {nível}, sem {enrolaçêo}
 A clear, well-lit staircase going upward in natural daylight, inviting and simple, photographic realism, no people, no text
 
 IMAGEM 9 — "Acessa agora a trilha de IA"
-headline: ACESSA AGORA | NO INEMA.CLUB
+headline: ACESSA AGORA | NO ARCKHÉ AI
 hook: o próximo passo é {simples}, é só {começar}
 A hand about to turn a doorknob on a bright open door leading to daylight, warm inviting tone, photographic realism, close-up
 
 ## ESTRUTURA
-Erro e correçêo: nomeia o erro específico (usar IA de forma preguiçosa/passiva), mostra a consequência de manter o erro (defasagem, sensaçêo de estar perdido), apresenta a correçêo nomeada (a trilha de IA do perfil no inema.club) e fecha com CTA único e direto.
+Erro e correçêo: nomeia o erro específico (usar IA de forma preguiçosa/passiva), mostra a consequência de manter o erro (defasagem, sensaçêo de estar perdido), apresenta a correçêo nomeada (a trilha de IA do perfil no ARCKHÉ AI) e fecha com CTA único e direto.

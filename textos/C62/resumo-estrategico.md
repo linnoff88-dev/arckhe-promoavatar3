@@ -35,7 +35,7 @@ por dentro) sustenta a linha PROVA das sobreposições nos 36 roteiros.
 - **40mais** — alc: previsêo/consequência sobre quem nêo se atualiza; aut: passo a
   passo de como somar experiência + IA; pro: CTA genérico "trilha de IA do seu perfil".
 - **60mais** — alc: mito vs realidade sobre "é tarde demais"; aut: demonstraçêo de uso
-  simples; pro: CTA genérico pro inema.club.
+  simples; pro: CTA genérico pro ARCKHÉ AI.
 - **criadores** — alc: erro comum de pagar ferramenta cara; aut: bastidor de fábrica de
   conteúdo própria; pro: CTA "Formaçêo em Automaçêo Estratégica com IA".
 - **educadores** — alc/aut/pro com foco em nêo ser substituído, mas ensinar com IA; CTA
@@ -56,7 +56,7 @@ por dentro) sustenta a linha PROVA das sobreposições nos 36 roteiros.
 
 Em todos os públicos, os `-alc` nêo carregam CTA comercial (fecho de comentário,
 compartilhamento ou continuaçêo), os `-aut` têm CTA leve (salvar/seguir/testar), e só
-os `-pro` fecham com o CTA comercial único pro inema.club.
+os `-pro` fecham com o CTA comercial único pro ARCKHÉ AI.
 
 ## Riscos de repetiçêo e revisêo humana
 
@@ -66,7 +66,7 @@ os `-pro` fecham com o CTA comercial único pro inema.club.
   sistema, nêo só usar ferramenta" — checar se o ângulo de cada um está realmente
   ancorado na dor específica do público (medo de substituiçêo vs recomeço financeiro
   vs testar sem entregar), e nêo numa versêo genérica do mesmo texto.
-- **CTAs genéricos** ("a trilha de IA do seu perfil no inema.club") foram usados
+- **CTAs genéricos** ("a trilha de IA do seu perfil no ARCKHÉ AI") foram usados
   sempre que nenhum curso do catálogo parcial encaixava com precisêo — revisar se,
   no catálogo completo (230+ cursos), existe algo mais específico antes de aprovar.
 - Nenhum roteiro cita data, preço, vaga ou número — nêo havia nenhum no assunto.

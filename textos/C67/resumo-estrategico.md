@@ -142,7 +142,7 @@ cross-público que o revisor deve notar antes de aprovar em lote:
 - Nenhum caso de depoimento inventado sobreviveu à varredura (checagem
   automática por "eu vi", "um aluno meu", "me contou" — zero ocorrências
   reais nas 36 FALAs).
-- Nenhuma mençêo a marca/curso/trilha/inema.club dentro das seções FALA — a
+- Nenhuma mençêo a marca/curso/trilha/ARCKHÉ AI dentro das seções FALA — a
   única ocorrência de "curso" (`40mais-pro.md`) é uma crítica a "curso de
-  prompt" genérico de terceiros, nêo ao INEMA, e reforça a regra de
+  prompt" genérico de terceiros, nêo ao ARCKHÉ, e reforça a regra de
   sem-marca ("a virada nêo começa num curso").

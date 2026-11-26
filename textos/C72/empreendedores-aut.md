@@ -43,7 +43,7 @@ Split composition on one desk: left side a printed proposal document with visibl
 IMAGEM 5 — "Você escreve tudo sozinho às onze da noite" [esgotamento]
 headline: ONZE DA NOITE | SOZINHO NA OPERAÇêO
 hook: o negócio cresce, mas {a rotina} continua igual a antes
-An entrepreneur's silhouette shadow cast long across an empty office floor from a single desk lamp, city lights visible through the window at night, nobody else in frame, cinematic lighting, photographic realism
+An entrepreneur's silhouette shadow cast long across an empty office floor from a single desk lamp, city lights visible through the window at night, nobody else in frame, cARCKHÉtic lighting, photographic realism
 
 IMAGEM 6 — "Profundidade de uso, com acompanhamento certo" [virada]
 headline: NêO É SORTE | É PROFUNDIDADE DE USO

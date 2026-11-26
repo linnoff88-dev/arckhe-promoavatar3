@@ -15,7 +15,7 @@ CTA (fecho): comenta agora: testa ou constrói?
 IMAGEM 1 — "testar ferramenta nova toda semana" [consequência: acúmulo sem sistema]
 headline: TESTADOR PROFISSIONAL DE MODA
 hook: {ferramenta} nova, resultado igual
-A cluttered desk covered in dozens of different app icons printed on sticky notes, none organized, harsh office light, sense of scattered effort without direction, cinematic realism, no readable text
+A cluttered desk covered in dozens of different app icons printed on sticky notes, none organized, harsh office light, sense of scattered effort without direction, cARCKHÉtic realism, no readable text
 
 IMAGEM 2 — "nêo te torna técnico melhor" [opiniêo contrária, gancho]
 headline: OPINIêO IMPOPULAR
@@ -35,12 +35,12 @@ A crowd of identical generic gray figures standing in a uniform line, flat cold 
 IMAGEM 5 — "comando específico é outra categoria" [contraste 2]
 headline: COMANDO ESPECÍFICO
 hook: uma {categoria} diferente
-A single precisely cut mechanical gear fitting perfectly into a larger machine, dramatic industrial lighting, sense of exact engineering, cinematic close-up, no text
+A single precisely cut mechanical gear fitting perfectly into a larger machine, dramatic industrial lighting, sense of exact engineering, cARCKHÉtic close-up, no text
 
 IMAGEM 6 — "verificar, achar lacuna, atacar, comparar" [a sequência]
 headline: VERIFICAR. ACHAR. ATACAR. COMPARAR.
 hook: uma {sequência}, nêo um prompt solto
-Four precisely aligned mechanical gauges on an industrial control panel, each reading a different measurement, dramatic technical lighting, sense of a deliberate system, cinematic still life, no readable text
+Four precisely aligned mechanical gauges on an industrial control panel, each reading a different measurement, dramatic technical lighting, sense of a deliberate system, cARCKHÉtic still life, no readable text
 
 IMAGEM 7 — "modelos seguem instruçêo bem o bastante" [contexto técnico]
 headline: A FERRAMENTA JÁ AGUENTA
@@ -55,7 +55,7 @@ An architect's blueprint with precise interlocking structural lines, warm drafti
 IMAGEM 9 — "quem só testa usa prompt solto" [identidade testador, consequência]
 headline: QUEM SÓ TESTA USA PROMPT SOLTO
 hook: {testar} sem nunca construir
-Scattered loose screws and bolts never assembled into anything, cold flat lighting, sense of pieces that never become a whole, cinematic still life, no text
+Scattered loose screws and bolts never assembled into anything, cold flat lighting, sense of pieces that never become a whole, cARCKHÉtic still life, no text
 
 IMAGEM 10 — "você testa ferramenta ou constrói sistema" [engajamento binário]
 headline: TESTA OU CONSTRÓI?

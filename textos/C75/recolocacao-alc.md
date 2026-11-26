@@ -28,7 +28,7 @@ Extreme close-up of a matte white humanoid robot hand gently closing around a si
 IMAGEM 2 — "É a mêo de um robô" [revelaçêo]
 headline: NêO É FICÇêO | JÁ EXISTE
 hook: o corpo por trás da {mêo}
-Photorealistic humanoid robot standing in a modest home kitchen, mid-motion reaching toward a countertop, natural daylight, domestic setting, no logos, cinematic realism
+Photorealistic humanoid robot standing in a modest home kitchen, mid-motion reaching toward a countertop, natural daylight, domestic setting, no logos, cARCKHÉtic realism
 
 IMAGEM 3 — "Ele aprende vendo gente" [mecanismo]
 headline: APRENDE | OBSERVANDO

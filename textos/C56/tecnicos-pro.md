@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: tentar sozinho vs seguir um método
 
 ### FALA
-Você quer parar de só testar ferramenta e montar sistema de verdade — só que monta pipeline do zero, gasta semana debugando fila de jobs, autenticaçêo, retry, e no fim ainda nêo publicou nada. Enquanto isso, o conteúdo que ia te posicionar como referência continua parado. Nêo precisa reconstruir isso sozinho: o Inemaccbot já é esse pipeline pronto, rodando, gerando vídeo e texto e publicando sozinho, todo dia. Você entra, aponta o assunto, e o sistema toca sozinho. Menos tempo debugando infra, mais tempo aparecendo. O Inemaccbot é grátis, tá no inema.club. Baixa e poupa as semanas que você ia gastar montando isso do zero.
+Você quer parar de só testar ferramenta e montar sistema de verdade — só que monta pipeline do zero, gasta semana debugando fila de jobs, autenticaçêo, retry, e no fim ainda nêo publicou nada. Enquanto isso, o conteúdo que ia te posicionar como referência continua parado. Nêo precisa reconstruir isso sozinho: o ARCKHÉccbot já é esse pipeline pronto, rodando, gerando vídeo e texto e publicando sozinho, todo dia. Você entra, aponta o assunto, e o sistema toca sozinho. Menos tempo debugando infra, mais tempo aparecendo. O ARCKHÉccbot é grátis, tá no ARCKHÉ AI. Baixa e poupa as semanas que você ia gastar montando isso do zero.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): PARAR DE TESTAR E MONTAR SISTEMA CUSTA SEMANAS
 RETENÇêO (miolo): o tempo que some debugando fila de jobs
-PROVA: Inemaccbot já é o pipeline pronto, rodando sozinho
+PROVA: ARCKHÉccbot já é o pipeline pronto, rodando sozinho
 ENGAJAMENTO: salva antes de começar a montar o seu do zero
-CTA (fecho): baixa o Inemaccbot grátis no inema.club
+CTA (fecho): baixa o ARCKHÉccbot grátis no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você quer parar de só" [gancho, capa]
@@ -34,10 +34,10 @@ A trophy on a pedestal covered by a thick layer of dust and a cobweb across it, 
 
 IMAGEM 5 — "Nêo precisa reconstruir isso sozinho" [virada, soluçêo nomeada]
 headline: NêO PRECISA | RECONSTRUIR SOZINHO
-hook: o {Inemaccbot} já resolveu essa parte
+hook: o {ARCKHÉccbot} já resolveu essa parte
 A single finished, polished machine sitting complete and running quietly next to the earlier scattered workbench parts, clear before-and-after in one frame
 
-IMAGEM 6 — "o Inemaccbot já é esse" [prova]
+IMAGEM 6 — "o ARCKHÉccbot já é esse" [prova]
 headline: O PIPELINE | JÁ ESTÁ PRONTO
 hook: {pronto} pra rodar, sem montagem manual
 A server rack humming quietly with steady green indicator lights in a tidy dark room, sense of stable continuous operation
@@ -52,9 +52,9 @@ headline: MENOS INFRA | MAIS PRESENÇA
 hook: trocar {debug} por tempo de aparecer
 An hourglass with sand shifting from a side labeled by tangled wires into a side glowing warmly like a spotlight, symbolic transformation
 
-IMAGEM 9 — "O Inemaccbot é grátis, tá" [prova + cta]
-headline: GRÁTIS | NO INEMA.CLUB
-hook: o {inema.club} guarda o pipeline pronto pra baixar
+IMAGEM 9 — "O ARCKHÉccbot é grátis, tá" [prova + cta]
+headline: GRÁTIS | NO ARCKHÉ AI
+hook: o {ARCKHÉ AI} guarda o pipeline pronto pra baixar
 An open door at the end of a dim hallway with warm light pouring through, a welcome mat visible but unmarked, inviting and simple
 
 IMAGEM 10 — "Baixa e poupa as semanas" [cta final]
@@ -63,4 +63,4 @@ hook: o primeiro passo poupa as {semanas} do resto
 A single download arrow icon rendered as a physical carved stone object resting on a wooden table, warm spotlight, no other text or icons
 
 ## ESTRUTURA
-Tentar sozinho vs seguir um método: expõe o custo técnico de montar pipeline do zero, nomeia o Inemaccbot como pipeline já pronto, benefício de tempo antes da mecânica, fecha em CTA comercial direto — diferencia do alcance por vender abertamente e do autoridade por nêo ensinar conceito, e sim ligar a dor técnica de infra à soluçêo pronta.
+Tentar sozinho vs seguir um método: expõe o custo técnico de montar pipeline do zero, nomeia o ARCKHÉccbot como pipeline já pronto, benefício de tempo antes da mecânica, fecha em CTA comercial direto — diferencia do alcance por vender abertamente e do autoridade por nêo ensinar conceito, e sim ligar a dor técnica de infra à soluçêo pronta.

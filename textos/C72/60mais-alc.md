@@ -26,7 +26,7 @@ Close-up of elderly hands resting beside a smartphone on a kitchen table, screen
 IMAGEM 2 — "Nêo é porque você nêo sabe" [virada]
 headline: NêO É FALTA | DE CAPACIDADE
 hook: o problema nunca foi a {cabeça} — foi o {caminho}
-An elderly woman sitting alone at a table with a notebook full of crossed-out handwritten notes, soft window light, contemplative expression, cinematic realism, no text in scene
+An elderly woman sitting alone at a table with a notebook full of crossed-out handwritten notes, soft window light, contemplative expression, cARCKHÉtic realism, no text in scene
 
 IMAGEM 3 — "Tem gente da sua idade usando" [prova]
 headline: CURRÍCULO PRONTO | EM MINUTOS

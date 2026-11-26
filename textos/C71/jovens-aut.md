@@ -42,7 +42,7 @@ A single distinct figure among the row of identical screens now pausing, hand ra
 IMAGEM 5 — "O princípio que fica: usar a" [PROVA]
 headline: PONTO DE PARTIDA | NêO DE CHEGADA
 hook: duvidar com critério {separa quem vai longe}
-An abstract visual of a single glowing path branching upward from a common starting point, cinematic depth, no embedded text.
+An abstract visual of a single glowing path branching upward from a common starting point, cARCKHÉtic depth, no embedded text.
 
 IMAGEM 6 — "Salva esse vídeo pra treinar isso" [ENGAJAMENTO]
 headline: SALVA | ESSE VÍDEO

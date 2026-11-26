@@ -15,7 +15,7 @@ CTA (fecho): comenta e compartilha com quem trabalha na mesma área
 IMAGEM 1 — "Sua profissêo nêo vai"
 headline: SUA PROFISSêO | NêO VAI ACABAR
 hook: o que muda nêo é {a profissêo}, é {o jeito de fazer}
-A tense close-up of a professional's hands hovering over a cluttered desk full of paperwork, half in shadow half lit by a cold blue light entering from the side, sense of a turning point, cinematic, photographic realism, no text in scene
+A tense close-up of a professional's hands hovering over a cluttered desk full of paperwork, half in shadow half lit by a cold blue light entering from the side, sense of a turning point, cARCKHÉtic, photographic realism, no text in scene
 
 IMAGEM 2 — "jeito que você trabalha hoje"
 headline: O JEITO DE HOJE | ESTÁ COM OS DIAS CONTADOS
@@ -25,12 +25,12 @@ A split composition showing an old paper filing cabinet on one side worn and dis
 IMAGEM 3 — "tem gente na sua área usando"
 headline: ENQUANTO ISSO | ALGUÉM JÁ MUDOU
 hook: em algum lugar, {seu concorrente} já está mais rápido
-A single empty office chair under a spotlight next to several occupied desks working intensely, symbolic of someone falling behind, moody lighting, cinematic realism, no text in scene
+A single empty office chair under a spotlight next to several occupied desks working intensely, symbolic of someone falling behind, moody lighting, cARCKHÉtic realism, no text in scene
 
 IMAGEM 4 — "Quem trava é quem acha"
 headline: QUEM TRAVA | ACHA QUE NêO É COM ELE
 hook: {a desculpa} mais comum é achar que isso é de outra área
-A person standing still at a crossroads of two paths, one path old and cracked leading to a dead end, the other path modern and open leading forward, symbolic and cinematic, no text in scene
+A person standing still at a crossroads of two paths, one path old and cracked leading to a dead end, the other path modern and open leading forward, symbolic and cARCKHÉtic, no text in scene
 
 IMAGEM 5 — "o que aqui toma tempo demais"
 headline: TRÊS PERGUNTAS | UMA MUDANÇA

@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Tem uma tarefa no seu trabalho que se repete todo mês, custa caro e ninguém questiona mais — virou "assim mesmo que é". A consequência é que enquanto você segue nesse ritmo, alguém na sua área já está usando IA pra fazer o mesmo serviço mais rápido, gastando menos e entregando com mais qualidade. Isso nêo é falta de competência sua — é que juntar sua experiência de profissêo com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinho. Por isso o INEMA Club junta as duas pontas: você entra com o que só quem já viveu a profissêo sabe, um especialista te acompanha pra transformar isso em automaçêo, com o Nei e a Tiza junto — e juntos vocês montam a versêo mais moderna do seu próprio serviço, rodando por dentro do seu próprio negócio. O resultado é a mesma entrega, ou melhor, com muito menos peso operacional. Sua experiência vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no inema.club é onde essa multiplicaçêo começa.
+Tem uma tarefa no seu trabalho que se repete todo mês, custa caro e ninguém questiona mais — virou "assim mesmo que é". A consequência é que enquanto você segue nesse ritmo, alguém na sua área já está usando IA pra fazer o mesmo serviço mais rápido, gastando menos e entregando com mais qualidade. Isso nêo é falta de competência sua — é que juntar sua experiência de profissêo com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o que só quem já viveu a profissêo sabe, um especialista te acompanha pra transformar isso em automaçêo, com o Nei e a Tiza junto — e juntos vocês montam a versêo mais moderna do seu próprio serviço, rodando por dentro do seu próprio negócio. O resultado é a mesma entrega, ou melhor, com muito menos peso operacional. Sua experiência vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Uma tarefa que se repete todo mês virou "assim mesmo que é".
 RETENÇêO (miolo): enquanto isso, alguém na sua área já entrega o mesmo com IA por dentro
 PROVA: juntar experiência com quem entende de tecnologia sempre pareceu complicado demais sozinho
 ENGAJAMENTO: a mesma entrega, ou melhor, com muito menos peso operacional
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "tem uma tarefa que se repete todo mês" [gatilho]
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE COMPETÊNCIA SUA
 hook: era {juntar as pontas} que parecia complicado
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 5 — "o INEMA Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + QUEM TRANSFORMA ISSO EM AUTOMAÇêO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast
@@ -54,8 +54,8 @@ An open window with warm daylight pouring over a calm, spacious desk, inviting c
 
 IMAGEM 9 — "a trilha de IA do seu perfil" [CTA]
 headline: SUA EXPERIÊNCIA VALE MAIS | MULTIPLICADA PELA IA
-hook: a trilha do seu perfil em {inema.club}
+hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com a soluçêo nomeada como "montar a versêo mais moderna do seu próprio serviço, rodando por dentro do seu negócio" e prova social explícita (Nei e Tiza). CTA fixo pra trilha do inema.club. Diferente do -alc (sem soluçêo, sem CTA comercial, fecho em pergunta) e do -aut (ensina o método dos cinco passos sem vender).
+Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa, com a soluçêo nomeada como "montar a versêo mais moderna do seu próprio serviço, rodando por dentro do seu negócio" e prova social explícita (Nei e Tiza). CTA fixo pra trilha do ARCKHÉ AI. Diferente do -alc (sem soluçêo, sem CTA comercial, fecho em pergunta) e do -aut (ensina o método dos cinco passos sem vender).

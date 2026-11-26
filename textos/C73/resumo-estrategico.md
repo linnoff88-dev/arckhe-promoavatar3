@@ -52,7 +52,7 @@ concreto que a pessoa daquele público reconhece como seu (currículo ignorado
 para `recolocacao`, margem comida por agência para `empreendedores`, aluno
 usando IA melhor que o professor para `educadores`, jornada dupla para
 `mulheres`, experiência tratada como custo para `40mais`, etc. — dor e
-gatilho vieram da tabela da skill `inemaclub-textos`).
+gatilho vieram da tabela da skill `ARCKHÉclub-textos`).
 
 ## Como os 3 tipos se diferenciam, por público
 
@@ -69,7 +69,7 @@ gatilho vieram da tabela da skill `inemaclub-textos`).
 - **-pro**: dor específica do público → consequência de nêo agir → primeiro
   passo nomeado e concreto (quase sempre: escrever a proposta de valor numa
   frase e testar com 3 pessoas conhecidas em 48h), sem promessa de emprego,
-  renda ou resultado garantido, sem marca/curso/inema.club na fala, CTA de
+  renda ou resultado garantido, sem marca/curso/ARCKHÉ AI na fala, CTA de
   compromisso público predominante.
 
 Nenhum roteiro repete gancho, estrutura ou fecho dentro do mesmo público —

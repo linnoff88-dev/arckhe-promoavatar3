@@ -42,7 +42,7 @@ A young sapling with bright green leaves growing fast beside an ancient tree wit
 IMAGEM 4 — "virou peso morto" [consequência]
 headline: SE VOCÊ SÓ COMPETIR | EM PROMPT, PERDE
 hook: entrar na corrida errada garante {chegar em último}
-A person standing at a starting line clearly meant for a different race, other runners already sprinting on their own track in the distance, isolated and misplaced, cinematic wide shot, no text visible
+A person standing at a starting line clearly meant for a different race, other runners already sprinting on their own track in the distance, isolated and misplaced, cARCKHÉtic wide shot, no text visible
 
 IMAGEM 5 — "nem devia estar correndo" [virada]
 headline: ESSA CORRIDA | NEM É A SUA
@@ -62,7 +62,7 @@ An open control panel behind a factory wall showing a tangle of old and new wiri
 IMAGEM 8 — "a peça que falta" [reforço]
 headline: NêO É O PESO | É A PEÇA QUE FALTA
 hook: sem essa peça, a máquina nova {nêo fecha o encaixe}
-A large complex machine with all modern parts assembled except one visible empty socket, and beside it on a table sits an old, well-worn but perfectly matching component, cinematic still life, no text visible
+A large complex machine with all modern parts assembled except one visible empty socket, and beside it on a table sits an old, well-worn but perfectly matching component, cARCKHÉtic still life, no text visible
 
 IMAGEM 9 — "qual problema você conhece melhor" [engajamento]
 headline: QUAL PROBLEMA | SÓ VOCÊ ENXERGA?

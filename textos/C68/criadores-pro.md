@@ -27,7 +27,7 @@ CTA (fecho): escreve nos comentários qual formato você vai transformar
 IMAGEM 1 — "Você posta todo dia há" [gatilho ATENÇêO]
 headline: TODO DIA, HÁ MESES | E O CORPO JÁ COBRA
 hook: {ritmo} sem pausa tem um preço escondido
-A creator's desk at very early morning, blue pre-dawn light through the window, an untouched cup of coffee gone cold next to a laptop still open from the night before. Cinematic, exhausted stillness.
+A creator's desk at very early morning, blue pre-dawn light through the window, an untouched cup of coffee gone cold next to a laptop still open from the night before. CARCKHÉtic, exhausted stillness.
 
 IMAGEM 2 — "parar de postar também tem" [gatilho]
 headline: PARAR TAMBÉM CUSTA | ENQUANTO VOCÊ DESCANSA

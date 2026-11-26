@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você tem décadas de vida e de profissêo acumuladas, e às vezes bate aquela sensaçêo de estar fora do jogo — como se tecnologia fosse coisa pra outra geraçêo. A consequência é séria: todo esse conhecimento acumulado fica parado, sem virar renda, sem virar propósito, sem chegar em quem precisava dele. E nêo é porque falte capacidade sua — é que ninguém te mostrou um caminho pensado pra sua fase da vida, sem exigir que você vire programador. No INEMA Club isso muda: você entra com a experiência de uma vida, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em algo que funciona, no seu ritmo. O resultado é conhecimento organizado, uma fonte de renda possível e a sensaçêo de estar de volta ao jogo. Se sua experiência de vida ainda tem o que ensinar, a trilha de IA do seu perfil no inema.club é onde ela começa a virar isso.
+Você tem décadas de vida e de profissêo acumuladas, e às vezes bate aquela sensaçêo de estar fora do jogo — como se tecnologia fosse coisa pra outra geraçêo. A consequência é séria: todo esse conhecimento acumulado fica parado, sem virar renda, sem virar propósito, sem chegar em quem precisava dele. E nêo é porque falte capacidade sua — é que ninguém te mostrou um caminho pensado pra sua fase da vida, sem exigir que você vire programador. No ARCKHÉ Club isso muda: você entra com a experiência de uma vida, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em algo que funciona, no seu ritmo. O resultado é conhecimento organizado, uma fonte de renda possível e a sensaçêo de estar de volta ao jogo. Se sua experiência de vida ainda tem o que ensinar, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela começa a virar isso.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Décadas de vida acumuladas, e a sensaçêo de estar fora do jogo.
 RETENÇêO (miolo): esse conhecimento fica parado, sem virar renda nem propósito
 PROVA: faltava um caminho pensado pra sua fase da vida, sem virar programador
 ENGAJAMENTO: conhecimento organizado, renda possível, de volta ao jogo
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "décadas de vida e de profissêo" [gatilho]
@@ -27,7 +27,7 @@ headline: NêO É FALTA | DE CAPACIDADE SUA
 hook: faltava {um caminho} pensado pra sua fase
 A closed door with a simple unlit doorbell beside it, minimal composition, waiting light
 
-IMAGEM 4 — "no INEMA Club isso muda" [soluçêo nomeada]
+IMAGEM 4 — "no ARCKHÉ Club isso muda" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, an old well-used hand tool and a modern tablet, side by side on a workbench, complementary contrast
@@ -44,8 +44,8 @@ An old chess piece moved back to an active square on the board, warm light, symb
 
 IMAGEM 7 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: sua experiência começa a virar {isso} em inema.club
+hook: sua experiência começa a virar {isso} em ARCKHÉ AI
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa com prova social explícita (acompanhamento do Nei e da Tiza) e benefício de três camadas (conhecimento, renda, propósito) fechando com CTA fixo pra trilha do inema.club. Difere do -alc (sem soluçêo, sem CTA comercial, termina em pergunta) e do -aut (ensina um método replicável sem vender).
+Dor → consequência → soluçêo nomeada → benefício → CTA: estrutura comercial completa com prova social explícita (acompanhamento do Nei e da Tiza) e benefício de três camadas (conhecimento, renda, propósito) fechando com CTA fixo pra trilha do ARCKHÉ AI. Difere do -alc (sem soluçêo, sem CTA comercial, termina em pergunta) e do -aut (ensina um método replicável sem vender).

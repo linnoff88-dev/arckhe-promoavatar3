@@ -25,7 +25,7 @@ CTA (fecho): comenta 1 ou 2
 IMAGEM 1 — "Tem uma coisa que você" [medo/vergonha]
 headline: O ERRO QUE VOCÊ | JÁ PERCEBEU
 hook: você corrige o {prompt} do seu filho, mas ele nunca aprendeu a olhar pro problema
-Close-up on a school notebook page filled with copied AI chat commands in a child's handwriting, the ink smudged, a parent's shadow falling over the page, tense muted lighting, no visible text legible, cinematic realism
+Close-up on a school notebook page filled with copied AI chat commands in a child's handwriting, the ink smudged, a parent's shadow falling over the page, tense muted lighting, no visible text legible, cARCKHÉtic realism
 
 IMAGEM 2 — "Todo mundo corrigindo o filho"
 headline: CORRIGIR O PROMPT | NêO ENSINA NADA

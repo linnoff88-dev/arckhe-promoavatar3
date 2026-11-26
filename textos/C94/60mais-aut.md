@@ -54,7 +54,7 @@ A glowing screen displaying a soft blank text bubble with gentle light, position
 IMAGEM 7 — "quantas vezes quiser, sem cara feia" [alívio negado]
 headline: PERGUNTA DE NOVO | QUANTAS VEZES QUISER
 hook: {paciência} infinita nêo é promessa vazia aqui
-An open door with warm light pouring through onto an empty wooden floor, inviting repetition and return, photorealistic, cinematic
+An open door with warm light pouring through onto an empty wooden floor, inviting repetition and return, photorealistic, cARCKHÉtic
 
 IMAGEM 8 — "sem pressa. O que trava nêo" [vergonha]
 headline: NêO É A | IDADE

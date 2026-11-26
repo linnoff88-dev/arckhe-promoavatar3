@@ -31,7 +31,7 @@ com /status C#7; o bot recusa referência com prefixo trocado.
                                CTA: salvar, seguir ou testar
 
   -pro   promocional  30–45s   ligar dor a soluçêo
-                               CTA: um só, para o inema.club
+                               CTA: um só, para o ARCKHÉ AI
 
 Ordem de publicaçêo recomendada: alcance → autoridade → promocional.
 
@@ -64,12 +64,12 @@ mudam. A variante é escolhida na criaçêo e fica CONGELADA no fluxo.
                       agir, usando no máximo 3 preceitos da lista
 
   | prompt=viral      alcance acima de tudo: sem marca, sem curso, sem
-                      inema.club na fala. CTA sempre de engajamento,
+                      ARCKHÉ AI na fala. CTA sempre de engajamento,
                       duraçêo livre de 15 a 45s, e o -pro vira direçêo
                       em vez de venda
 
 O clipe de encerramento acompanha a variante: o padrêo é o CTA ("SAIBA
-MAIS EM inema.club") e o viral leva um de 3s só com a marca, sem ordem
+MAIS EM ARCKHÉ AI") e o viral leva um de 3s só com a marca, sem ordem
 nenhuma — assim ele nêo compete com o pedido de comentário, que é onde a
 variante viral ganha.
 

@@ -15,7 +15,7 @@ CTA (fecho): comenta agora: pede ou comanda?
 IMAGEM 1 — "Você conversa com a IA" [consequência: dois profissionais, resultado desigual]
 headline: UM PEDE | O OUTRO COMANDA
 hook: a mesma pergunta, dois resultados — a diferença é o {comando}
-Split composition, two office desks side by side at night, left desk cluttered with crumpled paper and a tired professional slumped over a dim laptop screen, right desk clean with a focused professional sitting upright working calmly on a bright laptop screen, warm identical lighting on both sides to emphasize the contrast is in behavior not equipment, cinematic realism, shallow depth of field
+Split composition, two office desks side by side at night, left desk cluttered with crumpled paper and a tired professional slumped over a dim laptop screen, right desk clean with a focused professional sitting upright working calmly on a bright laptop screen, warm identical lighting on both sides to emphasize the contrast is in behavior not equipment, cARCKHÉtic realism, shallow depth of field
 
 IMAGEM 2 — "Seu colega comanda ela" [tensêo de comparaçêo]
 headline: MESMA FERRAMENTA | RESULTADO DIFERENTE
@@ -35,12 +35,12 @@ Top-down flat lay of a magnifying glass resting over a blueprint-style document 
 IMAGEM 5 — "ataca a própria ideia, compara" [passo 3 e 4]
 headline: CONTESTAR | COMPARAR
 hook: a ideia só sobrevive se resistir ao {ataque}
-Two chess pieces facing each other on a board mid-game, dramatic low key lighting, one piece slightly ahead casting a long shadow over the other, tension and confrontation, cinematic still life
+Two chess pieces facing each other on a board mid-game, dramatic low key lighting, one piece slightly ahead casting a long shadow over the other, tension and confrontation, cARCKHÉtic still life
 
 IMAGEM 6 — "quatro passos, cada um comando" [estrutura visual]
 headline: 4 COMANDOS
 hook: uma sequência, nêo um {prompt} solto
-Four identical stone stepping stones crossing a dark still pond at twilight, each stone lit slightly brighter than the last leading toward the horizon, sense of deliberate progression, cinematic landscape
+Four identical stone stepping stones crossing a dark still pond at twilight, each stone lit slightly brighter than the last leading toward the horizon, sense of deliberate progression, cARCKHÉtic landscape
 
 IMAGEM 7 — "modelos seguem instruçêo bem o bastante" [contexto/relevância prática]
 headline: A FERRAMENTA JÁ SEGUE
@@ -55,12 +55,12 @@ Foggy window with a blurred outline of a person barely visible through the conde
 IMAGEM 9 — "parar de conversar, começar a comandar" [virada/fecho]
 headline: PARE DE CONVERSAR
 hook: comece a {comandar}
-Hand firmly placing a chess piece down on a board with clear intention, dramatic spotlight, decisive gesture, cinematic close-up, no text
+Hand firmly placing a chess piece down on a board with clear intention, dramatic spotlight, decisive gesture, cARCKHÉtic close-up, no text
 
 IMAGEM 10 — "você pede ou você comanda" [engajamento]
 headline: PEDE OU COMANDA?
 hook: responde nos {comentários}
-Split-screen style single frame showing two open doors side by side, one dim and narrow, one bright and wide open, symbolic of two paths, cinematic lighting, no text overlay
+Split-screen style single frame showing two open doors side by side, one dim and narrow, one bright and wide open, symbolic of two paths, cARCKHÉtic lighting, no text overlay
 
 ### ESTRUTURA
 Erro comum (conversar em vez de comandar) exposto logo no gancho, seguido de retençêo pela diferença concreta entre pedido vago e comando específico, prova visual pela sequência de 4 passos, fechando com engajamento binário direto sobre o próprio comportamento do espectador.

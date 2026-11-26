@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você sabe montar automaçêo, sabe usar agente, sabe mexer no que a maioria só ouviu falar. E mesmo assim, ninguém fora da sua bolha sabe disso. O conhecimento técnico ficou preso em rascunho, em teste isolado, em projeto que só roda na sua máquina. Isso tem um custo: enquanto você domina a ferramenta, outra pessoa com menos técnica e mais organizaçêo está sendo vista como referência. A soluçêo nêo é aprender mais uma linguagem ou testar mais uma API. É ter onde consolidar o que você já sabe construir em algo com começo, meio e reconhecimento — com acompanhamento dos gestores da comunidade, Nei e Tiza, e projetos prontos pra você clonar e adaptar em vez de começar do zero toda vez. O benefício é direto: seu know-how vira um sistema que alguém pode ver, testar e associar ao seu nome. Se você já sabe construir, agora aprende a fazer isso virar reconhecimento — na trilha de IA do seu perfil, no inema.club.
+Você sabe montar automaçêo, sabe usar agente, sabe mexer no que a maioria só ouviu falar. E mesmo assim, ninguém fora da sua bolha sabe disso. O conhecimento técnico ficou preso em rascunho, em teste isolado, em projeto que só roda na sua máquina. Isso tem um custo: enquanto você domina a ferramenta, outra pessoa com menos técnica e mais organizaçêo está sendo vista como referência. A soluçêo nêo é aprender mais uma linguagem ou testar mais uma API. É ter onde consolidar o que você já sabe construir em algo com começo, meio e reconhecimento — com acompanhamento dos gestores da comunidade, Nei e Tiza, e projetos prontos pra você clonar e adaptar em vez de começar do zero toda vez. O benefício é direto: seu know-how vira um sistema que alguém pode ver, testar e associar ao seu nome. Se você já sabe construir, agora aprende a fazer isso virar reconhecimento — na trilha de IA do seu perfil, no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Ninguém fora da sua bolha sabe o que você sabe fazer"
 RETENÇêO: o custo de saber construir e ninguém ver
 PROVA: projetos prontos pra clonar, acompanhamento dos gestores
 ENGAJAMENTO: pensa no último projeto que ficou só na sua máquina
-CTA (fecho): a trilha de IA do seu perfil, no inema.club
+CTA (fecho): a trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você sabe montar automaçêo, sabe" [ATENÇêO]
@@ -49,8 +49,8 @@ A small sealed capsule glowing faintly on a table, about to be opened, warm anti
 
 IMAGEM 8 — "agora aprende a fazer isso virar" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: no {inema.club}
-An open door leading from a cluttered workshop into a bright organized studio space beyond, clear threshold, warm light spilling through, cinematic depth
+hook: no {ARCKHÉ AI}
+An open door leading from a cluttered workshop into a bright organized studio space beyond, clear threshold, warm light spilling through, cARCKHÉtic depth
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — nomeia o custo de dominar técnica sem visibilidade, apresenta a trilha como o lugar de consolidar isso em reconhecimento, fecha com CTA único para o inema.club.
+Fórmula: problema e soluçêo — nomeia o custo de dominar técnica sem visibilidade, apresenta a trilha como o lugar de consolidar isso em reconhecimento, fecha com CTA único para o ARCKHÉ AI.

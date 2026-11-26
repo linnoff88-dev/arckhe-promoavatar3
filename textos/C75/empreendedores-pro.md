@@ -2,12 +2,12 @@ Tipo: pro
 Formato escolhido: dor específica → consequência de nêo agir → primeiro passo nomeado, com prova social (Nei e Tiza) e CTA de compromisso público
 
 ### FALA
-Um robô carrega peso e, segundos depois, segura um ovo sem quebrar. O que muda o jogo nêo é a mêo, é o aprendizado: ele observa gente trabalhando, aprende, e passa isso pra outro robô. Essa mesma lógica já está baixando o custo do trabalho operacional dentro do seu negócio, nêo só dentro de casa. E a dor de quem empreende é sempre a mesma: agência cara comendo a margem, concorrente entregando mais rápido, e você preso na operaçêo em vez de decidir pra onde o negócio vai. Se você continuar tratando automaçêo como assunto pra depois, quem decide pra onde o mercado vai é o concorrente que já entendeu isso. Nei e Tiza, que tocam a comunidade INEMA, vêm repetindo isso com quem já testou: o primeiro passo nêo é contratar mais gente nem trocar de agência, é mapear uma única tarefa repetitiva do seu negócio essa semana e escrever o que precisa acontecer pra ela rodar sozinha. Comenta aqui qual tarefa você vai mapear até sexta. Quem escolhe a tarefa agora sai na frente de quem só vai reagir depois.
+Um robô carrega peso e, segundos depois, segura um ovo sem quebrar. O que muda o jogo nêo é a mêo, é o aprendizado: ele observa gente trabalhando, aprende, e passa isso pra outro robô. Essa mesma lógica já está baixando o custo do trabalho operacional dentro do seu negócio, nêo só dentro de casa. E a dor de quem empreende é sempre a mesma: agência cara comendo a margem, concorrente entregando mais rápido, e você preso na operaçêo em vez de decidir pra onde o negócio vai. Se você continuar tratando automaçêo como assunto pra depois, quem decide pra onde o mercado vai é o concorrente que já entendeu isso. Nei e Tiza, que tocam a comunidade ARCKHÉ, vêm repetindo isso com quem já testou: o primeiro passo nêo é contratar mais gente nem trocar de agência, é mapear uma única tarefa repetitiva do seu negócio essa semana e escrever o que precisa acontecer pra ela rodar sozinha. Comenta aqui qual tarefa você vai mapear até sexta. Quem escolhe a tarefa agora sai na frente de quem só vai reagir depois.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): Um robô segura um ovo sem quebrar
 RETENÇêO (miolo): a mesma lógica de aprendizado já baixa custo dentro do seu negócio
-PROVA: Nei e Tiza, gestores da comunidade INEMA, com quem já testou
+PROVA: Nei e Tiza, gestores da comunidade ARCKHÉ, com quem já testou
 ENGAJAMENTO: comenta qual tarefa você vai mapear até sexta
 CTA (fecho): comenta a tarefa e se compromete até sexta
 

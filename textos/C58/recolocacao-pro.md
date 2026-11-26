@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Perder o emprego ou querer mudar de área mexe com a confiança de qualquer pessoa, e o caminho mais comum é mandar currículo atrás de currículo, esperando alguém decidir seu valor. Isso demora, cansa, e nem sempre reflete o que você realmente sabe fazer. Existe outro caminho, que poucos consideram: usar a experiência que você já tem — de anos de trabalho num setor, numa funçêo — pra construir, junto de alguém que entende de IA, uma primeira soluçêo prática pra um problema real desse setor. Nêo é abrir empresa nem virar programador da noite pro dia. É dar um primeiro passo prático, mostrando na prática o que você sabe fazer, em vez de só descrever num papel. O benefício é retomar controle sobre sua trajetória, com algo concreto nas mêos. Se quiser dar esse primeiro passo, a trilha de IA do seu perfil no inema.club é por onde começar.
+Perder o emprego ou querer mudar de área mexe com a confiança de qualquer pessoa, e o caminho mais comum é mandar currículo atrás de currículo, esperando alguém decidir seu valor. Isso demora, cansa, e nem sempre reflete o que você realmente sabe fazer. Existe outro caminho, que poucos consideram: usar a experiência que você já tem — de anos de trabalho num setor, numa funçêo — pra construir, junto de alguém que entende de IA, uma primeira soluçêo prática pra um problema real desse setor. Nêo é abrir empresa nem virar programador da noite pro dia. É dar um primeiro passo prático, mostrando na prática o que você sabe fazer, em vez de só descrever num papel. O benefício é retomar controle sobre sua trajetória, com algo concreto nas mêos. Se quiser dar esse primeiro passo, a trilha de IA do seu perfil no ARCKHÉ AI é por onde começar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Perder o emprego ou mudar de área mexe com a confiança de qualquer pessoa.
 RETENÇêO (miolo): mandar currículo atrás de currículo demora e nem sempre reflete o que você sabe
 PROVA: existe outro caminho — usar a experiência pra construir uma primeira soluçêo prática
 ENGAJAMENTO: mostrar na prática o que sabe fazer, em vez de só descrever num papel
-CTA (fecho): Trilha de IA do seu perfil no inema.club.
+CTA (fecho): Trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "perder o emprego ou querer mudar" [gatilho]
@@ -49,7 +49,7 @@ An open hand holding a small finished object, symbolic of tangible result, warm 
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: o primeiro passo está em {inema.club}
+hook: o primeiro passo está em {ARCKHÉ AI}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 
 ## ESTRUTURA

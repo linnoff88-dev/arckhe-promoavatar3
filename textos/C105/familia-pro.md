@@ -48,7 +48,7 @@ Timeline-style visual metaphor, a young student figure on the left fading into a
 IMAGEM 5 — "confiando cegamente numa resposta errada" [cenário de risco]
 headline: DECISêO DE ADULTO | RESPOSTA ERRADA
 hook: sem "refaz o dever" na vida {real}
-Office or exam setting, adult figure signing a document beside a glowing screen with a subtly flagged error icon, tense atmosphere, cool blue lighting, cinematic realism, no embedded text
+Office or exam setting, adult figure signing a document beside a glowing screen with a subtly flagged error icon, tense atmosphere, cool blue lighting, cARCKHÉtic realism, no embedded text
 
 IMAGEM 6 — "de onde veio isso, por que essa e nêo outra" [prova do método]
 headline: DE ONDE VEIO? | POR QUE ESSA E NêO OUTRA?

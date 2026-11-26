@@ -38,7 +38,7 @@ A cluttered editing studio with multiple monitors and empty chairs, warm light, 
 IMAGEM 3 — "em minutos, sozinho" [PROVA]
 headline: AGORA É | UMA TELA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de uma pessoa só.
-A single creator sitting at a minimalist desk with one glowing screen, cinematic contrast, no text.
+A single creator sitting at a minimalist desk with one glowing screen, cARCKHÉtic contrast, no text.
 
 IMAGEM 4 — "IA ganhando corpo, entrando em câmera" [RETENÇêO]
 headline: E O PRÓXIMO | PASSO JÁ COMEÇOU

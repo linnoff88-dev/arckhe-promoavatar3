@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Seu filho está escolhendo curso pensando no mercado de hoje. Só que o mercado que vai recebê-lo daqui a alguns anos é outro: empresas com inteligência própria, onde os cargos mudam de funçêo o tempo todo. Se ele nêo entender como essa camada de inteligência organizacional funciona, vai competir por uma vaga que talvez nem exista mais do jeito que ele imaginou. A saída nêo é adivinhar. É formar com quem já trabalha isso de dentro: com o acompanhamento do Nei e da Tiza, gestores da comunidade INEMA, ele entende como a empresa organiza agente, skill e acesso — e sai preparado pro trabalho que vem, nêo pro que já passou. Acessa a trilha de IA do seu perfil no inema.club.
+Seu filho está escolhendo curso pensando no mercado de hoje. Só que o mercado que vai recebê-lo daqui a alguns anos é outro: empresas com inteligência própria, onde os cargos mudam de funçêo o tempo todo. Se ele nêo entender como essa camada de inteligência organizacional funciona, vai competir por uma vaga que talvez nem exista mais do jeito que ele imaginou. A saída nêo é adivinhar. É formar com quem já trabalha isso de dentro: com o acompanhamento do Nei e da Tiza, gestores da comunidade ARCKHÉ, ele entende como a empresa organiza agente, skill e acesso — e sai preparado pro trabalho que vem, nêo pro que já passou. Acessa a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O curso que ele escolhe hoje pode formar pro emprego errado"
 RETENÇêO: o que muda quando a empresa tem inteligência própria de verdade
 PROVA: a mesma pergunta feita por CEO, estagiário e cliente recebendo respostas diferentes por política de acesso
 ENGAJAMENTO: marca alguém que também está decidindo o futuro do filho
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho está escolhendo curso" [ATENÇêO]

@@ -22,22 +22,22 @@ CTA: comenta 1 ou 2
 IMAGEM 1 — "Dar regra fixa pra IA é" [alívio negado]
 headline: MAIS SIMPLES | DO QUE PARECE
 hook: a {regra} fixa nêo exige nada técnico
-A single index card with three short handwritten lines standing upright on a desk, cinematic warm light, no embedded text
+A single index card with three short handwritten lines standing upright on a desk, cARCKHÉtic warm light, no embedded text
 
 IMAGEM 2 — "antes de pedir qualquer coisa, escreve" [pertencimento]
 headline: TRÊS LINHAS | ANTES DE QUALQUER PEDIDO
 hook: {regra} escrita uma vez, usada sempre
-A short checklist with exactly three checked boxes, cinematic flat light, no embedded text
+A short checklist with exactly three checked boxes, cARCKHÉtic flat light, no embedded text
 
 IMAGEM 3 — "a resposta muda na hora, porque" [medo de ficar para trás]
 headline: A RESPOSTA MUDA | NA HORA
 hook: {regra} tira a IA do modo adivinhaçêo
-A single dart landing dead center on a target, next to a scattered miss pattern on another target, cinematic side light, no embedded text
+A single dart landing dead center on a target, next to a scattered miss pattern on another target, cARCKHÉtic side light, no embedded text
 
 IMAGEM 4 — "responde 1 se você já faz" [engajamento]
 headline: RESPONDE 1 OU 2
 hook: {regra} fixa é o que separa os dois grupos
-A hand hovering between two lit numbered buttons, dark background, cinematic spotlight, no embedded text
+A hand hovering between two lit numbered buttons, dark background, cARCKHÉtic spotlight, no embedded text
 
 ## ESTRUTURA
 Gancho por alívio negado (é simples); explicaçêo prática ensina as três linhas

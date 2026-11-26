@@ -33,7 +33,7 @@ Overhead shot of two identical desks side by side, one covered in scattered stic
 IMAGEM 3 — "esperando a resposta certa" [prova]
 headline: PESQUISA | DECIDE | ENTREGA
 hook: um lado espera, o outro já {entregou}
-Close-up of an hourglass mid-pour on the left side of frame, sand almost fully drained, positioned next to a crisp printed document already stapled and placed neatly on the right side of the same table, soft natural light, cinematic still life, no embedded text.
+Close-up of an hourglass mid-pour on the left side of frame, sand almost fully drained, positioned next to a crisp printed document already stapled and placed neatly on the right side of the same table, soft natural light, cARCKHÉtic still life, no embedded text.
 
 IMAGEM 4 — "Responde aqui: 1 ou 2" [engajamento]
 headline: 1 — SÓ PERGUNTO | 2 — JÁ MANDO AGIR

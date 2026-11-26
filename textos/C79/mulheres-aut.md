@@ -20,12 +20,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Autonomia nêo é nêo depender de" [ATENÇêO]
 headline: AUTONOMIA NêO É | NêO DEPENDER DE NINGUÉM
 hook: a definiçêo certa muda o {caminho}
-A woman standing confidently at a bright window in her home, calm and self-assured posture, natural daylight, cinematic portrait, no readable text in scene
+A woman standing confidently at a bright window in her home, calm and self-assured posture, natural daylight, cARCKHÉtic portrait, no readable text in scene
 
 IMAGEM 2 — "Em 1900, quem tinha carro próprio" [RETENÇêO]
 headline: QUEM TINHA CARRO | NêO DEPENDIA DO BONDE
 hook: uma ferramenta a menos, uma espera a {menos}
-Vintage photograph of an early automobile parked outside a modest house, contrasted with a distant streetcar in the background, sepia cinematic tone, sense of independence, no readable text
+Vintage photograph of an early automobile parked outside a modest house, contrasted with a distant streetcar in the background, sepia cARCKHÉtic tone, sense of independence, no readable text
 
 IMAGEM 3 — "Na prática hoje: toda vez que" [PROVA]
 headline: 2 PESSOAS + 50 AGENTES | MENOS FILA, MAIS AUTONOMIA
@@ -35,5 +35,5 @@ Split-frame concept: left side a long line of people waiting outside an office, 
 IMAGEM 4 — "Quem aprende a usar a ferramenta" [ENGAJAMENTO]
 headline: QUAL TAREFA VOCÊ AINDA | ESPERA ALGUÉM RESOLVER?
 hook: comenta o que você ainda {espera}
-Close-up of a woman's hands confidently typing on a laptop at a bright clean desk, focused expression, soft natural light, cinematic realism, no visible text on screen
+Close-up of a woman's hands confidently typing on a laptop at a bright clean desk, focused expression, soft natural light, cARCKHÉtic realism, no visible text on screen
 

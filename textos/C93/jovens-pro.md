@@ -43,7 +43,7 @@ A hand writing a short list on a small notepad, pen mid-stroke, warm desk lamp l
 IMAGEM 5 — "linha de largada, pista vazia" [virada]
 headline: QUEM COMEÇA AGORA | NêO COMPETE COM CURRÍCULO
 hook: {profissêo nova} nêo pede fila de espera
-An empty running track at dawn with a single starting line visible, soft golden light, no people, cinematic realism
+An empty running track at dawn with a single starting line visible, soft golden light, no people, cARCKHÉtic realism
 
 IMAGEM 6 — "celular com rascunho de mensagem" [engajamento]
 headline: QUAL É A SUA | PRIMEIRA COISA PEQUENA

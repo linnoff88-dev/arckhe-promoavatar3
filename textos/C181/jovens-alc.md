@@ -22,22 +22,22 @@ CTA: marca essa pessoa
 IMAGEM 1 — "Seu chat de ontem morreu ontem" [orgulho ferido]
 headline: SEU CHAT | MORREU ONTEM
 hook: sem {registro}, tudo recomeça do zero
-A smartphone screen glowing in the dark showing a chat scrolled to the very top, empty, cinematic close light, no embedded text
+A smartphone screen glowing in the dark showing a chat scrolled to the very top, empty, cARCKHÉtic close light, no embedded text
 
 IMAGEM 2 — "você resolveu um problema bom, a" [alívio negado]
 headline: RESOLVEU BEM | E PERDEU TUDO
 hook: sem {registro}, o que funcionou some no dia seguinte
-A finished puzzle photographed, then the same puzzle scattered loose in a box, cinematic side by side light, no embedded text
+A finished puzzle photographed, then the same puzzle scattered loose in a box, cARCKHÉtic side by side light, no embedded text
 
 IMAGEM 3 — "quem guarda o que deu certo" [pertencimento]
 headline: QUEM GUARDA | COMEÇA NA FRENTE
 hook: {registro} vira vantagem no próximo chat
-A single saved bookmark sticking out of a closed notebook among several unmarked ones, cinematic warm light, no embedded text
+A single saved bookmark sticking out of a closed notebook among several unmarked ones, cARCKHÉtic warm light, no embedded text
 
 IMAGEM 4 — "marca alguém que sempre reclama que" [confronto amistoso]
 headline: MARCA QUEM | RECLAMA QUE A IA ESQUECE
 hook: {registro} é o que ela nunca teve pra lembrar
-A phone screen showing a blank note app next to a hand about to type, cinematic flat light, no embedded text
+A phone screen showing a blank note app next to a hand about to type, cARCKHÉtic flat light, no embedded text
 
 ## ESTRUTURA
 Gancho por orgulho ferido em tom seco, sem atacar o jovem; retençêo reverte a

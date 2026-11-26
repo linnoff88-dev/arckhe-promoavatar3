@@ -15,7 +15,7 @@ CTA: comenta agora, antes de testar mais uma ferramenta
 IMAGEM 1 — "Você testou a ferramenta nova" [orgulho ferido]
 headline: TESTOU PRIMEIRO | NêO SOBROU NADA
 hook: testar primeiro nêo vira {rastro}
-A single review star rating fading into a blank screen, dim monitor glow in a dark room, cinematic realism, no readable text overlay
+A single review star rating fading into a blank screen, dim monitor glow in a dark room, cARCKHÉtic realism, no readable text overlay
 
 IMAGEM 2 — "no mês seguinte apareceu outra"
 headline: O CICLO | SE REPETE TODO MÊS
@@ -25,7 +25,7 @@ A calendar page torn off revealing an identical blank page underneath, dim warm 
 IMAGEM 3 — "testar nêo deixa rastro — cada"
 headline: TESTAR NêO | DEIXA RASTRO
 hook: sem {rastro}, o esforço some
-Footprints in sand being erased by an incoming wave, dim warm coastal light, cinematic wide shallow focus
+Footprints in sand being erased by an incoming wave, dim warm coastal light, cARCKHÉtic wide shallow focus
 
 IMAGEM 4 — "sabe de tudo um pouco e"
 headline: SABER DE TUDO | NêO É SER REFERÊNCIA
@@ -35,7 +35,7 @@ A wide shelf with many half-read books of different sizes, none bookmarked, warm
 IMAGEM 5 — "referência se constrói entregando sistema"
 headline: SISTEMA ENTREGUE | CONSTRÓI REFERÊNCIA
 hook: um {sistema} funcionando fala mais que um review
-A single finished mechanical assembly standing complete on a workbench, warm spotlight, shallow depth of field, cinematic
+A single finished mechanical assembly standing complete on a workbench, warm spotlight, shallow depth of field, cARCKHÉtic
 
 IMAGEM 6 — "você define o resultado, dá o"
 headline: MISSêO COMPLETA | DO INÍCIO AO FIM

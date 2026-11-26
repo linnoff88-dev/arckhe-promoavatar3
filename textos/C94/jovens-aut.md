@@ -31,37 +31,37 @@ CTA (fecho): comenta em qual passo você está
 IMAGEM 1 — "O erro é escolher profissêo" [vergonha auto-dirigida]
 headline: ESCOLHER SEM TOCAR | É O ERRO
 hook: decidir no {escuro}
-A blindfolded silhouette standing at a crossroads with multiple foggy paths, warm dim backlight, cinematic photo, no embedded text
+A blindfolded silhouette standing at a crossroads with multiple foggy paths, warm dim backlight, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "Passo um: tarefa pequena" [retençêo]
 headline: PASSO 1 | TAREFA PEQUENA
 hook: nêo o curso inteiro, só o {pedaço}
-A single small puzzle piece glowing warmly isolated on a dark table, rest of puzzle blurred in background, cinematic close-up
+A single small puzzle piece glowing warmly isolated on a dark table, rest of puzzle blurred in background, cARCKHÉtic close-up
 
 IMAGEM 3 — "Passo dois: tenta sozinho" [prática]
 headline: PASSO 2 | TENTA SOZINHO
 hook: mesmo {errando} feio
-Hands actively working with scattered crumpled paper attempts around, warm desk lamp light, cinematic overhead shot
+Hands actively working with scattered crumpled paper attempts around, warm desk lamp light, cARCKHÉtic overhead shot
 
 IMAGEM 4 — "Passo três: onde travou" [descoberta]
 headline: PASSO 3 | ONDE TRAVOU
 hook: o travamento é a {aula}
-A single cracked stone step in a staircase illuminated by a warm spotlight, rest of staircase in shadow, cinematic
+A single cracked stone step in a staircase illuminated by a warm spotlight, rest of staircase in shadow, cARCKHÉtic
 
 IMAGEM 5 — "Passo quatro: repete em área nova" [princípio]
 headline: PASSO 4 | REPETE EM OUTRA ÁREA
 hook: teste antes de {decidir}
-Multiple small doors slightly ajar in a dark corridor, warm light glowing from each, cinematic wide shot
+Multiple small doors slightly ajar in a dark corridor, warm light glowing from each, cARCKHÉtic wide shot
 
 IMAGEM 6 — "Quem testa sabe mais" [autoridade demonstrada]
 headline: TESTAR > LER SOBRE
 hook: experiência real vence {teoria}
-Split image concept: a worn tool with visible use marks beside an untouched pristine tool, warm dramatic lighting, cinematic
+Split image concept: a worn tool with visible use marks beside an untouched pristine tool, warm dramatic lighting, cARCKHÉtic
 
 IMAGEM 7 — "Escolha vem depois da tentativa" [fecho repetível]
 headline: ESCOLHA VEM DEPOIS
 hook: a {tentativa} vem primeiro
-A single footprint pressed into fresh clay, warm golden light from the side, cinematic macro shot
+A single footprint pressed into fresh clay, warm golden light from the side, cARCKHÉtic macro shot
 
 ## ESTRUTURA
 Gancho nomeia o erro comum, passo a passo demonstrado em 4 etapas curtas, fecha com princípio repetível sobre testar antes de escolher.

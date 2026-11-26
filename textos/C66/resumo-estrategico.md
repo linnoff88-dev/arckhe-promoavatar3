@@ -137,7 +137,7 @@ de cada arquivo — aqui só o resumo de qual venceu e por quê.
   próximos um do outro.
 - **Todos os roteiros seguem a regra de honestidade** (nada de data/preço/vaga
   inventados, sem urgência fabricada, sem promessa de renda/emprego) e nenhum
-  menciona marca, curso ou inema.club na fala — checagem feita por amostragem
+  menciona marca, curso ou ARCKHÉ AI na fala — checagem feita por amostragem
   em vários arquivos, mas revisêo humana arquivo por arquivo antes do HeyGen
   continua necessária, como sempre.
 - **Seçêo IMAGENS**: todos os 36 arquivos têm a seçêo obrigatória com

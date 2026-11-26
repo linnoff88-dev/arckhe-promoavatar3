@@ -40,7 +40,7 @@ A camera resting untouched on a tripod in a dim room, single light off in the ba
 IMAGEM 6 — "Você é tipo construiu"
 headline: CONSTRUIU NO ESCURO | OU CONSTRUIU COM MAPA
 hook: qual dos dois é {você}
-Split scene: one side a person walking in darkness with only a phone light, other side a person walking a lit path outdoors, no text, cinematic documentary style
+Split scene: one side a person walking in darkness with only a phone light, other side a person walking a lit path outdoors, no text, cARCKHÉtic documentary style
 
 IMAGEM 7 — "Quem pergunta antes de gravar"
 headline: QUEM PERGUNTA ANTES | GASTA MENOS TEMPO

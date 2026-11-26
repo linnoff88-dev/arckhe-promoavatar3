@@ -26,7 +26,7 @@ Close-up of a hand typing a short one-line command into a chat interface on a la
 IMAGEM 2 — "A maioria de quem tem mais de 40" [orgulho ferido]
 headline: RESPOSTA PRONTA | É PEDIR POUCO
 hook: tratar a IA como {estagiário} limita tudo
-Split frame on one desk, left side a fast-food takeout bag next to a laptop implying a quick shortcut, right side the same laptop later with layers of handwritten annotations and sticky notes surrounding the screen, no text visible, cinematic realistic photography
+Split frame on one desk, left side a fast-food takeout bag next to a laptop implying a quick shortcut, right side the same laptop later with layers of handwritten annotations and sticky notes surrounding the screen, no text visible, cARCKHÉtic realistic photography
 
 IMAGEM 3 — "quem entende disso nêo pede" [alívio negado]
 headline: NêO PEÇA RESPOSTA | PEÇA RACIOCÍNIO

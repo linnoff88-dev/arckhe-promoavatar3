@@ -26,7 +26,7 @@ Empty New York City street from 1900, cobblestones, horse-drawn carriages lined 
 IMAGEM 2 — "Nêo foi todo mundo que virou" [RETENÇêO]
 headline: NEM TODO COCHEIRO | VIROU MOTORISTA
 hook: a mudança nêo pergunta quem está {pronto}
-A dusty abandoned horse stable interior, empty stalls, cobwebs, a single shaft of light through a cracked wooden wall, no people, muted brown tones, cinematic decay photography
+A dusty abandoned horse stable interior, empty stalls, cobwebs, a single shaft of light through a cracked wooden wall, no people, muted brown tones, cARCKHÉtic decay photography
 
 IMAGEM 3 — "Você acha que usa IA porque" [PROVA]
 headline: PEDIR RECEITA | NêO É USAR IA

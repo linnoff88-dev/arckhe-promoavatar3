@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você tem anos de experiência numa área e mesmo assim some do feed toda semana. O motivo nêo é falta de conteúdo pra falar — é falta de tempo pra produzir vídeo todo dia. E quem nêo posta com frequência, hoje, simplesmente nêo é visto, por mais que saiba mais que a maioria. Foi pensando nisso que a comunidade INEMA colocou no ar o Inemaccbot: um robô que gera vídeo e postagem de conteúdo de autoridade sozinho, pra você nêo precisar escolher entre viver sua experiência e ficar preso em ediçêo. O benefício é simples: sua experiência continua rendendo, e o feed continua recebendo postagem constante, mesmo nos dias corridos. O Inemaccbot está disponível de graça no inema.club e também no inema.pro. Vai lá no inema.club agora e baixa o Inemaccbot.
+Você tem anos de experiência numa área e mesmo assim some do feed toda semana. O motivo nêo é falta de conteúdo pra falar — é falta de tempo pra produzir vídeo todo dia. E quem nêo posta com frequência, hoje, simplesmente nêo é visto, por mais que saiba mais que a maioria. Foi pensando nisso que a comunidade ARCKHÉ colocou no ar o ARCKHÉccbot: um robô que gera vídeo e postagem de conteúdo de autoridade sozinho, pra você nêo precisar escolher entre viver sua experiência e ficar preso em ediçêo. O benefício é simples: sua experiência continua rendendo, e o feed continua recebendo postagem constante, mesmo nos dias corridos. O ARCKHÉccbot está disponível de graça no ARCKHÉ AI e também no ARCKHÉ.pro. Vai lá no ARCKHÉ AI agora e baixa o ARCKHÉccbot.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Anos de experiência, e mesmo assim você some do feed toda semana.
 RETENÇêO (miolo): quem nêo posta com frequência hoje nêo é visto, mesmo sabendo mais que a maioria
-PROVA: Inemaccbot gerando vídeo/postagem de conteúdo de autoridade sozinho
+PROVA: ARCKHÉccbot gerando vídeo/postagem de conteúdo de autoridade sozinho
 ENGAJAMENTO: sua experiência continua rendendo enquanto o robô cuida da postagem
-CTA (fecho): Vai lá no inema.club agora e baixa o Inemaccbot.
+CTA (fecho): Vai lá no ARCKHÉ AI agora e baixa o ARCKHÉccbot.
 
 ## IMAGENS
 IMAGEM 1 — "Anos de experiência, e mesmo" [capa-provocaçêo]
@@ -27,8 +27,8 @@ headline: QUEM NêO POSTA | HOJE NêO É VISTO
 hook: o preço do silêncio é a {invisibilidade}
 A figure-shaped negative space cut out of a crowded photograph on a wall, gallery lighting, conceptual and slightly eerie, no readable text
 
-IMAGEM 4 — "a comunidade INEMA colocou no ar" [virada/soluçêo nomeada]
-headline: A SOLUÇêO TEM NOME | INEMACCBOT
+IMAGEM 4 — "a comunidade ARCKHÉ colocou no ar" [virada/soluçêo nomeada]
+headline: A SOLUÇêO TEM NOME | ARCKHÉCCBOT
 hook: o que muda o jogo é o {automático}
 A single machine actively running and producing output on a conveyor line while everything else in the workshop is switched off, focused warm light
 
@@ -47,10 +47,10 @@ headline: SUA EXPERIÊNCIA | CONTINUA RENDENDO
 hook: o que se mantém em movimento é a {constância}
 A single candle still burning steadily while several others around it have gone out, dark warm background, no text
 
-IMAGEM 8 — "disponível de graça no inema.club" [CTA]
-headline: GRÁTIS | INEMA.CLUB E INEMA.PRO
+IMAGEM 8 — "disponível de graça no ARCKHÉ AI" [CTA]
+headline: GRÁTIS | ARCKHÉ AI E ARCKHÉ.PRO
 hook: o próximo passo é {baixar}
 A simple open gift box glowing softly from inside, dark background, no text, no logos, minimal and warm
 
 ## ESTRUTURA
-Problema e soluçêo: dor específica do público 40mais (experiência que nêo converte em visibilidade por falta de tempo) levando à soluçêo nomeada Inemaccbot, com benefício antes da mecânica. Diferencia do -alc porque nomeia a ferramenta e faz CTA comercial explícito; diferencia do -aut porque a estrutura inteira gira em torno da oferta, nêo do ensino de um princípio.
+Problema e soluçêo: dor específica do público 40mais (experiência que nêo converte em visibilidade por falta de tempo) levando à soluçêo nomeada ARCKHÉccbot, com benefício antes da mecânica. Diferencia do -alc porque nomeia a ferramenta e faz CTA comercial explícito; diferencia do -aut porque a estrutura inteira gira em torno da oferta, nêo do ensino de um princípio.

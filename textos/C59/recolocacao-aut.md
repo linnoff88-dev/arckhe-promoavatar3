@@ -48,4 +48,4 @@ hook: guarda {esse teste}
 A small gear resting beside an old handwritten notebook, close up, warm light, no text
 
 ## ESTRUTURA
-Passo a passo curto: autoridade demonstrada por um teste replicável em 3 passos (tarefa com padrêo → descrever em voz alta → levar pra quem constrói), nêo declarada. Termina em princípio que fica e CTA de salvar — diferente do -alc (que desmonta um mito, sem ensinar mecânica) e do -pro (que nomeia curso e chama pro inema.club).
+Passo a passo curto: autoridade demonstrada por um teste replicável em 3 passos (tarefa com padrêo → descrever em voz alta → levar pra quem constrói), nêo declarada. Termina em princípio que fica e CTA de salvar — diferente do -alc (que desmonta um mito, sem ensinar mecânica) e do -pro (que nomeia curso e chama pro ARCKHÉ AI).

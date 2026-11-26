@@ -19,7 +19,7 @@ milhões de usuários atrás do "prompt mágico" ou da "melhor IA", quando a
 vantagem real está em entender problema, pessoa e processo; hoje o prompt
 importa, amanhê os modelos podem quase nem precisar dele; quem construiu
 vantagem entendendo gente continua relevante mesmo com a ferramenta mudando —
-conteúdo que o dono ensina de graça no inema.club e nas lives.
+conteúdo que o dono ensina de graça no ARCKHÉ AI e nas lives.
 
 ## Tese central
 
@@ -59,7 +59,7 @@ sobreposições e boa parte dos prompts de IMAGEM 1 em todos os públicos.
 | recolocacao | currículo ignorado | provocaçêo sobre currículo cheio de "IA" e vazio de problema resolvido | estudo de causa/consequência sobre o que motiva contrataçêo | primeiro passo nomeado para a próxima candidatura |
 | tecnicos | virou testador de ferramenta da moda | provocaçêo sobre coleçêo de prompt vs sistema próprio | bastidor/comparaçêo técnica sobre o que sobrevive à próxima ferramenta | primeiro passo: nomear um problema real antes da próxima stack |
 
-Todos os 36 arquivos usam o clipe de marca (só "inema.club") que o pipeline
+Todos os 36 arquivos usam o clipe de marca (só "ARCKHÉ AI") que o pipeline
 cola no final — nenhuma fala menciona curso, produto ou comunidade, inclusive
 nos `-pro`, que aqui seguem SEM CTA comercial (regra da variante).
 

@@ -30,7 +30,7 @@ A small brass microphone-shaped object sitting on a wooden table, warm spotlight
 IMAGEM 4 — "pedir pra alguém ajudar a configurar"
 headline: PORTA 3 | PEDIR AJUDA
 hook: começar com {ajuda} também conta
-Two cups of tea steaming on a table with one chair pulled closer to the other, warm home lighting, cinematic, no faces
+Two cups of tea steaming on a table with one chair pulled closer to the other, warm home lighting, cARCKHÉtic, no faces
 
 IMAGEM 5 — "fala o que quer no final"
 headline: DIZ O FIM | NêO O MEIO

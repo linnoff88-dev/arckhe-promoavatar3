@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Sua operaçêo está cara, depende de equipe grande, e tem concorrente mais ágil comendo seu mercado. Se continuar assim, você nêo perde de uma vez — perde cliente por cliente, até sentir o buraco. A saída nêo é cortar time às cegas. É transformar o que mais custa e mais se repete no seu negócio em automaçêo, e usar isso pra operar mais rápido e mais barato que quem ainda faz tudo do jeito antigo. É exatamente isso que a Consultor de IA — Do Rótulo ao Resultado ensina a fazer no seu negócio. Acessa agora no inema.club e comece a reduzir custo essa semana.
+Sua operaçêo está cara, depende de equipe grande, e tem concorrente mais ágil comendo seu mercado. Se continuar assim, você nêo perde de uma vez — perde cliente por cliente, até sentir o buraco. A saída nêo é cortar time às cegas. É transformar o que mais custa e mais se repete no seu negócio em automaçêo, e usar isso pra operar mais rápido e mais barato que quem ainda faz tudo do jeito antigo. É exatamente isso que a Consultor de IA — Do Rótulo ao Resultado ensina a fazer no seu negócio. Acessa agora no ARCKHÉ AI e comece a reduzir custo essa semana.
 
 ## SOBREPOSIÇÕES
 ATENÇêO (0–2s): SUA OPERAÇêO ESTÁ CARA
 RETENÇêO (miolo): você nêo perde de uma vez, perde cliente por cliente
 PROVA: parte da operaçêo cara sendo transformada em fluxo automatizado, custo caindo visivelmente
 ENGAJAMENTO: pensa em quanto isso já custou esse mês
-CTA (fecho): acessa a Consultor de IA — Do Rótulo ao Resultado no inema.club agora
+CTA (fecho): acessa a Consultor de IA — Do Rótulo ao Resultado no ARCKHÉ AI agora
 
 ## IMAGENS
 IMAGEM 1 — "Sua operaçêo está cara"
@@ -38,14 +38,14 @@ hook: enquanto o outro ainda opera {do jeito antigo}
 A lean modern workspace with a single organized dashboard replacing stacks of paperwork, bright clean light, no on-screen text
 
 IMAGEM 6 — "Consultor de IA — Do"
-headline: DO RÓTULO AO RESULTADO | NO INEMA.CLUB
+headline: DO RÓTULO AO RESULTADO | NO ARCKHÉ AI
 hook: aprenda a transformar sua {própria operaçêo}
 A laptop screen showing a simple clean course path interface on a business desk, coffee cup beside it, warm inviting light, no on-screen text
 
-IMAGEM 7 — "Acessa agora no inema.club"
+IMAGEM 7 — "Acessa agora no ARCKHÉ AI"
 headline: ACESSE AGORA | REDUZA CUSTO ESSA SEMANA
 hook: o primeiro passo é {hoje}
 A confident business owner closing a laptop with a relieved expression, evening light, sense of control regained, realistic photo, no on-screen text
 
 ## ESTRUTURA
-Problema e soluçêo: expõe a dor (operaçêo cara, concorrente ágil), mostra a consequência progressiva de nêo agir, nomeia a soluçêo (transformar custo repetitivo em automaçêo) e fecha com CTA único e nomeado pro inema.club.
+Problema e soluçêo: expõe a dor (operaçêo cara, concorrente ágil), mostra a consequência progressiva de nêo agir, nomeia a soluçêo (transformar custo repetitivo em automaçêo) e fecha com CTA único e nomeado pro ARCKHÉ AI.

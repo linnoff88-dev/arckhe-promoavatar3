@@ -60,7 +60,7 @@ Close-up of a phone screen showing a job posting being highlighted and copied, f
 IMAGEM 6 — "duas perguntas, dois caminhos" [escolha]
 headline: PERGUNTA 1 | OU PERGUNTA 2
 hook: qual {pergunta} você ainda faz
-Split visual of two diverging paths on a dark floor, one path fading into fog, the other lit and leading forward, no text, cinematic low angle.
+Split visual of two diverging paths on a dark floor, one path fading into fog, the other lit and leading forward, no text, cARCKHÉtic low angle.
 
 IMAGEM 7 — "comentário numerado" [compromisso]
 headline: RESPONDE 1 | OU RESPONDE 2

@@ -5,17 +5,17 @@ Formato escolhido: situaçêo atual e transformaçêo
 Hoje você prepara aula, corrige atividade, e ainda tenta sobrar tempo pra gravar conteúdo.
 Na prática, o conteúdo é sempre o que fica pra depois.
 E enquanto fica pra depois, seu aluno já tá vendo outro professor no feed dele.
-Isso muda quando entra o Inemaccbot: ele gera o vídeo e a postagem sozinho, todo dia, de graça.
+Isso muda quando entra o ARCKHÉccbot: ele gera o vídeo e a postagem sozinho, todo dia, de graça.
 Você nêo vira editor. Você continua professor, e o conteúdo passa a sair sem depender do seu tempo livre.
 Com o Nei e a Tiza acompanhando quem já usa esse caminho na comunidade.
-Baixa o Inemaccbot no inema.club, ele também tá no inema.pro.
+Baixa o ARCKHÉccbot no ARCKHÉ AI, ele também tá no ARCKHÉ.pro.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): você prepara aula e o conteúdo sempre fica pra depois
 RETENÇêO (miolo): enquanto isso, o aluno já vê outro professor no feed
-PROVA: Inemaccbot gerando vídeo e postagem sozinho, de graça
+PROVA: ARCKHÉccbot gerando vídeo e postagem sozinho, de graça
 ENGAJAMENTO: comenta se conteúdo também fica sempre pra depois pra você
-CTA (fecho): baixa o Inemaccbot grátis no inema.club
+CTA (fecho): baixa o ARCKHÉccbot grátis no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Hoje você prepara aula" [capa-provocaçêo]
@@ -33,8 +33,8 @@ headline: SEU ALUNO JÁ TÁ | VENDO OUTRO PROFESSOR
 hook: o feed do aluno nêo {espera} ninguém
 A phone screen glowing with a feed of content, reflected in a student's glasses, classroom blurred in the background, no text
 
-IMAGEM 4 — "Isso muda com o Inemaccbot" [soluçêo nomeada]
-headline: O INEMACCBOT | MUDA ESSA CONTA
+IMAGEM 4 — "Isso muda com o ARCKHÉccbot" [soluçêo nomeada]
+headline: O ARCKHÉCCBOT | MUDA ESSA CONTA
 hook: uma soluçêo {nomeada} pro problema específico
 A single glowing machine standing on a cluttered teacher's desk among stacks of papers, warm focused spotlight, no text
 
@@ -53,10 +53,10 @@ headline: ACOMPANHAMENTO | DOS GESTORES DA COMUNIDADE
 hook: caminho com {suporte}, nêo sozinho
 Two mentor silhouettes standing beside the running machine, supportive warm light, no faces detailed, no text
 
-IMAGEM 8 — "Baixa o Inemaccbot" [CTA]
-headline: BAIXA GRÁTIS | NO INEMA.CLUB
+IMAGEM 8 — "Baixa o ARCKHÉccbot" [CTA]
+headline: BAIXA GRÁTIS | NO ARCKHÉ AI
 hook: o próximo passo é só {baixar}
 A hand reaching to press a large download button glowing softly on a clean surface, warm amber light, decisive close-up, no text
 
 ## ESTRUTURA
-Situaçêo atual e transformaçêo: mostra a rotina esgotada de hoje → consequência (aluno vendo outro professor) → Inemaccbot nomeado → benefício (continua professor, nêo vira editor) → CTA comercial — vs o -alc sem marca e o -aut que ensina o passo a passo sem vender direto.
+Situaçêo atual e transformaçêo: mostra a rotina esgotada de hoje → consequência (aluno vendo outro professor) → ARCKHÉccbot nomeado → benefício (continua professor, nêo vira editor) → CTA comercial — vs o -alc sem marca e o -aut que ensina o passo a passo sem vender direto.

@@ -15,7 +15,7 @@ CTA: comenta agora embaixo
 IMAGEM 1 — "uma pergunta pra IA some" [perda do que já é seu]
 headline: A PERGUNTA SOME | O TRABALHO FICA
 hook: uma resposta some, uma {missêo} continua
-A single soap bubble popping mid-air above a kitchen counter cluttered softly in the background, warm morning light, cinematic slow-motion feel, no text overlay
+A single soap bubble popping mid-air above a kitchen counter cluttered softly in the background, warm morning light, cARCKHÉtic slow-motion feel, no text overlay
 
 IMAGEM 2 — "missêo dada continua trabalhando enquanto"
 headline: ENQUANTO VOCÊ | RESOLVE OUTRA COISA
@@ -35,7 +35,7 @@ A neatly completed checklist with every box checked, resting on a tidy desk corn
 IMAGEM 5 — "duas jornadas e nêo sobra"
 headline: DUAS JORNADAS | UMA HORA SÓ
 hook: o tempo que falta é o {recurso} real
-A clock face reflected in a window at dusk, half the room in warm light half in shadow, cinematic composition, no people visible
+A clock face reflected in a window at dusk, half the room in warm light half in shadow, cARCKHÉtic composition, no people visible
 
 IMAGEM 6 — "já sabe explicar uma tarefa"
 headline: VOCÊ JÁ FAZ ISSO | TODO DIA EM CASA

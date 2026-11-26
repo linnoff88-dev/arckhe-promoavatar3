@@ -22,22 +22,22 @@ CTA: comenta 1 ou 2
 IMAGEM 1 — "O canal menor que cresce mais" [alívio negado]
 headline: CRESCE MAIS | SEM FERRAMENTA MELHOR
 hook: a diferença nêo é a {ferramenta}, é o que ela guardou
-Two identical cameras on tripods, one wrapped in tangled cables, the other with a single neat labeled cable, cinematic studio light, no embedded text
+Two identical cameras on tripods, one wrapped in tangled cables, the other with a single neat labeled cable, cARCKHÉtic studio light, no embedded text
 
 IMAGEM 2 — "vocês usam o mesmo modelo, o" [injustiça]
 headline: MESMO APP | RESULTADO DIFERENTE
 hook: sem {ferramenta} nova, só muda o que fica guardado
-Two identical smartphones side by side, one screen blank, the other showing a simple filled notes list, cinematic flat light
+Two identical smartphones side by side, one screen blank, the other showing a simple filled notes list, cARCKHÉtic flat light
 
 IMAGEM 3 — "você, cada vídeo, recomeça a explicaçêo" [vergonha auto-dirigida]
 headline: RECOMEÇA | TODA VEZ DO ZERO
 hook: sem {ferramenta} de memória, cada vídeo começa igual ao primeiro
-A film clapperboard reset to "take 1" over and over, stacked takes visible in the background, cinematic set light, no embedded text
+A film clapperboard reset to "take 1" over and over, stacked takes visible in the background, cARCKHÉtic set light, no embedded text
 
 IMAGEM 4 — "responde 1 se você recomeça do" [engajamento]
 headline: RESPONDE 1 OU 2
 hook: guardar {ferramenta} de regra muda o próximo vídeo
-A hand hovering between two lit buttons labeled only by shape, dark studio background, cinematic spotlight, no embedded text
+A hand hovering between two lit buttons labeled only by shape, dark studio background, cARCKHÉtic spotlight, no embedded text
 
 ## ESTRUTURA
 Gancho por alívio negado (nêo é a ferramenta) via comparaçêo direta; retençêo

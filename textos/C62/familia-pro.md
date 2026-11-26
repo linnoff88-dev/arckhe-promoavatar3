@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: desejo e próximo passo
 
 ### FALA
-Você quer que seu filho chegue preparado no mundo que vem, nêo despreparado torcendo pra dar certo. Mas a escola tradicional foca em conteúdo de ontem, e você sozinho nêo sabe por onde começar a formar ele em tecnologia, comportamento e atitude pro próximo momento da IA. Nêo precisa resolver isso sozinho, nem virar especialista da noite pro dia. O Prof2030 - O Profissional do Futuro existe exatamente pra te dar esse caminho, passo a passo, pra formar seu filho com segurança. Acessa agora no inema.club e dá o primeiro passo por ele.
+Você quer que seu filho chegue preparado no mundo que vem, nêo despreparado torcendo pra dar certo. Mas a escola tradicional foca em conteúdo de ontem, e você sozinho nêo sabe por onde começar a formar ele em tecnologia, comportamento e atitude pro próximo momento da IA. Nêo precisa resolver isso sozinho, nem virar especialista da noite pro dia. O Prof2030 - O Profissional do Futuro existe exatamente pra te dar esse caminho, passo a passo, pra formar seu filho com segurança. Acessa agora no ARCKHÉ AI e dá o primeiro passo por ele.
 
 ## SOBREPOSIÇÕES
 ATENÇêO (0–2s): VOCÊ QUER SEU FILHO PREPARADO
 RETENÇêO (miolo): a escola foca no ontem, e sozinho você nêo sabe por onde começar
 PROVA: um caminho simples e visual sendo desenhado, do "hoje despreparado" ao "formado pro futuro"
 ENGAJAMENTO: pensa em quanto tempo já passou sem começar essa formaçêo
-CTA (fecho): acessa o Prof2030 - O Profissional do Futuro no inema.club agora
+CTA (fecho): acessa o Prof2030 - O Profissional do Futuro no ARCKHÉ AI agora
 
 ## IMAGENS
 IMAGEM 1 — "Você quer que seu filho"
@@ -37,10 +37,10 @@ headline: PROF2030 | O CAMINHO PASSO A PASSO
 hook: pra formar seu filho com {segurança}
 A laptop showing a clean simple course path interface on a family living room table, cozy warm light, no on-screen text
 
-IMAGEM 6 — "Acessa agora no inema.club e"
+IMAGEM 6 — "Acessa agora no ARCKHÉ AI e"
 headline: ACESSE AGORA | DÊ O PRIMEIRO PASSO POR ELE
 hook: comece {hoje}, nêo semana que vem
 A parent and child smiling together looking at a screen, warm hopeful moment, golden hour light, realistic photo, no on-screen text
 
 ## ESTRUTURA
-Desejo e próximo passo: parte do desejo legítimo do pai/mêe (filho preparado), nomeia a lacuna (escola + falta de caminho), apresenta a soluçêo nomeada e fecha com CTA único pro inema.club.
+Desejo e próximo passo: parte do desejo legítimo do pai/mêe (filho preparado), nomeia a lacuna (escola + falta de caminho), apresenta a soluçêo nomeada e fecha com CTA único pro ARCKHÉ AI.

@@ -30,7 +30,7 @@ Close-up of a printed resume on a desk, pen resting on top, soft window light, o
 IMAGEM 3 — "A vaga que sumiu nêo volta" [PROVA]
 headline: 10 COMUNS | 2 + 50 AGENTES DE IA
 hook: a régua da vaga {mudou}, nêo sumiu
-Split composition: left side a crowded old office floor with many empty desks fading into shadow, right side a small modern desk with a single laptop glowing brightly, strong contrast between abundance and precision, cinematic wide shot, no text overlays
+Split composition: left side a crowded old office floor with many empty desks fading into shadow, right side a small modern desk with a single laptop glowing brightly, strong contrast between abundance and precision, cARCKHÉtic wide shot, no text overlays
 
 IMAGEM 4 — "Quem reaprende rápido entra" [ENGAJAMENTO]
 headline: QUANTAS SEMANAS | VOCÊ JÁ ESPERA?

@@ -29,7 +29,7 @@ CTA (fecho): comenta e guarda o vídeo pra aplicar
 IMAGEM 1 — "Aquele processo que você" [alívio negado]
 headline: SÓ TRÊS | PASSOS
 hook: o processo que custava semanas vira {minutos}
-Wide cinematic shot of three glowing sticky notes on a dark wall, each numbered, small business owner's silhouette studying them, dramatic side lighting, no text embedded, moody realism
+Wide cARCKHÉtic shot of three glowing sticky notes on a dark wall, each numbered, small business owner's silhouette studying them, dramatic side lighting, no text embedded, moody realism
 
 IMAGEM 2 — "primeiro: você descreve o problema" [vergonha]
 headline: DESCREVA O PROBLEMA | NêO O PEDIDO
@@ -44,12 +44,12 @@ Split frame concept shown as two contrasting desks, one messy and rushed, one ca
 IMAGEM 4 — "segundo: você pede pra IA" [alívio negado]
 headline: REPETE | MUDANDO UMA VARIÁVEL
 hook: a diferença entre {sorte} e processo é repetiçêo
-Overhead shot of a laptop screen glowing softly in a dark room, hands typing, small iterative sketches scattered on the desk beside it, cinematic top-down angle
+Overhead shot of a laptop screen glowing softly in a dark room, hands typing, small iterative sketches scattered on the desk beside it, cARCKHÉtic top-down angle
 
 IMAGEM 5 — "até o resultado ficar estável" [pertencimento]
 headline: ATÉ FICAR | ESTÁVEL
 hook: o ponto em que {tentativa} vira {método}
-Time-lapse style composition of a plant growing steadily under a desk lamp, symbolic of stable growth, cinematic macro shot, soft warm light
+Time-lapse style composition of a plant growing steadily under a desk lamp, symbolic of stable growth, cARCKHÉtic macro shot, soft warm light
 
 IMAGEM 6 — "terceiro: você guarda esse processo" [alívio negado]
 headline: GUARDA | PRA PRÓXIMA VEZ
@@ -59,12 +59,12 @@ Close-up of a labeled folder being placed into an organized drawer, warm light, 
 IMAGEM 7 — "porque da próxima vez leva minutos" [alívio negado]
 headline: MINUTOS | NêO DIAS
 hook: o tempo que sobra quando o {processo} já existe
-Wide shot of a clock on the wall with soft motion blur on the hands speeding forward, small office in background, cinematic time-passage effect
+Wide shot of a clock on the wall with soft motion blur on the hands speeding forward, small office in background, cARCKHÉtic time-passage effect
 
 IMAGEM 8 — "quem entende o processo nêo" [orgulho / pertencimento]
 headline: ENTENDER | NêO SÓ EXECUTAR
 hook: quem entende o {processo} nêo depende de quem só roda ele
-Confident entrepreneur silhouette reviewing a printed workflow diagram pinned to a corkboard, focused expression implied, cinematic side light, deep shadows
+Confident entrepreneur silhouette reviewing a printed workflow diagram pinned to a corkboard, focused expression implied, cARCKHÉtic side light, deep shadows
 
 ## ESTRUTURA
 Gancho de alívio negado sobre processo pago → três passos ensinados em sequência com verdade entregue cedo → fecha com princípio repetível sobre entender vs. depender.

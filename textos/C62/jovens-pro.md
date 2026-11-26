@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: oportunidade e caminho
 
 ### FALA
-Todo jovem que eu conheço tem medo de escolher a profissêo errada. Uma que vai sumir antes de dar certo. Mas e se em vez de escolher uma profissêo pronta, você ajudasse a criar uma? Empresa inteira vai continuar operando do jeito antigo enquanto outras usam IA pra fazer o mesmo trabalho mais rápido e mais barato. Isso abre espaço pra quem entra sabendo montar esse jeito novo por dentro de qualquer área. Nêo é aprender a programar. É aprender a transformar uma tarefa repetida em automaçêo com IA, mesmo sem experiência nenhuma. É esse o caminho que a gente ensina na trilha de IA do seu perfil no inema.club. Entra lá e começa hoje.
+Todo jovem que eu conheço tem medo de escolher a profissêo errada. Uma que vai sumir antes de dar certo. Mas e se em vez de escolher uma profissêo pronta, você ajudasse a criar uma? Empresa inteira vai continuar operando do jeito antigo enquanto outras usam IA pra fazer o mesmo trabalho mais rápido e mais barato. Isso abre espaço pra quem entra sabendo montar esse jeito novo por dentro de qualquer área. Nêo é aprender a programar. É aprender a transformar uma tarefa repetida em automaçêo com IA, mesmo sem experiência nenhuma. É esse o caminho que a gente ensina na trilha de IA do seu perfil no ARCKHÉ AI. Entra lá e começa hoje.
 
 ## SOBREPOSIÇÕES
 ATENÇêO (0–2s): MEDO DE ESCOLHER | A PROFISSêO ERRADA?
 RETENÇêO (miolo): de "escolher pronto" pra "ajudar a criar"
 PROVA: duas pessoas montando juntas um fluxo automatizado numa tela
 ENGAJAMENTO: pergunta implícita — qual área você ajudaria a transformar
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Todo jovem que eu conheço" [jovens]
@@ -20,7 +20,7 @@ A young person sitting alone at night looking at a blank open notebook under a s
 IMAGEM 2 — "uma que vai sumir"
 headline: A PROFISSêO QUE | PODE SUMIR
 hook: o medo real é {escolher e perder}
-Empty office chairs and desks fading into shadow at the back of a frame, one lit desk in the foreground, symbolic contrast, cinematic tone
+Empty office chairs and desks fading into shadow at the back of a frame, one lit desk in the foreground, symbolic contrast, cARCKHÉtic tone
 
 IMAGEM 3 — "ajudasse a criar uma"
 headline: E SE VOCÊ | AJUDASSE A CRIAR
@@ -48,4 +48,4 @@ hook: existe um caminho pronto pra {quem tá começando}
 Young person opening a laptop at a clean desk with morning light, hopeful focused expression, single warm highlight, no text rendered
 
 ## ESTRUTURA
-Oportunidade e caminho: abre na dor de escolher profissêo errada, vira a chave pra oportunidade de ajudar a criar o novo jeito de trabalhar, mostra a mecânica pequena e concreta, fecha com CTA único e nomeado para a trilha de IA do inema.club.
+Oportunidade e caminho: abre na dor de escolher profissêo errada, vira a chave pra oportunidade de ajudar a criar o novo jeito de trabalhar, mostra a mecânica pequena e concreta, fecha com CTA único e nomeado para a trilha de IA do ARCKHÉ AI.

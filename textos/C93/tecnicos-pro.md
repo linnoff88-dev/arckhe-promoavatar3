@@ -42,7 +42,7 @@ Split dark scene, left desk cluttered with browser tabs and demo screenshots goi
 IMAGEM 3 — "cliente apertando a mêo de quem tem o sistema pronto, outro de fora" [perda concreta]
 headline: PROCESSO FUNCIONANDO |NêO COMPETE NO PREÇO
 hook: quem entrega {resultado} sai da fila de comparaçêo
-Cinematic handshake between two silhouettes under warm light in the foreground, a third silhouette watching from outside a glass door in cold blue light, clear separation between inside and outside, no text.
+CARCKHÉtic handshake between two silhouettes under warm light in the foreground, a third silhouette watching from outside a glass door in cold blue light, clear separation between inside and outside, no text.
 
 IMAGEM 4 — "engrenagem robótica comparando duas telas sozinha" [previsêo desconfortável]
 headline: EM BREVE UM AGENTE |FAZ ATÉ SUA COMPARAÇêO

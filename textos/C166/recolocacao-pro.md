@@ -25,7 +25,7 @@ macro shot of a job posting document with one phrase highlighted in bright marke
 IMAGEM 3 — "a fila que sabe descrever isso" [consequência]
 headline: A FILA ANDA | SEM VOCÊ
 hook: quem nomeia o {processo} certo passa na frente
-wide shot of a queue of silhouette figures moving forward through a doorway of light, one silhouette standing still near the back looking down at papers, strong contrast between motion and stillness, cinematic mood
+wide shot of a queue of silhouette figures moving forward through a doorway of light, one silhouette standing still near the back looking down at papers, strong contrast between motion and stillness, cARCKHÉtic mood
 
 IMAGEM 4 — "pega um processo que você já fez" [passo nomeado / PROVA]
 headline: UM PROCESSO SEU | REESCRITO HOJE

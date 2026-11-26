@@ -40,7 +40,7 @@ A teacher's red pen resting beside a soft glowing stylus, both crossing paths on
 IMAGEM 6 — "virar o professor que ensina com ela" [conceito]
 headline: O PROFESSOR | QUE ENSINA COM ELA
 hook: ensinar com IA multiplica o que você já {domina}
-An empty lectern facing rows of empty chairs, a soft beam of light falling only on the lectern, cinematic, quiet atmosphere
+An empty lectern facing rows of empty chairs, a soft beam of light falling only on the lectern, cARCKHÉtic, quiet atmosphere
 
 IMAGEM 7 — "Isso muda o tamanho da sua sala" [consequência]
 headline: MUDA O TAMANHO | DA SUA SALA

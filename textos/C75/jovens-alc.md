@@ -25,7 +25,7 @@ CTA (fecho): comenta: "ensina" ou "nêo alcança"
 IMAGEM 1 — "O robô vai aprender" [tensêo]
 headline: SEU PRIMEIRO EMPREGO | JÁ TEM CONCORRENTE
 hook: quem aprende mais rápido: você ou a {máquina}?
-Extreme close-up of a robotic humanoid hand reaching toward a kitchen counter, cinematic side lighting, shallow depth of field, photorealistic, tension in the frame, dark moody background, 9:16
+Extreme close-up of a robotic humanoid hand reaching toward a kitchen counter, cARCKHÉtic side lighting, shallow depth of field, photorealistic, tension in the frame, dark moody background, 9:16
 
 IMAGEM 2 — "assistindo vídeo de gente" [curiosidade]
 headline: ELE NêO É | PROGRAMADO
@@ -50,7 +50,7 @@ Extreme macro shot of a robotic hand gently holding a single egg between fingert
 IMAGEM 6 — "o trabalho manual repetitivo" [alerta]
 headline: O ALVO ÓBVIO | É O REPETITIVO
 hook: quem repete a mesma tarefa vira o primeiro {alvo}
-Wide shot of a humanoid robot performing a repetitive task in a domestic-style setting, folding or organizing, cool cinematic tones, photorealistic, 9:16
+Wide shot of a humanoid robot performing a repetitive task in a domestic-style setting, folding or organizing, cool cARCKHÉtic tones, photorealistic, 9:16
 
 IMAGEM 7 — "nêo daqui a vinte anos" [urgência real]
 headline: NêO É FUTURO | É AGORA

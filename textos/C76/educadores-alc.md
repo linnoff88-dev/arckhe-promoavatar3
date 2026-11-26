@@ -29,7 +29,7 @@ CTA (fecho): comenta: antes ou depois?
 IMAGEM 1 — "Tem robô aprendendo mais rápido" [gatilho: medo de ficar pra trás]
 headline: MAIS RÁPIDO | QUE A SALA TODA
 hook: um {robô} aprendeu em minutos o que levou {anos} pra ensinar
-Wide shot of an empty classroom at dusk, a single humanoid robot standing calmly between rows of empty desks, stacks of ungraded papers piled high on the teacher's desk in the foreground, warm lamp light contrasted with cold blue robot silhouette, cinematic depth of field, no text in image
+Wide shot of an empty classroom at dusk, a single humanoid robot standing calmly between rows of empty desks, stacks of ungraded papers piled high on the teacher's desk in the foreground, warm lamp light contrasted with cold blue robot silhouette, cARCKHÉtic depth of field, no text in image
 
 IMAGEM 2 — "Tesla Optimus. Trabalha o dia inteiro"
 headline: NêO DORME | NêO CANSA

@@ -66,4 +66,4 @@ Cada público adaptou o gancho à própria dor (tabela da skill), mantendo ≤9 
 - Números de CENA (nêo fatos): "três linhas" (pessoacomum-pro), "três problemas" (recolocacao-pro), "três anúncios que mais venderam" (empreendedores-aut), "três erros de iniciante" (40mais-pro), "vinte anos de trabalho" (40mais-aut, como hipótese). As **"oito"** camadas vêm do próprio assunto (8 elementos listados).
 - FALAs com ~110–132 palavras: no limite dos 45s em locuçêo normal. Encurtar se o avatar sair acima disso.
 - Nomes do contexto fixo (Nei, Tiza) nêo foram usados, porque o assunto nêo os cita.
-- "Jarvis pessoal" e "Eventos INEMA" nêo entraram (regra 12, e sem marca na fala).
+- "Jarvis pessoal" e "Eventos ARCKHÉ" nêo entraram (regra 12, e sem marca na fala).

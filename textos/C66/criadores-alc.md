@@ -27,7 +27,7 @@ CTA (fecho): responde 1 ou 2 aí embaixo
 IMAGEM 1 — "Cortei três coisas da minha IA" [ATENÇêO/capa]
 headline: CORTEI 3 COISAS | E ELA FICOU MELHOR
 hook: menos {instruçêo}, mais resultado
-A pair of scissors resting on top of a long printed sheet of text with several paragraphs crossed out in red, dramatic side light, dark wood desk, shallow depth of field, cinematic still photograph, no embedded text
+A pair of scissors resting on top of a long printed sheet of text with several paragraphs crossed out in red, dramatic side light, dark wood desk, shallow depth of field, cARCKHÉtic still photograph, no embedded text
 
 IMAGEM 2 — "vivia dando passo a passo" [contexto/dor]
 headline: PASSO A PASSO | NêO FUNCIONA MAIS
@@ -37,7 +37,7 @@ A cluttered desk at night with a laptop showing dense stacked chat bubbles, a ti
 IMAGEM 3 — "travava, repetia erro" [tensêo]
 headline: TRAVOU | DE NOVO
 hook: o mesmo erro, {a terceira} vez
-Close-up of a laptop screen with a spinning loading icon and a crumpled sticky note falling off the edge, dim room, cool blue tone, cinematic, no embedded text
+Close-up of a laptop screen with a spinning loading icon and a crumpled sticky note falling off the edge, dim room, cool blue tone, cARCKHÉtic, no embedded text
 
 IMAGEM 4 — "resolvi fazer o oposto" [virada]
 headline: FIZ O OPOSTO | E DEU CERTO
@@ -47,7 +47,7 @@ A single clean sheet of paper on an empty desk with just three short lines writt
 IMAGEM 5 — "parou de precisar de babá" [prova/resultado]
 headline: PAROU DE PRECISAR | DE BABÁ
 hook: {autonomia} nêo se ensina no detalhe
-A pair of hands letting go of a paper airplane mid-flight toward an open window, soft daylight, sense of release, cinematic, no embedded text
+A pair of hands letting go of a paper airplane mid-flight toward an open window, soft daylight, sense of release, cARCKHÉtic, no embedded text
 
 IMAGEM 6 — "responde 1 ou 2" [engajamento]
 headline: 1 OU 2? | RESPONDE AÍ

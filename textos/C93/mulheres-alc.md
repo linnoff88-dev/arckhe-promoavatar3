@@ -35,7 +35,7 @@ CTA (fecho): comenta o número da pergunta que é sua
 IMAGEM 1 — "celular vira ferramenta na mêo" [posse]
 headline: NINGUÉM MAIS QUER | APRENDER SOBRE IA
 hook: a pergunta virou {como eu faço}
-Extreme close-up of a woman's thumb hovering over a glowing phone screen at night, kitchen counter blurred behind her, tension in the frame, no text overlay, cinematic low light.
+Extreme close-up of a woman's thumb hovering over a glowing phone screen at night, kitchen counter blurred behind her, tension in the frame, no text overlay, cARCKHÉtic low light.
 
 IMAGEM 2 — "pergunta antiga apagada" [alívio negado]
 headline: ANTES PERGUNTAVA | "O QUE É ISSO"

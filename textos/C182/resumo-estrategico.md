@@ -60,7 +60,7 @@ marca, CTA de comentário/compartilhamento; `-aut` ensina uma distinçêo práti
 (processo x ferramenta, decidir x reagir) e fecha com um princípio repetível,
 CTA de salvar/marcar; `-pro` é dor → consequência → primeiro passo nomeado (uma
 açêo que a pessoa faz sozinha essa semana), CTA de compromisso público. Nenhum
-tipo, em nenhum público, cita marca, curso ou inema.club — é regra desta
+tipo, em nenhum público, cita marca, curso ou ARCKHÉ AI — é regra desta
 variante viral, inclusive no `-pro`.
 
 | Público | Dor usada | Diferenciaçêo alc/aut/pro |

@@ -32,42 +32,42 @@ CTA (fecho): compromisso público — comenta que fez
 IMAGEM 1 — capa/provocaçêo [medo de ficar para trás]
 headline: VOCÊ VAI COMPETIR | COM QUEM GERENCIA IA
 hook: nêo é só sobre {usar} a ferramenta
-A young person standing at the starting line of an empty running track at dawn, cinematic wide shot, no embedded text
+A young person standing at the starting line of an empty running track at dawn, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 2 — "a dúvida nêo é só profissêo" [identificaçêo]
 headline: A DÚVIDA | NêO É SÓ QUAL PROFISSêO
 hook: é se ela ainda vai {existir} assim
-A young person looking at a wall covered with several blank career path cards, soft dim light, cinematic photo, no embedded text
+A young person looking at a wall covered with several blank career path cards, soft dim light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 3 — "equipes de humanos com IA" [medo de ficar para trás]
 headline: EQUIPES DE | HUMANOS E IA
 hook: alguém precisa saber {organizar} isso
-A small group of empty chairs around a table with one glowing terminal screen among them, cinematic wide shot, no embedded text
+A small group of empty chairs around a table with one glowing terminal screen among them, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 4 — "agente recebe, pesquisa, classifica" [prova concreta]
 headline: RECEBE | PESQUISA | CLASSIFICA | RECOMENDA
 hook: só funciona com {regra} definida antes
-A simple flowchart of glowing connected nodes above a desk, minimalist, cinematic wide shot, no embedded text
+A simple flowchart of glowing connected nodes above a desk, minimalist, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 5 — "quem sabe montar isso vira necessário" [orgulho ferido]
 headline: QUEM SABE MONTAR | VIRA NECESSÁRIO
 hook: mesmo sem {cargo} formal existir ainda
-A young person calmly organizing labeled cards at a desk while others around look uncertain, warm light, cinematic photo
+A young person calmly organizing labeled cards at a desk while others around look uncertain, warm light, cARCKHÉtic photo
 
 IMAGEM 6 — "primeiro passo: tarefa simples" [alívio negado]
 headline: PRIMEIRO PASSO | UMA TAREFA SIMPLES
 hook: funçêo, entrada, {regra}, saída
-A single index card being written by hand at a clean desk, soft focused light, cinematic close-up, no embedded text
+A single index card being written by hand at a clean desk, soft focused light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 7 — "escreve isso hoje" [compromisso público]
 headline: ESCREVE ISSO | AINDA HOJE
 hook: comenta aqui quando {fizer}
-A hand placing a finished index card into a small visible box on the desk, warm light, cinematic close-up, no embedded text
+A hand placing a finished index card into a small visible box on the desk, warm light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 8 — fecho/princípio [pertencimento]
 headline: QUEM ORGANIZA | NêO ESPERA VAGA PRONTA
 hook: essa é a {vantagem} que você constrói agora
-A single figure walking confidently down an open path at sunrise, cinematic wide shot, no embedded text
+A single figure walking confidently down an open path at sunrise, cARCKHÉtic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho nomeando a dor da escolha de profissêo, consequência da falta de organizaçêo em equipes híbridas, prova com o agente de leads, primeiro passo nomeado e concreto, fecha com compromisso público de comentar e princípio repetível.

@@ -15,7 +15,7 @@ CTA: comenta o número e marca quem só usa o modo 1
 IMAGEM 1 — "três jeitos de usar IA" [medo de ficar pra trás]
 headline: SÓ UM DOS TRÊS | FUNCIONA DE VERDADE
 hook: existe um jeito certo de pedir {ajuda}
-Three identical folded paper airplanes on a dark wooden desk, only one unfolded and readable under warm light, shallow depth of field, cinematic realism, no text overlay
+Three identical folded paper airplanes on a dark wooden desk, only one unfolded and readable under warm light, shallow depth of field, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "perguntar e copiar a resposta"
 headline: PERGUNTAR E COPIAR | NêO ENSINA NINGUÉM
@@ -40,7 +40,7 @@ A neatly arranged checklist card with three folded sections on a desk, warm lamp
 IMAGEM 6 — "gerenciar um funcionário"
 headline: NêO É PERGUNTAR | É GERENCIAR TRABALHO
 hook: a lógica já existia, era de {gestêo}
-An empty chair at the head of a small meeting table, warm light through blinds, dust motes floating, cinematic composition, no people
+An empty chair at the head of a small meeting table, warm light through blinds, dust motes floating, cARCKHÉtic composition, no people
 
 IMAGEM 7 — "plano de aula nasce de missêo clara"
 headline: MISSêO CLARA | RASCUNHO MELHOR

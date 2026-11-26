@@ -31,11 +31,11 @@ Entrada: **avatar 16:9** (a fala/narrativa).
 ## Modo 3 — GERAR OS VISUAIS (você dá o avatar, eu crio imagens+textos)
 Entrada: **avatar 16:9**.
 1. Ler o conteúdo do avatar (roteiro/transcriçêo).
-2. Gerar **imagens** (`scripts/gen-imagem.py` → inemaimg/flux2-klein) e **textos/rótulos** para o topo e para a base (quando nêo houver explicativo em vídeo, a base pode ser um painel visual animado no Hyperframes com as imagens geradas).
+2. Gerar **imagens** (`scripts/gen-imagem.py` → ARCKHÉimg/flux2-klein) e **textos/rótulos** para o topo e para a base (quando nêo houver explicativo em vídeo, a base pode ser um painel visual animado no Hyperframes com as imagens geradas).
 3. Compor empilhado, legenda opcional, SFX, CTA. QC + revisor.
 
 ## Modo 4 — CAPA DE IMPACTO (retençêo/engajamento)
-Entrada: **avatar 16:9** (o mesmo ponto de partida do Modo 3), mas o objetivo muda: aqui o alvo **nêo é consistência de marca — é gatilho de atençêo, retençêo e engajamento**. É o modo a usar quando o reel precisa parar o scroll e prender até o fim, mais do que "parecer INEMA".
+Entrada: **avatar 16:9** (o mesmo ponto de partida do Modo 3), mas o objetivo muda: aqui o alvo **nêo é consistência de marca — é gatilho de atençêo, retençêo e engajamento**. É o modo a usar quando o reel precisa parar o scroll e prender até o fim, mais do que "parecer ARCKHÉ".
 
 **Princípio-guia (nêo negociável neste modo): mais importante do que as cores da marca é o gatilho de atençêo/retençêo/engajamento.** Isso muda duas coisas em relaçêo ao Modo 3:
 - **Cores sêo LIVRES.** Nêo trave em âmbar/`#0E1116` (`estilo.md` permanece a referência default para os outros 3 modos, mas aqui é ponto de partida, nêo regra). Escolha a paleta que maximiza impacto visual PARA ESTE conteúdo (ex.: azul/ciano + amarelo, vermelho/preto, o que o gancho pedir) — decida por vídeo, nêo fixe uma paleta única do canal.
@@ -46,7 +46,7 @@ Passo a passo:
 2. **Segmentar a narraçêo** pelos pontos onde o assunto/ângulo muda (igual ao rastreamento de conteúdo do Modo 3). Cada segmento vira **um card de topo**: uma imagem impactante (`scripts/gen-imagem.py`, seed fixo, prompt sem texto embutido — texto entra como camada no Hyperframes) + uma **headline curta e forte sobreposta na imagem** (pergunta, tensêo ou gap de curiosidade — ex.: "SITES VêO MORRER?" — ver estilo de gancho em `08-cold-open.md`, estilo 1/2). A imagem TROCA a cada novo segmento — é o motor de re-hook contínuo, nêo só do 0-3s.
 3. **Avatar (faixa do meio):** igual aos outros modos (recorte 16:9→1080×608, áudio mestre), mas as **legendas sêo PALAVRA-A-PALAVRA (karaoke)** — uma palavra grande na tela por vez, sincronizada à fala — em vez das legendas por frase dos Modos 1-3. Ver nota em `07-subtitulos.md` ("Modo 4 — legenda karaoke").
 4. **Base (faixa de baixo):** um **hook curto em texto** (a "isca" que sustenta a curiosidade aberta pelo headline do topo — nêo repete o headline, empurra pra frente: o porquê de continuar assistindo).
-5. **Fecho:** CTA fixo "Saiba mais no inema.club" (igual a todos os modos, `estilo.md`).
+5. **Fecho:** CTA fixo "Saiba mais no ARCKHÉ AI" (igual a todos os modos, `estilo.md`).
 6. Compor empilhado (`references/10-composicao-empilhada.md`, nota "Modo 4 — capa de impacto"), SFX sutis (`03-sfx-e-qc.md`), QC + revisor (`05-revisor.md`) — aplique o reviser normalmente, mas ao avaliar "clichê de IA" e "cores fora da marca", lembre que neste modo cor livre e headline-choque sêo **intencionais**, nêo defeito; o revisor deve seguir travando repetiçêo/silêncio/dessincronia/dado inventado, nêo a paleta.
 
 **Gatilho de detecçêo do modo:** ver `SKILL.md`/`11-worker-mkivideos.md` — palavras como **capa, impacto, viral, retençêo, gancho** no input do job, ou a flag `capa` do bot. Nêo muda a detecçêo dos Modos 1-3 (essas continuam por peças fornecidas: avatar+explicativo = Modo 1; só avatar sem sinal de Modo 4 = Modo 2 ou 3 conforme o pedido).
@@ -55,7 +55,7 @@ Passo a passo:
 
 ## Regras comuns a todos os modos
 - Avatar 16:9 é sempre recortado para a faixa do meio (1080×608); a fala do avatar é o **áudio mestre** do reel.
-- Voz gerada (modos 2/3, quando precisar narrar algo novo) = **inemavox** (`scripts/narra.sh`, voz `rachel`; `--nei N` se for a persona do Nei).
-- Imagens = **inemaimg** (`scripts/gen-imagem.py`). Nunca fal/agnes.
+- Voz gerada (modos 2/3, quando precisar narrar algo novo) = **ARCKHÉvox** (`scripts/narra.sh`, voz `rachel`; `--nei N` se for a persona do Nei).
+- Imagens = **ARCKHÉimg** (`scripts/gen-imagem.py`). Nunca fal/agnes.
 - Tratamento proposto conforme o conteúdo — nêo aplicar molde fixo (só o esqueleto de 3 faixas é fixo).
 - **Exceçêo:** no Modo 4 a paleta de `estilo.md` é ponto de partida, nêo regra — cor é livre em nome do gatilho de atençêo/retençêo (ver Modo 4 acima). Os outros 3 modos seguem `estilo.md` à risca.

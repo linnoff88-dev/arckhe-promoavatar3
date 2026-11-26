@@ -31,42 +31,42 @@ CTA (fecho): comenta usar ou gerenciar e continua aqui
 IMAGEM 1 — "profissêo nascendo agora" [medo de ficar para trás]
 headline: TEM UMA PROFISSêO | NASCENDO AGORA
 hook: quase ninguém sabe o {nome} dela ainda
-A single door standing alone in an empty field at dawn, soft golden light, cinematic wide shot, no embedded text
+A single door standing alone in an empty field at dawn, soft golden light, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 2 — "uns só pedem coisa pra IA" [pertencimento]
 headline: USAR | OU GERENCIAR?
 hook: a {diferença} decide quem sai na frente
-Two young people at desks side by side, one typing casually into a laptop, the other arranging small labeled cards in a clear grid, warm office light, cinematic photo
+Two young people at desks side by side, one typing casually into a laptop, the other arranging small labeled cards in a clear grid, warm office light, cARCKHÉtic photo
 
 IMAGEM 3 — "gerenciar é dizer funçêo e regra" [alívio negado]
 headline: FUNÇêO | ENTRADA | REGRA | LIMITE
 hook: sem isso a IA vira {caos} com resposta bonita
-A young hand arranging labeled index cards into a neat grid on a wooden table, soft directional light, cinematic close-up, no embedded text
+A young hand arranging labeled index cards into a neat grid on a wooden table, soft directional light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 4 — "agente recebe lead, pesquisa, consulta" [prova concreta]
 headline: RECEBE | PESQUISA | CONSULTA | RECOMENDA
 hook: cada etapa precisa de uma {regra} escrita
-A simple flowchart of glowing connected nodes projected above a desk, minimalist, cinematic photo, no embedded text
+A simple flowchart of glowing connected nodes projected above a desk, minimalist, cARCKHÉtic photo, no embedded text
 
 IMAGEM 5 — "nêo é escolher entre estudar tech ou desistir" [medo de ficar para trás]
 headline: NêO É ESTUDAR TECH | OU DESISTIR DELA
 hook: é aprender o que ninguém {ensina} ainda
-A young person standing at a crossroads path in an open field, two trails diverging, early morning light, cinematic wide shot
+A young person standing at a crossroads path in an open field, two trails diverging, early morning light, cARCKHÉtic wide shot
 
 IMAGEM 6 — "empresa nenhuma ensina isso direito" [injustiça]
 headline: NINGUÉM | TE ENSINOU ISSO
 hook: a {chance} está em quem aprende primeiro
-An empty classroom desk with a blank open notebook under a single ray of light, cinematic composition, no embedded text
+An empty classroom desk with a blank open notebook under a single ray of light, cARCKHÉtic composition, no embedded text
 
 IMAGEM 7 — "usar ou gerenciar" [engajamento binário]
 headline: VOCÊ ESCOLHE | USAR OU GERENCIAR
 hook: comenta sua {escolha} agora
-A hand hovering between two paths marked by simple stones on the ground, soft warm light, cinematic photo, no embedded text
+A hand hovering between two paths marked by simple stones on the ground, soft warm light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 8 — capa/fecho [pertencimento]
 headline: QUEM GERENCIA | SAI NA FRENTE
 hook: essa é a {profissêo} que está nascendo
-A single figure standing confidently at the edge of an open horizon at sunrise, cinematic wide shot, no embedded text
+A single figure standing confidently at the edge of an open horizon at sunrise, cARCKHÉtic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho de provocaçêo sobre profissêo nascendo, contraste usar x gerenciar IA, prova com o exemplo do agente de leads, vira escolha binária no comentário, fecha reafirmando quem sai na frente sem prometer emprego.

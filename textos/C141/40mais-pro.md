@@ -19,7 +19,7 @@ CTA (fecho): comenta agora sua resposta
 IMAGEM 1 — "Você tem 47 anos" [medo de ficar para trás]
 headline: E SE A VAGA | deixar de existir
 hook: vinte anos de estrada e uma {pergunta} sem resposta
-Close-up of a work ID badge lying face-down on an empty desk, soft fading light, sense of absence, cinematic and quiet
+Close-up of a work ID badge lying face-down on an empty desk, soft fading light, sense of absence, cARCKHÉtic and quiet
 
 IMAGEM 2 — "Nêo é papo de medo" [confronto]
 headline: RESPONDA HOJE | nêo depois da demissêo

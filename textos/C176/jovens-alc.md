@@ -15,7 +15,7 @@ CTA: comenta JÁ ou AINDA NêO aqui embaixo
 IMAGEM 1 — "profissêo nova que ainda nem" [medo de ficar pra trás]
 headline: ESSA PROFISSêO | AINDA NêO TEM NOME
 hook: quem chega cedo define o {nome}
-A blank job title tag hanging from a string on a plain wall, empty space where text should be, single warm spotlight, dark background, cinematic realism, no text overlay
+A blank job title tag hanging from a string on a plain wall, empty space where text should be, single warm spotlight, dark background, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "currículo disputa vaga que pode"
 headline: A VAGA DE HOJE | PODE SUMIR AMANHê
@@ -35,12 +35,12 @@ Two chairs facing each other across a small table, one empty, warm directional l
 IMAGEM 5 — "ninguém nasceu sabendo isso"
 headline: TODO MUNDO | COMEÇA DO ZERO
 hook: a largada é {igual} pra todos
-A single starting line painted on dark asphalt with no runners visible, dramatic low angle light, cinematic still
+A single starting line painted on dark asphalt with no runners visible, dramatic low angle light, cARCKHÉtic still
 
 IMAGEM 6 — "pergunta nêo é se existe"
 headline: A PERGUNTA | É QUANDO VOCÊ ENTRA
 hook: entrar cedo muda o {resultado}
-A closed door with warm light leaking from underneath in an otherwise dark corridor, cinematic contrast, no text
+A closed door with warm light leaking from underneath in an otherwise dark corridor, cARCKHÉtic contrast, no text
 
 IMAGEM 7 — "espera virar óbvio pra todo" [engajamento]
 headline: JÁ TENTOU | OU AINDA NêO

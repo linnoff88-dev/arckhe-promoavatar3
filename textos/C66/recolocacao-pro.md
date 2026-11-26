@@ -42,7 +42,7 @@ Overhead flat lay of dozens of identical printed pages fanned across a table, al
 IMAGEM 4 — "sua carta continua parecida, a resposta nêo vem"
 headline: A RESPOSTA | NêO VEM
 hook: o tempo passa enquanto o texto fica {igual}
-Close-up of an hourglass on a wooden desk, sand nearly run out, resting beside a closed laptop with a faint dim glow from the screen edge, warm-to-cool gradient lighting, cinematic still-life
+Close-up of an hourglass on a wooden desk, sand nearly run out, resting beside a closed laptop with a faint dim glow from the screen edge, warm-to-cool gradient lighting, cARCKHÉtic still-life
 
 IMAGEM 5 — "pega uma instruçêo e corta pela metade"
 headline: CORTA PELA | METADE. HOJE.

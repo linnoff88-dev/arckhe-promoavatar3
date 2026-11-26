@@ -22,22 +22,22 @@ CTA: marca essa pessoa
 IMAGEM 1 — "Seu filho já está sendo formado" [medo de ficar para trás]
 headline: SEU FILHO | JÁ ESTÁ SENDO FORMADO
 hook: sem {presença}, alguém mais ensina no seu lugar
-A child's empty desk chair with a glowing tablet left on, seen from an open doorway at dusk, cinematic dim light, no embedded text
+A child's empty desk chair with a glowing tablet left on, seen from an open doorway at dusk, cARCKHÉtic dim light, no embedded text
 
 IMAGEM 2 — "ele aprende a usar IA sozinho" [injustiça]
 headline: SOZINHO | TESTANDO E ERRANDO
 hook: sem {presença}, o erro vira hábito antes de virar regra
-A single set of small footprints crossing an empty room with no adult footprints beside them, cinematic wide shot, no embedded text
+A single set of small footprints crossing an empty room with no adult footprints beside them, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 3 — "a escola ensina o conteúdo de" [perda do que já é seu]
 headline: A ESCOLA ENSINA | O DE ONTEM
 hook: {presença} de hoje é o que falta no currículo
-An old school textbook lying closed beside a glowing screen left open on the same desk, cinematic contrast light, no embedded text
+An old school textbook lying closed beside a glowing screen left open on the same desk, cARCKHÉtic contrast light, no embedded text
 
 IMAGEM 4 — "isso nêo precisa ser um curso" [pertencimento]
 headline: NêO PRECISA | SER UM CURSO
 hook: {presença} de uma conversa já muda o rumo
-Two chairs pulled close together facing the same glowing screen, cinematic warm light, no embedded text
+Two chairs pulled close together facing the same glowing screen, cARCKHÉtic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por medo de ficar para trás (formaçêo sem supervisêo) via descoberta;

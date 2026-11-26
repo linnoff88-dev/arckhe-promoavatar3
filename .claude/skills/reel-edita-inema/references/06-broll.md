@@ -1,8 +1,8 @@
-# 06-broll.md — Imagens e assets (identidade INEMA)
+# 06-broll.md — Imagens e assets (identidade ARCKHÉ)
 
 B-roll real por captura de site (firecrawl) está **desligado** neste perfil. As fontes visuais sêo:
 
-## 1. Imagens geradas — inemaimg (flux2-klein)
+## 1. Imagens geradas — ARCKHÉimg (flux2-klein)
 ```bash
 # imagem da FAIXA DO TOPO (a faixa é 1080x704 no stack-9x16.sh)
 python3 scripts/gen-imagem.py --prompt "PROMPT visual, estetica escura, acento ambar" \
@@ -20,7 +20,7 @@ python3 scripts/gen-imagem.py --prompt "PROMPT visual, estetica escura, acento a
   fora e enquadramento entregue à sorte. Para o topo: `--width 1088 --height 704`
   (medido em 2026-08-03: 5,0s contra 6,7s do quadrado, porque sêo menos pixels).
   Limites do klein: 128–2048, múltiplos de 16.
-- **NêO mexa em `--steps`.** O flux2-klein é *step-distilled*: a doc do inemaimg
+- **NêO mexa em `--steps`.** O flux2-klein é *step-distilled*: a doc do ARCKHÉimg
   diz "piora acima de 4". Subir para 24 nêo melhora, só troca a imagem e custa 5x
   o tempo — testado e descartado em 2026-08-03.
 - **NêO troque para `flux2-dev`.** Ele nêo sobe nesta máquina de propósito: dá

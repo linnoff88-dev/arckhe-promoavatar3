@@ -35,7 +35,7 @@ Split-frame concept: left side a worn leather briefcase, right side a glowing ba
 IMAGEM 4 — "Tem gente de 25" [inveja/injustiça]
 headline: MENOS BAGAGEM | mais chance
 hook: quem aprendeu o {filtro} passa na frente
-Wide shot of an empty waiting room chair with a coffee gone cold beside it, soft window light, sense of someone left behind, cinematic melancholy
+Wide shot of an empty waiting room chair with a coffee gone cold beside it, soft window light, sense of someone left behind, cARCKHÉtic melancholy
 
 IMAGEM 5 — "Isso nêo é sobre idade" [orgulho ferido]
 headline: NêO É IDADE | é atualizaçêo

@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor específica → consequência → soluçêo nomeada → benefício → CTA único
 
 ### FALA
-Você manda currículo, faz entrevista, e mesmo assim sente que está competindo com gente que já sabe usar IA e você nêo. A consequência é recomeçar do zero parecendo cada vez mais distante, mesmo com anos de experiência de sobra. Só que o problema nunca foi sua experiência — foi nêo saber transformar o que você já sabe em algo que usa IA a favor, sem precisar virar programador nem entender tudo de tecnologia. Por isso o INEMA Club monta, junto com você, a trilha certa pro seu momento: você entra com o que já viveu na profissêo, o Nei e a Tiza acompanham a comunidade, e juntos vocês descobrem qual problema você já resolve bem que agora resolve mais rápido, mais barato, com IA — seja pra uma nova área, um serviço próprio ou mais força na próxima entrevista. Isso nêo é promessa de emprego garantido. É um caminho mais curto pra você voltar a competir com o que você já sabe, multiplicado. A trilha de IA do seu perfil está no inema.club.
+Você manda currículo, faz entrevista, e mesmo assim sente que está competindo com gente que já sabe usar IA e você nêo. A consequência é recomeçar do zero parecendo cada vez mais distante, mesmo com anos de experiência de sobra. Só que o problema nunca foi sua experiência — foi nêo saber transformar o que você já sabe em algo que usa IA a favor, sem precisar virar programador nem entender tudo de tecnologia. Por isso o ARCKHÉ Club monta, junto com você, a trilha certa pro seu momento: você entra com o que já viveu na profissêo, o Nei e a Tiza acompanham a comunidade, e juntos vocês descobrem qual problema você já resolve bem que agora resolve mais rápido, mais barato, com IA — seja pra uma nova área, um serviço próprio ou mais força na próxima entrevista. Isso nêo é promessa de emprego garantido. É um caminho mais curto pra você voltar a competir com o que você já sabe, multiplicado. A trilha de IA do seu perfil está no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você sente que está competindo com quem já sabe usar IA e você nêo.
 RETENÇêO (miolo): o problema nunca foi sua experiência, foi nêo saber transformar ela
 PROVA: uma pessoa sozinha resolvendo o que antes precisava de equipe inteira
 ENGAJAMENTO: qual problema você já resolve bem que a IA pode acelerar agora
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você manda currículo, faz entrevista" [gatilho]
@@ -32,7 +32,7 @@ headline: SEM VIRAR | PROGRAMADOR
 hook: nêo é sobre {código}
 A simple notebook and pen next to a closed laptop, calm desk, no screens or code visible
 
-IMAGEM 5 — "o INEMA Club monta, junto com você" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ Club monta, junto com você" [soluçêo nomeada]
 headline: A TRILHA CERTA | PRO SEU MOMENTO
 hook: montada {com você}, nêo pra você
 Two chairs facing each other at a small table with an open notebook between them, warm collaborative light, no faces
@@ -54,8 +54,8 @@ A single signpost with one arrow pointing forward along a quiet path, soft morni
 
 IMAGEM 9 — "a trilha de IA do seu perfil" [CTA]
 headline: SEU PERFIL | TEM UMA TRILHA
-hook: o próximo passo em {inema.club}
+hook: o próximo passo em {ARCKHÉ AI}
 An open door with warm light spilling out onto a quiet path, inviting composition, no visible text
 
 ## ESTRUTURA
-Dor específica do público (competir com quem já sabe IA), consequência (recomeço parecendo mais distante), soluçêo nomeada (trilha do INEMA Club montada com o participante), benefício (mesma experiência, agora multiplicada) e CTA único e comercial pra trilha do inema.club — com cuidado explícito de nêo prometer emprego garantido. Se diferencia do -alc (sem soluçêo nomeada, fecho em comentário) e do -aut (ensina o princípio de graça, sem vender): aqui a estrutura é comercial completa, com prova social de Nei e Tiza.
+Dor específica do público (competir com quem já sabe IA), consequência (recomeço parecendo mais distante), soluçêo nomeada (trilha do ARCKHÉ Club montada com o participante), benefício (mesma experiência, agora multiplicada) e CTA único e comercial pra trilha do ARCKHÉ AI — com cuidado explícito de nêo prometer emprego garantido. Se diferencia do -alc (sem soluçêo nomeada, fecho em comentário) e do -aut (ensina o princípio de graça, sem vender): aqui a estrutura é comercial completa, com prova social de Nei e Tiza.

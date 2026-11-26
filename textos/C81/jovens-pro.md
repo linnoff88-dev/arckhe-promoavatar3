@@ -45,7 +45,7 @@ Photo of a person nodding at a laptop screen with a slight uneasy smile, screen 
 IMAGEM 5 — "decisêo de carreira tomada assim dói depois"
 headline: A DOR VEM DEPOIS
 hook: o preço de uma resposta fácil aparece {mais tarde}
-Photo of a person sitting alone looking out a window at dusk, contemplative and slightly regretful expression, warm-to-cool lighting transition, realistic cinematic still, no text.
+Photo of a person sitting alone looking out a window at dusk, contemplative and slightly regretful expression, warm-to-cool lighting transition, realistic cARCKHÉtic still, no text.
 
 IMAGEM 6 — "o primeiro passo é simples"
 headline: PRIMEIRO PASSO | TROCAR A PERGUNTA

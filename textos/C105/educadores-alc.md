@@ -23,7 +23,7 @@ CTA (fecho): comenta aqui embaixo agora
 IMAGEM 1 — "Seu aluno usa IA melhor" [choque/inveja]
 headline: SEU ALUNO USA IA | MELHOR QUE VOCÊ
 hook: a resposta chega rápida demais pra ser {verificada}
-A teenage student in a classroom, phone glowing under the desk, smug relaxed posture, teacher blurred in soft focus behind grading papers, cold classroom light, cinematic shallow depth of field
+A teenage student in a classroom, phone glowing under the desk, smug relaxed posture, teacher blurred in soft focus behind grading papers, cold classroom light, cARCKHÉtic shallow depth of field
 
 IMAGEM 2 — "Ele pergunta, copia, entrega"
 headline: PERGUNTA. COPIA. | ENTREGA.

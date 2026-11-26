@@ -25,7 +25,7 @@ CTA (fecho): responde 1 ou 2 agora
 IMAGEM 1 — "Tem gente comandando a IA" [tensêo: dois resultados, mesma ferramenta]
 headline: MESMA IA | RESULTADOS OPOSTOS
 hook: um caminho termina em {resposta genérica}, o outro em {descoberta real}
-Split-composition photo: left half shows a cluttered desk with a laptop screen full of generic gray text blocks, dim flat lighting, person's shoulders slumped in frustration; right half same desk angle but screen shows a sharp organized checklist with a red flag highlighted, warm dramatic light, person leaning forward alert. Cinematic, high contrast between the two halves, shallow depth of field, photographic realism.
+Split-composition photo: left half shows a cluttered desk with a laptop screen full of generic gray text blocks, dim flat lighting, person's shoulders slumped in frustration; right half same desk angle but screen shows a sharp organized checklist with a red flag highlighted, warm dramatic light, person leaning forward alert. CARCKHÉtic, high contrast between the two halves, shallow depth of field, photographic realism.
 
 IMAGEM 2 — "Parece a mesma ferramenta"
 headline: PARECE IGUAL | NêO É

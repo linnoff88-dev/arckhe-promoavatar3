@@ -52,7 +52,7 @@ An empty wooden stable stall with hay still scattered on the floor and a halter 
 IMAGEM 6 — "Com profissêo vai ser do" [gatilho]
 headline: A VIRADA VEM | MAIS RÁPIDO AGORA
 hook: {velocidade} desta vez é maior
-A single antique wall clock with visibly blurred, fast-spinning hands mounted above a row of ordinary office desks that sit still and static below it, the contrast between motion and stillness immediate. Cinematic, slightly unsettling.
+A single antique wall clock with visibly blurred, fast-spinning hands mounted above a row of ordinary office desks that sit still and static below it, the contrast between motion and stillness immediate. CARCKHÉtic, slightly unsettling.
 
 IMAGEM 7 — "Quem tem gente prestando atençêo" [gatilho]
 headline: QUEM TEM PLATEIA | ATRAVESSA A VIRADA

@@ -15,12 +15,12 @@ CTA: comenta e prova que sabe organizar coisa complicada
 IMAGEM 1 — "Tecnologia é coisa de jovem" [pertencimento]
 headline: ESSA FRASE | É MENTIRA
 hook: o jogo mudou de regra, nêo de {jogador}
-A pair of reading glasses resting on an open recipe notebook filled with handwritten notes, warm kitchen table light, cinematic realism, no text overlay
+A pair of reading glasses resting on an open recipe notebook filled with handwritten notes, warm kitchen table light, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "mito, você precisa entender de computador"
 headline: MITO: PRECISA | ENTENDER DE MÁQUINA
 hook: ninguém pediu {diploma} de tecnologia
-A cracked computer mouse sitting unused in a drawer beside old photographs, warm dim light, still life, cinematic
+A cracked computer mouse sitting unused in a drawer beside old photographs, warm dim light, still life, cARCKHÉtic
 
 IMAGEM 3 — "realidade: saber explicar o que quer"
 headline: REALIDADE: SABER | EXPLICAR O QUE QUER
@@ -30,17 +30,17 @@ A handwritten grocery list with clear organized handwriting on a kitchen counter
 IMAGEM 4 — "conversar, dizer resultado, contexto"
 headline: NêO É COMANDO | É CONVERSA
 hook: dizer o {resultado} certo muda tudo
-Two chairs facing each other at a small table with steaming cups, warm afternoon light, cinematic, no visible faces
+Two chairs facing each other at a small table with steaming cups, warm afternoon light, cARCKHÉtic, no visible faces
 
 IMAGEM 5 — "igual organizar casa, equipe"
 headline: VOCÊ JÁ | FAZIA ISSO
 hook: organizar gente é organizar {agente}
-A well organized kitchen pantry shelf with labeled jars, warm light, symmetrical composition, cinematic
+A well organized kitchen pantry shelf with labeled jars, warm light, symmetrical composition, cARCKHÉtic
 
 IMAGEM 6 — "jogo mudou de regra, nêo de jogador"
 headline: REGRA NOVA | JOGADOR DE SEMPRE
 hook: você nêo saiu do {jogo}, o jogo mudou
-An old wooden board game with new pieces mixed among worn ones, warm tabletop lighting, cinematic still life
+An old wooden board game with new pieces mixed among worn ones, warm tabletop lighting, cARCKHÉtic still life
 
 IMAGEM 7 — "comenta uma coisa que organizou" [engajamento]
 headline: CONTA AQUI | O QUE VOCÊ ORGANIZOU

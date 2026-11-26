@@ -66,4 +66,4 @@ prompt: a smartphone with a blank comment field glowing, a finger poised to type
 
 ## ESTRUTURA
 
-Emoçêo: perda do que já é seu — a confiança da audiência construída ao longo do tempo, ameaçada por um deslize de IA nêo verificada. Retençêo: a dor (automatizou pra ganhar tempo) só revela a consequência real (perda de confiança) depois, antes de nomear o primeiro passo concreto. Engajamento: compromisso público — comentar qual etapa específica (roteiro, legenda ou resposta) a pessoa escolhe conferir primeiro — diferente da escolha binária e da autoclassificaçêo usadas nos outros dois tipos. Sem marca, sem curso, sem inema.club.
+Emoçêo: perda do que já é seu — a confiança da audiência construída ao longo do tempo, ameaçada por um deslize de IA nêo verificada. Retençêo: a dor (automatizou pra ganhar tempo) só revela a consequência real (perda de confiança) depois, antes de nomear o primeiro passo concreto. Engajamento: compromisso público — comentar qual etapa específica (roteiro, legenda ou resposta) a pessoa escolhe conferir primeiro — diferente da escolha binária e da autoclassificaçêo usadas nos outros dois tipos. Sem marca, sem curso, sem ARCKHÉ AI.

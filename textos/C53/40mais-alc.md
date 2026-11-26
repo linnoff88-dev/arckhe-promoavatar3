@@ -20,7 +20,7 @@ A worn leather notebook full of handwritten notes sits open on a desk, next to i
 IMAGEM 2 — "é o contrário. A empresa que você" [RETENÇêO]
 headline: A VIRADA | QUE NINGUÉM CONTOU
 hook: liderar nêo virou mais difícil, virou {diferente}
-A wide office chair at the head of a long table, empty, with a soft trail of light connecting it to several smaller chairs down the table, suggesting authority extending outward, cinematic, muted colors
+A wide office chair at the head of a long table, empty, with a soft trail of light connecting it to several smaller chairs down the table, suggesting authority extending outward, cARCKHÉtic, muted colors
 
 IMAGEM 3 — "hoje pode ganhar uma inteligência própria" [conceito]
 headline: INTELIGÊNCIA | PRÓPRIA DA EMPRESA
@@ -45,7 +45,7 @@ A pair of well-worn work gloves resting beside a set of pristine new tools, both
 IMAGEM 7 — "o que ficou difícil nêo foi liderar" [virada emocional]
 headline: O DIFÍCIL NêO É | LIDERAR
 hook: o difícil era nêo ter {quem mostrasse}
-A closed door with light leaking from beneath it, slightly ajar, casting a long beam across an otherwise dark hallway floor, moody cinematic lighting
+A closed door with light leaking from beneath it, slightly ajar, casting a long beam across an otherwise dark hallway floor, moody cARCKHÉtic lighting
 
 IMAGEM 8 — "Comenta aqui: você lidera algo" [ENGAJAMENTO]
 headline: E VOCÊ | JÁ LIDERA O QUÊ?

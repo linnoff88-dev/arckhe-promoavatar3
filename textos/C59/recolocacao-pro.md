@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Você perdeu o emprego ou decidiu mudar de área, e agora sente que o mercado quer alguém mais jovem, mais atualizado, mais barato. Essa insegurança tem um motivo real: contrataçêo demora, e cada mês parado pesa na conta e na cabeça. Mas o problema nêo é a sua experiência — é que ela ainda nêo foi traduzida pra linguagem que o mercado de hoje reconhece. É aí que entra a IA: você junta o que já sabe da profissêo com alguém que entende de tecnologia, e constroem juntos uma versêo mais moderna e competitiva do trabalho que você já domina. O resultado é um profissional que atende mais rápido, custa menos pra manter como consultoria e entrega mais do que antes. Pra dar esse primeiro passo com acompanhamento, o Prof2030 - O Profissional do Futuro, no inema.club, é o caminho.
+Você perdeu o emprego ou decidiu mudar de área, e agora sente que o mercado quer alguém mais jovem, mais atualizado, mais barato. Essa insegurança tem um motivo real: contrataçêo demora, e cada mês parado pesa na conta e na cabeça. Mas o problema nêo é a sua experiência — é que ela ainda nêo foi traduzida pra linguagem que o mercado de hoje reconhece. É aí que entra a IA: você junta o que já sabe da profissêo com alguém que entende de tecnologia, e constroem juntos uma versêo mais moderna e competitiva do trabalho que você já domina. O resultado é um profissional que atende mais rápido, custa menos pra manter como consultoria e entrega mais do que antes. Pra dar esse primeiro passo com acompanhamento, o Prof2030 - O Profissional do Futuro, no ARCKHÉ AI, é o caminho.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Perdeu o emprego e sente que o mercado quer alguém mais barato e mais atualizado?
 RETENÇêO (miolo): o problema nêo é sua experiência — é que ela ainda nêo foi traduzida pro mercado de hoje
 PROVA: cada mês parado pesa na conta e na cabeça
 ENGAJAMENTO: um profissional que atende mais rápido e entrega mais
-CTA (fecho): Prof2030 - O Profissional do Futuro, no inema.club.
+CTA (fecho): Prof2030 - O Profissional do Futuro, no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "Você perdeu o emprego ou decidiu mudar" [gatilho]
@@ -42,10 +42,10 @@ headline: ATENDE MAIS RÁPIDO | ENTREGA MAIS
 hook: o profissional {mais competitivo}
 An open window with warm daylight over a tidy, organized desk, calm and productive mood, no people
 
-IMAGEM 7 — "Prof2030, no inema.club" [CTA]
+IMAGEM 7 — "Prof2030, no ARCKHÉ AI" [CTA]
 headline: PROF2030 | O PROFISSIONAL DO FUTURO
-hook: o caminho está em {inema.club}
+hook: o caminho está em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward on a quiet path, morning light, no readable text
 
 ## ESTRUTURA
-Situaçêo atual e transformaçêo: dor específica (insegurança da recolocaçêo) → consequência (mês parado pesa) → soluçêo nomeada (juntar experiência com quem entende de tecnologia, via Prof2030) → benefício → CTA único pro inema.club. Difere do -alc (sem soluçêo nomeada, sem CTA comercial) e do -aut (que ensina o teste dos 3 passos sem vender).
+Situaçêo atual e transformaçêo: dor específica (insegurança da recolocaçêo) → consequência (mês parado pesa) → soluçêo nomeada (juntar experiência com quem entende de tecnologia, via Prof2030) → benefício → CTA único pro ARCKHÉ AI. Difere do -alc (sem soluçêo nomeada, sem CTA comercial) e do -aut (que ensina o teste dos 3 passos sem vender).

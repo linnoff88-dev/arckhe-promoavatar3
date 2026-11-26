@@ -37,7 +37,7 @@ frase (fecha em pergunta/comentário); -aut ensina os passos do assunto como mé
 replicável e fecha em princípio/regra fixa, CTA de salvar; -pro liga a dor
 específica do público à soluçêo "montar a própria operaçêo com IA por dentro",
 nomeada, com Nei e Tiza como prova social de acompanhamento, CTA único para "a
-trilha de IA do seu perfil no inema.club".
+trilha de IA do seu perfil no ARCKHÉ AI".
 
 - **40mais** — dor: sentir a idade como desvantagem. ALC: previsêo de risco setorial
   reenquadrada. AUT: os 5 passos do caminho, princípio "quem usa primeiro dentro de
@@ -48,7 +48,7 @@ trilha de IA do seu perfil no inema.club".
   soluçêo com prova social, sem promessa de resultado.
 - **criadores** — dor: dependência de assinatura cara, ediçêo que consome horas.
   ALC: comparaçêo tempo manual vs. automaçêo. AUT: fábrica de conteúdo em 4 passos.
-  PRO: assinatura atrás de assinatura → soluçêo INEMA Club.
+  PRO: assinatura atrás de assinatura → soluçêo ARCKHÉ Club.
 - **educadores** — dor: correçêo repetitiva, aluno usando IA melhor que o professor.
   ALC: cenário de risco que vira convite. AUT: transformar o que já faz em sala em
   algo que a IA carrega. PRO: correçêo/plano de aula repetido toda semana.
@@ -95,7 +95,7 @@ trilha de IA do seu perfil no inema.club".
   seis arquivos promete emprego, vaga ou renda — confirmar na revisêo que isso se
   manteve.
 - CTA comercial em todos os -pro é o genérico "a trilha de IA do seu perfil no
-  inema.club" — nenhum agente inventou nome de curso específico do catálogo; se
+  ARCKHÉ AI" — nenhum agente inventou nome de curso específico do catálogo; se
   quiser nomear uma trilha real (ex. Automaçêo 2026, Agentes: o Novo Office), é
   decisêo de revisêo humana, nêo foi feita aqui.
 - IMAGENS: todos os arquivos evitam os clichês proibidos (holograma, HUD, matrix,

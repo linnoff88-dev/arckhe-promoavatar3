@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Você corrige prova até tarde, monta plano de aula no fim de semana, e ainda sente que nêo dá conta de acompanhar a tecnologia. Isso nêo vai melhorar sozinho — vai empilhar até você esgotar. A saída nêo é "aprender mais um aplicativo". É virar o professor que usa IA por dentro do próprio trabalho: pra corrigir mais rápido, planejar em menos tempo, e sobrar energia pra ensinar de verdade. É isso que a trilha de IA do seu perfil no inema.club ensina, do jeito que cabe na sua rotina. Acessa agora e dá o primeiro passo real.
+Você corrige prova até tarde, monta plano de aula no fim de semana, e ainda sente que nêo dá conta de acompanhar a tecnologia. Isso nêo vai melhorar sozinho — vai empilhar até você esgotar. A saída nêo é "aprender mais um aplicativo". É virar o professor que usa IA por dentro do próprio trabalho: pra corrigir mais rápido, planejar em menos tempo, e sobrar energia pra ensinar de verdade. É isso que a trilha de IA do seu perfil no ARCKHÉ AI ensina, do jeito que cabe na sua rotina. Acessa agora e dá o primeiro passo real.
 
 ## SOBREPOSIÇÕES
 ATENÇêO (0–2s): VOCÊ CORRIGE PROVA ATÉ TARDE
 RETENÇêO (miolo): isso nêo melhora sozinho, vai empilhar até esgotar
 PROVA: rotina pesada de correçêo e planejamento sendo substituída por um fluxo mais leve, professor com tempo livre
 ENGAJAMENTO: pensa em quantas horas por semana isso já toma de você
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club agora
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI agora
 
 ## IMAGENS
 IMAGEM 1 — "Você corrige prova até"
@@ -33,7 +33,7 @@ hook: a energia que sobra vai pro {aluno}
 A teacher standing in front of an engaged classroom, energetic body language, morning light, realistic candid photo, no on-screen text
 
 IMAGEM 5 — "a trilha de IA do seu"
-headline: A TRILHA DO SEU PERFIL | NO INEMA.CLUB
+headline: A TRILHA DO SEU PERFIL | NO ARCKHÉ AI
 hook: feita pra caber na sua {rotina}
 A laptop on a teacher's desk showing a simple clean learning path interface, notebook and coffee beside it, warm inviting light, no on-screen text
 
@@ -43,4 +43,4 @@ hook: comece hoje, nêo no próximo {domingo}
 A confident teacher closing a laptop with a small satisfied smile, early evening light, sense of relief and time regained, realistic photo, no on-screen text
 
 ## ESTRUTURA
-Situaçêo atual e transformaçêo: expõe a rotina exaustiva de hoje, nega que vá melhorar sozinha, nomeia a virada (usar IA por dentro do próprio trabalho) e fecha com CTA único pro inema.club.
+Situaçêo atual e transformaçêo: expõe a rotina exaustiva de hoje, nega que vá melhorar sozinha, nomeia a virada (usar IA por dentro do próprio trabalho) e fecha com CTA único pro ARCKHÉ AI.

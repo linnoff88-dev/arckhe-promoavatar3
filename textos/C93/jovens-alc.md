@@ -38,7 +38,7 @@ A notebook page with five short handwritten questions in Portuguese-style scribb
 IMAGEM 4 — "duas mesas, dois caminhos" [comparaçêo]
 headline: NASCER AGORA | É A VANTAGEM
 hook: ninguém tem experiência em {o que ainda nasce}
-Two desks side by side, one cluttered with textbooks unopened, the other with a single laptop open and a coffee cup, morning light, cinematic realism
+Two desks side by side, one cluttered with textbooks unopened, the other with a single laptop open and a coffee cup, morning light, cARCKHÉtic realism
 
 IMAGEM 5 — "porta entreaberta" [virada]
 headline: A PROFISSêO | AINDA NASCENDO

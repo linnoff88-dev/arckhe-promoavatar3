@@ -60,7 +60,7 @@ A single open notebook on a clean desk with a pen resting across it mid-page, wa
 IMAGEM 7 — "Comenta 'eu vou' se for escrever hoje" [ENGAJAMENTO]
 headline: Compromisso | registrado em público
 hook: dizer em voz alta muda a chance de {cumprir}
-A single raised hand silhouette against a bright doorway, rest of the room dark, minimal and bold composition, cinematic contrast
+A single raised hand silhouette against a bright doorway, rest of the room dark, minimal and bold composition, cARCKHÉtic contrast
 
 IMAGEM 8 — "Quem só produz vira número" [CTA]
 headline: Produz vira número | resolve vira NOME

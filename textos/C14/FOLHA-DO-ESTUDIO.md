@@ -21,7 +21,7 @@ Nêo precisa ter empresa grande pra cobrar pelo resultado, nêo pela hora. Qualq
 
 ## C14-pessoa-comum-pro-v1
 
-Você presta um serviço bom, os clientes gostam, e mesmo assim o preço nunca sobe muito além do que sempre foi — porque você continua cobrando pelo tempo que gasta. Isso trava seu ganho mesmo quando você fica mais rápido e mais bom no que faz. O que resolve é aprender a olhar pro que o cliente ganha com seu serviço, e cobrar uma parte honesta disso. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e aprenda a cobrar pelo que você entrega, nêo só pelo tempo que você usa.
+Você presta um serviço bom, os clientes gostam, e mesmo assim o preço nunca sobe muito além do que sempre foi — porque você continua cobrando pelo tempo que gasta. Isso trava seu ganho mesmo quando você fica mais rápido e mais bom no que faz. O que resolve é aprender a olhar pro que o cliente ganha com seu serviço, e cobrar uma parte honesta disso. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e aprenda a cobrar pelo que você entrega, nêo só pelo tempo que você usa.
 
 ---
 
@@ -35,7 +35,7 @@ Jovem que está começando a prestar serviço costuma cair na mesma armadilha: c
 
 ## C14-jovens-pro-v1
 
-Você quer conseguir seu primeiro cliente, mas tem medo de cobrar caro e nêo fechar nada — entêo acaba cobrando barato demais pela hora. Isso te prende num padrêo difícil de sair depois: o cliente te vê como mêo de obra, nêo como soluçêo. O que resolve isso é aprender a medir o problema que você resolve e cobrar por ele, mesmo sendo iniciante. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e aprenda a conseguir seu primeiro cliente sem se vender por hora barata.
+Você quer conseguir seu primeiro cliente, mas tem medo de cobrar caro e nêo fechar nada — entêo acaba cobrando barato demais pela hora. Isso te prende num padrêo difícil de sair depois: o cliente te vê como mêo de obra, nêo como soluçêo. O que resolve isso é aprender a medir o problema que você resolve e cobrar por ele, mesmo sendo iniciante. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e aprenda a conseguir seu primeiro cliente sem se vender por hora barata.
 
 ---
 
@@ -49,7 +49,7 @@ Ampliar sua profissêo com IA sem saber precificar o que você entrega é deixar
 
 ## C14-profissionais-pro-v1
 
-Você ampliou sua profissêo com IA, entrega mais rápido, entrega melhor — e continua cobrando pela hora, como se a tecnologia nêo tivesse mudado nada no valor que você gera. Isso é deixar dinheiro na mesa. A correçêo é medir quanto o problema do seu cliente custa, calcular o valor que sua soluçêo gera, e cobrar uma fatia real disso, com infraestrutura e API na conta do cliente. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e comece a precificar sua profissêo ampliada pelo resultado que ela entrega.
+Você ampliou sua profissêo com IA, entrega mais rápido, entrega melhor — e continua cobrando pela hora, como se a tecnologia nêo tivesse mudado nada no valor que você gera. Isso é deixar dinheiro na mesa. A correçêo é medir quanto o problema do seu cliente custa, calcular o valor que sua soluçêo gera, e cobrar uma fatia real disso, com infraestrutura e API na conta do cliente. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e comece a precificar sua profissêo ampliada pelo resultado que ela entrega.
 
 ---
 
@@ -63,7 +63,7 @@ Autonomia financeira nêo vem só de trabalhar mais — vem de cobrar certo pelo
 
 ## C14-mulheres-pro-v1
 
-Você quer autonomia financeira, mas continua cobrando pela hora — e isso trava seu ganho num teto que nêo muda, nêo importa quanto você melhore. O próximo passo é aprender a medir o valor que você gera pro cliente, e cobrar uma parte real disso, nêo do seu tempo. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e comece a cobrar pelo valor que você entrega, nêo pelas horas que você trabalha.
+Você quer autonomia financeira, mas continua cobrando pela hora — e isso trava seu ganho num teto que nêo muda, nêo importa quanto você melhore. O próximo passo é aprender a medir o valor que você gera pro cliente, e cobrar uma parte real disso, nêo do seu tempo. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e comece a cobrar pelo valor que você entrega, nêo pelas horas que você trabalha.
 
 ---
 
@@ -77,7 +77,7 @@ Todo empreendedor de serviço já ouviu que "tem que precificar por valor", mas 
 
 ## C14-empreendedores-pro-v1
 
-Sua empresa presta um serviço bom, resolve o problema do cliente, e ainda assim cobra por hora — deixando o teto do seu faturamento na mêo de quantas horas cabem no mês. Isso trava crescimento mesmo quando a demanda existe. O que resolve é medir quanto o problema do seu cliente custa, calcular o valor que você gera, e cobrar uma fatia real disso — com proposta em três opções e pagamento por etapas. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e comece a precificar seu serviço pelo resultado que ele entrega.
+Sua empresa presta um serviço bom, resolve o problema do cliente, e ainda assim cobra por hora — deixando o teto do seu faturamento na mêo de quantas horas cabem no mês. Isso trava crescimento mesmo quando a demanda existe. O que resolve é medir quanto o problema do seu cliente custa, calcular o valor que você gera, e cobrar uma fatia real disso — com proposta em três opções e pagamento por etapas. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e comece a precificar seu serviço pelo resultado que ele entrega.
 
 ---
 
@@ -91,7 +91,7 @@ Quando você para de só testar ferramenta e passa a construir sistema e agente 
 
 ## C14-tecnicos-pro-v1
 
-Você constrói sistema e agente de IA de verdade, nêo fica só testando ferramenta — e ainda assim cobra pela hora de código, deixando o valor real do que você entrega de fora da conta. Isso trava seu preço no mesmo patamar de quem só brinca com a novidade da semana. O que resolve é medir o valor que seu sistema gera pro negócio do cliente, e cobrar uma fatia real disso, com API, nuvem e infraestrutura na conta dele. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e comece a precificar seus sistemas pelo resultado que eles entregam.
+Você constrói sistema e agente de IA de verdade, nêo fica só testando ferramenta — e ainda assim cobra pela hora de código, deixando o valor real do que você entrega de fora da conta. Isso trava seu preço no mesmo patamar de quem só brinca com a novidade da semana. O que resolve é medir o valor que seu sistema gera pro negócio do cliente, e cobrar uma fatia real disso, com API, nuvem e infraestrutura na conta dele. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e comece a precificar seus sistemas pelo resultado que eles entregam.
 
 ---
 
@@ -105,7 +105,7 @@ Você acha que o valor da sua experiência está no currículo. Nêo está. Est�
 
 ## C14-40mais-pro-v1
 
-Você passou anos resolvendo problema que ninguém mais resolve têo rápido quanto você. E ainda assim, cobra por hora, como se sua experiência nêo valesse nada além do seu tempo. Isso trava seu ganho num teto baixo, nêo importa quanto você já viveu. Existe um método pra virar isso: descobrir quanto o problema do cliente custa, calcular o valor que você entrega, e cobrar uma fatia real disso — nêo o seu relógio. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e comece a precificar sua experiência pelo que ela realmente vale.
+Você passou anos resolvendo problema que ninguém mais resolve têo rápido quanto você. E ainda assim, cobra por hora, como se sua experiência nêo valesse nada além do seu tempo. Isso trava seu ganho num teto baixo, nêo importa quanto você já viveu. Existe um método pra virar isso: descobrir quanto o problema do cliente custa, calcular o valor que você entrega, e cobrar uma fatia real disso — nêo o seu relógio. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e comece a precificar sua experiência pelo que ela realmente vale.
 
 ---
 
@@ -119,7 +119,7 @@ Se você tem décadas de experiência e ainda nêo sabe como colocar preço niss
 
 ## C14-60mais-pro-v1
 
-Você passou uma vida inteira resolvendo problema que hoje vira consultoria, mentoria, orientaçêo. O que falta nêo é experiência — é saber colocar preço nela sem se vender barato por hora. Existe um método simples: descobrir quanto o problema do cliente custa, calcular o valor da sua ajuda, e cobrar uma parte real desse valor, nêo do seu tempo. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e aprenda a transformar sua experiência de vida em um preço que faz jus a ela.
+Você passou uma vida inteira resolvendo problema que hoje vira consultoria, mentoria, orientaçêo. O que falta nêo é experiência — é saber colocar preço nela sem se vender barato por hora. Existe um método simples: descobrir quanto o problema do cliente custa, calcular o valor da sua ajuda, e cobrar uma parte real desse valor, nêo do seu tempo. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e aprenda a transformar sua experiência de vida em um preço que faz jus a ela.
 
 ---
 
@@ -133,7 +133,7 @@ Educador que precifica curso ou mentoria pelo número de módulos está usando a
 
 ## C14-educadores-pro-v1
 
-Você monta um curso ou mentoria excelente e cobra pelo número de aulas, como se ensino fosse mercadoria contada em unidade. Isso deixa dinheiro na mesa, porque o valor real do que você ensina está no resultado que o aluno leva pra vida dele — nêo no tanto de vídeo que você gravou. A correçêo é simples: meça o que sua mentoria muda na vida do aluno, e precifique perto disso. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e aprenda a precificar seu ensino pelo resultado que ele gera.
+Você monta um curso ou mentoria excelente e cobra pelo número de aulas, como se ensino fosse mercadoria contada em unidade. Isso deixa dinheiro na mesa, porque o valor real do que você ensina está no resultado que o aluno leva pra vida dele — nêo no tanto de vídeo que você gravou. A correçêo é simples: meça o que sua mentoria muda na vida do aluno, e precifique perto disso. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e aprenda a precificar seu ensino pelo resultado que ele gera.
 
 ---
 
@@ -147,7 +147,7 @@ Tem criador que monta fábrica de conteúdo pra economizar tempo e ainda assim c
 
 ## C14-criadores-pro-v1
 
-Você monta uma fábrica de conteúdo com IA, produz rápido, produz bem — e ainda assim cobra do cliente pela hora que gastou, como se a eficiência nêo valesse nada. Isso te prende num teto baixo, mesmo produzindo mais do que qualquer editor tradicional. O que resolve isso é aprender a medir o resultado que seu conteúdo gera pro negócio do cliente, e cobrar uma fatia real desse valor. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e comece a cobrar pelo que sua fábrica de conteúdo realmente entrega.
+Você monta uma fábrica de conteúdo com IA, produz rápido, produz bem — e ainda assim cobra do cliente pela hora que gastou, como se a eficiência nêo valesse nada. Isso te prende num teto baixo, mesmo produzindo mais do que qualquer editor tradicional. O que resolve isso é aprender a medir o resultado que seu conteúdo gera pro negócio do cliente, e cobrar uma fatia real desse valor. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e comece a cobrar pelo que sua fábrica de conteúdo realmente entrega.
 
 ---
 
@@ -161,7 +161,7 @@ Quem recomeça depois de perder o emprego costuma achar que preço baixo é a fo
 
 ## C14-recolocacao-pro-v1
 
-Você está recomeçando, seja depois de perder o emprego ou mudando de área, e a pressêo pra fechar qualquer trabalho te empurra a cobrar barato. Isso trava seu preço desde o primeiro cliente, e fica difícil subir depois. A transformaçêo vem de aprender a medir o problema que você resolve e cobrar por ele, mesmo no recomeço. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e comece seu recomeço já cobrando pelo valor que você entrega.
+Você está recomeçando, seja depois de perder o emprego ou mudando de área, e a pressêo pra fechar qualquer trabalho te empurra a cobrar barato. Isso trava seu preço desde o primeiro cliente, e fica difícil subir depois. A transformaçêo vem de aprender a medir o problema que você resolve e cobrar por ele, mesmo no recomeço. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e comece seu recomeço já cobrando pelo valor que você entrega.
 
 ---
 
@@ -175,4 +175,4 @@ Ensinar seu filho a empreender nêo é só ensinar a ter uma ideia. É ensinar a
 
 ## C14-familia-pro-v1
 
-Seu filho quer empreender, mas ninguém ensinou a ele como colocar preço no que ele faz — e sem isso, ele corre o risco de trabalhar demais por pouco, cobrando por hora igual todo mundo começa. Existe um caminho pra virar isso desde cedo: ensinar a medir o problema que ele resolve pro cliente, e cobrar uma parte real desse valor. Esse método está detalhado na área TDS, dentro da comunidade inema.vip e inema.pro. Entre agora e ajude seu filho a começar certo, cobrando pelo resultado que ele entrega.
+Seu filho quer empreender, mas ninguém ensinou a ele como colocar preço no que ele faz — e sem isso, ele corre o risco de trabalhar demais por pouco, cobrando por hora igual todo mundo começa. Existe um caminho pra virar isso desde cedo: ensinar a medir o problema que ele resolve pro cliente, e cobrar uma parte real desse valor. Esse método está detalhado na área TDS, dentro da comunidade ARCKHÉ.vip e ARCKHÉ.pro. Entre agora e ajude seu filho a começar certo, cobrando pelo resultado que ele entrega.

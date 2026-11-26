@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-A formaçêo que seus filhos recebem hoje ainda mira num mundo de emprego fixo e caminho linear, enquanto o trabalho está mudando pra outro formato: gente que junta conhecimento de um assunto com quem entende de tecnologia, criando ferramentas próprias. Se ninguém mostra isso em casa, o filho chega adulto sem essa referência, competindo pelo mesmo caminho de sempre num mundo que já mudou. A boa notícia é que essa forma de pensar pode ser estimulada cedo, com atividades simples que juntam curiosidade, tecnologia e resoluçêo de problema real — sem exigir que a criança já saiba programar. O benefício é dar ao seu filho uma referência de futuro mais ampla, mostrando que existe um caminho além de estudar pra vaga: o de construir. Se quiser um ponto de partida pra formaçêo nesse sentido, a trilha de IA do inema.club é o primeiro passo.
+A formaçêo que seus filhos recebem hoje ainda mira num mundo de emprego fixo e caminho linear, enquanto o trabalho está mudando pra outro formato: gente que junta conhecimento de um assunto com quem entende de tecnologia, criando ferramentas próprias. Se ninguém mostra isso em casa, o filho chega adulto sem essa referência, competindo pelo mesmo caminho de sempre num mundo que já mudou. A boa notícia é que essa forma de pensar pode ser estimulada cedo, com atividades simples que juntam curiosidade, tecnologia e resoluçêo de problema real — sem exigir que a criança já saiba programar. O benefício é dar ao seu filho uma referência de futuro mais ampla, mostrando que existe um caminho além de estudar pra vaga: o de construir. Se quiser um ponto de partida pra formaçêo nesse sentido, a trilha de IA do ARCKHÉ AI é o primeiro passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): A formaçêo de hoje mira num mundo de emprego fixo que já está mudando.
 RETENÇêO (miolo): sem essa referência em casa, o filho compete pelo caminho de sempre
 PROVA: curiosidade + tecnologia + problema real pode ser estimulado cedo
 ENGAJAMENTO: dar ao filho a referência de que existe caminho além de estudar pra vaga
-CTA (fecho): Trilha de IA do inema.club.
+CTA (fecho): Trilha de IA do ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "a formaçêo que seus filhos" [gatilho]
@@ -47,8 +47,8 @@ headline: O CAMINHO | DE CONSTRUIR
 hook: nêo só {procurar}, também {criar}
 A small handmade wooden toy sitting proudly finished on a workbench, warm workshop light
 
-IMAGEM 8 — "a trilha de IA do inema.club" [CTA]
-headline: A TRILHA DE IA | DO INEMA.CLUB
+IMAGEM 8 — "a trilha de IA do ARCKHÉ AI" [CTA]
+headline: A TRILHA DE IA | DO ARCKHÉ AI
 hook: um ponto de partida para {a formaçêo}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 

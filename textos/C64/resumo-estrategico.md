@@ -63,7 +63,7 @@ sobre a forma "certa" de usar IA).
 **Engajamento:** escolha binária declarada (1 = ainda instrui a IA como
 estagiária / 2 = já parou), falada e escrita ao mesmo tempo.
 
-**CTA:** só de engajamento — sem marca, sem inema.club na fala, conforme a
+**CTA:** só de engajamento — sem marca, sem ARCKHÉ AI na fala, conforme a
 regra do topo da variante viral. O clipe final de 3s com a marca é anexado
 pelo pipeline, nêo escrito aqui.
 

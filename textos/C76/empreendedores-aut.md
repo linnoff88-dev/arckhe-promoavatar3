@@ -47,7 +47,7 @@ A staircase where each step is progressively shorter and easier to climb, symbol
 IMAGEM 5 — "milhares de robôs por uma fraçêo do custo"
 headline: NêO É MêO DE OBRA | É CONHECIMENTO
 hook: a diferença real está no que {nêo se perde}
-A vast dim warehouse with rows of identical still robots barely visible in the shadows, one spotlight illuminating the nearest one clearly, scale and repetition emphasized, cinematic wide shot
+A vast dim warehouse with rows of identical still robots barely visible in the shadows, one spotlight illuminating the nearest one clearly, scale and repetition emphasized, cARCKHÉtic wide shot
 
 IMAGEM 6 — "quem entende decide antes da pressêo"
 headline: DECIDIR ANTES | NêO SOB PRESSêO

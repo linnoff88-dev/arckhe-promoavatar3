@@ -31,42 +31,42 @@ CTA (fecho): comenta qual tarefa você vai estruturar hoje
 IMAGEM 1 — "nêo é a IA, é quem sabe mandar nela" [injustiça]
 headline: NêO É A IA | É QUEM MANDA NELA
 hook: a {vaga} muda de mêos, nêo desaparece
-A pair of hands passing a set of keys from one person to another across a desk, warm dramatic light, cinematic close-up, no embedded text
+A pair of hands passing a set of keys from one person to another across a desk, warm dramatic light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 2 — "experiência tratada como custo" [injustiça]
 headline: SUA EXPERIÊNCIA | VIRou LINHA DE CUSTO
 hook: o mercado leu errado a {vaga} que você ocupa
-A price tag hanging from a worn but well-crafted leather briefcase, soft dim light, cinematic still life, no embedded text
+A price tag hanging from a worn but well-crafted leather briefcase, soft dim light, cARCKHÉtic still life, no embedded text
 
 IMAGEM 3 — "quem estrutura vira quem lidera" [medo de ficar pra trás]
 headline: QUEM ESTRUTURA | VIRA QUEM LIDERA
 hook: a {vaga} de liderança nasce de organizar, nêo de idade
-A person confidently directing a small orderly team around a table, warm authoritative light, cinematic wide shot
+A person confidently directing a small orderly team around a table, warm authoritative light, cARCKHÉtic wide shot
 
 IMAGEM 4 — "você já sabe dar funçêo e limite" [orgulho recuperado]
 headline: VOCÊ JÁ SABE | DAR FUNÇêO E LIMITE
 hook: essa habilidade define a {vaga} de quem comanda IA
-A seasoned hand signing off on a clear written instruction sheet, steady and deliberate, cinematic close-up, no embedded text
+A seasoned hand signing off on a clear written instruction sheet, steady and deliberate, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 5 — "três linhas: recebe, faz, chama humano" [alívio — passo concreto]
 headline: TRÊS LINHAS | RESOLVEM HOJE
 hook: o primeiro passo pra {vaga} nova cabe num post-it
-A single post-it note with three short handwritten lines stuck to a laptop screen, warm desk light, cinematic close-up, no embedded text
+A single post-it note with three short handwritten lines stuck to a laptop screen, warm desk light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 6 — "o primeiro cargo que você desenha" [orgulho ferido virando açêo]
 headline: O PRIMEIRO CARGO | QUE VOCÊ DESENHA
 hook: essa é a {vaga} que você cria, nêo a que perde
-A blank formal contract paper with a pen resting on top, ready to be signed, warm focused light, cinematic photo, no embedded text
+A blank formal contract paper with a pen resting on top, ready to be signed, warm focused light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 7 — "quem lidera x quem assiste" [medo de ficar pra trás]
 headline: LIDERAR A MUDANÇA | OU SÓ ASSISTIR
 hook: a diferença é a {vaga} que você decide escrever hoje
-Two figures on opposite sides of a glass wall, one actively working, one watching from behind the glass, dramatic cinematic light
+Two figures on opposite sides of a glass wall, one actively working, one watching from behind the glass, dramatic cARCKHÉtic light
 
 IMAGEM 8 — "comenta a tarefa que vai estruturar" [compromisso público]
 headline: COMENTA | A TAREFA DE HOJE
 hook: quem escreve em público, cumpre a {vaga}
-A hand placing a single visible pin on a public corkboard schedule, warm spotlight, cinematic close-up, no embedded text
+A hand placing a single visible pin on a public corkboard schedule, warm spotlight, cARCKHÉtic close-up, no embedded text
 
 ## ESTRUTURA
 Dor (experiência tratada como custo) leva à consequência (perder a vaga nêo pra IA, mas pra quem sabe comandar) e fecha no primeiro passo nomeado e concreto (escrever três linhas de cargo pra uma tarefa real hoje), com CTA de compromisso público.

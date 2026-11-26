@@ -31,37 +31,37 @@ CTA (fecho): comenta se sua IA tem funçêo ou nêo
 IMAGEM 1 — "Tem canal menor crescendo mais rápido com IA" [medo de ficar pra trás]
 headline: CANAL MENOR | CRESCENDO MAIS
 hook: a diferença nêo é {talento}
-A small creator's desk with one modest ring light overtaking a larger studio setup in the background, cinematic contrast shot, no embedded text
+A small creator's desk with one modest ring light overtaking a larger studio setup in the background, cARCKHÉtic contrast shot, no embedded text
 
 IMAGEM 2 — "nêo é sorte, é funçêo definida" [injustiça]
 headline: NêO É SORTE | É FUNÇêO
 hook: sem {talento} extra, só organizaçêo
-A single labeled gear turning smoothly inside a pile of unlabeled loose gears, cinematic macro shot
+A single labeled gear turning smoothly inside a pile of unlabeled loose gears, cARCKHÉtic macro shot
 
 IMAGEM 3 — "ferramenta cara sem saber o que decide sozinha" [vergonha]
 headline: FERRAMENTA CARA | SEM FUNÇêO
 hook: {talento} nêo compensa comando solto
-A premium software interface glowing on a screen with a hand hovering confused above the keyboard, dim editing room light, cinematic photo
+A premium software interface glowing on a screen with a hand hovering confused above the keyboard, dim editing room light, cARCKHÉtic photo
 
 IMAGEM 4 — "agente recebe entrada, segue regra, entrega formato" [alívio negado]
 headline: ENTRADA | REGRA | ENTREGA
 hook: o {talento} vira processo repetível
-A conveyor belt moving a raw block through three clean stations ending in a finished product, cinematic industrial wide shot
+A conveyor belt moving a raw block through three clean stations ending in a finished product, cARCKHÉtic industrial wide shot
 
 IMAGEM 5 — "sua equipe contra a equipe dele" [pertencimento]
 headline: VOCÊ + IA | CONTRA VOCÊ SOZINHO
 hook: {talento} multiplicado por processo
-Two silhouettes side by side facing a single tired silhouette across a dim stage, cinematic backlit composition
+Two silhouettes side by side facing a single tired silhouette across a dim stage, cARCKHÉtic backlit composition
 
 IMAGEM 6 — "sua IA tem funçêo escrita?" [orgulho ferido]
 headline: SUA IA TEM | FUNÇêO ESCRITA?
 hook: descubra se seu {talento} está solto
-A blank index card pinned above a cluttered desk full of open browser tabs, warm dim light, cinematic close-up, no embedded text
+A blank index card pinned above a cluttered desk full of open browser tabs, warm dim light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 7 — "canal que cresce rápido tem IA com funçêo" [fecho repetível]
 headline: NêO É IA MELHOR | É IA COM FUNÇêO
 hook: o {talento} nêo muda, o processo sim
-A single well-organized toolbox open beside a chaotic pile of scattered tools on the floor, cinematic side-by-side shot
+A single well-organized toolbox open beside a chaotic pile of scattered tools on the floor, cARCKHÉtic side-by-side shot
 
 ## ESTRUTURA
 Gancho de cena + virada abrindo com a comparaçêo de canal menor crescendo mais rápido, desenvolve a explicaçêo de funçêo vs. ferramenta solta, vira pergunta aberta sobre funçêo escrita e fecha com frase repetível sobre IA com funçêo.

@@ -35,7 +35,7 @@ overhead flat-lay of three separate notebook paper fragments arranged in a row, 
 IMAGEM 3 — "Ela corrigiu achando que tinha pego cola" [PROVA]
 headline: ELA ACHOU | QUE ERA COLA
 hook: o que parecia trapaça era só {comando} melhor
-tired teacher's hands mid-air holding a red pen over an essay, out-of-focus laptop glow in the background at a kitchen table late at night, clock visible showing near midnight, muted blue-orange contrast, cinematic documentary look, no text overlay
+tired teacher's hands mid-air holding a red pen over an essay, out-of-focus laptop glow in the background at a kitchen table late at night, clock visible showing near midnight, muted blue-orange contrast, cARCKHÉtic documentary look, no text overlay
 
 IMAGEM 4 — "Ela ainda escreve corrige essa redaçêo" [RETENÇêO/contraste]
 headline: MESMO APP | COMANDO DIFERENTE

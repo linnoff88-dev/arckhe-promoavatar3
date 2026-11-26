@@ -30,42 +30,42 @@ CTA (fecho): salva o vídeo e testa com seu filho
 IMAGEM 1 — "sete partes que preparam melhor que qualquer curso" [alívio negado]
 headline: 7 PERGUNTAS | VALEM MAIS QUE UM CURSO
 hook: prepare seu filho com a {pergunta} certa
-A handwritten list of seven short lines on a notebook page under warm desk light, cinematic close-up, no embedded text
+A handwritten list of seven short lines on a notebook page under warm desk light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 2 — "aprende IA nêo ensina nada sozinho" [vergonha de já ter percebido e nêo ter feito nada]
 headline: "APRENDE IA" | NêO BASTA
 hook: falta a {pergunta} por trás da ferramenta
-A teenager staring at a glowing phone screen alone at a desk, blank expression, dim room light, cinematic photo
+A teenager staring at a glowing phone screen alone at a desk, blank expression, dim room light, cARCKHÉtic photo
 
 IMAGEM 3 — "pensar como quem gerencia" [orgulho ferido]
 headline: PENSAR COMO | QUEM GERENCIA
 hook: a {pergunta} certa muda o resultado
-A parent pointing at a whiteboard with a teenager taking notes, warm collaborative light, cinematic medium shot
+A parent pointing at a whiteboard with a teenager taking notes, warm collaborative light, cARCKHÉtic medium shot
 
 IMAGEM 4 — "sete perguntas pra qualquer tarefa" [alívio negado]
 headline: FUNÇêO | ENTRADA | REGRAS
 hook: comece a {pergunta} por aqui
-A blank structured checklist on a clipboard resting on a kitchen table, soft morning light, cinematic top-down shot, no embedded text
+A blank structured checklist on a clipboard resting on a kitchen table, soft morning light, cARCKHÉtic top-down shot, no embedded text
 
 IMAGEM 5 — "ferramentas, autonomia, saídas, metas" [alívio negado]
 headline: FERRAMENTAS | AUTONOMIA | METAS
 hook: complete a {pergunta} com essas quatro
-A clipboard with a partially filled checklist and a pen resting beside it, warm desk light, cinematic close-up, no embedded text
+A clipboard with a partially filled checklist and a pen resting beside it, warm desk light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 6 — "exemplo: agente que recebe um lead" [prova concreta]
 headline: UM EXEMPLO | PRA TREINAR EM CASA
 hook: veja a {pergunta} respondida na prática
-A simple flow of connected note cards on a corkboard showing a sequence of steps, warm light, cinematic wide shot, no embedded text
+A simple flow of connected note cards on a corkboard showing a sequence of steps, warm light, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 7 — "aplica essa semana em qualquer IA" [pertencimento]
 headline: APLICA ESSA SEMANA
 hook: teste a {pergunta} com seu filho hoje
-A parent and teenager sitting side by side looking at the same phone screen, warm home light, cinematic medium shot
+A parent and teenager sitting side by side looking at the same phone screen, warm home light, cARCKHÉtic medium shot
 
 IMAGEM 8 — "quem aprende a pensar assim nêo decora ferramenta" [princípio repetível]
 headline: NêO DECORA FERRAMENTA | APRENDE A ORGANIZAR
 hook: a {pergunta} serve pra qualquer IA futura
-A single sturdy compass resting on an open notebook, warm light, cinematic close-up, no embedded text
+A single sturdy compass resting on an open notebook, warm light, cARCKHÉtic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho de método numerado (sete perguntas), demonstra as sete categorias com exemplo do agente de leads, fecha com princípio repetível e CTA de salvar/testar em casa.

@@ -58,4 +58,4 @@ hook: guarda esse vídeo pra {lembrar}
 An open calendar with a single day circled, pen resting beside it, soft morning light, calm inviting composition
 
 ## ESTRUTURA
-Correçêo de crença (nêo é sobre a ferramenta, é sobre o problema que já domina) seguida de demonstraçêo concreta (cinco frentes tocadas por uma pessoa só) e fechada num princípio repetível — sem venda, CTA de guardar/testar. Diferente do -alc, que usa comparaçêo social e pede comentário sem ensinar método, e do -pro, que nomeia soluçêo comercial com prova social e CTA para a trilha do inema.club.
+Correçêo de crença (nêo é sobre a ferramenta, é sobre o problema que já domina) seguida de demonstraçêo concreta (cinco frentes tocadas por uma pessoa só) e fechada num princípio repetível — sem venda, CTA de guardar/testar. Diferente do -alc, que usa comparaçêo social e pede comentário sem ensinar método, e do -pro, que nomeia soluçêo comercial com prova social e CTA para a trilha do ARCKHÉ AI.

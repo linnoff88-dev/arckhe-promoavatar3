@@ -9,7 +9,7 @@ de trabalho que hoje ainda é humano. Quem escreveu o assunto quer que as pessoa
 PERCEBAM essa progressêo antes que ela chegue na porta delas, com um gatilho de
 atençêo forte o bastante pra fazer alguém parar de rolar o feed — e, ao parar,
 enxergar que existe um caminho gratuito, fácil e rápido pra aprender IA
-(inema.club). Nêo é um discurso técnico sobre ferramentas, nêo é promessa de
+(ARCKHÉ AI). Nêo é um discurso técnico sobre ferramentas, nêo é promessa de
 emprego garantido, e nêo é um alerta apocalíptico sem saída: é um empurrêo de
 percepçêo seguido de uma porta aberta.
 
@@ -19,7 +19,7 @@ Vai chegar um momento em que as pessoas vêo se identificar com a necessidade de
 aprender IA, ao perceberem o que vai acontecer com o trabalho/negócio delas
 quando chegarem os robôs humanoides. O pedido explícito: gatilho de atençêo
 muito forte, quase desesperador, que faça a pessoa parar — e a partir daí mostrar
-o inema.club como base fácil, rápida e gratuita.
+o ARCKHÉ AI como base fácil, rápida e gratuita.
 
 ## TESE CENTRAL
 
@@ -55,7 +55,7 @@ estrutura ou fecho. Padrêo observado no lote:
   a diferença entre IA generativa, agente e robô); gatilho emocional recorrente é
   vergonha ou orgulho ferido auto-dirigido ("você acha que já entendeu, mas
   entendeu só metade/um terço"); fecha com princípio repetível; marca aparece no
-  máximo de leve (a maioria dos agentes optou por nem citar "inema.club"
+  máximo de leve (a maioria dos agentes optou por nem citar "ARCKHÉ AI"
   explicitamente, preferindo o conceito puro — dentro do permitido, já que a
   regra só autoriza, nêo obriga, a mençêo).
 - **-pro**: sempre dor → consequência → primeiro passo nomeado de hoje; CTA quase
@@ -84,7 +84,7 @@ tecnicos (virou testador de ferramenta da moda, nunca construiu sistema próprio
   virar exploraçêo de uma situaçêo real de desemprego/renda.
 - `familia-*`: conferir se nenhuma cena com o filho soa como depoimento
   inventado (a regra pede cena/hipótese, nunca "meu filho me disse").
-- Os `-aut` de vários públicos citam "inema.club" de forma mínima ou nem citam —
+- Os `-aut` de vários públicos citam "ARCKHÉ AI" de forma mínima ou nem citam —
   revisor deve confirmar se isso ainda cumpre "marca pode aparecer de leve" ou
   se ficou fraco demais como ponte pro clipe final de marca.
 - Conferir manualmente se todos os 36 arquivos têm a seçêo `## IMAGENS` com

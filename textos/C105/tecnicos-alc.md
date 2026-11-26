@@ -28,7 +28,7 @@ CTA (fecho): responde rápido, sem pensar duas vezes
 IMAGEM 1 — "Todo projeto que eu abro" [medo de ficar pra trás]
 headline: TEM UMA PASTA | CHAMADA "AGENTS"
 hook: em todo repo que você abre hoje tem uma pasta chamada {agents}
-Close-up of a dark IDE folder tree on a monitor in a dim room, a folder literally named "agents" highlighted and expanded, blue-cyan glow, shallow depth of field, tense focused mood, cinematic realism
+Close-up of a dark IDE folder tree on a monitor in a dim room, a folder literally named "agents" highlighted and expanded, blue-cyan glow, shallow depth of field, tense focused mood, cARCKHÉtic realism
 
 IMAGEM 2 — "Peguei um script de trinta linhas"
 headline: 30 LINHAS | REGRA FIXA
@@ -48,7 +48,7 @@ Dashboard mockup on a monitor showing a latency graph trending upward and a cost
 IMAGEM 5 — "quando dava errado, ninguém sabia"
 headline: QUEBROU | NINGUÉM SABE POR QUÊ
 hook: sem log de {decisêo}, o erro vira mistério em produçêo
-Person alone at a desk at night staring at a red error stack trace on a large monitor, hands on temples, frustrated posture, blue monitor light on face, cinematic realism, no text overlay
+Person alone at a desk at night staring at a red error stack trace on a large monitor, hands on temples, frustrated posture, blue monitor light on face, cARCKHÉtic realism, no text overlay
 
 IMAGEM 6 — "medo de ficar pra trás disfarçado"
 headline: NêO É MODERNIZAÇêO | É MEDO

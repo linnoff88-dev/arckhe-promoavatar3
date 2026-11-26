@@ -53,4 +53,4 @@ hook: a resposta começa no {comentário}
 A speech bubble shaped cutout made of paper resting on a wooden desk, soft directional light, minimal composition
 
 ## ESTRUTURA
-Dor específica (testou ferramenta, nêo construiu sistema) → virada de ângulo (testar vs construir sêo coisas diferentes) → prova visual (uma pessoa fazendo o trabalho de equipe) → tese → CTA de comentário, sem citar marca/produto em nenhum momento. Diferente do -aut, que ensina o método passo a passo, e do -pro, que nomeia a soluçêo comercial e fecha na trilha do inema.club.
+Dor específica (testou ferramenta, nêo construiu sistema) → virada de ângulo (testar vs construir sêo coisas diferentes) → prova visual (uma pessoa fazendo o trabalho de equipe) → tese → CTA de comentário, sem citar marca/produto em nenhum momento. Diferente do -aut, que ensina o método passo a passo, e do -pro, que nomeia a soluçêo comercial e fecha na trilha do ARCKHÉ AI.

@@ -17,7 +17,7 @@ son **tres** (alcance, autoridad, promocional).
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/promoavatar3/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 Referencia: `C#7`. `promoavatar` usa `A#`; `promoclub`, `P#`: el bot rechaza
 las referencias con el prefijo equivocado.
@@ -30,13 +30,13 @@ chat). Las decisiones de ingeniería y el motivo de cada una: `CLAUDE.md`.
 La división se aplica a ambos lados y evita duplicar documentación que luego queda
 desactualizada de forma inconsistente:
 
-| aquí (dominio) | en [`inemaccbot`](https://github.com/inematds/inemaccbot) (motor) |
+| aquí (dominio) | en [`ARCKHÉccbot`](https://github.com/linnoff88-dev/ARCKHÉccbot) (motor) |
 |---|---|
 | **quién** es el público (`alvos` en `flow.json`), el disparador y el cierre de cada uno | cómo funciona una cola, lease, reanudación, portón |
 | **a qué canal** va (`lives2`, `lives22`…) — por el NOMBRE, nunca la ruta | dónde se encuentra ese nombre en el disco |
 | el **prompt** de la fase de texto (`prompts/`) | cómo se ejecuta un prompt de fase |
 | el **template** del reel (`templates/`) y el motor (`scripts/`) | cómo la fase `reel.montar` activa el motor |
-| `TEMPLATE-AVATAR` y el motor de voz (`engine`, `voice_id`) | las rutas `\| api`, `\| creditos`, `\| estudio` y de qué bolsillo sale cada una → [`docs/rotas-de-avatar.md`](https://github.com/inematds/inemaccbot/blob/master/docs/rotas-de-avatar.md) |
+| `TEMPLATE-AVATAR` y el motor de voz (`engine`, `voice_id`) | las rutas `\| api`, `\| creditos`, `\| estudio` y de qué bolsillo sale cada una → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/ARCKHÉccbot/blob/master/docs/rotas-de-avatar.md) |
 | el CTA (`cta/cta-9x16.mp4`) | instalación, `.env`, systemd, comandos del chat |
 
 Regla breve: **si cambia según el público, va aquí; si cambia según la máquina, va allí.**
@@ -55,8 +55,8 @@ Regla breve: **si cambia según el público, va aquí; si cambia según la máqu
 | el video de CTA | `cta/cta-9x16.mp4` (con control de versiones desde 2026-08-08) |
 
 **Nada aquí tiene rutas de máquina.** Lo que dependía de ellas (`localhost:8000` de
-inemaimg, la clave de Groq) pasó a ser variables de entorno con el mismo valor
-predeterminado de antes: `INEMAIMG_HOST`, `INEMAIMG_MODEL`, `GROQ_ENV_PATH`, documentadas en el
+ARCKHÉimg, la clave de Groq) pasó a ser variables de entorno con el mismo valor
+predeterminado de antes: `ARCKHÉIMG_HOST`, `ARCKHÉIMG_MODEL`, `GROQ_ENV_PATH`, documentadas en el
 `.env.example` del bot. La prueba que detecta regresiones es que
 `git grep /home/ -- .` dé cero resultados en archivos versionados.
 
@@ -67,7 +67,7 @@ quien lo ejecuta en casa sigue usando la GPU local, sin configurar nada:
 
 | `IMG_PROVEDOR` | quién genera | costo | seed |
 |---|---|---|---|
-| `inemaimg` *(default)* | la GPU local, `flux2-klein` | cero | **respetada** |
+| `ARCKHÉimg` *(default)* | la GPU local, `flux2-klein` | cero | **respetada** |
 | `agnes` | API de Agnes AI, `agnes-image-2.1-flash` | **US$ 0**, ~10 s/imagen | **no existe** |
 | `kie`, `fal` | — | — | **no implementados**: el script los rechaza en vez de simular que funcionan |
 
@@ -77,7 +77,7 @@ En la VPS: `IMG_PROVEDOR=agnes` y la clave en `IMG_ENV_PATH` (archivo con
 **Al salir de la GPU cambian dos cosas, y ninguna tiene solución aquí:**
 
 1. **El determinismo disminuye.** Agnes no acepta seed, así que la misma `--seed-key`
-   genera una imagen diferente en cada render. Solo inemaimg cumple con «mismo reel, misma
+   genera una imagen diferente en cada render. Solo ARCKHÉimg cumple con «mismo reel, misma
    imagen», incluso a través de un túnel (`ssh -R 8000:localhost:8000 <vps>`), opción a
    considerar si la reproducibilidad importa más que la independencia.
 2. **El tamaño solicitado pasa a ser una sugerencia.** Medido: pedimos 1088x736 y volvió
@@ -86,7 +86,7 @@ En la VPS: `IMG_PROVEDOR=agnes` y la clave en `IMG_ENV_PATH` (archivo con
    porque compara las dimensiones para decidir si la reutiliza.
 
 Detalle por proveedor, con lo medido en cada uno:
-[`inemaimg/docs/prompt-por-provedor.md`](https://github.com/inematds/inemaimg/blob/main/docs/prompt-por-provedor.md).
+[`ARCKHÉimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/ARCKHÉimg/blob/main/docs/prompt-por-provedor.md).
 
 ## Los tres tipos y por qué no son tres variaciones
 
@@ -153,7 +153,7 @@ estudio son otra cosa y vienen de afuera:
 
 La fase `baixar` prefiere `video_url_caption` (el MP4 con los subtítulos **incrustados**)
 cuando HeyGen lo devuelve con contenido, y recurre a `video_url` limpio cuando no
-(`escolherUrl`, `inemaccbot/src/fila/tarefas/heygen.ts`). Si el video se grabó con subtítulos en el
+(`escolherUrl`, `ARCKHÉccbot/src/fila/tarefas/heygen.ts`). Si el video se grabó con subtítulos en el
 estudio, el reel los tendrá; si se grabó sin ellos, saldrá sin ellos: el bot no elige.
 
 Hay dos consecuencias que ningún código puede deshacer: los subtítulos incrustados vienen
@@ -177,7 +177,7 @@ De las cuatro fases, **solo la de texto usa un LLM**. Las otras tres son funcion
 
 Medido en promoavatar antes de la migración: el costo por video bajó de **US$ 3,09 a
 US$ 0,18** cuando el avatar y el reel dejaron de ser tarea del agente. El detalle está en
-`inemaccbot/docs/custo-por-fase-a19-a29.md`.
+`ARCKHÉccbot/docs/custo-por-fase-a19-a29.md`.
 
 ## El motor del reel vive aquí
 

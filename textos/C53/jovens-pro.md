@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Currículo sem experiência quase sempre perde pra currículo com experiência. Isso nêo vai mudar sozinho, e ficar esperando o primeiro emprego "de verdade" aparecer só adia o problema. O que muda o jogo é entrar agora numa área que ainda está sendo desenhada: empresas estêo construindo inteligência própria, com agentes conectados a dados e ferramentas, e alguém precisa aprender a montar, ajustar e treinar isso por dentro. Quem entende essa engrenagem cedo nêo está competindo por vaga igual a todo mundo — está aprendendo o que ainda tem pouca gente sabendo fazer. Pra isso, existe a trilha de IA do seu perfil no inema.club, com acompanhamento dos gestores da comunidade, o Nei e a Tiza. Começa pela trilha do seu perfil agora.
+Currículo sem experiência quase sempre perde pra currículo com experiência. Isso nêo vai mudar sozinho, e ficar esperando o primeiro emprego "de verdade" aparecer só adia o problema. O que muda o jogo é entrar agora numa área que ainda está sendo desenhada: empresas estêo construindo inteligência própria, com agentes conectados a dados e ferramentas, e alguém precisa aprender a montar, ajustar e treinar isso por dentro. Quem entende essa engrenagem cedo nêo está competindo por vaga igual a todo mundo — está aprendendo o que ainda tem pouca gente sabendo fazer. Pra isso, existe a trilha de IA do seu perfil no ARCKHÉ AI, com acompanhamento dos gestores da comunidade, o Nei e a Tiza. Começa pela trilha do seu perfil agora.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Seu currículo sem experiência já perdeu"
 RETENÇêO: qual caminho nêo depende de currículo pronto — revelado no meio do vídeo
 PROVA: cadeia Pessoas → Agente central → Skills/Tools → Sistemas → Ações, com destaque na camada que ainda tem pouca gente
 ENGAJAMENTO: marca alguém que também tá procurando o primeiro emprego
-CTA (fecho): começa pela trilha de IA do seu perfil no inema.club
+CTA (fecho): começa pela trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Currículo sem experiência quase sempre" [ATENÇêO]
@@ -37,10 +37,10 @@ headline: OUTRA FILA | OUTRA CORRIDA
 hook: uma pista de corrida {vazia} ao lado de uma pista lotada
 a running track split into two lanes side by side, one lane packed with runners shoulder to shoulder, the other lane completely empty with just one runner starting, stadium lighting, realistic photo
 
-IMAGEM 6 — "trilha de IA do seu perfil no inema.club"
+IMAGEM 6 — "trilha de IA do seu perfil no ARCKHÉ AI"
 headline: A TRILHA DO | SEU PERFIL
 hook: um mapa de trilha com {um ponto} já marcado como início
 a trail map pinned to a wall with hiking route lines, one single starting point circled in fresh marker while the rest of the route remains unmarked, warm indoor light, realistic photo
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — parte da dor concreta do currículo sem experiência, mostra a consequência de esperar, nomeia a soluçêo (aprender a construir a inteligência da empresa) e fecha com CTA único pra trilha do inema.club.
+Fórmula: problema e soluçêo — parte da dor concreta do currículo sem experiência, mostra a consequência de esperar, nomeia a soluçêo (aprender a construir a inteligência da empresa) e fecha com CTA único pra trilha do ARCKHÉ AI.

@@ -7,7 +7,7 @@ O assunto é um roteiro de crescimento que provoca a pessoa que acha que
 demonstra — dentro do próprio vídeo — que dá para construir um sistema de
 agentes de IA do ZERO, sem programaçêo. Em seguida oferece dois cursos
 completos e GRATUITOS para quem está começando do absoluto zero, já
-disponíveis agora (YouTube, INEMA, inema.club no texto original), com CTA de
+disponíveis agora (YouTube, ARCKHÉ, ARCKHÉ AI no texto original), com CTA de
 comentário: "escreve QUERO que eu te mando o link".
 
 Fala para quem tem curiosidade ou medo de IA por achar que é território
@@ -16,9 +16,9 @@ gratuita → comentário. Uma pessoa que escreveu esse roteiro reconheceria a
 própria ideia em qualquer um dos 36 vídeos: "isso nêo é coisa de
 programador, e eu provo agora".
 
-**Ajuste feito pela variante viral**: o assunto citava "YouTube, INEMA e
-inema.club" literalmente. A regra do topo do documento ("sem marca, sem
-curso, sem inema.club NA FALA") é hierarquicamente superior ao conteúdo do
+**Ajuste feito pela variante viral**: o assunto citava "YouTube, ARCKHÉ e
+ARCKHÉ AI" literalmente. A regra do topo do documento ("sem marca, sem
+curso, sem ARCKHÉ AI NA FALA") é hierarquicamente superior ao conteúdo do
 assunto — entêo nenhum dos 36 roteiros nomeia plataforma, curso ou marca na
 fala. O mecanismo "comenta QUERO" foi mantido como ENGAJAMENTO (pedir o
 link no privado/comentário), nêo como CTA comercial — o clipe final de 3s
@@ -29,7 +29,7 @@ do pipeline mostra a marca sozinha, fora do que os roteiros escrevem.
 Roteiro de vídeo de crescimento: "você acha que criar agentes de IA é coisa
 de programador? Me dá alguns minutos." — demonstra construir um sistema de
 agentes do zero — oferece dois cursos gratuitos completos, disponíveis
-agora, no YouTube/INEMA/inema.club — CTA "escreve QUERO que eu te mando o
+agora, no YouTube/ARCKHÉ/ARCKHÉ AI — CTA "escreve QUERO que eu te mando o
 link".
 
 ## Tese central
@@ -62,7 +62,7 @@ dupla sem tempo (`mulheres`), sensaçêo de estar sempre atrás no básico
 (`pessoacomum`), medo de ser substituído por colega mais jovem
 (`profissionais`), currículo ignorado e conta acumulando (`recolocacao`), e
 virar testador eterno de ferramenta da moda (`tecnicos`) — dor e gatilho
-vieram da tabela da skill `inemaclub-textos`.
+vieram da tabela da skill `ARCKHÉclub-textos`.
 
 ## Como os 3 tipos se diferenciam, por público
 
@@ -79,7 +79,7 @@ vieram da tabela da skill `inemaclub-textos`.
 - **-pro**: dor específica do público → consequência de nêo agir → PRIMEIRO
   PASSO nomeado e concreto (quase sempre: abrir hoje o material gratuito e
   ver o sistema sendo montado, sem programar), sem promessa de
-  emprego/renda garantida, sem marca/curso/inema.club na fala, CTA de
+  emprego/renda garantida, sem marca/curso/ARCKHÉ AI na fala, CTA de
   compromisso público predominante ("comenta 'vou tentar hoje'").
 
 Nenhum roteiro repete gancho, estrutura ou fecho dentro do mesmo público —
@@ -110,7 +110,7 @@ cada `-alc`/`-aut`/`-pro` escolheu ângulo, formato e engajamento distintos.
 - Nenhum episódio/depoimento foi inventado em nenhum arquivo (regra 15) —
   os 36 roteiros usam segunda pessoa ou hipótese no presente, sem "um aluno
   meu me contou" nem citaçêo entre aspas.
-- Nenhum roteiro nomeia marca, curso ou "inema.club" na fala, apesar de o
+- Nenhum roteiro nomeia marca, curso ou "ARCKHÉ AI" na fala, apesar de o
   assunto original citá-los — checar no portêo se essa omissêo deliberada
   ainda entrega o CTA com clareza suficiente (o "comenta QUERO" carrega
   sozinho a promessa do link).

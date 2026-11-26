@@ -60,7 +60,7 @@ Two identical software icons on a dark desktop, one surrounded by a faint dust l
 IMAGEM 3 — "A maioria trata IA" [conceito errado]
 headline: TRATADA COMO FILTRO | NêO COMO FÁBRICA
 hook: filtro muda a {superfície}
-A single camera filter lens held up against a factory assembly line blurred in the background, sharp focus on the lens, symbolic contrast between small tool and full system, cinematic lighting
+A single camera filter lens held up against a factory assembly line blurred in the background, sharp focus on the lens, symbolic contrast between small tool and full system, cARCKHÉtic lighting
 
 IMAGEM 4 — "Primeiro na ideia Você" [passo 1]
 headline: PONTO 1 | A IDEIA
@@ -95,7 +95,7 @@ Hand typing on a keyboard with a faint outline of a script document forming abov
 IMAGEM 10 — "Princípio simples IA que" [princípio final]
 headline: 1 PONTO É GASTO | 3 PONTOS É FÁBRICA
 hook: lembra desse {princípio}
-Three interlocking gears turning together in sync inside a dark industrial frame, cinematic rim light, mechanical precision, no readable text or logos
+Three interlocking gears turning together in sync inside a dark industrial frame, cARCKHÉtic rim light, mechanical precision, no readable text or logos
 
 ## ESTRUTURA
 Formato desmontagem de erro (uso pela metade do que já acha que sabe), eixo emocional de vergonha auto-dirigida na abertura, retençêo pelos 3 pontos concretos entregues cedo (ideia/produçêo/variaçêo), engajamento por testar hoje + salvar o vídeo, fecho em princípio repetível (1 ponto = gasto, 3 pontos = fábrica).

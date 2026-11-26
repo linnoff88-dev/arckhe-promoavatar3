@@ -6,7 +6,7 @@ Você acha que ensinar com IA é só usar um chatbot na aula. É só metade.
 A outra metade é mostrar esse processo pro seu aluno em vídeo, toda semana.
 Deixa eu te mostrar como isso vira rotina em três passos.
 Primeiro, você define o assunto da aula que quer transformar em conteúdo.
-Segundo, o Inemaccbot gera o roteiro e monta o vídeo sozinho, sem você editar nada.
+Segundo, o ARCKHÉccbot gera o roteiro e monta o vídeo sozinho, sem você editar nada.
 Terceiro, o vídeo sai pronto pra postar, e seu aluno te vê ensinando com a própria ferramenta que fala.
 Isso nêo é dar aula sobre IA. É demonstrar IA ensinando.
 Com o Nei e a Tiza acompanhando de perto quem já roda esse fluxo.
@@ -15,9 +15,9 @@ O princípio fica assim: quem demonstra, ensina duas vezes.
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): usar chatbot na aula é só metade do trabalho
 RETENÇêO (miolo): os três passos pra virar rotina de conteúdo
-PROVA: Inemaccbot gerando roteiro e vídeo sozinho a partir do assunto
+PROVA: ARCKHÉccbot gerando roteiro e vídeo sozinho a partir do assunto
 ENGAJAMENTO: salva esse passo a passo pra aplicar na próxima aula
-CTA (fecho): o Inemaccbot tá grátis no inema.club, testa o fluxo
+CTA (fecho): o ARCKHÉccbot tá grátis no ARCKHÉ AI, testa o fluxo
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que ensinar com IA" [capa-provocaçêo]
@@ -35,8 +35,8 @@ headline: PASSO 1 | DEFINE O ASSUNTO DA AULA
 hook: tudo começa por uma {escolha} simples
 A single index card with a topic circled in pencil, placed at the start of an otherwise empty desk, warm light, no text
 
-IMAGEM 4 — "Passo dois: o Inemaccbot gera" [passo 2 / prova]
-headline: PASSO 2 | O INEMACCBOT MONTA SOZINHO
+IMAGEM 4 — "Passo dois: o ARCKHÉccbot gera" [passo 2 / prova]
+headline: PASSO 2 | O ARCKHÉCCBOT MONTA SOZINHO
 hook: roteiro e vídeo saem {sem editar}
 A small automated machine on a workbench converting a single note into a finished stacked video reel, clean product-style lighting, no text
 
@@ -61,4 +61,4 @@ hook: o {princípio} que fica depois do vídeo
 Two overlapping identical light beams crossing and reinforcing each other in a dark room, symbolic of doubled teaching impact, no text
 
 ## ESTRUTURA
-Passo a passo curto: os três passos concretos do fluxo (definir assunto → Inemaccbot gera → sai pronto), fecha num princípio e CTA leve pra testar — vs o -alc que só provoca opiniêo sem marca e o -pro que ataca a dor específica até o CTA comercial.
+Passo a passo curto: os três passos concretos do fluxo (definir assunto → ARCKHÉccbot gera → sai pronto), fecha num princípio e CTA leve pra testar — vs o -alc que só provoca opiniêo sem marca e o -pro que ataca a dor específica até o CTA comercial.

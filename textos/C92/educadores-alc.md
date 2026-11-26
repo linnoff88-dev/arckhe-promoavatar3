@@ -49,7 +49,7 @@ A teacher's desk with a coffee cup gone cold next to an unfinished lesson plan n
 IMAGEM 6 — "professores e educadores — primeiro passo" [primeiro passo]
 headline: O QUE COMEÇA | HOJE
 hook: {o primeiro passo} nêo espera ninguém
-A single raised hand silhouette against a bright window in an otherwise dim classroom, no face visible, cinematic realism
+A single raised hand silhouette against a bright window in an otherwise dim classroom, no face visible, cARCKHÉtic realism
 
 ## ESTRUTURA
 Dor → possibilidade → prova concreta → engajamento (escolha binária). Sem marca, sem CTA comercial.

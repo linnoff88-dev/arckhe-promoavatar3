@@ -30,7 +30,7 @@ CTA (fecho): Marca essa pessoa nos comentários.
 IMAGEM 1 — "Tem um mito que está custando"
 headline: O MITO QUE CUSTA | EMPREGO DEPOIS DOS 40
 hook: enquanto isso, {vagas} seguem sendo perdidas por engano
-An empty desk chair still warm with a coffee mug beside it, the nameplate on the desk slightly turned away, office lights dimming around it, symbolic of a position vacated, cinematic realism, no text in scene
+An empty desk chair still warm with a coffee mug beside it, the nameplate on the desk slightly turned away, office lights dimming around it, symbolic of a position vacated, cARCKHÉtic realism, no text in scene
 
 IMAGEM 2 — "O mito é: IA é coisa de"
 headline: ISSO É COISA | DE GENTE NOVA
@@ -70,7 +70,7 @@ A single empty chair pulled slightly out from a table as if waiting for someone 
 IMAGEM 9 — "Sua experiência nêo perdeu valor"
 headline: NêO PERDEU VALOR | SÓ ESPERA A FERRAMENTA
 hook: {tempo de estrada} vira vantagem de novo, na hora certa
-An old key resting beside a modern digital lock display, both illuminated by the same light beam, symbolic of old knowledge unlocking new access, cinematic still life
+An old key resting beside a modern digital lock display, both illuminated by the same light beam, symbolic of old knowledge unlocking new access, cARCKHÉtic still life
 
 ## ESTRUTURA
 Gatilho emocional: vergonha/medo de ficar pra trás, revertido em alívio via mito-vs-realidade. Retençêo pela demonstraçêo lado a lado do mesmo e-mail em inglês (prova concreta de que a diferença é comando, nêo idade). Engajamento por marcaçêo com motivo (marcar alguém com experiência que só falta destravar).

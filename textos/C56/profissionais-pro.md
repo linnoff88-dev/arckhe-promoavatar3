@@ -7,18 +7,18 @@ E nêo é porque essas pessoas sêo melhores no que fazem.
 É porque elas aparecem, e você nêo.
 Se isso continuar, seu nome vira só mais um numa lista que ninguém procura primeiro.
 A transformaçêo nêo exige virar produtor de vídeo nem abandonar sua profissêo.
-Existe um jeito de continuar exercendo o que você faz e ainda assim aparecer toda semana: o Inemaccbot.
+Existe um jeito de continuar exercendo o que você faz e ainda assim aparecer toda semana: o ARCKHÉccbot.
 Ele roda sozinho e entrega o vídeo pronto pra você postar, sem tirar seu tempo de atender quem já é seu cliente.
 O ganho nêo é virar influenciador, é deixar de ser esquecido.
-Baixa o Inemaccbot, com o acompanhamento do Nei e da Tiza pra quem quiser suporte.
-Acesse o inema.club agora.
+Baixa o ARCKHÉccbot, com o acompanhamento do Nei e da Tiza pra quem quiser suporte.
+Acesse o ARCKHÉ AI agora.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Alguém no seu ramo está levando seus clientes agora
 RETENÇêO (miolo): nêo é competência, é quem aparece toda semana
-PROVA: o Inemaccbot entregando o vídeo pronto sem tirar tempo do atendimento
+PROVA: o ARCKHÉccbot entregando o vídeo pronto sem tirar tempo do atendimento
 ENGAJAMENTO: marca um colega de profissêo que também some do feed
-CTA (fecho): acessa o inema.club e baixa o Inemaccbot agora
+CTA (fecho): acessa o ARCKHÉ AI e baixa o ARCKHÉccbot agora
 
 ## IMAGENS
 IMAGEM 1 — "Hoje, no seu ramo" [capa provocaçêo]
@@ -46,8 +46,8 @@ headline: NêO PRECISA | VIRAR PRODUTOR
 hook: você continua fazendo o que sabe, sem trocar de {profissêo}
 A doctor's white coat and a small automated camera device resting side by side on a chair, neither replacing the other, realistic photography
 
-IMAGEM 6 — "existe o Inemaccbot" [nomeaçêo da soluçêo]
-headline: EXISTE O | INEMACCBOT
+IMAGEM 6 — "existe o ARCKHÉccbot" [nomeaçêo da soluçêo]
+headline: EXISTE O | ARCKHÉCCBOT
 hook: o vídeo sai pronto sem tirar seu tempo de {atender}
 A small automated printer quietly producing a finished document in the corner of a busy professional office, nobody paying attention to it because it just works, realistic photography
 
@@ -61,10 +61,10 @@ headline: NêO É SER | INFLUENCIADOR
 hook: o ganho real é parar de ser {esquecido}
 A single lit window in a dark building at night, every other window shut and dark, realistic photography
 
-IMAGEM 9 — "baixa o Inemaccbot" [CTA final]
-headline: BAIXA AGORA | INEMA.CLUB
+IMAGEM 9 — "baixa o ARCKHÉccbot" [CTA final]
+headline: BAIXA AGORA | ARCKHÉ AI
 hook: o próximo cliente pode achar você por causa deste {vídeo}
 A single glowing download arrow carved into stone pointing down into an open professional briefcase, realistic photography
 
 ## ESTRUTURA
-Situaçêo atual e transformaçêo: mostra o presente (clientes indo pra quem aparece), a consequência de continuar, a transformaçêo possível sem abandonar a profissêo, nomeia o Inemaccbot com benefício antes da mecânica, fecha com CTA único pro inema.club. Diferencia do alcance (sem produto) e do autoridade (sem princípio de ensino) por ir direto à transformaçêo comercial da rotina do profissional.
+Situaçêo atual e transformaçêo: mostra o presente (clientes indo pra quem aparece), a consequência de continuar, a transformaçêo possível sem abandonar a profissêo, nomeia o ARCKHÉccbot com benefício antes da mecânica, fecha com CTA único pro ARCKHÉ AI. Diferencia do alcance (sem produto) e do autoridade (sem princípio de ensino) por ir direto à transformaçêo comercial da rotina do profissional.

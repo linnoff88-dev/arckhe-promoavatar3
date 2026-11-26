@@ -15,7 +15,7 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "Você testou 40 ferramentas" [medo de ficar pra trás]
 headline: 40 FERRAMENTAS | ZERO SISTEMA SEU
 hook: painel escuro com contador girando de {ferramentas}
-Wide shot of a cluttered desk with multiple laptop screens showing different generic app dashboards, dim blue ambient light, tired posture of a person leaning back in chair, cinematic tech workspace, no readable text on screens
+Wide shot of a cluttered desk with multiple laptop screens showing different generic app dashboards, dim blue ambient light, tired posture of a person leaning back in chair, cARCKHÉtic tech workspace, no readable text on screens
 
 IMAGEM 2 — "existe um framework de 10 perguntas"
 headline: 10 PERGUNTAS | ANTES DO CÓDIGO
@@ -35,7 +35,7 @@ Overhead shot of a crumpled piece of paper being smoothed out on a wooden table 
 IMAGEM 5 — "quem sofre mais com ele"
 headline: QUEM SOFRE | MAIS COM ISSO
 hook: silhueta em destaque com {pessoa}
-Silhouette of a person standing alone in a doorway backlit by warm light, empty office corridor extending behind, sense of isolation, cinematic composition
+Silhouette of a person standing alone in a doorway backlit by warm light, empty office corridor extending behind, sense of isolation, cARCKHÉtic composition
 
 IMAGEM 6 — "quanto isso custa em tempo"
 headline: QUANTO CUSTA | TEMPO OU DINHEIRO

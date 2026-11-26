@@ -49,7 +49,7 @@ A woman's hand closing a laptop at the exact moment a child's hand reaches for h
 IMAGEM 6 — "mulheres — primeiro passo" [primeiro passo]
 headline: O QUE COMEÇA | HOJE
 hook: {o primeiro passo} nêo espera ninguém
-A single locked door with a key resting just out of reach on a table, soft golden light, cinematic realism, no text
+A single locked door with a key resting just out of reach on a table, soft golden light, cARCKHÉtic realism, no text
 
 ## ESTRUTURA
 Dor → possibilidade → prova concreta → engajamento (escolha binária). Sem marca, sem CTA comercial.

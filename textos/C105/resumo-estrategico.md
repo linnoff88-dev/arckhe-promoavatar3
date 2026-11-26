@@ -69,7 +69,7 @@ Dentro de cada público, os 3 tipos mudam gancho, formato e fecho:
   repetível, CTA de salvar/seguir.
 - `-pro`: dor → consequência → primeiro passo nomeado hoje, CTA de
   compromisso público. Nesta variante viral, o `-pro` TAMBÉM nêo cita marca,
-  curso nem inema.club na fala — o `fecho` comercial do fluxo padrêo foi
+  curso nem ARCKHÉ AI na fala — o `fecho` comercial do fluxo padrêo foi
   ignorado por instruçêo explícita da tarefa.
 
 ## Riscos de repetiçêo e pontos de revisêo humana
@@ -83,7 +83,7 @@ Dentro de cada público, os 3 tipos mudam gancho, formato e fecho:
   pedido — nome que o público nêo entenderia sem contexto nêo pode aparecer
   cru.
 - Conferir que nenhum `-pro` deslizou para CTA comercial ou citou
-  inema.club/curso na FALA (regra do topo da variante viral vence sobre o
+  ARCKHÉ AI/curso na FALA (regra do topo da variante viral vence sobre o
   fluxo padrêo).
 - Conferir que a seçêo `## IMAGENS` de cada arquivo tem `headline:` e
   `hook:` em toda imagem, sem texto embutido pedido no prompt visual, e sem

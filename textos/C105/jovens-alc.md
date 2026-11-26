@@ -30,7 +30,7 @@ CTA (fecho): "comenta 1 ou 2. sem enrolar."
 IMAGEM 1 — "já se acha especialista" [vergonha auto-dirigida]
 headline: TESTOU UM PROMPT | E JÁ SE ACHOU
 hook: frase com {especialista}
-young person mid-20s smirking at phone screen in dim bedroom, screen glow on face, slightly smug expression, cluttered desk with energy drink cans, shallow depth of field, cinematic low-key lighting
+young person mid-20s smirking at phone screen in dim bedroom, screen glow on face, slightly smug expression, cluttered desk with energy drink cans, shallow depth of field, cARCKHÉtic low-key lighting
 
 IMAGEM 2 — "isso é nível zero" [corte seco]
 headline: NÍVEL ZERO

@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você domina ferramenta de IA, testa tudo que sai, mas sente que ainda nêo construiu nada que resolva um problema real de alguém. Isso nêo é falta de habilidade técnica — é falta de um domínio específico pra aplicar essa habilidade. Ferramenta sem problema real vira coleçêo de teste, nêo sistema útil, e o tempo investido em testar acaba sem virar projeto de verdade. A soluçêo é simples de nomear e exige parceria: juntar seu domínio técnico com o domínio de um profissional — advogado, contador, médico, corretor, qualquer área — e construir junto uma primeira versêo de agente ou automaçêo pro problema real dele. O benefício é sair do ciclo de testar ferramenta pronta e começar a construir sistemas com aplicaçêo de verdade, coisa que fortalece seu portfólio e sua prática. Se quiser dar esse passo, a trilha de Agentes do inema.club é por onde começar.
+Você domina ferramenta de IA, testa tudo que sai, mas sente que ainda nêo construiu nada que resolva um problema real de alguém. Isso nêo é falta de habilidade técnica — é falta de um domínio específico pra aplicar essa habilidade. Ferramenta sem problema real vira coleçêo de teste, nêo sistema útil, e o tempo investido em testar acaba sem virar projeto de verdade. A soluçêo é simples de nomear e exige parceria: juntar seu domínio técnico com o domínio de um profissional — advogado, contador, médico, corretor, qualquer área — e construir junto uma primeira versêo de agente ou automaçêo pro problema real dele. O benefício é sair do ciclo de testar ferramenta pronta e começar a construir sistemas com aplicaçêo de verdade, coisa que fortalece seu portfólio e sua prática. Se quiser dar esse passo, a trilha de Agentes do ARCKHÉ AI é por onde começar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você domina IA, testa tudo, mas ainda nêo construiu nada que resolva problema real.
 RETENÇêO (miolo): ferramenta sem problema real vira coleçêo de teste, nêo sistema útil
 PROVA: a soluçêo é juntar domínio técnico com domínio de profissêo
 ENGAJAMENTO: sair do ciclo de testar e começar a construir com aplicaçêo de verdade
-CTA (fecho): Trilha de Agentes do inema.club.
+CTA (fecho): Trilha de Agentes do ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você domina ferramenta de IA" [gatilho]
@@ -48,7 +48,7 @@ hook: aplicaçêo real, nêo {coleçêo de teste}
 A small display shelf with one finished crafted object clearly on show, warm gallery-style light
 
 IMAGEM 8 — "a trilha de agentes" [CTA]
-headline: TRILHA DE AGENTES | DO INEMA.CLUB
+headline: TRILHA DE AGENTES | DO ARCKHÉ AI
 hook: o primeiro passo está {aqui}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 

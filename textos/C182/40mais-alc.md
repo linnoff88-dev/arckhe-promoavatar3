@@ -25,7 +25,7 @@ CTA (fecho): "comenta aqui embaixo"
 IMAGEM 1 — "2027 os robôs entram" [tensêo]
 headline: 2027 | JÁ CHEGOU
 hook: em breve a {triagem} decide por você, antes de você decidir por ela
-A cluttered home office desk where half the objects (phone, calendar, notebook) are dissolving into soft glowing particles, dramatic side lighting, cinematic, no text in scene
+A cluttered home office desk where half the objects (phone, calendar, notebook) are dissolving into soft glowing particles, dramatic side lighting, cARCKHÉtic, no text in scene
 
 IMAGEM 2 — "Nêo é filme. É o" [tensêo]
 headline: NêO É FILME | É O PRÓXIMO ANO

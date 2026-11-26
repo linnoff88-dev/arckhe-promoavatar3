@@ -15,7 +15,7 @@ CTA: comenta 1 ou 2 agora
 IMAGEM 1 — "Seu aluno já te passou"
 headline: SEU ALUNO JÁ SABE MAIS | DO QUE VOCÊ IMAGINA
 hook: quando o {aluno} vira o mais rápido da sala
-Split composition, left side a tired teacher at a cluttered desk staring at a laptop with visible frustration, right side a teenage student casually glancing at a phone screen with a confident smirk, classroom setting with afternoon light, cinematic contrast between the two postures, no embedded text
+Split composition, left side a tired teacher at a cluttered desk staring at a laptop with visible frustration, right side a teenage student casually glancing at a phone screen with a confident smirk, classroom setting with afternoon light, cARCKHÉtic contrast between the two postures, no embedded text
 
 IMAGEM 2 — "nêo é derrota, é sinal"
 headline: NêO É DERROTA | É UM SINAL

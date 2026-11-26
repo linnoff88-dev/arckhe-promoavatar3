@@ -10,20 +10,20 @@ A soluçêo tem nome: inteligência organizacional com política de acesso.
 Cada pessoa, cada agente, só entra onde a política autoriza — CEO, financeiro, estagiário, cliente, cada um vê o que deveria ver, nada além disso.
 O benefício é direto: você reduz custo, vende mais e abre novo negócio sem multiplicar risco.
 Com o Nei e a Tiza junto, você aprende a construir essa camada de inteligência no seu negócio.
-Vá até a trilha de IA do seu perfil no inema.club e comece agora.
+Vá até a trilha de IA do seu perfil no ARCKHÉ AI e comece agora.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "VOCÊ TEM MEDO DISSO"
 RETENÇêO: promete revelar a soluçêo com nome antes do fecho — segura até "a soluçêo tem nome"
 PROVA: mesma pergunta feita por CEO, estagiário e cliente recebendo respostas diferentes por política de acesso
 ENGAJAMENTO: nenhum (foco no CTA comercial)
-CTA (fecho): vá até a trilha de IA do seu perfil no inema.club
+CTA (fecho): vá até a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você já sentiu medo de" [ATENÇêO]
 headline: MEDO DE DAR | ACESSO DEMAIS
 hook: {a IA} pode fazer mais do que você autorizou
-A single unlocked door left ajar in a long hallway of closed identical doors, dim security lighting, unsettling openness, cinematic realism
+A single unlocked door left ajar in a long hallway of closed identical doors, dim security lighting, unsettling openness, cARCKHÉtic realism
 
 IMAGEM 2 — "tanta empresa trava e nêo"
 headline: O MEDO | TRAVA A EMPRESA
@@ -38,7 +38,7 @@ A single key hanging on a hook, no spare copies anywhere on the empty keyring ra
 IMAGEM 4 — "Se ninguém resolve isso"
 headline: VOCÊ CONTINUA | REFÉM
 hook: {o controle} nunca chega enquanto ninguém decide
-A ship anchored motionless in open water, chain taut, horizon empty in every direction, calm but stuck, wide cinematic shot
+A ship anchored motionless in open water, chain taut, horizon empty in every direction, calm but stuck, wide cARCKHÉtic shot
 
 IMAGEM 5 — "A soluçêo tem nome"
 headline: POLÍTICA DE | ACESSO
@@ -61,4 +61,4 @@ hook: {o próximo passo} está no seu perfil, pronto pra você
 An open path of illuminated stepping stones leading toward a lit doorway in the distance, inviting and clear, dusk lighting, sense of direction forward
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — abre no medo real do empreendedor, nomeia a dor como dependência e falta de controle, apresenta a soluçêo nomeada (política de acesso), prova com o exemplo de perfis diferentes, fecha com benefício e CTA único pro inema.club.
+Fórmula: problema e soluçêo — abre no medo real do empreendedor, nomeia a dor como dependência e falta de controle, apresenta a soluçêo nomeada (política de acesso), prova com o exemplo de perfis diferentes, fecha com benefício e CTA único pro ARCKHÉ AI.

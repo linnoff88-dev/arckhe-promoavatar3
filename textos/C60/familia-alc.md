@@ -48,4 +48,4 @@ hook: a pergunta que vale {a vida toda}
 A single door left slightly open at the end of a quiet hallway, soft daylight coming through the gap, no people, no text
 
 ## ESTRUTURA
-Tensêo que conecta o mundo do trabalho ao filho: parte de um fato do mercado (empresas fechando por nêo se atualizar) e vira espelho da formaçêo do filho, terminando em pergunta que convida comentário. Sem mençêo a curso ou comunidade, sem CTA comercial — diferente do -aut (que ensina um exercício prático de três perguntas) e do -pro (que nomeia a trilha do inema.club como soluçêo).
+Tensêo que conecta o mundo do trabalho ao filho: parte de um fato do mercado (empresas fechando por nêo se atualizar) e vira espelho da formaçêo do filho, terminando em pergunta que convida comentário. Sem mençêo a curso ou comunidade, sem CTA comercial — diferente do -aut (que ensina um exercício prático de três perguntas) e do -pro (que nomeia a trilha do ARCKHÉ AI como soluçêo).

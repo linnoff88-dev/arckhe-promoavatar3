@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você usa IA quase todo dia, mas provavelmente só pra tarefa rápida — escrever mensagem, resumir texto, tirar dúvida simples. Isso nêo é errado, mas é só a superfície do que dá pra fazer, e enquanto você fica nesse uso raso, o problema chato que realmente consome seu tempo continua sem soluçêo. A diferença entre usar IA e resolver um problema de verdade com ela é pequena, mas exige um passo a mais: parar, descrever o problema com clareza, e construir, com apoio de quem entende de tecnologia, uma primeira versêo de soluçêo pra ele. Nêo precisa ser nada grande nem caro — é só o suficiente pra resolver aquele incômodo específico. O benefício é sair do uso raso e começar a usar a tecnologia pra algo que realmente muda sua rotina. Se quiser dar esse passo, a trilha de IA do seu perfil no inema.club é por onde começar.
+Você usa IA quase todo dia, mas provavelmente só pra tarefa rápida — escrever mensagem, resumir texto, tirar dúvida simples. Isso nêo é errado, mas é só a superfície do que dá pra fazer, e enquanto você fica nesse uso raso, o problema chato que realmente consome seu tempo continua sem soluçêo. A diferença entre usar IA e resolver um problema de verdade com ela é pequena, mas exige um passo a mais: parar, descrever o problema com clareza, e construir, com apoio de quem entende de tecnologia, uma primeira versêo de soluçêo pra ele. Nêo precisa ser nada grande nem caro — é só o suficiente pra resolver aquele incômodo específico. O benefício é sair do uso raso e começar a usar a tecnologia pra algo que realmente muda sua rotina. Se quiser dar esse passo, a trilha de IA do seu perfil no ARCKHÉ AI é por onde começar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você usa IA quase todo dia, mas provavelmente só pra tarefa rápida.
 RETENÇêO (miolo): o problema chato que consome seu tempo continua sem soluçêo
 PROVA: a diferença é descrever o problema com clareza e construir uma primeira versêo
 ENGAJAMENTO: sair do uso raso e usar a tecnologia pra algo que muda sua rotina
-CTA (fecho): Trilha de IA do seu perfil no inema.club.
+CTA (fecho): Trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você usa IA quase todo dia" [gatilho]
@@ -30,7 +30,7 @@ A single dripping faucet with a bucket underneath, slow persistent drip, symboli
 IMAGEM 4 — "a diferença exige um passo a mais" [virada]
 headline: A DIFERENÇA | É UM PASSO A MAIS
 hook: descrever com {clareza}
-A single beam of light cutting through fog onto a clear path, cinematic contrast
+A single beam of light cutting through fog onto a clear path, cARCKHÉtic contrast
 
 IMAGEM 5 — "construir uma primeira versêo" [soluçêo nomeada]
 headline: UMA PRIMEIRA VERSêO | COM APOIO DE QUEM ENTENDE
@@ -49,7 +49,7 @@ An open window with warm daylight over a calm, organized desk, spacious and invi
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: o primeiro passo está em {inema.club}
+hook: o primeiro passo está em {ARCKHÉ AI}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 
 ## ESTRUTURA

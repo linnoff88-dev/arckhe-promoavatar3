@@ -35,7 +35,7 @@ A teacher standing beside a student's desk, pointing at something in the noteboo
 IMAGEM 5 — "sistema de ensino tradicional"
 headline: O SISTEMA FORMOU | GENTE PRA EXECUTAR
 hook: o mundo que vem cobra quem {cria}, nêo quem repete
-An old classroom with fixed rows of desks facing a blank chalkboard, empty and silent, cinematic wide shot, no on-screen text
+An old classroom with fixed rows of desks facing a blank chalkboard, empty and silent, cARCKHÉtic wide shot, no on-screen text
 
 IMAGEM 6 — "Você nêo está competindo"
 headline: VOCÊ NêO COMPETE | COM A IA

@@ -32,7 +32,7 @@ A stack of handwritten exam papers under a desk lamp at 11pm, red pen resting on
 IMAGEM 2 — "Nêo é ficçêo. É amanhê" [tensêo da cena concreta]
 headline: NêO É FICÇêO | É AMANHê DE MANHê
 hook: a cena já está acontecendo em {alguma sala}
-Empty classroom desk at dawn, backpack half-open with a tablet peeking out, morning light cutting across empty chairs, sense of anticipation before the room fills, cinematic wide shot, no people visible, no text overlay
+Empty classroom desk at dawn, backpack half-open with a tablet peeking out, morning light cutting across empty chairs, sense of anticipation before the room fills, cARCKHÉtic wide shot, no people visible, no text overlay
 
 IMAGEM 3 — "Um aluno terminou o trabalho" [injustiça / velocidade desigual]
 headline: 20 MINUTOS | CONTRA A NOITE INTEIRA

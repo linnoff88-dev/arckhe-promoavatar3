@@ -45,7 +45,7 @@ A woman's hand searching frantically through a messy drawer full of loose crumpl
 IMAGEM 7 — "Isso te deixa sempre um"
 headline: SEMPRE UM PASSO | ATRÁS
 hook: quem entende a {lógica} nem precisa de lista nova
-Two paths in a dim hallway, one covered in scattered fallen papers, the other clear and lit steadily ahead, cinematic contrast.
+Two paths in a dim hallway, one covered in scattered fallen papers, the other clear and lit steadily ahead, cARCKHÉtic contrast.
 
 IMAGEM 8 — "O primeiro passo nêo toma"
 headline: O PRIMEIRO PASSO | NêO TOMA TEMPO

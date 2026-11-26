@@ -42,7 +42,7 @@ de boa parte dos prompts de imagem do lote.
 
 ## Por público — como os três tipos se diferenciam
 
-Cada público usa a mesma dor/gatilho da tabela da skill `inemaclub-textos`
+Cada público usa a mesma dor/gatilho da tabela da skill `ARCKHÉclub-textos`
 como matéria-prima, mas o `-alc` provoca com uma cena/afirmaçêo, o `-aut`
 demonstra o checklist de 7 campos aplicado, e o `-pro` (adaptado à variante
 viral — sem marca) liga a dor a um primeiro passo concreto:
@@ -80,7 +80,7 @@ viral — sem marca) liga a dor a um primeiro passo concreto:
 
 Todos os 36 vídeos usam CTA de **engajamento** (comentário, marcaçêo,
 compromisso público, auto-classificaçêo), nunca comercial — regra da variante
-viral. Nenhum menciona marca, curso ou inema.club na fala; o clipe final de
+viral. Nenhum menciona marca, curso ou ARCKHÉ AI na fala; o clipe final de
 3s com a marca é concatenado pelo pipeline, fora do roteiro.
 
 ## Riscos de repetiçêo / o que precisa de revisêo humana

@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Se você só usa IA pra perguntar besteira, tá deixando na mesa a parte que resolveria de verdade um problema seu. Isso custa caro sem parecer: tempo perdido repetindo tarefa, dinheiro gasto pagando alguém pra fazer o que dava pra automatizar, e a sensaçêo de estar sempre atrasado. A saída nêo é aprender a programar. É juntar o que você já sabe da sua rotina com quem constrói — e o curso Construa seu AI OS ensina exatamente isso: montar seu próprio assistente de IA pessoal, sem programar, com acompanhamento dos gestores da comunidade. O benefício é sair do "pergunta besteira" pra ter uma ferramenta que trabalha pra você todo dia. Entra agora no inema.club e começa pelo AI OS.
+Se você só usa IA pra perguntar besteira, tá deixando na mesa a parte que resolveria de verdade um problema seu. Isso custa caro sem parecer: tempo perdido repetindo tarefa, dinheiro gasto pagando alguém pra fazer o que dava pra automatizar, e a sensaçêo de estar sempre atrasado. A saída nêo é aprender a programar. É juntar o que você já sabe da sua rotina com quem constrói — e o curso Construa seu AI OS ensina exatamente isso: montar seu próprio assistente de IA pessoal, sem programar, com acompanhamento dos gestores da comunidade. O benefício é sair do "pergunta besteira" pra ter uma ferramenta que trabalha pra você todo dia. Entra agora no ARCKHÉ AI e começa pelo AI OS.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Se você só usa IA pra perguntar besteira, tá deixando dinheiro na mesa.
 RETENÇêO (miolo): tempo perdido, dinheiro gasto, a sensaçêo de estar sempre atrasado
 PROVA: o AI OS ensina a montar seu assistente pessoal sem programar
 ENGAJAMENTO: imagina uma ferramenta que trabalha pra você todo dia
-CTA (fecho): Entra agora no inema.club e começa pelo AI OS.
+CTA (fecho): Entra agora no ARCKHÉ AI e começa pelo AI OS.
 
 ## IMAGENS
 IMAGEM 1 — "Se você só usa IA pra perguntar besteira" [gatilho]
@@ -47,8 +47,8 @@ headline: DE PERGUNTA BESTEIRA | A FERRAMENTA QUE TRABALHA PRA VOCÊ
 hook: todo {dia}
 A simple mechanical gear quietly turning inside an open wooden clock case, warm ambient light
 
-IMAGEM 8 — "entra agora no inema.club" [CTA]
-headline: ENTRA NO | INEMA.CLUB
+IMAGEM 8 — "entra agora no ARCKHÉ AI" [CTA]
+headline: ENTRA NO | ARCKHÉ AI
 hook: comece pelo {AI OS}
 A signpost with a single arrow pointing forward along a quiet path, warm light, no readable text
 

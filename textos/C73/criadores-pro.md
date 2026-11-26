@@ -58,4 +58,4 @@ hook: a frase que fica é {pergunte antes}
 Wide shot of a bright, organized home studio in the morning, camera and notebook neatly placed side by side, calm and resolved atmosphere, documentary photo style
 
 ## ESTRUTURA
-Formato de direçêo: dor específica (gravar semanas sem validar) → consequência concreta (desânimo, silêncio, vontade de desistir) → primeiro passo nomeado e concreto (teste das três perguntas). Gatilho emocional único: injustiça/perda (mês gasto à toa). Sem marca, curso ou inema.club citados na fala. Sem promessa de renda garantida. CTA de compromisso público. Fecho é o princípio repetível, nêo o CTA.
+Formato de direçêo: dor específica (gravar semanas sem validar) → consequência concreta (desânimo, silêncio, vontade de desistir) → primeiro passo nomeado e concreto (teste das três perguntas). Gatilho emocional único: injustiça/perda (mês gasto à toa). Sem marca, curso ou ARCKHÉ AI citados na fala. Sem promessa de renda garantida. CTA de compromisso público. Fecho é o princípio repetível, nêo o CTA.

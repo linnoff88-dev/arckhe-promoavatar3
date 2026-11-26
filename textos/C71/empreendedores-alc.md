@@ -37,7 +37,7 @@ A small home office setup with just one laptop, yet a wall calendar full of cons
 IMAGEM 4 — "A diferença nêo é o tamanho" [PROVA]
 headline: NêO É O TIME | É O PROCESSO
 hook: o que cada um decidiu {automatizar}
-A simple flowchart of gears turning smoothly on one side versus a jammed tangled gear on the other, symbolic contrast, cinematic lighting, no text.
+A simple flowchart of gears turning smoothly on one side versus a jammed tangled gear on the other, symbolic contrast, cARCKHÉtic lighting, no text.
 
 IMAGEM 5 — "Ninguém tá te roubando cliente" [PROVA]
 headline: NêO É MÁGICA | É VELOCIDADE

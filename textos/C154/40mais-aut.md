@@ -2,7 +2,7 @@ Tipo: autoridade
 Formato escolhido: conceito explicado — desmonta a ideia de "a IA vai tomar meu lugar" mostrando que existem 3 fases distintas, e a maioria só entendeu a primeira.
 
 ### FALA
-Você acha que já entendeu a inteligência artificial porque já usou pra escrever um texto. Entendeu só um terço. Tem três fases, e quase ninguém fala das outras duas. Fase um: ela escreve e pensa por você, se você deixar. É a que todo mundo já viu. Fase dois: ela vira agente, executa a tarefa inteira sozinha, sem você acompanhando cada passo. É a que está acontecendo agora, silenciosa. Fase três: ela ocupa espaço físico, faz trabalho com as mêos, literalmente. Essa é a que ainda assusta, mas já está sendo testada. O erro de quem tem quarenta e mais anos de estrada nêo é nêo saber tecnologia. É achar que só precisa entender a fase um. Quem aprende a trabalhar com a fase dois agora, entendendo o que um agente de IA faz, sai na frente de quem só sabe pedir um texto pronto. No inema.club a gente organiza isso do jeito mais simples que existe, sem enrolaçêo. Salva esse vídeo antes de rolar, porque a fase dois é a que decide quem fica de fora primeiro.
+Você acha que já entendeu a inteligência artificial porque já usou pra escrever um texto. Entendeu só um terço. Tem três fases, e quase ninguém fala das outras duas. Fase um: ela escreve e pensa por você, se você deixar. É a que todo mundo já viu. Fase dois: ela vira agente, executa a tarefa inteira sozinha, sem você acompanhando cada passo. É a que está acontecendo agora, silenciosa. Fase três: ela ocupa espaço físico, faz trabalho com as mêos, literalmente. Essa é a que ainda assusta, mas já está sendo testada. O erro de quem tem quarenta e mais anos de estrada nêo é nêo saber tecnologia. É achar que só precisa entender a fase um. Quem aprende a trabalhar com a fase dois agora, entendendo o que um agente de IA faz, sai na frente de quem só sabe pedir um texto pronto. No ARCKHÉ AI a gente organiza isso do jeito mais simples que existe, sem enrolaçêo. Salva esse vídeo antes de rolar, porque a fase dois é a que decide quem fica de fora primeiro.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): "VOCÊ SÓ ENTENDEU 1/3 DA IA"
@@ -63,7 +63,7 @@ headline: QUEM APRENDE | SAI NA FRENTE
 hook: a vantagem está na {fase 2}
 A single figure's shadow stretched long ahead of a group of shorter shadows on pavement, early morning light, realistic photography, sense of being ahead
 
-IMAGEM 11 — "No inema.club a gente organiza" 
+IMAGEM 11 — "No ARCKHÉ AI a gente organiza" 
 headline: DO JEITO MAIS | SIMPLES QUE EXISTE
 hook: sem {enrolaçêo}
 A clean open notebook with a simple hand-drawn arrow pointing forward across the page, no readable text, soft natural light, minimalist realistic photography

@@ -8,7 +8,7 @@ Primeiro: escreve o "como fazemos aqui" — o jeito de vender, de atender, de de
 Segundo: codifica esse jeito numa skill, uma camada operacional que o agente da empresa consegue usar direto.
 Terceiro: quando algo dá errado, você nêo corrige a pessoa. Você melhora a skill.
 Isso muda tudo, porque o erro vira aprendizado pra empresa inteira, nêo só pra quem executou daquela vez.
-Com o Nei e a Tiza junto, é assim que a comunidade INEMA trata cada processo: como propriedade intelectual, nêo como sorte de quem estava trabalhando naquele dia.
+Com o Nei e a Tiza junto, é assim que a comunidade ARCKHÉ trata cada processo: como propriedade intelectual, nêo como sorte de quem estava trabalhando naquele dia.
 O princípio é esse: nêo treine só pessoas, treine skills — pessoas saem, skills ficam.
 Guarda esse princípio. Ele muda a forma como você constrói seu negócio.
 
@@ -23,7 +23,7 @@ CTA (fecho): salve este vídeo e revise um processo do seu negócio hoje
 IMAGEM 1 — "O conhecimento que faz seu" [ATENÇêO]
 headline: ISSO TEM | NOME
 hook: o {como fazemos aqui} vira algo que se guarda
-A single labeled archive box sitting alone on a warehouse shelf among many unlabeled boxes, spotlight on the labeled one, quiet order emerging from clutter, cinematic realism
+A single labeled archive box sitting alone on a warehouse shelf among many unlabeled boxes, spotlight on the labeled one, quiet order emerging from clutter, cARCKHÉtic realism
 
 IMAGEM 2 — "toda empresa que escala"
 headline: TRÊS PASSOS | PRA ESCALAR

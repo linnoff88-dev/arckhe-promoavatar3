@@ -25,7 +25,7 @@ CTA (fecho): a diferença entre as cadeiras define quem sai na frente antes do p
 IMAGEM 1 — "Você pergunta. Tem gente" [gancho]
 headline: DUAS CADEIRAS | UM SÓ PEDIDO
 hook: a diferença entre elas é quem sai na frente antes do {primeiro emprego}
-Wide shot of two identical office chairs side by side in an empty room, one chair facing a small blank paper stack on a desk, the other chair facing a closed folder already stapled and finished lying neatly on its desk, harsh single light source creating a hard divide down the middle of the frame, nobody sitting in either chair yet, cinematic tension through absence.
+Wide shot of two identical office chairs side by side in an empty room, one chair facing a small blank paper stack on a desk, the other chair facing a closed folder already stapled and finished lying neatly on its desk, harsh single light source creating a hard divide down the middle of the frame, nobody sitting in either chair yet, cARCKHÉtic tension through absence.
 
 IMAGEM 2 — "se você usa IA pra fazer" [cadeira 1]
 headline: DUAS MINUTOS | E PRONTO?

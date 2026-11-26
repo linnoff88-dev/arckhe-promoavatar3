@@ -15,7 +15,7 @@ CTA (fecho): comenta QUERO agora
 IMAGEM 1 — "Você já viu um canal" [injustiça]
 headline: UM CANAL MENOR | CRESCENDO MAIS RÁPIDO
 hook: alguém com menos {alcance} te ultrapassando
-Close-up on a phone screen glow reflecting on a frustrated but composed face in a dim room, cinematic contrast, no legible text on screen.
+Close-up on a phone screen glow reflecting on a frustrated but composed face in a dim room, cARCKHÉtic contrast, no legible text on screen.
 
 IMAGEM 2 — "Dói, né? E a consequência" [medo de ficar pra trás]
 headline: NêO É SÓ | UMA VEZ SÓ
@@ -40,7 +40,7 @@ Close-up of hands pushing aside a cluttered pile of small gadgets on a table, sy
 IMAGEM 6 — "É entender como um sistema" [pertencimento]
 headline: ENTENDER O | SISTEMA POR DENTRO
 hook: como um {sistema} de agentes realmente funciona
-Abstract glowing network diagram forming in dark space, nodes linking into a coherent structure, cinematic depth, no text, no lettering.
+Abstract glowing network diagram forming in dark space, nodes linking into a coherent structure, cARCKHÉtic depth, no text, no lettering.
 
 IMAGEM 7 — "Sem precisar programar nada, só" [alívio negado]
 headline: SEM PROGRAMAR | NADA
@@ -50,7 +50,7 @@ Hands assembling simple stacked blocks in sequence on a table, warm natural ligh
 IMAGEM 8 — "Isso muda o jogo porque" [orgulho ferido]
 headline: VOCÊ PARA | DE CORRER ATRÁS
 hook: algo que {roda} por você, nêo o contrário
-Wide shot of a person walking away from a desk with a laptop still glowing softly behind, sense of relief and autonomy, cinematic, no text.
+Wide shot of a person walking away from a desk with a laptop still glowing softly behind, sense of relief and autonomy, cARCKHÉtic, no text.
 
 IMAGEM 9 — "Se você quer ver esse" [pertencimento]
 headline: QUER VER | O PRIMEIRO PASSO?

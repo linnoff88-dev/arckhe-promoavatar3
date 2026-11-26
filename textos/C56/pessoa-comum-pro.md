@@ -6,18 +6,18 @@ Você usa IA pra gerar uma imagem aqui, um texto ali, e para por aí.
 Enquanto isso, quem entendeu o jogo está postando vídeo todo dia e crescendo na sua frente.
 Continuar assim custa caro: você fica invisível enquanto o feed premia quem aparece toda vez.
 A soluçêo nêo é aprender a editar melhor. É parar de fazer na mêo.
-O Inemaccbot roda sozinho e produz o vídeo pronto pra postar, todo dia, sem você abrir nenhum editor.
+O ARCKHÉccbot roda sozinho e produz o vídeo pronto pra postar, todo dia, sem você abrir nenhum editor.
 Você ganha tempo de volta e ainda assim aparece com constância.
-Ele está grátis, no inema.club e no inema.pro, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza.
-Baixa o Inemaccbot agora e para de deixar seu conteúdo na mêo.
-Acesse o inema.club.
+Ele está grátis, no ARCKHÉ AI e no ARCKHÉ.pro, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza.
+Baixa o ARCKHÉccbot agora e para de deixar seu conteúdo na mêo.
+Acesse o ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você usa IA do jeito preguiçoso e nem percebe
 RETENÇêO (miolo): quem entendeu o jogo já passou na sua frente
-PROVA: o Inemaccbot produzindo o vídeo pronto sozinho, todo dia
+PROVA: o ARCKHÉccbot produzindo o vídeo pronto sozinho, todo dia
 ENGAJAMENTO: marca alguém que também trava na hora de postar
-CTA (fecho): baixa o Inemaccbot agora no inema.club
+CTA (fecho): baixa o ARCKHÉccbot agora no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você usa IA pra gerar" [capa provocaçêo]
@@ -45,8 +45,8 @@ headline: NêO É SOBRE | EDITAR MELHOR
 hook: o problema nunca foi {habilidade}, foi o método
 A pair of scissors and glue set aside, untouched, next to a sealed box already assembled by a machine in the background, realistic photography
 
-IMAGEM 6 — "o Inemaccbot roda sozinho" [nomeaçêo da soluçêo]
-headline: O INEMACCBOT | FAZ SOZINHO
+IMAGEM 6 — "o ARCKHÉccbot roda sozinho" [nomeaçêo da soluçêo]
+headline: O ARCKHÉCCBOT | FAZ SOZINHO
 hook: o vídeo sai pronto sem você tocar em {editor}
 A small automated machine on a table producing a finished printed item that drops gently into a tray, no hands involved, realistic industrial photography
 
@@ -60,10 +60,10 @@ headline: GRÁTIS | COM ACOMPANHAMENTO
 hook: baixar é o primeiro passo, o {suporte} vem junto
 An open toolbox on a workbench with every tool neatly organized and ready to use, warm inviting light, realistic photography
 
-IMAGEM 9 — "baixa o Inemaccbot agora" [CTA]
-headline: BAIXA AGORA | INEMA.CLUB
+IMAGEM 9 — "baixa o ARCKHÉccbot agora" [CTA]
+headline: BAIXA AGORA | ARCKHÉ AI
 hook: o próximo post pode ser o {primeiro automático}
 A single glowing download arrow icon carved into stone, weathered but clear, pointing downward into an open box below, realistic photography
 
 ## ESTRUTURA
-Problema e soluçêo: liga o uso raso e preguiçoso de IA à consequência de ficar invisível, nomeia o Inemaccbot como soluçêo com benefício de tempo antes da mecânica, fecha com CTA único pro inema.club. Diferencia do alcance (que nêo vende nada) e do autoridade (que ensina o mecanismo) por ir direto de dor a soluçêo comercial.
+Problema e soluçêo: liga o uso raso e preguiçoso de IA à consequência de ficar invisível, nomeia o ARCKHÉccbot como soluçêo com benefício de tempo antes da mecânica, fecha com CTA único pro ARCKHÉ AI. Diferencia do alcance (que nêo vende nada) e do autoridade (que ensina o mecanismo) por ir direto de dor a soluçêo comercial.

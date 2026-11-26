@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# narra.sh — wrapper do inemavox TTS (chatterbox) para a skill reel-edita-inema.
+# narra.sh — wrapper do ARCKHÉvox TTS (chatterbox) para a skill reel-edita-ARCKHÉ.
 # Voz padrao: rachel (regra global). Para narracao do proprio Nei, passar --nei <N>
-# (usa a ref de voz nei<N>.wav). Musica/SFX vem por outra via (inemavox/dlp).
+# (usa a ref de voz nei<N>.wav). Musica/SFX vem por outra via (ARCKHÉvox/dlp).
 #
 # Uso:
 #   scripts/narra.sh --text "roteiro..." --out narracao.wav [--lang pt] [--nei 2]
 set -euo pipefail
-VOX=~/projetos/inemavox
+VOX=~/projetos/ARCKHÉvox
 LANG_=pt; TEXT=""; OUT=""; NEI=""
 while [ $# -gt 0 ]; do
   case "$1" in
@@ -25,6 +25,6 @@ if [ -n "$NEI" ]; then
   REF="$HOME/projetos/timesmkt3/media/voice-refs/nei${NEI}.wav"
   [ -f "$REF" ] && REF_ARGS=(--ref "$REF") || echo "aviso: ref nei${NEI} nao achada, usando voz padrao" >&2
 fi
-# voz default = rachel (chatterbox); tts_direct.py resolve a voz pela config do inemavox
+# voz default = rachel (chatterbox); tts_direct.py resolve a voz pela config do ARCKHÉvox
 ( cd "$VOX" && python3 tts_direct.py --text "$TEXT" --lang "$LANG_" --engine chatterbox "${REF_ARGS[@]}" --outdir "$OUTDIR" )
 echo "OK narracao em $OUTDIR (voz: ${NEI:+nei$NEI}${NEI:-rachel})"

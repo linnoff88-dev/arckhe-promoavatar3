@@ -15,7 +15,7 @@ CTA: comenta 1 ou 2 e manda pra quem tá escolhendo profissêo agora
 IMAGEM 1 — "Presta atençêo nessa vaga" [gatilho ATENÇêO]
 headline: ESSA VAGA | AINDA NEM TEM NOME
 hook: um cargo sem {anúncio}, já sendo disputado em silêncio
-Split composition, left half a young person typing repeatedly into a plain chat window looking tired, right half the same young person calm in front of a control panel with multiple task cards executing in parallel, cold blue and warm amber contrast between halves, cinematic office lighting, no embedded text
+Split composition, left half a young person typing repeatedly into a plain chat window looking tired, right half the same young person calm in front of a control panel with multiple task cards executing in parallel, cold blue and warm amber contrast between halves, cARCKHÉtic office lighting, no embedded text
 
 IMAGEM 2 — "sem currículo cheio, sem faculdade" [gatilho RETENÇêO]
 headline: SEM EXPERIÊNCIA | NêO É MAIS DESCULPA

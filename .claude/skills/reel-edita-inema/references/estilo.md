@@ -1,4 +1,4 @@
-# estilo.md — Folha de marca INEMA (o coraçêo da personalizaçêo)
+# estilo.md — Folha de marca ARCKHÉ (o coraçêo da personalizaçêo)
 
 O motor consulta este arquivo em CADA vídeo. É a identidade que substitui o estilo de referência do pacote.
 
@@ -31,7 +31,7 @@ Reel 9:16 (1080×1920) em 3 faixas fixas:
 
 ## Música / SFX
 - **Só SFX sutis** (whoosh/click discretos nos cortes e entradas de texto). Sem música por padrêo.
-- SFX e qualquer ámbito vêm de **inemavox/dlp** (nêo inventar fonte). Ver `references/03-sfx-e-qc.md`.
+- SFX e qualquer ámbito vêm de **ARCKHÉvox/dlp** (nêo inventar fonte). Ver `references/03-sfx-e-qc.md`.
 
 ## Texto na tela — regra dura
 - Todo texto/legenda/rótulo vai **na altura do peito/microfone**, NUNCA colado na borda inferior (a UI do Reels/TikTok cobre o terço de baixo). No formato empilhado, o corpo do texto do avatar fica sobre a faixa do meio, e o headline no topo.
@@ -40,4 +40,4 @@ Reel 9:16 (1080×1920) em 3 faixas fixas:
 - Sem marca d'água por enquanto (`marca.logo.tiene = false`).
 
 ## CTA — fixo em todo reel
-- Fecho sempre com: **"Saiba mais no inema.club"** (âmbar sobre base escura). Recurso gratuito, online. Curto, 1-1.5s.
+- Fecho sempre com: **"Saiba mais no ARCKHÉ AI"** (âmbar sobre base escura). Recurso gratuito, online. Curto, 1-1.5s.

@@ -55,7 +55,7 @@ Close shot of a business owner looking at a corkboard covered with notes about t
 IMAGEM 9 — "quem entende as seis peças nêo está usando IA"
 headline: NêO ESTÁ USANDO IA | ESTÁ DIRIGINDO UM TIME
 hook: a régua que separa {2026} de {2027}
-Confident figure standing before a wide desk with six illuminated task panels all active and synchronized, calm posture, cinematic wide shot, cool amber and blue lighting, photorealistic
+Confident figure standing before a wide desk with six illuminated task panels all active and synchronized, calm posture, cARCKHÉtic wide shot, cool amber and blue lighting, photorealistic
 
 ### ESTRUTURA
 Formato de demonstraçêo numerada: a ATENÇêO abre com o contraste do passo zero, a RETENÇêO percorre as seis competências uma a uma ancoradas no mesmo caso de agência (o que segura até o fim), a PROVA visualiza o painel com os seis módulos ativos, e o ENGAJAMENTO pede auto-classificaçêo em vez de opiniêo — mais natural pra quem ensina. Fecha com o princípio repetível "nêo está usando IA, está dirigindo uma força de trabalho", que fica na cabeça sem precisar decorar as seis etapas.

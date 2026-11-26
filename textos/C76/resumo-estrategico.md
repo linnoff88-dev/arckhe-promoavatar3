@@ -54,7 +54,7 @@ geraçêo foi:
   segura valor nêo é a ferramenta, é o mecanismo por trás dela"), com
   demonstraçêo ou desmontagem de erro, nunca declara autoridade — encerra
   sempre com um princípio repetível.
-- **`-pro`** (direçêo, adaptada — sem marca/curso/inema.club também aqui):
+- **`-pro`** (direçêo, adaptada — sem marca/curso/ARCKHÉ AI também aqui):
   dor específica do público → consequência de nêo agir → primeiro passo
   nomeado e concreto (nunca produto). Engajamento majoritariamente compromisso
   público ("escreve nos comentários o que você vai fazer/estudar").
@@ -82,7 +82,7 @@ sem inventar dor nova.
   conhecimento) mais que no custo em si, o que ajuda a diferenciar do bloco
   de "substituiçêo de mêo de obra".
 - **`-pro` sem marca**: todos os 36 arquivos foram instruídos a NêO citar
-  marca/curso/inema.club mesmo no `-pro` (regra da variante viral) — confirmar
+  marca/curso/ARCKHÉ AI mesmo no `-pro` (regra da variante viral) — confirmar
   no portêo que nenhum dos 4 grupos "vazou" CTA comercial por hábito do fluxo
   padrêo.
 - **Revisêo de honestidade**: nenhum arquivo deveria conter data, prazo, vaga

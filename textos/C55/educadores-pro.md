@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você prepara aula sozinho, de novo, depois de um dia inteiro dando aula. Ninguém revisa, ninguém sugere, ninguém te mostra um jeito mais rápido. É assim há anos, e cansa. O problema nêo é falta de conhecimento — você tem de sobra. É nêo ter com quem organizar isso e transformar em material, em autoridade, em alcance maior do que a sua sala. É pra isso que existe a trilha de IA do seu perfil no inema.club: ela pega o que você já ensina bem e mostra como usar IA pra multiplicar isso, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza. Você continua sendo o professor. Só que com mais tempo, mais alcance e reconhecimento pelo que já sabe fazer. Comece pela trilha de IA do seu perfil no inema.club.
+Você prepara aula sozinho, de novo, depois de um dia inteiro dando aula. Ninguém revisa, ninguém sugere, ninguém te mostra um jeito mais rápido. É assim há anos, e cansa. O problema nêo é falta de conhecimento — você tem de sobra. É nêo ter com quem organizar isso e transformar em material, em autoridade, em alcance maior do que a sua sala. É pra isso que existe a trilha de IA do seu perfil no ARCKHÉ AI: ela pega o que você já ensina bem e mostra como usar IA pra multiplicar isso, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza. Você continua sendo o professor. Só que com mais tempo, mais alcance e reconhecimento pelo que já sabe fazer. Comece pela trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você prepara aula sozinho, de novo"
 RETENÇêO: o que muda quando você para de organizar isso sozinho
 PROVA: acompanhamento dos gestores da comunidade, Nei e Tiza
 ENGAJAMENTO: comece pela trilha do seu perfil
-CTA (fecho): a trilha de IA do seu perfil no inema.club
+CTA (fecho): a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você prepara aula sozinho, de novo" [ATENÇêO]
@@ -25,7 +25,7 @@ A pair of shoes left by the door, worn soles visible, evening light coming throu
 IMAGEM 3 — "Ninguém revisa, ninguém sugere" [consequência]
 headline: NINGUÉM REVISA | O QUE VOCÊ FAZ
 hook: trabalhar sem ninguém por perto {custa} caro
-An empty chair facing a desk from across the room, as if waiting for someone who never arrives, muted cinematic lighting
+An empty chair facing a desk from across the room, as if waiting for someone who never arrives, muted cARCKHÉtic lighting
 
 IMAGEM 4 — "O problema nêo é falta de conhecimento" [virada]
 headline: NêO FALTA | CONHECIMENTO
@@ -50,12 +50,12 @@ A single lit candle placed beside a small cluster of new candles lighting from i
 IMAGEM 8 — "mais tempo, mais alcance e reconhecimento" [ENGAJAMENTO]
 headline: COMECE PELA | TRILHA DO SEU PERFIL
 hook: o próximo passo é {pequeno} e já está pronto
-A single open door at the end of a softly lit hallway, warm light spilling through, inviting and calm, cinematic
+A single open door at the end of a softly lit hallway, warm light spilling through, inviting and calm, cARCKHÉtic
 
-IMAGEM 9 — "a trilha de IA do seu perfil no inema.club" [CTA]
-headline: TRILHA DE IA | NO INEMA.CLUB
+IMAGEM 9 — "a trilha de IA do seu perfil no ARCKHÉ AI" [CTA]
+headline: TRILHA DE IA | NO ARCKHÉ AI
 hook: comece pela trilha do seu {perfil}
 A single signpost with one clear arrow pointing forward on an otherwise empty path, morning light, clean minimal composition
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — parte da sobrecarga de preparar material sozinho, nomeia a soluçêo (organizar o conhecimento pedagógico com IA) e fecha com CTA único para a trilha do perfil no inema.club.
+Fórmula: problema e soluçêo — parte da sobrecarga de preparar material sozinho, nomeia a soluçêo (organizar o conhecimento pedagógico com IA) e fecha com CTA único para a trilha do perfil no ARCKHÉ AI.

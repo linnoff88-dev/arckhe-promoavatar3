@@ -66,7 +66,7 @@ Photo of two phones side by side on a desk, one screen showing a blurred messagi
 IMAGEM 8 — "Sistema é o que continua funcionando"
 headline: FERRAMENTA: UMA TARDE | SISTEMA: SEMPRE LIGADO
 hook: o que roda {sozinho} vale mais que o que você opera
-Photo of a small server or automation box with a single steady light on, sitting quietly on a shelf in a dim room at night, nobody present, sense of quiet permanence, cinematic
+Photo of a small server or automation box with a single steady light on, sitting quietly on a shelf in a dim room at night, nobody present, sense of quiet permanence, cARCKHÉtic
 
 ## ESTRUTURA
 Gatilho emocional: orgulho ferido/vergonha (ser substituível apesar de "saber usar IA"). Mecanismo de retençêo: estrutura mito-vs-realidade que adia a virada até a segunda metade. Engajamento: marcaçêo com motivo (marcar um colega testador crônico, nomeando o padrêo).

@@ -30,7 +30,7 @@ A cluttered kitchen table at night, one smartphone screen glowing face-up showin
 IMAGEM 2 — "tem gente pedindo pra IA pesquisar sozinha"
 headline: PESQUISA | DECIDE | ENTREGA
 hook: o caminho inteiro acontece sem ninguém {segurando o volante}
-A single office chair sits empty in front of a desk, but the desk is covered with the finished output of a project — folders, a printed chart, a sealed envelope — arranged as if someone just finished and walked away, morning light through blinds, no people visible, cinematic realism
+A single office chair sits empty in front of a desk, but the desk is covered with the finished output of a project — folders, a printed chart, a sealed envelope — arranged as if someone just finished and walked away, morning light through blinds, no people visible, cARCKHÉtic realism
 
 IMAGEM 3 — "cinco minutos livres entre uma tarefa"
 headline: 5 MINUTOS | E DEPOIS?

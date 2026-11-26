@@ -33,7 +33,7 @@ A professional sitting alone at a desk staring at a blank screen, dim office lig
 IMAGEM 2 — "você, um dia vira pessoa, minutos" [PROVA]
 headline: DE VOCÊ, UM DIA | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {tempo} cabe agora num intervalo curto.
-Split image: a cluttered office desk fading into a single glowing laptop, cinematic transition, no text.
+Split image: a cluttered office desk fading into a single glowing laptop, cARCKHÉtic transition, no text.
 
 IMAGEM 3 — "robô entrando em fábrica e operaçêo" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NA OPERAÇêO

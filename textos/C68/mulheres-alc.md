@@ -47,7 +47,7 @@ Split image of one street: left side an old empty stable overgrown with weeds, r
 IMAGEM 5 — "um especialista supervisiona várias" [gatilho PROVA]
 headline: UMA PESSOA | VÁRIAS TELAS AO MESMO TEMPO
 hook: a {técnica} nêo sumiu, só coube menos gente no {resultado}
-A single professional seated at a curved desk facing a wall of multiple monitors, each showing a different live feed, hands resting calmly on the desk, the scale of screens dwarfing the one person. Cinematic wide shot, cool clinical lighting.
+A single professional seated at a curved desk facing a wall of multiple monitors, each showing a different live feed, hands resting calmly on the desk, the scale of screens dwarfing the one person. CARCKHÉtic wide shot, cool clinical lighting.
 
 IMAGEM 6 — "nêo é currículo. É ter um canal" [gatilho]
 headline: NêO É O DIPLOMA NA PAREDE | É O NOME QUE JÁ CIRCULA

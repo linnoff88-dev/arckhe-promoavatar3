@@ -15,7 +15,7 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "quem só executa tarefas vai" [gancho]
 headline: OBSOLETO JUNTO | COM O EMPREGO
 hook: {experiência} guardada nêo vale nada
-Split composition, left side a person operating a large industrial control panel with worn hands looking tired, right side the same person's hands building something on a wooden workbench with tools and materials, warm afternoon light, cinematic realism, muted amber and slate tones, no text visible
+Split composition, left side a person operating a large industrial control panel with worn hands looking tired, right side the same person's hands building something on a wooden workbench with tools and materials, warm afternoon light, cARCKHÉtic realism, muted amber and slate tones, no text visible
 
 IMAGEM 2 — "nêo é o cargo que muda" [virada]
 headline: NêO É O CARGO | É O TIPO DE GENTE
@@ -25,7 +25,7 @@ Close on hands of a person around 45 years old holding a tablet showing simple c
 IMAGEM 3 — "profissional bom, com anos de" [dor]
 headline: ANOS DE CASA | NêO SEGURAM SOZINHOS
 hook: a {experiência} parada perde força
-Middle-aged professional in business casual standing in an empty office corridor at dusk, looking out a window at the city, contemplative posture, cool blue and amber lighting contrast, cinematic, no text visible
+Middle-aged professional in business casual standing in an empty office corridor at dusk, looking out a window at the city, contemplative posture, cool blue and amber lighting contrast, cARCKHÉtic, no text visible
 
 IMAGEM 4 — "experiência que aprende, decide e" [virada positiva]
 headline: EXPERIÊNCIA QUE APRENDE | NêO SAI DE MODA

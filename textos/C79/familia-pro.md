@@ -30,7 +30,7 @@ A child alone in a dim bedroom lit only by a glowing screen, blank unreadable co
 IMAGEM 3 — "E quando chegar a hora de" [PROVA]
 headline: 10 COMUNS | 2 + 50 AGENTES DE IA
 hook: a régua de amanhê já {mudou}
-Split composition: left an old classroom with rows of identical desks fading into shadow, right a small bright home desk with one child and one glowing laptop, contrast between mass sameness and focused precision, cinematic wide shot, no text overlays
+Split composition: left an old classroom with rows of identical desks fading into shadow, right a small bright home desk with one child and one glowing laptop, contrast between mass sameness and focused precision, cARCKHÉtic wide shot, no text overlays
 
 IMAGEM 4 — "O primeiro passo nêo é matricular" [ENGAJAMENTO]
 headline: SENTA COM ELE | ESTA SEMANA

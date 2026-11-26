@@ -45,7 +45,7 @@ A large spool of thread with significant length already unwound and neatly coile
 IMAGEM 7 — "trate como assistente" [princípio]
 headline: NêO É ORÁCULO | É ASSISTENTE
 hook: quem dirige é {você}, sempre
-A pair of hands holding the reins of a horse mid-stride, calm and controlled grip, motion blur on the background, cinematic lighting
+A pair of hands holding the reins of a horse mid-stride, calm and controlled grip, motion blur on the background, cARCKHÉtic lighting
 
 IMAGEM 8 — "quem tem mais história pra contar" [princípio final]
 headline: MAIS HISTÓRIA | MAIS PODER DE DIREÇêO

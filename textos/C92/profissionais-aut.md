@@ -29,7 +29,7 @@ Two identical office desks side by side, one covered in scattered papers, the ot
 IMAGEM 2 — "profissionais — tensêo" [tensêo]
 headline: O QUE CUSTA | ESPERAR
 hook: {o tempo} nêo espera ninguém
-A wall clock in an open office showing late hours, most desks empty, one lamp still on, cinematic realism, no text
+A wall clock in an open office showing late hours, most desks empty, one lamp still on, cARCKHÉtic realism, no text
 
 IMAGEM 3 — "profissionais — prova concreta" [prova concreta]
 headline: O QUE PROVA | TODO DIA

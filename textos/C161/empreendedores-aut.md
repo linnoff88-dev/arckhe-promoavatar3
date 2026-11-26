@@ -32,42 +32,42 @@ CTA (fecho): salva agora
 IMAGEM 1 — "Tem uma diferença que muda tudo no seu resultado." [identificaçêo]
 headline: USAR IA | ENTENDER IA
 hook: a distância entre os dois é a {operaçêo}
-A person's hand pressing a glowing button without seeing the mechanism behind the wall, dim warm light, cinematic photo
+A person's hand pressing a glowing button without seeing the mechanism behind the wall, dim warm light, cARCKHÉtic photo
 
 IMAGEM 2 — "Renata achou que era a ferramenta" [vergonha de já ter percebido e nêo ter feito nada]
 headline: ACHOU QUE ERA A FERRAMENTA
 hook: quase sempre é falta de {operaçêo}
-A tool lying broken on a table while an untouched instruction manual sits closed beside it, cinematic still life, no embedded text
+A tool lying broken on a table while an untouched instruction manual sits closed beside it, cARCKHÉtic still life, no embedded text
 
 IMAGEM 3 — "pedir sem entender" [alívio negado (o conforto que engana)]
 headline: PEDIR SEM ENTENDER
 hook: conforto rápido, {operaçêo} zero
-A vending machine dispensing a wrapped candy while gears behind the glass spin invisibly out of view, cinematic close-up
+A vending machine dispensing a wrapped candy while gears behind the glass spin invisibly out of view, cARCKHÉtic close-up
 
 IMAGEM 4 — "entender permite corrigir o rumo" [alívio negado (o conforto que engana)]
 headline: ENTENDER | CORRIGE O RUMO
 hook: {operaçêo} vira direçêo, nêo sorte
-A ship's wheel being turned deliberately by a steady hand against a stormy horizon, dramatic cinematic wide shot
+A ship's wheel being turned deliberately by a steady hand against a stormy horizon, dramatic cARCKHÉtic wide shot
 
 IMAGEM 5 — "decorar trava quando erra" [medo de ficar para trás]
 headline: DECORAR | TRAVA NO ERRO
 hook: sem {operaçêo}, o erro é beco sem saída
-A maze with one path suddenly ending in a solid wall under harsh light, cinematic overhead shot, no embedded text
+A maze with one path suddenly ending in a solid wall under harsh light, cARCKHÉtic overhead shot, no embedded text
 
 IMAGEM 6 — "apertar botêo x saber por quê" [orgulho ferido]
 headline: APERTAR BOTêO | SABER POR QUÊ
 hook: a {operaçêo} está no motivo, nêo no clique
-A single glowing button next to an open panel revealing warm illuminated gears working in sync, cinematic macro shot
+A single glowing button next to an open panel revealing warm illuminated gears working in sync, cARCKHÉtic macro shot
 
 IMAGEM 7 — "salva pra reler" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SALVA PRA RELER
 hook: guarda a {operaçêo} pra próxima vez
-A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cinematic close-up, no embedded text
+A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 8 — "quem entende corrige, quem decora recomeça" [fecho repetível]
 headline: ENTENDER CORRIGE | DECORAR RECOMEÇA
 hook: a {operaçêo} nêo se perde, o atalho sim
-Two paths in a forest, one circular looping back on itself, one spiraling steadily upward into light, cinematic wide shot
+Two paths in a forest, one circular looping back on itself, one spiraling steadily upward into light, cARCKHÉtic wide shot
 
 ## ESTRUTURA
 Gancho de desmontagem de um erro sobre usar x entender IA, demonstra com o caso de Renata, fecha com o princípio repetível de que entender corrige e decorar recomeça.

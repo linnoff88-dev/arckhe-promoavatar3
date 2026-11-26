@@ -22,17 +22,17 @@ CTA: comenta 1 ou 2
 IMAGEM 1 — "Pega o mesmo chat que você" [alívio negado]
 headline: MESMO CHAT | DOIS RESULTADOS
 hook: o {contexto} dado antes decide o resultado
-A single vending machine with two different products coming out of the same slot, cinematic flat light, no embedded text
+A single vending machine with two different products coming out of the same slot, cARCKHÉtic flat light, no embedded text
 
 IMAGEM 2 — "você pede uma campanha e recebe" [injustiça]
 headline: SEM CONTEXTO | TEXTO PRA QUALQUER UM
 hook: sem {contexto}, a resposta serve pra qualquer marca
-A generic unbranded shopping bag next to a shelf of identical unbranded bags, cinematic studio light, no embedded text
+A generic unbranded shopping bag next to a shelf of identical unbranded bags, cARCKHÉtic studio light, no embedded text
 
 IMAGEM 3 — "você já tinha escrito quem é" [pertencimento]
 headline: COM CONTEXTO | A RESPOSTA VIRA SUA
 hook: {contexto} escrito antes muda a cara do resultado
-A single branded shopping bag placed apart from a row of generic ones, cinematic spotlight, no embedded text
+A single branded shopping bag placed apart from a row of generic ones, cARCKHÉtic spotlight, no embedded text
 
 IMAGEM 4 — "responde 1 se seu resultado costuma" [engajamento]
 headline: RESPONDE 1 OU 2

@@ -15,7 +15,7 @@ CTA: comenta 1 ou 2 agora
 IMAGEM 1 — "aos 68 anos, ninguém te ensinou" [gatilho ATENÇêO]
 headline: NINGUÉM TE ENSINOU | PRA ISSO
 hook: o painel espera {comando}, nêo {desculpa}
-close-up of weathered hands hovering uncertainly over a glowing control desk with multiple floating task panels, warm amber light, one panel cracked and dim, cinematic depth of field, photorealistic
+close-up of weathered hands hovering uncertainly over a glowing control desk with multiple floating task panels, warm amber light, one panel cracked and dim, cARCKHÉtic depth of field, photorealistic
 
 IMAGEM 2 — "enquanto todo mundo fala de usar IA" [RETENÇêO]
 headline: TODO MUNDO FALA | EM "USAR"

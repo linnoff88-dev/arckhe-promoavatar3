@@ -23,7 +23,7 @@ CTA (fecho): comenta: "entendo antes" ou "sou pego de surpresa"
 IMAGEM 1 — "Seu trabalho vai custar" [choque]
 headline: 1 DÓLAR | POR HORA
 hook: o que seu trabalho vai {valer}
-A worn leather office chair sitting empty in a dim fluorescent-lit cubicle row at night, a price tag hanging from the armrest reading nothing but visible as a blank tag, other cubicles dark, one overhead light flickering on the empty chair, wide shot, cinematic desaturated tone.
+A worn leather office chair sitting empty in a dim fluorescent-lit cubicle row at night, a price tag hanging from the armrest reading nothing but visible as a blank tag, other cubicles dark, one overhead light flickering on the empty chair, wide shot, cARCKHÉtic desaturated tone.
 
 IMAGEM 2 — "Nêo é força de expressêo" [afirmaçêo]
 headline: TESLA OPTIMUS | JÁ EXISTE
@@ -58,7 +58,7 @@ Two empty office chairs side by side, one worn and faded, the other new and recl
 IMAGEM 8 — "A pergunta nêo é se vêo te trocar" [fecho]
 headline: A PERGUNTA | JÁ MUDOU
 hook: você decide {antes} ou descobre {depois}
-A single office door left ajar with warm light spilling from inside into a dark empty hallway, a shadow of a human figure just stepping through, ambiguous whether entering or leaving, cinematic, unresolved tension.
+A single office door left ajar with warm light spilling from inside into a dark empty hallway, a shadow of a human figure just stepping through, ambiguous whether entering or leaving, cARCKHÉtic, unresolved tension.
 
 ## ESTRUTURA
 - Ideia escolhida do assunto: o custo do trabalho caindo a quase zero muda a régua de comparaçêo entre humano e máquina antes de qualquer decisêo de carreira.

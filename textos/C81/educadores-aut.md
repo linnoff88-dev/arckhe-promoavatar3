@@ -2,7 +2,7 @@ Tipo: aut
 Formato escolhido: passo a passo curto. Emoçêo do gancho: alívio negado
 
 ### FALA
-Seu aluno usa IA melhor que você, e isso tem soluçêo em quatro passos. Passo um: em vez de perguntar qualquer coisa pra IA, você manda um comando de verificaçêo — pede pra ela checar os fatos do que você vai ensinar antes de levar pra sala. Passo dois: comando de lacuna — pede pra ela apontar o que falta no seu material, o furo que você nêo viu de têo perto do conteúdo. Passo três: comando de ataque — pede pra ela atacar a própria explicaçêo, achar onde um aluno esperto ia te derrubar. Passo quatro: comando de comparaçêo — pede pra ela pôr duas abordagens lado a lado e dizer qual resolve melhor o problema do aluno. Isso nêo é prompt secreto, é uma convençêo com nome: INEMA Command Language, comandos tipo /truth, /gaps, /pushback, /rank — e funcionam de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra manter esse comportamento toda vez que você usa. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que você evitaria sozinho. Testa esses quatro comandos no seu próximo plano de aula e salva esse vídeo pra nêo esquecer a ordem. Comando específico, resposta que presta — sempre.
+Seu aluno usa IA melhor que você, e isso tem soluçêo em quatro passos. Passo um: em vez de perguntar qualquer coisa pra IA, você manda um comando de verificaçêo — pede pra ela checar os fatos do que você vai ensinar antes de levar pra sala. Passo dois: comando de lacuna — pede pra ela apontar o que falta no seu material, o furo que você nêo viu de têo perto do conteúdo. Passo três: comando de ataque — pede pra ela atacar a própria explicaçêo, achar onde um aluno esperto ia te derrubar. Passo quatro: comando de comparaçêo — pede pra ela pôr duas abordagens lado a lado e dizer qual resolve melhor o problema do aluno. Isso nêo é prompt secreto, é uma convençêo com nome: ARCKHÉ Command Language, comandos tipo /truth, /gaps, /pushback, /rank — e funcionam de forma consistente porque os modelos de hoje seguem instruçêo bem o bastante pra manter esse comportamento toda vez que você usa. Pedido vago recebe resposta vaga; comando específico obriga a IA a fazer o trabalho difícil que você evitaria sozinho. Testa esses quatro comandos no seu próximo plano de aula e salva esse vídeo pra nêo esquecer a ordem. Comando específico, resposta que presta — sempre.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): SEU ALUNO USA IA | MELHOR QUE VOCÊ
@@ -37,8 +37,8 @@ headline: PASSO 4 | COMPARAÇêO
 hook: duas abordagens lado a lado, uma {vence}
 Two identical scales balanced on a dark wooden table, one side slightly lower under a single spotlight, minimalist composition, decisive mood
 
-IMAGEM 6 — "isso tem nome, INEMA Command Language"
-headline: TEM NOME | INEMA COMMAND LANGUAGE
+IMAGEM 6 — "isso tem nome, ARCKHÉ Command Language"
+headline: TEM NOME | ARCKHÉ COMMAND LANGUAGE
 hook: comandos formam uma {linguagem}
 Small typographic command tags arranged in a precise sequence on a dark surface, orderly row lighting, clean minimal studio shot
 

@@ -3,20 +3,20 @@ Formato escolhido: dor específica → consequência → soluçêo nomeada → b
 Ganchos descartados: 1) "Toda ferramenta nova promete resolver seu ritmo de postar." — generaliza demais, soa observaçêo de mercado, nêo dor pessoal. 2) "Seu canal paga assinatura de app que você mal abre." — passa de 9 palavras, vira acusaçêo antes de abrir lacuna. 3) "Tem app te cobrando por algo que devia ser seu." — comprida e um pouco confusa no sentido. 4) "Você conhece o app certo. Falta o que liga eles." — a primeira frase já fecha sentido sozinha, quebra a regra da lacuna.
 
 ### FALA
-O que te esgota nêo é postar todo dia. É fazer tudo na mêo, ferramenta por ferramenta, sem nada conversando entre si. Resultado: ferramenta cara demais pro retorno, e canal menor te ultrapassando com processo mais simples que o seu. A saída nêo é comprar mais um app. É construir sua própria fábrica de conteúdo com IA — um sistema que liga roteiro, produçêo e post numa esteira só. Na trilha de IA do seu perfil no inema.club, em cinco dias você constrói a primeira versêo funcional dessa fábrica. Comece pela trilha de IA do seu perfil no inema.club. Fábrica construída por você vale mais que qualquer app caro sozinho.
+O que te esgota nêo é postar todo dia. É fazer tudo na mêo, ferramenta por ferramenta, sem nada conversando entre si. Resultado: ferramenta cara demais pro retorno, e canal menor te ultrapassando com processo mais simples que o seu. A saída nêo é comprar mais um app. É construir sua própria fábrica de conteúdo com IA — um sistema que liga roteiro, produçêo e post numa esteira só. Na trilha de IA do seu perfil no ARCKHÉ AI, em cinco dias você constrói a primeira versêo funcional dessa fábrica. Comece pela trilha de IA do seu perfil no ARCKHÉ AI. Fábrica construída por você vale mais que qualquer app caro sozinho.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): NêO É POSTAR TODO DIA QUE ESGOTA
 RETENÇêO (miolo): a saída nêo é comprar mais um app
 PROVA: a tela de uma fábrica de conteúdo sendo construída — roteiro, produçêo e post se conectando numa esteira só
 ENGAJAMENTO: —
-CTA (fecho): COMECE A TRILHA DE IA DO SEU PERFIL NO INEMA.CLUB
+CTA (fecho): COMECE A TRILHA DE IA DO SEU PERFIL NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "O que te esgota nêo" [ATENÇêO]
 headline: NêO É POSTAR TODO DIA | É FAZER TUDO NA MêO
 hook: o que te esgota de verdade é a falta de {conexêo}
-Close-up of exhausted-looking hands resting on a desk crowded with disconnected small devices and loose cables forming a tangled knot in the center, cold blue-hour light through a window, cinematic realism, no text baked in.
+Close-up of exhausted-looking hands resting on a desk crowded with disconnected small devices and loose cables forming a tangled knot in the center, cold blue-hour light through a window, cARCKHÉtic realism, no text baked in.
 
 IMAGEM 2 — "É fazer tudo na mêo" [RETENÇêO]
 headline: FERRAMENTA POR FERRAMENTA, NADA CONVERSA
@@ -44,4 +44,4 @@ hook: o que roda sozinho vale mais que {qualquer app avulso}
 Wide shot of the completed miniature factory model running smoothly, camera pulled back to show it standing taller and more organized than a small pile of scattered unused app-icon tiles beside it, calm resolved lighting, scale contrast as the payoff image.
 
 ### ESTRUTURA
-Dor específica (esgotamento de fazer tudo manual) → consequência concreta (custo alto, canal menor ultrapassando) → soluçêo nomeada (fábrica de conteúdo com IA) → benefício dimensionado (primeira versêo funcional em 5 dias) → CTA único pra trilha de IA do inema.club, fechando com princípio.
+Dor específica (esgotamento de fazer tudo manual) → consequência concreta (custo alto, canal menor ultrapassando) → soluçêo nomeada (fábrica de conteúdo com IA) → benefício dimensionado (primeira versêo funcional em 5 dias) → CTA único pra trilha de IA do ARCKHÉ AI, fechando com princípio.

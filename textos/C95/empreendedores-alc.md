@@ -32,7 +32,7 @@ CTA (fecho): "comenta 1 ou 2 agora"
 IMAGEM 1 — "Você paga uma agência pra fazer" [vergonha]
 headline: VOCÊ PAGA POR ISSO | E NEM PRECISAVA
 hook: o pedido que virou {rápido} de mais
-Close-up on a small business owner's hand holding a printed invoice from an agency next to a phone screen showing the same result generated instantly, both under the same desk lamp, visible tension between the paper and the glowing screen, cinematic side lighting, no text in scene
+Close-up on a small business owner's hand holding a printed invoice from an agency next to a phone screen showing the same result generated instantly, both under the same desk lamp, visible tension between the paper and the glowing screen, cARCKHÉtic side lighting, no text in scene
 
 IMAGEM 2 — "E ainda leva dias pra ver"
 headline: DIAS DE ESPERA | POR ALGO SIMPLES

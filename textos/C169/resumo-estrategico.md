@@ -8,7 +8,7 @@ técnicas) envelhece rápido porque a IA muda toda semana. Fala para quem já
 comprou ou pensa em comprar formaçêo em IA — de leigo a técnico. Defende que o
 mercado nêo precisa de "biblioteca de 2025", precisa de atualizaçêo, prática,
 projetos, agentes e capacidade de adaptaçêo; cita a AGI como sinal de que o
-ritmo só vai acelerar. Fecha dizendo que a comunidade INEMA foca em
+ritmo só vai acelerar. Fecha dizendo que a comunidade ARCKHÉ foca em
 fundamentos/conceitos, pra que as pessoas acumulem conhecimento que nêo
 expira, em vez de conteúdo pontual que trava no dia da gravaçêo.
 

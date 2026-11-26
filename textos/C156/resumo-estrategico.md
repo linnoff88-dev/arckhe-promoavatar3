@@ -30,7 +30,7 @@ Linha do tempo / contagem, antes-e-depois do anúncio, o hiato entre confirmaç�
 - **recolocacao**: alc = consequência inesperada (critério de contrataçêo pode mudar a favor de quem recomeça); aut = a frase pronta de entrevista sobre acompanhamento do assunto; pro = dor do currículo ignorado repetidamente → escrever duas frases hoje.
 - **tecnicos**: alc = opiniêo contrária (testar ferramenta nêo diferencia mais ninguém); aut = diferença técnica entre ferramenta e agente/arquitetura; pro = dor de virar mêo de obra de moda → desenhar a sequência de uma tarefa essa semana.
 
-Em todos os públicos, os três tipos mantêm o padrêo da variante viral: -alc usa formato de alcance com CTA de engajamento simples (comentário/marcaçêo/posicionamento), -aut ensina um método concreto com CTA de salvar/testar, e -pro segue dor → consequência → primeiro passo nomeado com CTA de compromisso público nos comentários — sem qualquer mençêo a marca, curso ou inema.club, e sem CTA comercial em nenhum dos 36 vídeos.
+Em todos os públicos, os três tipos mantêm o padrêo da variante viral: -alc usa formato de alcance com CTA de engajamento simples (comentário/marcaçêo/posicionamento), -aut ensina um método concreto com CTA de salvar/testar, e -pro segue dor → consequência → primeiro passo nomeado com CTA de compromisso público nos comentários — sem qualquer mençêo a marca, curso ou ARCKHÉ AI, e sem CTA comercial em nenhum dos 36 vídeos.
 
 ## 7. Riscos de repetiçêo entre públicos e revisêo humana necessária
 - O eixo "o tempo já está passando, nêo começa no anúncio" se repete estruturalmente em quase todos os 36 roteiros — é a tese central do assunto, mas revisar se a frase literal nêo ficou repetitiva demais entre públicos próximos (ex.: jovens/recolocacao, 40mais/60mais).
@@ -38,4 +38,4 @@ Em todos os públicos, os três tipos mantêm o padrêo da variante viral: -alc 
 - "40mais" e "profissionais" têm sobreposiçêo temática (medo de ser substituído, valorizaçêo da experiência) — checar se os ganchos ficaram suficientemente distintos.
 - "pessoacomum" e "mulheres" (-alc) usam o mesmo formato de "erro comum" com ideia de fraçêo de uso da IA — revisar se nêo soam parecidos demais lado a lado.
 - Conferir manualmente que nenhuma fala escorregou pra afirmaçêo categórica sobre a AGI existir ou ter data certa — todas devem manter o condicional "se confirmarem este mês".
-- Confirmar que nenhum arquivo -pro deixou passar qualquer mençêo indireta a curso, marca ou inema.club, já que essa é a regra mais crítica da variante viral.
+- Confirmar que nenhum arquivo -pro deixou passar qualquer mençêo indireta a curso, marca ou ARCKHÉ AI, já que essa é a regra mais crítica da variante viral.

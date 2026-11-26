@@ -21,7 +21,7 @@ CTA (fecho): responde 1 ou 2 agora
 IMAGEM 1 — "Um robô virou o vídeo mais" [gatilho ATENÇêO]
 headline: O VÍDEO MAIS VISTO | NêO TINHA EFEITO
 hook: só um {gesto real} acontecendo
-prompt: close-up of a humanoid robot's camera-equipped head observing a workbench scene, factory lighting, cinematic depth of field, no text in scene
+prompt: close-up of a humanoid robot's camera-equipped head observing a workbench scene, factory lighting, cARCKHÉtic depth of field, no text in scene
 
 IMAGEM 2 — "Ele só estava lá com câmeras" [ângulo percepçêo]
 headline: SÓ OBSERVANDO | SEM PRESSA

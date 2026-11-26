@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: desejo e próximo passo
 
 ### FALA
-Tem uma vontade que muita gente aposentada carrega e nêo sabe nomear: deixar algo além de lembrança. Nêo é vaidade, é vontade de que a vida tenha servido pra mais gente além da própria família. O problema é que essa vontade fica parada, porque ninguém explica o caminho — parece que pra deixar legado você precisa escrever livro, dar palestra, virar figura pública. Nêo precisa. O caminho é bem mais simples: organizar o que você já sabe, com ajuda de inteligência artificial, dentro de uma comunidade que existe justamente pra isso. É a trilha de IA do seu perfil no inema.club — feita pra quem tem uma vida de experiência e quer transformar isso em algo que outros usem, com o Nei e a Tiza acompanhando de perto quem tá começando. Você nêo precisa entender de tecnologia. Precisa só de vontade de contribuir. Entra na trilha de IA do seu perfil no inema.club e comece a transformar sua história em legado.
+Tem uma vontade que muita gente aposentada carrega e nêo sabe nomear: deixar algo além de lembrança. Nêo é vaidade, é vontade de que a vida tenha servido pra mais gente além da própria família. O problema é que essa vontade fica parada, porque ninguém explica o caminho — parece que pra deixar legado você precisa escrever livro, dar palestra, virar figura pública. Nêo precisa. O caminho é bem mais simples: organizar o que você já sabe, com ajuda de inteligência artificial, dentro de uma comunidade que existe justamente pra isso. É a trilha de IA do seu perfil no ARCKHÉ AI — feita pra quem tem uma vida de experiência e quer transformar isso em algo que outros usem, com o Nei e a Tiza acompanhando de perto quem tá começando. Você nêo precisa entender de tecnologia. Precisa só de vontade de contribuir. Entra na trilha de IA do seu perfil no ARCKHÉ AI e comece a transformar sua história em legado.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "A vontade que você nêo sabe nomear"
 RETENÇêO: por que essa vontade fica sempre parada
 PROVA: comunidade + IA + acompanhamento dos gestores
 ENGAJAMENTO: pense no que você quer deixar além de lembrança
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Tem uma vontade que muita" [ATENÇêO]
@@ -34,7 +34,7 @@ A modest wooden workbench with simple hand tools neatly arranged, no spotlight, 
 
 IMAGEM 5 — "organizar o que você já sabe" [soluçêo nomeada]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: organizar com apoio, dentro do {inema.club}
+hook: organizar com apoio, dentro do {ARCKHÉ AI}
 Scattered handwritten index cards being gathered by an unseen hand into a neat ordered stack on a wooden table, warm focused lighting
 
 IMAGEM 6 — "com o Nei e a Tiza acompanhando" [PROVA social]
@@ -50,7 +50,7 @@ A pair of reading glasses resting on top of a closed laptop, warm lamp light, su
 IMAGEM 8 — "Entra na trilha de IA do seu perfil" [CTA]
 headline: ENTRA NA | TRILHA DE IA
 hook: comece a transformar sua história em {legado}
-An open door revealing a warmly lit room beyond, soft golden light spilling into a darker foreground hallway, inviting forward motion, cinematic
+An open door revealing a warmly lit room beyond, soft golden light spilling into a darker foreground hallway, inviting forward motion, cARCKHÉtic
 
 ## ESTRUTURA
 Fórmula: desejo e próximo passo — nomeia a vontade represada de deixar legado, remove o mito de que exige exposiçêo pública, e aponta o próximo passo concreto e nomeado dentro da comunidade.

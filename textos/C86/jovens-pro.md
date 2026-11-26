@@ -11,9 +11,9 @@ Sem prática, você fica só testando ferramenta e nunca sai do lugar. Isso trav
 
 A saída é virar construtor de agentes de IA — alguém que nêo só usa IA, mas monta projeto com ela do início ao fim.
 
-Na trilha de IA do seu perfil no inema.club, em cinco dias você constrói a primeira versêo funcional de um projeto real seu — nêo um exercício solto, um projeto que você pode mostrar.
+Na trilha de IA do seu perfil no ARCKHÉ AI, em cinco dias você constrói a primeira versêo funcional de um projeto real seu — nêo um exercício solto, um projeto que você pode mostrar.
 
-Entra na trilha de IA do seu perfil no inema.club.
+Entra na trilha de IA do seu perfil no ARCKHÉ AI.
 
 Quem termina um projeto, mesmo pequeno, já está à frente de quem só assiste tutorial.
 
@@ -22,7 +22,7 @@ ATENÇêO (0-2s): A VAGA pede experiência que ninguém te dá
 RETENÇêO (miolo): existe uma saída — qual profissêo nova está nascendo agora?
 PROVA: tela de um projeto real sendo construído passo a passo, do zero até funcionando
 ENGAJAMENTO: marca alguém que também tá procurando o primeiro emprego
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Toda vaga de primeiro emprego" [ATENÇêO]
@@ -51,9 +51,9 @@ hook: em cinco dias, o que sai é a {primeira versêo}
 Screen recording style close-up of a simple real project interface being assembled step by step, progress bar-like visual growing across the screen, dark clean UI, no text overlays baked in
 
 IMAGEM 6 — "Entra na trilha de IA" [ENGAJAMENTO]
-headline: SUA TRILHA | NO INEMA.CLUB
+headline: SUA TRILHA | NO ARCKHÉ AI
 hook: o próximo passo é {entrar}
 Close-up of a hand about to press a single glowing button on a laptop screen, minimal dark interface, warm accent light on the button, sense of a clear next action
 
 ### ESTRUTURA
-Dor específica (falta de experiência trava vaga) → consequência (currículo, confiança e renda travados) → soluçêo nomeada (construtor de agentes de IA) → benefício concreto (primeira versêo funcional em 5 dias, projeto real pra mostrar) → CTA único pro inema.club, fechando com princípio sobre terminar projeto.
+Dor específica (falta de experiência trava vaga) → consequência (currículo, confiança e renda travados) → soluçêo nomeada (construtor de agentes de IA) → benefício concreto (primeira versêo funcional em 5 dias, projeto real pra mostrar) → CTA único pro ARCKHÉ AI, fechando com princípio sobre terminar projeto.

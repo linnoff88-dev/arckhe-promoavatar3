@@ -25,7 +25,7 @@ CTA (fecho): comenta 1 ou 2
 IMAGEM 1 — "Você tem 65 anos e lembra" [gatilho ATENÇêO]
 headline: VOCÊ JÁ VIU O MUNDO | MUDAR RÁPIDO DEMAIS
 hook: você já sobreviveu a uma {virada} antes
-An old rotary telephone sitting on a lace doily next to a modern smartphone, both under the same warm lamp light, the contrast in size and era stark. Cinematic, nostalgic warm tones, shallow depth of field.
+An old rotary telephone sitting on a lace doily next to a modern smartphone, both under the same warm lamp light, the contrast in size and era stark. CARCKHÉtic, nostalgic warm tones, shallow depth of field.
 
 IMAGEM 2 — "todo estábulo virou posto de" [gatilho]
 headline: O ESTÁBULO ESVAZIOU | O POSTO ENCHEU
@@ -45,7 +45,7 @@ A single clock with no numbers, just a blur of spinning hands, mounted on an oth
 IMAGEM 5 — "E nêo é só trabalho manual" [gatilho PROVA]
 headline: UM ESPECIALISTA | VÁRIAS TELAS AO MESMO TEMPO
 hook: até quem é {qualificado} está sendo redesenhado
-A single control room chair facing a wall of many small monitors, each showing a different quiet scene, one person's silhouette barely visible, dwarfed by the wall of screens. Cinematic, cool blue light, sense of scale.
+A single control room chair facing a wall of many small monitors, each showing a different quiet scene, one person's silhouette barely visible, dwarfed by the wall of screens. CARCKHÉtic, cool blue light, sense of scale.
 
 IMAGEM 6 — "Só que você nêo é o" [gatilho]
 headline: VOCÊ NêO É O CAVALO | NESSA HISTÓRIA

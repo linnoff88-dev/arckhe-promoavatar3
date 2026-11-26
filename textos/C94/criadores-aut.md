@@ -40,7 +40,7 @@ Top-down shot of a desk with three blank cards laid in a straight line labeled b
 IMAGEM 2 — "Passo um: define o roteiro"
 headline: PASSO 1 | ROTEIRO FECHADO
 hook: sem isso, {desperdício}
-Close-up of a hand writing on a paper script with a pen, laptop blurred in background showing a blank canvas, warm focused lighting, cinematic depth of field
+Close-up of a hand writing on a paper script with a pen, laptop blurred in background showing a blank canvas, warm focused lighting, cARCKHÉtic depth of field
 
 IMAGEM 3 — "Sem roteiro, imagem é desperdício"
 headline: IMAGEM SEM ROTEIRO | É RETRABALHO
@@ -55,7 +55,7 @@ Medium shot of a designer's monitor displaying a thumbnail draft aligned next to
 IMAGEM 5 — "Passo três: o corte final"
 headline: PASSO 3 | CORTE POR ÚLTIMO
 hook: encaixado no que já {existe}
-Close shot of hands on a video editing timeline on a laptop screen, script and thumbnail print visible beside the keyboard, cinematic editing studio lighting
+Close shot of hands on a video editing timeline on a laptop screen, script and thumbnail print visible beside the keyboard, cARCKHÉtic editing studio lighting
 
 IMAGEM 6 — "A maioria inverte a ordem"
 headline: A MAIORIA | INVERTE ISSO
@@ -65,7 +65,7 @@ Split composition showing a chaotic desk with scattered unrelated images and no 
 IMAGEM 7 — "Refaz tudo três vezes"
 headline: RESULTADO: | REFAZ 3 VEZES
 hook: o custo de pular a {ordem}
-Time-lapse style triple exposure frame of the same desk redone three times with slightly different setups, motion blur suggesting repetition, dark cinematic tone
+Time-lapse style triple exposure frame of the same desk redone three times with slightly different setups, motion blur suggesting repetition, dark cARCKHÉtic tone
 
 IMAGEM 8 — "Roteiro define, imagem ilustra"
 headline: ROTEIRO DEFINE | IMAGEM ILUSTRA, CORTE FINALIZA

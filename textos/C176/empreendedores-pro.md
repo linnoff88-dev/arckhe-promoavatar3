@@ -15,7 +15,7 @@ CTA: escolhe a tarefa e comenta antes de fechar o vídeo
 IMAGEM 1 — "aprovou mais um orçamento" [injustiça]
 headline: PAGOU DE NOVO | PELO QUE JÁ PODIA DELEGAR
 hook: o orçamento pesou sem {necessidade}
-A signed invoice with a red approval stamp on a dark wooden desk, warm side light, shallow depth of field, cinematic realism, no text overlay
+A signed invoice with a red approval stamp on a dark wooden desk, warm side light, shallow depth of field, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "nêo é falta de dinheiro"
 headline: NêO É DINHEIRO | É MÉTODO FALTANDO
@@ -30,12 +30,12 @@ Three small paper variations fanned out neatly beside one single unopened envelo
 IMAGEM 4 — "custo fixo sobe, velocidade cai" [consequência]
 headline: CUSTO SOBE | VELOCIDADE CAI
 hook: continuar assim tem um {preço}
-A clock with hands blurred in motion beside a rising stack of coins, dim office light, cinematic still life, no text overlay
+A clock with hands blurred in motion beside a rising stack of coins, dim office light, cARCKHÉtic still life, no text overlay
 
 IMAGEM 5 — "nêo é demitir nem trocar fornecedor"
 headline: NêO É DEMITIR | É MUDAR O PEDIDO
 hook: o primeiro passo nêo exige {ruptura}
-A single door left slightly open with warm light spilling through, dark hallway, cinematic composition, no people visible
+A single door left slightly open with warm light spilling through, dark hallway, cARCKHÉtic composition, no people visible
 
 IMAGEM 6 — "pega uma tarefa que paga hoje"
 headline: UMA TAREFA | QUE VOCÊ JÁ PAGA

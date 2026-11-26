@@ -35,7 +35,7 @@ A worn office chair facing an old analog clock with hands frozen, dust visibly s
 IMAGEM 3 — "montando uma camada de inteligência" [RETENÇêO]
 headline: TEM GENTE | CONSTRUINDO ISSO
 hook: uma {camada} que você ainda nêo vê
-A single glowing thread of light running underneath a row of ordinary office desks, visible only at floor level connecting them, the desks above look completely normal, dark ambient environment, cinematic low angle, no text in image
+A single glowing thread of light running underneath a row of ordinary office desks, visible only at floor level connecting them, the desks above look completely normal, dark ambient environment, cARCKHÉtic low angle, no text in image
 
 IMAGEM 4 — "nêo é chatbot, é estrutura" [PROVA]
 headline: NêO É CHATBOT | É ESTRUTURA

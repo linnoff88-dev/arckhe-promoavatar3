@@ -30,7 +30,7 @@ A whiteboard with a simple flow of connected boxes representing steps of a workf
 IMAGEM 4 — "quem tem trinta anos de ofício enxerga"
 headline: EXPERIÊNCIA | VÊ A SEQUÊNCIA
 hook: décadas de prática treinaram o olho pra achar o {padrêo}
-Portrait of a confident mature professional studying a workflow diagram on a tablet, calm focused expression, warm golden lighting, cinematic depth of field.
+Portrait of a confident mature professional studying a workflow diagram on a tablet, calm focused expression, warm golden lighting, cARCKHÉtic depth of field.
 
 IMAGEM 5 — "passo um, você lista as etapas"
 headline: PASSO 1 | LISTAR ETAPAS
@@ -45,12 +45,12 @@ Split visual: one icon-like task marked with a checkmark for automation, another
 IMAGEM 7 — "passo três, é aí que entra o agente"
 headline: PASSO 3 | O AGENTE ENTRA
 hook: o repetitivo sai da sua mesa e vai pro {painel de comando}
-A command dashboard with multiple task panels actively progressing in parallel, a mature professional calmly overseeing from a distance, confident posture, cinematic office lighting.
+A command dashboard with multiple task panels actively progressing in parallel, a mature professional calmly overseeing from a distance, confident posture, cARCKHÉtic office lighting.
 
 IMAGEM 8 — "quem sabe montar essa sequência dirige"
 headline: DIRIGIR | NêO OPERAR
 hook: a régua da carreira virou {direçêo}, nêo {execuçêo}
-Wide cinematic shot of the same professional now standing confidently, arms relaxed, looking at a wall of small screens each completing a task, warm assured lighting, symbolic composition of control and mastery.
+Wide cARCKHÉtic shot of the same professional now standing confidently, arms relaxed, looking at a wall of small screens each completing a task, warm assured lighting, symbolic composition of control and mastery.
 
 ### ESTRUTURA
 Formato de demonstraçêo em três passos ensina o critério real de delegaçêo (o que se repete = o que se automatiza), com a retençêo presa na numeraçêo dos passos e a prova no contraste manual-vs-paralelo. A emoçêo é confiança conquistada pela prática — o público 40mais reconhece o próprio ofício sendo valorizado, diferente do choque do -alc e da urgência prática do -pro.

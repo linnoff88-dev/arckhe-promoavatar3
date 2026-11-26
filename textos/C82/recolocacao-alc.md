@@ -25,7 +25,7 @@ Close-up of a printed résumé sheet dropped into an overflowing physical inbox 
 IMAGEM 2 — "Pensa numa pessoa mandando" [dor concreta]
 headline: SEMANAS | SEM RESPOSTA
 hook: {silêncio} depois de cada envio
-A laptop screen glowing alone in a dim kitchen table at night, calendar app visible showing many crossed-out days, cold blue light, empty coffee mug beside it, cinematic realism
+A laptop screen glowing alone in a dim kitchen table at night, calendar app visible showing many crossed-out days, cold blue light, empty coffee mug beside it, cARCKHÉtic realism
 
 IMAGEM 3 — "boa formaçêo, boa experiência" [contraste]
 headline: FORMAÇêO BOA | RESULTADO IGUAL

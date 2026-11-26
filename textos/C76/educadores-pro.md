@@ -25,7 +25,7 @@ CTA (fecho): comenta a aula que você vai mudar essa semana
 IMAGEM 1 — "Seu aluno vai crescer num mundo" [gatilho: perda do que já é seu]
 headline: O MUNDO DELE | JÁ MUDOU
 hook: seu aluno vai trabalhar por {1 dólar} a hora
-A child's empty school desk in an otherwise fully automated factory floor, small backpack hanging on the chair, rows of quiet machines in the background, stark contrast in scale, cinematic wide shot
+A child's empty school desk in an otherwise fully automated factory floor, small backpack hanging on the chair, rows of quiet machines in the background, stark contrast in scale, cARCKHÉtic wide shot
 
 IMAGEM 2 — "quem paga o preço nêo é você"
 headline: NêO É VOCÊ | É ELE

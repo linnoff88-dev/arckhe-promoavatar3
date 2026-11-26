@@ -15,7 +15,7 @@ CTA (fecho): comenta QUERO agora
 IMAGEM 1 — "Você acha que criar um" [medo de ficar pra trás]
 headline: CRIAR IA | NêO É SÓ PRA PROGRAMADOR
 hook: a ideia de que você precisa de {código} pra começar está errada
-Extreme close-up of a young person's focused eyes reflecting a soft screen glow, dim room, shallow depth of field, cinematic documentary style, no text, no screens visible in frame.
+Extreme close-up of a young person's focused eyes reflecting a soft screen glow, dim room, shallow depth of field, cARCKHÉtic documentary style, no text, no screens visible in frame.
 
 IMAGEM 2 — "Me dá três minutos que eu" [lacuna]
 headline: TRÊS MINUTOS | MUDAM A IDEIA
@@ -40,7 +40,7 @@ Wide shot of a young person sitting back, arms relaxed, watching a soft glowing 
 IMAGEM 6 — "A parte que ninguém te" [injustiça]
 headline: NINGUÉM TE CONTOU | ISSO ANTES
 hook: essa {oportunidade} já existia, só nêo chegou até você
-Young person's silhouette against a window at dusk, contemplative posture, city lights faintly visible outside, moody cinematic lighting, no text.
+Young person's silhouette against a window at dusk, contemplative posture, city lights faintly visible outside, moody cARCKHÉtic lighting, no text.
 
 IMAGEM 7 — "esperando alguém sem experiência nenhuma" [pertencimento]
 headline: SEM EXPERIÊNCIA | SEM PROBLEMA

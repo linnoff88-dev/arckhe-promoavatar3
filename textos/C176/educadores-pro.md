@@ -15,7 +15,7 @@ CTA: escolhe uma tarefa e comenta antes de fechar o vídeo
 IMAGEM 1 — "corrige redaçêo até meia-noite" [injustiça]
 headline: VOCÊ ATÉ MEIA-NOITE | ELE EM TRÊS MINUTOS
 hook: o tempo gasto nêo é mais {justo}
-A stack of handwritten essays under a single desk lamp at night, dark room, warm isolated light pool, cinematic realism, no text overlay
+A stack of handwritten essays under a single desk lamp at night, dark room, warm isolated light pool, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "essa distância nêo fecha sozinha"
 headline: A DISTÂNCIA NêO | FECHA SOZINHA
@@ -35,7 +35,7 @@ A single blank index card and pen laid out ready to be filled, warm directional 
 IMAGEM 5 — "do jeito que já faz com estagiário"
 headline: VOCÊ JÁ SABE | FAZER ISSO COM GENTE
 hook: a experiência de {gestêo} já é sua
-An empty chair beside a small desk with a closed notebook, warm light through a window, cinematic composition, no people
+An empty chair beside a small desk with a closed notebook, warm light through a window, cARCKHÉtic composition, no people
 
 IMAGEM 6 — "escolhe uma tarefa sua desta semana"
 headline: UMA TAREFA | ESSA SEMANA

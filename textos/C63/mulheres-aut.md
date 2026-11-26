@@ -25,7 +25,7 @@ Close-up of hands typing on a laptop keyboard beside a handwritten notes page, w
 IMAGEM 3 — "a diferença entre quem fica"
 headline: NêO É QUEM USA | É QUEM PENSA
 hook: usar a ferramenta certo é {continuar no comando}
-Split composition showing a person passively watching a screen on one side and actively writing notes beside a laptop on the other, cinematic tone, no text
+Split composition showing a person passively watching a screen on one side and actively writing notes beside a laptop on the other, cARCKHÉtic tone, no text
 
 IMAGEM 4 — "se você só copia resposta"
 headline: COPIAR RESPOSTA | PERDE HABILIDADE

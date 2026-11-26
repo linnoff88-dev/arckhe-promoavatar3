@@ -25,7 +25,7 @@ Abstract composition of isolated glowing icons scattered apart, disconnected, co
 IMAGEM 3 — "Mas quem resolve o processo" [pertencimento]
 headline: AGENTES | CONVERSANDO ENTRE SI
 hook: um {agente} entrega pro próximo, em cadeia
-Glowing network of connected nodes passing light between each other in sequence, dark background, cinematic depth, no text, no lettering.
+Glowing network of connected nodes passing light between each other in sequence, dark background, cARCKHÉtic depth, no text, no lettering.
 
 IMAGEM 4 — "Isso nêo é programaçêo, é" [alívio negado]
 headline: NêO É | PROGRAMAÇêO
@@ -50,7 +50,7 @@ Close-up of a finger about to tap a comment icon on a phone screen, warm ambient
 IMAGEM 8 — "Está disponível agora, sem custo" [alívio negado]
 headline: DISPONÍVEL AGORA | SEM CUSTO
 hook: {gratuito} enquanto a maioria segue pagando
-Wide shot of an open door letting warm light into a dark room, symbolic of opportunity, cinematic composition, no text, no lettering.
+Wide shot of an open door letting warm light into a dark room, symbolic of opportunity, cARCKHÉtic composition, no text, no lettering.
 
 IMAGEM 9 — "Guarda esse princípio: ferramenta você" [pertencimento]
 headline: FERRAMENTA VOCÊ ALUGA | SISTEMA VOCÊ CONSTRÓI

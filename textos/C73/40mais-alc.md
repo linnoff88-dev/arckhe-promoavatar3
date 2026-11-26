@@ -50,7 +50,7 @@ Two simple handwritten numbered tags, "1" and "2", placed side by side on a wood
 IMAGEM 8 — "Quem já viu de perto, sabe a causa"
 headline: EXPERIÊNCIA | É ATIVO
 hook: antes de qualquer ferramenta vem {a vivência}
-Wide shot of the same man walking down a familiar neighborhood street at golden hour, relaxed posture, warm cinematic tone, no text, no screens.
+Wide shot of the same man walking down a familiar neighborhood street at golden hour, relaxed posture, warm cARCKHÉtic tone, no text, no screens.
 
 ## ESTRUTURA
 Formato hipótese-concreta em terceira pessoa ("imagina esse cara"); gatilho de injustiça (experiência tratada como coisa velha); retençêo por contraste jovem-vs-experiente que se resolve na virada; engajamento binário numerado e nomeado (1/2) igual na fala e na sobreposiçêo; fecho recompensa o gancho sem prometer nada além.

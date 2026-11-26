@@ -16,7 +16,7 @@ CTA (fecho): testa isso no seu próximo problema real
 IMAGEM 1 — "Existe uma diferença entre saber" [ATENÇêO]
 headline: USAR IA | vs CONSTRUIR com IA
 hook: a maioria trava no primeiro {estágio}
-prompt: two doorways side by side, one leading to a dead-end wall, the other opening into a lit workshop full of half-assembled machinery, symmetrical composition, cinematic contrast lighting, no embedded text
+prompt: two doorways side by side, one leading to a dead-end wall, the other opening into a lit workshop full of half-assembled machinery, symmetrical composition, cARCKHÉtic contrast lighting, no embedded text
 
 IMAGEM 2 — "A maioria fica no primeiro" [miolo]
 headline: TESTAR | nêo é o mesmo que TER

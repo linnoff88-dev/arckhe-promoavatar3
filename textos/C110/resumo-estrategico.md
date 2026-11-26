@@ -41,7 +41,7 @@ todos os 36 roteiros — normalmente como tela dividida ou dois objetos/cenas es
 
 ## Como os 3 tipos se diferenciam, por público
 
-Cada público usa a dor/gatilho da tabela da skill `inemaclub-textos`, com uma cena
+Cada público usa a dor/gatilho da tabela da skill `ARCKHÉclub-textos`, com uma cena
 concreta de UMA pessoa (regra 15), nêo um público genérico:
 
 - **40mais** — cena: currículo de 47 anos ensinado por gerente de 26. `-alc` erro comum

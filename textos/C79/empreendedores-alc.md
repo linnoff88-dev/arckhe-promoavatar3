@@ -22,12 +22,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Seu concorrente entrega mais rápido" [ATENÇêO]
 headline: ELE ENTREGA MAIS RÁPIDO | E COBRA MENOS
 hook: a diferença nêo é talento, é {estrutura}
-Modern small office desk with two competing printed price quotes side by side, one marked lower in red pen, dramatic overhead lighting, cinematic business photography, no legible logos or text in the scene
+Modern small office desk with two competing printed price quotes side by side, one marked lower in red pen, dramatic overhead lighting, cARCKHÉtic business photography, no legible logos or text in the scene
 
 IMAGEM 2 — "Em 1900 quem tinha carruagem" [RETENÇêO]
 headline: A GARAGEM CHEIA | NêO AVISOU ANTES
 hook: quem tinha vantagem nêo viu a {virada} chegar
-Wide shot of an early 1900s carriage workshop with unsold carriages gathering dust, a single empty space where one was recently removed, warm sepia light fading to cool shadow, cinematic decay, no readable signage
+Wide shot of an early 1900s carriage workshop with unsold carriages gathering dust, a single empty space where one was recently removed, warm sepia light fading to cool shadow, cARCKHÉtic decay, no readable signage
 
 IMAGEM 3 — "Duas pessoas boas mais IA entregam" [PROVA]
 headline: 2 PESSOAS + IA | VS 10 PESSOAS COMUNS
@@ -37,4 +37,4 @@ Split composition: left side a crowded busy office with many desks, right side a
 IMAGEM 4 — "A pergunta nêo é se seu concorrente" [ENGAJAMENTO]
 headline: ANTES DELE | OU DEPOIS QUE PERDEU O CLIENTE
 hook: comenta: você já {percebeu} ou ainda nêo
-Close-up of a business owner's hand hovering over two doors in a dim hallway, one door lit and open, one door closing into shadow, tense cinematic lighting, no text or signage visible
+Close-up of a business owner's hand hovering over two doors in a dim hallway, one door lit and open, one door closing into shadow, tense cARCKHÉtic lighting, no text or signage visible

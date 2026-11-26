@@ -31,42 +31,42 @@ CTA (fecho): comenta "quero" pra continuar
 IMAGEM 1 — "Seu colega mais novo nêo é mais esperto." [medo de ficar para trás]
 headline: ELE NêO É | MAIS ESPERTO
 hook: ele só deu {cargo} pra IA
-A blank employment contract form lying open on a desk under warm office light, cinematic photo, no embedded text
+A blank employment contract form lying open on a desk under warm office light, cARCKHÉtic photo, no embedded text
 
 IMAGEM 2 — "você tenta entender tudo sobre IA" [vergonha de já ter percebido e nêo ter feito nada]
 headline: TENTAR ENTENDER TUDO
 hook: é o oposto de dar {cargo}
-A person surrounded by dozens of open browser tabs and notes, overwhelmed posture, dim desk light, cinematic wide shot
+A person surrounded by dozens of open browser tabs and notes, overwhelmed posture, dim desk light, cARCKHÉtic wide shot
 
 IMAGEM 3 — "sete coisas definidas" [alívio negado]
 headline: SETE CAMPOS | NêO SETE CURSOS
 hook: o {cargo} cabe numa folha só
-A short checklist with seven blank lines on a clipboard, soft focused light, cinematic close-up, no embedded text
+A short checklist with seven blank lines on a clipboard, soft focused light, cARCKHÉtic close-up, no embedded text
 
 IMAGEM 4 — "o agente recebe lead, pesquisa, consulta CRM" [prova concreta]
 headline: RECEBE | PESQUISA | CLASSIFICA
 hook: cada etapa tem {cargo} próprio
-A single folder moving along a short conveyor path through three labeled stations, warm industrial light, cinematic wide shot, no embedded text
+A single folder moving along a short conveyor path through three labeled stations, warm industrial light, cARCKHÉtic wide shot, no embedded text
 
 IMAGEM 5 — "sabe quando parar e chamar um humano" [pertencimento]
 headline: SABE QUANDO | CHAMAR ALGUÉM
 hook: o limite também é parte do {cargo}
-A hand pressing a single button beside a small warning light, calm office setting, cinematic close-up
+A hand pressing a single button beside a small warning light, calm office setting, cARCKHÉtic close-up
 
 IMAGEM 6 — "contrata funcionário, nêo liga ferramenta" [orgulho ferido]
 headline: CONTRATA | NêO LIGA
 hook: a diferença é ter {cargo} escrito
-A neat labeled folder beside a tangle of unlabeled loose cables, side-by-side cinematic composition
+A neat labeled folder beside a tangle of unlabeled loose cables, side-by-side cARCKHÉtic composition
 
 IMAGEM 7 — "nêo abandone sua profissêo, amplie" [alívio]
 headline: NêO ABANDONA | AMPLIA
 hook: o {cargo} da IA protege o seu
-A pair of hands steadily guiding a tool across a workbench, warm light, cinematic medium shot, no embedded text
+A pair of hands steadily guiding a tool across a workbench, warm light, cARCKHÉtic medium shot, no embedded text
 
 IMAGEM 8 — "quer ver o formulário preenchido?" [engajamento]
 headline: QUER VER | O FORMULÁRIO?
 hook: comenta e continua o {cargo}
-A hand about to fill in the last blank line of a short form, spotlight, cinematic close-up, no embedded text
+A hand about to fill in the last blank line of a short form, spotlight, cARCKHÉtic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho de contraste com o colega mais novo, prova com o exemplo do agente de leads, vira convite de continuaçêo nos comentários, fecha sem prometer que acaba aqui.

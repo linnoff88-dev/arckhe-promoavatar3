@@ -22,22 +22,22 @@ CTA: comenta seu time
 IMAGEM 1 — "Você nêo precisa de outra ferramenta" [pertencimento]
 headline: NêO É OUTRA | FERRAMENTA
 hook: é um {sistema} que falta, nêo outro app
-A drawer completely full of unopened tool packaging, still sealed, cinematic flat light, no embedded text
+A drawer completely full of unopened tool packaging, still sealed, cARCKHÉtic flat light, no embedded text
 
 IMAGEM 2 — "o mito é que a próxima" [medo de ficar para trás]
 headline: A PRÓXIMA | NêO VAI RESOLVER
 hook: sem {sistema}, toda ferramenta nova repete o mesmo ciclo
-A row of identical unopened boxes stacked from floor to ceiling, cinematic dramatic light, no embedded text
+A row of identical unopened boxes stacked from floor to ceiling, cARCKHÉtic dramatic light, no embedded text
 
 IMAGEM 3 — "sistema é diferente de ferramenta: é" [alívio negado]
 headline: SISTEMA | NêO É FERRAMENTA
 hook: o {sistema} atravessa qualquer app que vier depois
-A single sturdy toolbelt with labeled compartments, contrasted with scattered loose tools beside it, cinematic side light, no embedded text
+A single sturdy toolbelt with labeled compartments, contrasted with scattered loose tools beside it, cARCKHÉtic side light, no embedded text
 
 IMAGEM 4 — "você é do time que já" [auto-classificaçêo]
 headline: JÁ TEM SISTEMA | OU AINDA TESTA?
 hook: {sistema} é o que sobrevive à próxima moda
-Two workbenches, one organized with labeled trays, the other cluttered with mixed unlabeled tools, cinematic split light, no embedded text
+Two workbenches, one organized with labeled trays, the other cluttered with mixed unlabeled tools, cARCKHÉtic split light, no embedded text
 
 ## ESTRUTURA
 Gancho por pertencimento via mito vs realidade (ferramenta x sistema); retençêo

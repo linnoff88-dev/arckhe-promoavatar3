@@ -34,7 +34,7 @@ CTA (fecho): comenta "torcendo" ou "atrás" agora
 IMAGEM 1 — "Você sabe orientar seu filho" [vergonha auto-dirigida]
 headline: VOCÊ ORIENTA | OU SÓ TORCE?
 hook: a pergunta que todo pai evita sobre {futuro}
-Empty wooden desk at dusk, an unfinished child's school worksheet left open, chair pushed back, soft window light fading to blue shadow, quiet unresolved tension, no text, cinematic photo realism
+Empty wooden desk at dusk, an unfinished child's school worksheet left open, chair pushed back, soft window light fading to blue shadow, quiet unresolved tension, no text, cARCKHÉtic photo realism
 
 IMAGEM 2 — "Todo pai quer o melhor" [pertencimento]
 headline: QUERER O MELHOR | NêO BASTA
@@ -54,7 +54,7 @@ Old office nameplate and desk phone covered in dust on an abandoned desk, empty 
 IMAGEM 5 — "Nêo é sobre adivinhar" [alívio negado]
 headline: NêO É SOBRE | ADIVINHAR
 hook: é sobre entender {rápido} o suficiente
-Person standing at a crossroads path in a foggy field at dawn, multiple directions visible but none marked, quiet determination, cinematic wide shot, no text
+Person standing at a crossroads path in a foggy field at dawn, multiple directions visible but none marked, quiet determination, cARCKHÉtic wide shot, no text
 
 IMAGEM 6 — "Se você tá só torcendo" [confronto amistoso]
 headline: TORCENDO | OU ATRÁS?

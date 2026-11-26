@@ -30,7 +30,7 @@ CTA (fecho): "contexto antes de resultado, resultado antes de ajuste"
 IMAGEM 1 — "Existe um mito" [mito x realidade]
 headline: O MITO DO | PROMPT PERFEITO
 hook: o problema nunca foi a frase, foi a {ordem}
-A single ornate key floating uselessly next to a locked door with three separate locks, cinematic still life, no text
+A single ornate key floating uselessly next to a locked door with three separate locks, cARCKHÉtic still life, no text
 
 IMAGEM 2 — "saber em que ordem" [prova]
 headline: NêO É O QUÊ | É A ORDEM

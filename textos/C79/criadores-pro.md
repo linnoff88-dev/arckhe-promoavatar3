@@ -30,7 +30,7 @@ A single candle burning low next to several unlit candles, symbolic representati
 IMAGEM 3 — "Daqui a pouco você para de postar" [PROVA]
 headline: ESTÁBULO VAZIO | OU GARAGEM CHEIA
 hook: quem nêo automatiza o repetitivo fica pra {trás}
-Split-frame image: left side an abandoned dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cinematic documentary contrast, no text in either frame
+Split-frame image: left side an abandoned dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cARCKHÉtic documentary contrast, no text in either frame
 
 IMAGEM 4 — "O primeiro passo nêo é aprender" [ENGAJAMENTO]
 headline: QUAL ETAPA VOCÊ VAI | AUTOMATIZAR PRIMEIRO?

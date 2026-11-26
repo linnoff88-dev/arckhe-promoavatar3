@@ -40,7 +40,7 @@ lista de prompts x lógica, ferramenta cara x sistema documentado, etc.).
 
 ## Variante viral — o que ficou fixo em todos os 36
 
-- Sem marca, sem curso, sem inema.club na fala — inclusive no `-pro`, que nesta
+- Sem marca, sem curso, sem ARCKHÉ AI na fala — inclusive no `-pro`, que nesta
   variante virou "direçêo sem venda" (dor → consequência → primeiro passo
   concreto, sem produto).
 - CTA sempre de engajamento (comentário, marcaçêo, compromisso público), nunca

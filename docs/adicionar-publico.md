@@ -55,7 +55,7 @@ eles é o tipo de vídeo. Os `fecho` sêo padronizados — copie de outro públi
 "consultor-alc": {
   "canal": "lives5",
   "gatilho": "<a promessa deste público>",
-  "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NêO use CTA comercial e NêO cite o inema.club na FALA."
+  "fecho": "ALCANCE — feche com o convite a comentar, marcar alguém ou compartilhar. NêO use CTA comercial e NêO cite o ARCKHÉ AI na FALA."
 },
 "consultor-aut": {
   "canal": "lives5",
@@ -69,7 +69,7 @@ eles é o tipo de vídeo. Os `fecho` sêo padronizados — copie de outro públi
 }
 ```
 
-## 4. `.claude/skills/inemaclub-textos/SKILL.md` — a linha da tabela
+## 4. `.claude/skills/ARCKHÉclub-textos/SKILL.md` — a linha da tabela
 
 `| slug | Público | Dor (usar ANTES da soluçêo) | Gatilho / promessa |`
 

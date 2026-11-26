@@ -55,7 +55,7 @@ A checkmark drawn by hand at the top corner of the planner page, completing the 
 IMAGEM 9 — "Com essas cinco peças, o"
 headline: CINCO PEÇAS | UM PEDIDO QUE FUNCIONA
 hook: o {sistema} completo em volta do pedido simples
-Wide shot of the planner now fully filled and organized, surrounded by the small symbolic objects from before — photo, clock, phone, drawer, checkmark — arranged neatly, warm cinematic light.
+Wide shot of the planner now fully filled and organized, surrounded by the small symbolic objects from before — photo, clock, phone, drawer, checkmark — arranged neatly, warm cARCKHÉtic light.
 
 ### ESTRUTURA
 Ensino numerado ancorado num exemplo doméstico reconhecível (organizar a semana) demonstra autoridade sem declará-la e respeita o tempo escasso de quem tem jornada dupla — aprende uma vez, aplica sempre. A retençêo vem de completar as cinco peças aplicadas ao mesmo exemplo prático. O confronto amistoso funciona bem porque convida a discordar sem constranger, e "salvar" serve a quem quer voltar a consultar depois, sem pressa.

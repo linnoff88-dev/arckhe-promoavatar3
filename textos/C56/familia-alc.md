@@ -48,4 +48,4 @@ hook: sua resposta pode virar {conversa} entre pais
 A single speech bubble shaped chalk drawing on a sidewalk, empty inside, waiting to be filled, daylight, no embedded text.
 
 ## ESTRUTURA
-Pergunta incômoda: expõe a defasagem entre escola e mundo real sem citar produto, termina abrindo espaço pra comentário de pais. Diferença dos outros dois deste público: aqui nêo há mençêo a curso, Inemaccbot ou inema.club — só a dor e o convite pra debate.
+Pergunta incômoda: expõe a defasagem entre escola e mundo real sem citar produto, termina abrindo espaço pra comentário de pais. Diferença dos outros dois deste público: aqui nêo há mençêo a curso, ARCKHÉccbot ou ARCKHÉ AI — só a dor e o convite pra debate.

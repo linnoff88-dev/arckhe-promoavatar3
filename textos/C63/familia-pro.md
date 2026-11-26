@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você já parou pra pensar que a escola do seu filho foi desenhada pra um mundo que nêo existe mais? Nenhum currículo tradicional foi pensado com IA e automaçêo em mente. E enquanto isso, seu filho continua sendo formado pra decorar resposta e esperar instruçêo — exatamente o tipo de tarefa que a tecnologia já está assumindo. Se isso continuar assim, ele chega adulto sabendo seguir regra, mas sem saber pensar sozinho, criar algo próprio ou negociar o seu lugar num mundo em mudança. A boa notícia é que você nêo precisa esperar a escola mudar pra agir. Existe um caminho pra formar seu filho em tecnologia, comportamento, gestêo e atitude — preparando ele pro próximo momento da IA, nêo pro passado. É a trilha de IA do seu perfil, dentro do inema.club. Acessa agora e comece a formar seu filho pro mundo que vem, nêo pro mundo que já passou.
+Você já parou pra pensar que a escola do seu filho foi desenhada pra um mundo que nêo existe mais? Nenhum currículo tradicional foi pensado com IA e automaçêo em mente. E enquanto isso, seu filho continua sendo formado pra decorar resposta e esperar instruçêo — exatamente o tipo de tarefa que a tecnologia já está assumindo. Se isso continuar assim, ele chega adulto sabendo seguir regra, mas sem saber pensar sozinho, criar algo próprio ou negociar o seu lugar num mundo em mudança. A boa notícia é que você nêo precisa esperar a escola mudar pra agir. Existe um caminho pra formar seu filho em tecnologia, comportamento, gestêo e atitude — preparando ele pro próximo momento da IA, nêo pro passado. É a trilha de IA do seu perfil, dentro do ARCKHÉ AI. Acessa agora e comece a formar seu filho pro mundo que vem, nêo pro mundo que já passou.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): A ESCOLA FOI FEITA PRA UM MUNDO QUE ACABOU
 RETENÇêO (miolo): seu filho decora resposta — a tecnologia já faz isso melhor
 PROVA: uma criança seguindo regra fixa sem espaço pra criar, ao lado de outra explorando e construindo algo próprio
 ENGAJAMENTO: pare de esperar a escola mudar e comece a agir agora
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club agora
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI agora
 
 ## IMAGENS
 IMAGEM 1 — "Você já parou pra pensar"
@@ -44,7 +44,7 @@ A child confidently building and adjusting a small project on a table, focused a
 
 IMAGEM 7 — "É a trilha de IA do"
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: dentro do {inema.club}
+hook: dentro do {ARCKHÉ AI}
 A clean simple device screen showing a learning path interface on a home table, soft warm light, no on-screen text
 
 IMAGEM 8 — "Acessa agora e comece a"
@@ -53,4 +53,4 @@ hook: acessa {agora}
 A parent's hand reaching toward a tablet on a warm-lit kitchen table, family setting blurred softly in background, no on-screen text
 
 ## ESTRUTURA
-Problema e soluçêo: expõe o descompasso entre escola e mundo com IA, mostra a consequência de nêo agir, nomeia a soluçêo (trilha de IA do perfil no inema.club) e fecha com CTA único direto.
+Problema e soluçêo: expõe o descompasso entre escola e mundo com IA, mostra a consequência de nêo agir, nomeia a soluçêo (trilha de IA do perfil no ARCKHÉ AI) e fecha com CTA único direto.

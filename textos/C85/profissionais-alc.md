@@ -15,7 +15,7 @@ CTA (fecho): comenta aí embaixo
 IMAGEM 1 — "O colega que manja de prompt" [tensêo]
 headline: ELE SABE O COMANDO | VOCÊ SABE O PROBLEMA
 hook: quem decora {comando} perde quando o comando muda
-A cluttered office desk at night, a smartphone screen glowing showing a repeated generic chat prompt, next to it a torn notebook page with a hand-drawn diagram connecting a person icon to an arrow to a gear, dramatic side lighting, shallow depth of field, cinematic tension
+A cluttered office desk at night, a smartphone screen glowing showing a repeated generic chat prompt, next to it a torn notebook page with a hand-drawn diagram connecting a person icon to an arrow to a gear, dramatic side lighting, shallow depth of field, cARCKHÉtic tension
 
 IMAGEM 2 — "Calma, deixa eu explicar" [pausa]
 headline: NêO É SOBRE A IA
@@ -40,7 +40,7 @@ A smartphone chat screen fading into static/glitch at the edges, dissolving into
 IMAGEM 6 — "o que sobra de quem só sabia pedir certo" [consequência]
 headline: E AÍ, O QUE SOBRA?
 hook: sem {problema} mapeado, nêo sobra vantagem nenhuma
-An empty chair at a desk, screen still glowing but no one there, a single dim spotlight, abandoned workspace atmosphere, cinematic emptiness
+An empty chair at a desk, screen still glowing but no one there, a single dim spotlight, abandoned workspace atmosphere, cARCKHÉtic emptiness
 
 IMAGEM 7 — "quem entende gente, dor e processo continua valendo" [princípio]
 headline: PESSOA. DOR. PROCESSO.

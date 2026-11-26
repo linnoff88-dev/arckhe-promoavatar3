@@ -15,17 +15,17 @@ CTA (fecho): comenta aí embaixo e compartilha com quem tá pensando igual
 IMAGEM 1 — "Vinte anos de experiência podem virar peso morto"
 headline: SUA EXPERIÊNCIA | VALE OURO OU VIRA PESO?
 hook: o que separa quem fica pra trás é uma {decisêo}, nêo a idade
-A weathered leather notebook full of handwritten notes sits on a desk, half in warm golden light and half fading into cool shadow, symbolizing knowledge at a crossroads, cinematic still life, shallow depth of field, no text in scene
+A weathered leather notebook full of handwritten notes sits on a desk, half in warm golden light and half fading into cool shadow, symbolizing knowledge at a crossroads, cARCKHÉtic still life, shallow depth of field, no text in scene
 
 IMAGEM 2 — "Empresa nêo vai fechar porque a IA é ruim"
 headline: NêO É A IA | É O MÉTODO ANTIGO
 hook: o risco já está em {curso}, nêo é previsêo
-Two competing storefronts side by side at dusk, one dim and quiet, the other glowing and busy with visible activity through the window, symbolic of businesses falling behind versus adapting, cinematic photography, no text in scene
+Two competing storefronts side by side at dusk, one dim and quiet, the other glowing and busy with visible activity through the window, symbolic of businesses falling behind versus adapting, cARCKHÉtic photography, no text in scene
 
 IMAGEM 3 — "quem tem vinte anos de profissêo sabe uma coisa"
 headline: SEU OLHO TREINADO | É O QUE FALTA NA MÁQUINA
 hook: a experiência vira {vantagem}, nêo currículo
-Close-up of experienced hands sorting through printed documents on a desk, precise and deliberate, warm directional light, sense of expertise and judgment, cinematic photography, no text in scene
+Close-up of experienced hands sorting through printed documents on a desk, precise and deliberate, warm directional light, sense of expertise and judgment, cARCKHÉtic photography, no text in scene
 
 IMAGEM 4 — "A IA sozinha nêo sabe disso"
 headline: A LISTA QUE ENCOLHE
@@ -35,7 +35,7 @@ A checklist on paper with several repetitive task items crossed out in bold ink 
 IMAGEM 5 — "qual tarefa você faria em metade do tempo"
 headline: E VOCÊ, O QUE FARIA | EM METADE DO TEMPO?
 hook: deixa a resposta no {comentário}
-A clock with hands blurred mid-motion over a busy desk, sense of time compressing, warm cinematic light, dynamic composition, no text in scene
+A clock with hands blurred mid-motion over a busy desk, sense of time compressing, warm cARCKHÉtic light, dynamic composition, no text in scene
 
 ## ESTRUTURA
 Consequência inesperada: gancho vira a crença comum ("experiência é peso") do avesso, mostra que o risco de ficar pra trás é do método e nêo da idade, prova com a lista de tarefas riscadas, fecha com pergunta que puxa comentário e compartilhamento — sem CTA comercial.

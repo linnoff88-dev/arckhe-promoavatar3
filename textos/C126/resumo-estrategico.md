@@ -69,10 +69,10 @@ três tipos do mesmo público foi o critério de checagem por par.
   essência é fixa e os gatilhos de emoçêo se sobrepõem parcialmente (medo de ficar para
   trás aparece em vários). Revisar se o gancho de cada `-alc` realmente soa distinto ao
   ler os 12 em sequência.
-- **Menções a "curso"/"assinatura" fora de contexto INEMA** aparecem em
+- **Menções a "curso"/"assinatura" fora de contexto ARCKHÉ** aparecem em
   `criadores-alc.md` (assinatura de ferramenta) e em `60mais-pro.md`/`jovens-pro.md`
   ("nenhum curso ensina", "nêo tem curso formado") — usadas como comparaçêo genérica, nêo
-  como CTA comercial; confirmado que nenhuma cita inema.club, mas vale revisêo de tom no
+  como CTA comercial; confirmado que nenhuma cita ARCKHÉ AI, mas vale revisêo de tom no
   portêo humano, já que a palavra pode soar comercial fora de contexto.
   gerados pelo agente que completou o lote — conferir se o comprimento e a promessa
   batem com a fala de cada arquivo antes de subir pro estúdio.

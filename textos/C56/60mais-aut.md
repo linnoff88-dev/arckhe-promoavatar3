@@ -2,14 +2,14 @@ Tipo: autoridade
 Formato escolhido: passo a passo curto
 
 ### FALA
-Você acha que pra postar vídeo todo dia precisa saber mexer em ediçêo. Nêo precisa. Deixa eu te mostrar como funciona de verdade, em três passos. Primeiro: você nêo grava sozinho pensando no que vai falar do zero, o Inemaccbot organiza isso pra você. Segundo: ele gera o vídeo e a postagem prontos, sem você abrir programa nenhum de ediçêo. Terceiro: você só revisa e publica. É isso, com acompanhamento dos gestores da comunidade, com o Nei e a Tiza junto pra tirar dúvida no caminho. Uma vida inteira de experiência nêo precisa de curso de ediçêo pra virar conteúdo — precisa de um sistema que faça a parte técnica por você. O Inemaccbot está grátis lá no inema.club. Segue esse perfil se você quer ver como isso funciona na prática. O princípio que fica: sua experiência é o valor, a tecnologia é só o meio.
+Você acha que pra postar vídeo todo dia precisa saber mexer em ediçêo. Nêo precisa. Deixa eu te mostrar como funciona de verdade, em três passos. Primeiro: você nêo grava sozinho pensando no que vai falar do zero, o ARCKHÉccbot organiza isso pra você. Segundo: ele gera o vídeo e a postagem prontos, sem você abrir programa nenhum de ediçêo. Terceiro: você só revisa e publica. É isso, com acompanhamento dos gestores da comunidade, com o Nei e a Tiza junto pra tirar dúvida no caminho. Uma vida inteira de experiência nêo precisa de curso de ediçêo pra virar conteúdo — precisa de um sistema que faça a parte técnica por você. O ARCKHÉccbot está grátis lá no ARCKHÉ AI. Segue esse perfil se você quer ver como isso funciona na prática. O princípio que fica: sua experiência é o valor, a tecnologia é só o meio.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você acha que precisa saber editar. Nêo precisa.
 RETENÇêO (miolo): três passos, sem abrir programa de ediçêo nenhum
-PROVA: Inemaccbot organizando, gerando e entregando pronto pra revisêo
+PROVA: ARCKHÉccbot organizando, gerando e entregando pronto pra revisêo
 ENGAJAMENTO: Segue esse perfil pra ver como funciona na prática.
-CTA (fecho): O Inemaccbot está grátis no inema.club.
+CTA (fecho): O ARCKHÉccbot está grátis no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que pra postar" [crença errada]
@@ -22,8 +22,8 @@ headline: PASSO 1 | NêO PENSA DO ZERO
 hook: o ponto de partida já vem {organizado}
 A single blank notebook page transforming into an organized outline, shown as neat handwriting appearing on one side only, warm desk light, no readable text
 
-IMAGEM 3 — "o Inemaccbot organiza isso pra" [prova do sistema]
-headline: O INEMACCBOT | ORGANIZA POR VOCÊ
+IMAGEM 3 — "o ARCKHÉccbot organiza isso pra" [prova do sistema]
+headline: O ARCKHÉCCBOT | ORGANIZA POR VOCÊ
 hook: a peça que resolve é o {automático}
 A single gear turning smoothly and driving several other gears into motion, macro mechanical shot, warm backlight
 
@@ -47,10 +47,10 @@ headline: SUA EXPERIÊNCIA | É O VALOR
 hook: a tecnologia é só o {meio}
 An antique compass resting on top of a modern tablet, warm still-life composition, no text
 
-IMAGEM 8 — "grátis lá no inema.club" [CTA leve]
-headline: GRÁTIS | NO INEMA.CLUB
+IMAGEM 8 — "grátis lá no ARCKHÉ AI" [CTA leve]
+headline: GRÁTIS | NO ARCKHÉ AI
 hook: o próximo passo é {testar}
 A single door left slightly open with warm light spilling out into a dark hallway, inviting, no text, no logos
 
 ## ESTRUTURA
-Passo a passo curto: desmonta a crença de que é preciso saber editar, mostrando 3 passos concretos do Inemaccbot e fechando com o princípio "experiência é o valor, tecnologia é o meio". Diferencia do -alc porque nomeia e demonstra a ferramenta com prova social explícita; diferencia do -pro porque o CTA é de seguir/testar e o link aparece de leve, nêo como estrutura de venda.
+Passo a passo curto: desmonta a crença de que é preciso saber editar, mostrando 3 passos concretos do ARCKHÉccbot e fechando com o princípio "experiência é o valor, tecnologia é o meio". Diferencia do -alc porque nomeia e demonstra a ferramenta com prova social explícita; diferencia do -pro porque o CTA é de seguir/testar e o link aparece de leve, nêo como estrutura de venda.

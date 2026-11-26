@@ -52,7 +52,7 @@ A single sheet of paper with a printed script slowly dissolving into ash at one 
 IMAGEM 6 — "Comenta aqui: 1 se você" [engajamento]
 headline: 1: DECORA PROMPT | 2: EXPLICA O PROBLEMA
 hook: qual dos dois {números} é você
-Two identical empty chairs facing a single glowing screen from opposite sides of a dark room, symmetrical composition, one chair slightly closer to the light than the other, cinematic contrast, no people seated
+Two identical empty chairs facing a single glowing screen from opposite sides of a dark room, symmetrical composition, one chair slightly closer to the light than the other, cARCKHÉtic contrast, no people seated
 
 ### ESTRUTURA
 Erro comum (decorar prompt) -> retençêo (a IA ficou boa demais pra precisar disso) -> prova (a auditoria de ablaçêo cortando regras) -> engajamento (escolha binária 1/2) -> fecho pede o comentário, sem resolver qual caminho é certo. Pro jovem com medo de ficar pra trás, expor o erro cedo (decorar fórmula) e virar a mesa rápido segura atençêo sem prometer emprego.

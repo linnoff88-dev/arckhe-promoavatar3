@@ -15,7 +15,7 @@ CTA: "Marca alguém que precisa ver isso."
 IMAGEM 1 — "Vou te mostrar por que"
 headline: POR QUE NUNCA | FUNCIONA IGUAL
 hook: o {prompt perfeito} depende de quem pergunta
-A single blank email draft glowing on a laptop screen in a dim home office, cursor blinking alone, cinematic close shot.
+A single blank email draft glowing on a laptop screen in a dim home office, cursor blinking alone, cARCKHÉtic close shot.
 
 IMAGEM 2 — "Pega um pedido simples: 'me"
 headline: EXEMPLO SIMPLES | UM EMAIL DE PRAZO
@@ -55,7 +55,7 @@ A checkmark drawn by hand at the top of the draft, completing it, warm golden li
 IMAGEM 9 — "Guarda esse princípio: o prompt"
 headline: O PROMPT | EXISTE DENTRO DE UM SISTEMA
 hook: o {princípio} que muda como você pede
-Wide shot of the finished personalized email glowing clearly on the laptop screen, surrounded softly by the small symbolic objects from before, warm cinematic light.
+Wide shot of the finished personalized email glowing clearly on the laptop screen, surrounded softly by the small symbolic objects from before, warm cARCKHÉtic light.
 
 ### ESTRUTURA
 Ensino numerado com exemplo universal (email pedindo prazo) demonstra autoridade sem declará-la e é imediatamente aplicável por qualquer pessoa, reforçando que o problema nunca foi falta de inteligência, e sim falta do sistema. A retençêo vem de completar as cinco peças no mesmo exemplo concreto. A marcaçêo com motivo funciona bem aqui porque a pessoa comum quer compartilhar a explicaçêo que "finalmente fez sentido" com alguém que vive a mesma frustraçêo.

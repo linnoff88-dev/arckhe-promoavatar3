@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: situaçêo e transformaçêo
 
 ### FALA
-Você entrega um trabalho bom, consistente, e mesmo assim sente que estacionou — os mesmos projetos, o mesmo ritmo, o reconhecimento que nêo vem na proporçêo do esforço. Isso nêo é falta de competência, é falta de diferenciaçêo: hoje quem se destaca nêo é só quem trabalha bem, é quem produz mais rápido e mostra isso com clareza. E é exatamente aí que a inteligência artificial entra — nêo pra substituir sua experiência, mas pra multiplicar o que você já sabe fazer. No INEMA Club você entra na trilha de IA do seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, e aprende a aplicar isso direto na sua rotina profissional. Sua experiência já é a base. Falta só o multiplicador certo. Acessa a trilha de IA do seu perfil no inema.club.
+Você entrega um trabalho bom, consistente, e mesmo assim sente que estacionou — os mesmos projetos, o mesmo ritmo, o reconhecimento que nêo vem na proporçêo do esforço. Isso nêo é falta de competência, é falta de diferenciaçêo: hoje quem se destaca nêo é só quem trabalha bem, é quem produz mais rápido e mostra isso com clareza. E é exatamente aí que a inteligência artificial entra — nêo pra substituir sua experiência, mas pra multiplicar o que você já sabe fazer. No ARCKHÉ Club você entra na trilha de IA do seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, e aprende a aplicar isso direto na sua rotina profissional. Sua experiência já é a base. Falta só o multiplicador certo. Acessa a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você entrega bem e mesmo assim sente que estacionou"
 RETENÇêO: a diferença entre trabalhar bem e se destacar
 PROVA: acompanhamento do Nei e da Tiza, gestores da comunidade
 ENGAJAMENTO: sua experiência já é a base, falta o multiplicador
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você entrega um trabalho bom" [ATENÇêO]
@@ -37,7 +37,7 @@ headline: NêO SUBSTITUI | MULTIPLICA
 hook: sua experiência ganha um {multiplicador}
 A single seed resting beside a fully grown plant sharing the same root pattern visible through transparent soil, continuity and growth in one frame, macro shot
 
-IMAGEM 6 — "No INEMA Club você entra na trilha" [PROVA]
+IMAGEM 6 — "No ARCKHÉ Club você entra na trilha" [PROVA]
 headline: TRILHA DE IA | DO SEU PERFIL
 hook: um caminho feito pro seu {momento}
 A single clear footpath forming naturally through tall grass, custom-worn by repeated steps, leading toward a well-lit clearing, warm golden hour light
@@ -50,12 +50,12 @@ Two steady hands offering a compass to a third hand reaching forward, warm colla
 IMAGEM 8 — "Sua experiência já é a base" [ENGAJAMENTO]
 headline: SUA EXPERIÊNCIA | JÁ É A BASE
 hook: falta só o {multiplicador} certo
-Solid stone foundation blocks perfectly laid, with soft glowing light rising from between the cracks as if energy is about to build upward, cinematic and hopeful
+Solid stone foundation blocks perfectly laid, with soft glowing light rising from between the cracks as if energy is about to build upward, cARCKHÉtic and hopeful
 
 IMAGEM 9 — "Acessa a trilha de IA do seu perfil" [CTA]
-headline: ACESSA A TRILHA | NO INEMA.CLUB
+headline: ACESSA A TRILHA | NO ARCKHÉ AI
 hook: o próximo passo é {simples}
-A single door standing open with warm light spilling out onto a dark floor, inviting and clear, minimal composition, cinematic warmth
+A single door standing open with warm light spilling out onto a dark floor, inviting and clear, minimal composition, cARCKHÉtic warmth
 
 ## ESTRUTURA
-Fórmula: situaçêo e transformaçêo — nomeia a dor de quem entrega bem mas nêo se destaca, reposiciona como falta de diferenciaçêo (nêo de competência), introduz a IA como multiplicador da experiência e fecha com CTA único para a trilha do inema.club.
+Fórmula: situaçêo e transformaçêo — nomeia a dor de quem entrega bem mas nêo se destaca, reposiciona como falta de diferenciaçêo (nêo de competência), introduz a IA como multiplicador da experiência e fecha com CTA único para a trilha do ARCKHÉ AI.

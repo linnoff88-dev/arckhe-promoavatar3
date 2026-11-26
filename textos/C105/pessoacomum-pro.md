@@ -28,7 +28,7 @@ CTA (fecho): comenta "vou checar" agora, antes de fechar o vídeo
 IMAGEM 1 — "Você usa IA todo dia com medo" [medo]
 headline: MEDO DE FICAR | PRA TRÁS
 hook: o medo que te faz {usar} sem pensar
-A person gripping a phone tightly with white knuckles, face partly in shadow, tense posture in a dim room, the phone screen the only bright source, cinematic anxious lighting, no text on screen
+A person gripping a phone tightly with white knuckles, face partly in shadow, tense posture in a dim room, the phone screen the only bright source, cARCKHÉtic anxious lighting, no text on screen
 
 IMAGEM 2 — "vai repetir um número errado" [consequência]
 headline: O NÚMERO ERRADO | VAI SAIR DA SUA BOCA

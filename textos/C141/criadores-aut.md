@@ -30,7 +30,7 @@ A house of cards on a table, one card being pulled, tension frozen mid-collapse,
 IMAGEM 3 — "Quando o algoritmo muda" [consequência]
 headline: A QUEDA | de tudo de uma vez
 hook: quem só tinha {aquilo} despenca junto
-A graph line made of light dropping sharply in a dark room, cold blue glow, cinematic tension
+A graph line made of light dropping sharply in a dark room, cold blue glow, cARCKHÉtic tension
 
 IMAGEM 4 — "A consequência de diversificar" [soluçêo]
 headline: MAIS DE UMA | fonte

@@ -34,7 +34,7 @@ A stack of unpaid bills next to a phone showing no missed calls, harsh table lig
 IMAGEM 3 — "recolocaçêo profissional — prova concreta" [prova concreta]
 headline: O QUE PROVA | TODO DIA
 hook: {o padrêo} nêo espera ninguém
-An open front door with daylight pouring into a dark hallway, a single step already taken forward, cinematic realism
+An open front door with daylight pouring into a dark hallway, a single step already taken forward, cARCKHÉtic realism
 
 IMAGEM 4 — "recolocaçêo profissional — virada" [virada]
 headline: O QUE VIRA | DE LADO

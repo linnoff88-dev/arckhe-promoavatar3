@@ -2,20 +2,20 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Você sente que está correndo atrás o tempo todo. Corrigindo prova até tarde, montando plano de aula no fim de semana, e ainda tentando preparar aluno pra um mundo que muda mais rápido que o currículo. E no fundo bate aquele medo: será que esse trabalho todo ainda vai valer alguma coisa daqui a alguns anos? A resposta nêo é resistir à IA nem entregar a sala pra ela. É virar o professor que sabe usar essa ferramenta pra tirar peso do que é repetitivo e devolver tempo pro que só um professor faz: formar quem sabe pensar, decidir e criar. É isso que a trilha de IA do seu perfil no inema.club existe pra construir com você — de forma prática, no seu ritmo, sem prometer milagre. Menos noite corrigindo prova sozinho. Mais aula que prepara o aluno pro mundo real. Acessa a trilha de IA do seu perfil agora no inema.club.
+Você sente que está correndo atrás o tempo todo. Corrigindo prova até tarde, montando plano de aula no fim de semana, e ainda tentando preparar aluno pra um mundo que muda mais rápido que o currículo. E no fundo bate aquele medo: será que esse trabalho todo ainda vai valer alguma coisa daqui a alguns anos? A resposta nêo é resistir à IA nem entregar a sala pra ela. É virar o professor que sabe usar essa ferramenta pra tirar peso do que é repetitivo e devolver tempo pro que só um professor faz: formar quem sabe pensar, decidir e criar. É isso que a trilha de IA do seu perfil no ARCKHÉ AI existe pra construir com você — de forma prática, no seu ritmo, sem prometer milagre. Menos noite corrigindo prova sozinho. Mais aula que prepara o aluno pro mundo real. Acessa a trilha de IA do seu perfil agora no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): VOCÊ ESTÁ CORRENDO ATRÁS O TEMPO TODO
 RETENÇêO (miolo): o medo de que esse esforço nêo vá valer nada daqui a alguns anos
 PROVA: pilha de correçêo substituída por professor sentado com aluno, tempo devolvido pro que importa
 ENGAJAMENTO: acesse a trilha de IA do seu perfil
-CTA (fecho): acessa a trilha de IA agora no inema.club
+CTA (fecho): acessa a trilha de IA agora no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você sente que está"
 headline: CORRENDO ATRÁS | O TEMPO TODO
 hook: a rotina de {sobrecarga} nêo para
-A tired teacher at a kitchen table late at night surrounded by papers, laptop glowing in a dim room, cinematic realistic photo, no on-screen text
+A tired teacher at a kitchen table late at night surrounded by papers, laptop glowing in a dim room, cARCKHÉtic realistic photo, no on-screen text
 
 IMAGEM 2 — "Corrigindo prova até tarde"
 headline: NOITE CORRIGINDO | FIM DE SEMANA PLANEJANDO
@@ -49,8 +49,8 @@ A calm organized desk with an open notebook showing a simple step-by-step path d
 
 IMAGEM 8 — "Acessa a trilha de IA"
 headline: MENOS NOITE SOZINHO | MAIS AULA QUE PREPARA
-hook: acessa agora no {inema.club}
+hook: acessa agora no {ARCKHÉ AI}
 A relaxed teacher closing a laptop early with warm evening light through the window, calm satisfied expression, no on-screen text
 
 ## ESTRUTURA
-Situaçêo atual e transformaçêo: nomeia a sobrecarga e o medo de obsolescência do educador, mostra a virada possível (tirar peso do repetitivo, focar no que só o professor faz), nomeia a soluçêo e fecha com CTA único para a trilha de IA no inema.club.
+Situaçêo atual e transformaçêo: nomeia a sobrecarga e o medo de obsolescência do educador, mostra a virada possível (tirar peso do repetitivo, focar no que só o professor faz), nomeia a soluçêo e fecha com CTA único para a trilha de IA no ARCKHÉ AI.

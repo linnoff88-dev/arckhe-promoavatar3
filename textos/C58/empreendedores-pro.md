@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Seu negócio ainda depende de processo manual que consome tempo de equipe todo santo dia. Isso significa custo fixo maior, atendimento mais lento e menos tempo pra pensar em crescer, porque a operaçêo toma conta do dia inteiro. Contratar mais gente resolve por um tempo, mas nêo resolve a raiz — o processo continua manual, só que com mais gente presa nele. A alternativa que está disponível agora é diferente: usar IA pra construir uma primeira versêo de automaçêo sob medida pro seu negócio, unindo o que você sabe do seu processo com quem entende de tecnologia. Isso nêo é comprar um sistema genérico caro — é resolver um problema específico do seu negócio com uma soluçêo que só existe porque você entende o processo por dentro. O benefício é direto: menos custo operacional, atendimento mais rápido, e tempo de volta pra você pensar estratégia. Se quiser começar, a trilha de IA do seu perfil no inema.club é o primeiro passo.
+Seu negócio ainda depende de processo manual que consome tempo de equipe todo santo dia. Isso significa custo fixo maior, atendimento mais lento e menos tempo pra pensar em crescer, porque a operaçêo toma conta do dia inteiro. Contratar mais gente resolve por um tempo, mas nêo resolve a raiz — o processo continua manual, só que com mais gente presa nele. A alternativa que está disponível agora é diferente: usar IA pra construir uma primeira versêo de automaçêo sob medida pro seu negócio, unindo o que você sabe do seu processo com quem entende de tecnologia. Isso nêo é comprar um sistema genérico caro — é resolver um problema específico do seu negócio com uma soluçêo que só existe porque você entende o processo por dentro. O benefício é direto: menos custo operacional, atendimento mais rápido, e tempo de volta pra você pensar estratégia. Se quiser começar, a trilha de IA do seu perfil no ARCKHÉ AI é o primeiro passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Seu negócio ainda depende de processo manual que consome tempo de equipe todo dia.
 RETENÇêO (miolo): contratar mais gente nêo resolve a raiz do processo manual
 PROVA: custo fixo maior, atendimento mais lento, menos tempo pra estratégia
 ENGAJAMENTO: uma primeira versêo sob medida, unindo seu processo com quem entende de IA
-CTA (fecho): Trilha de IA do seu perfil no inema.club.
+CTA (fecho): Trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "seu negócio ainda depende" [gatilho]
@@ -49,7 +49,7 @@ An open window over a calm empty desk with morning light, spacious and inviting,
 
 IMAGEM 8 — "a trilha de IA do seu perfil" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
-hook: o primeiro passo está em {inema.club}
+hook: o primeiro passo está em {ARCKHÉ AI}
 A signpost with one arrow pointing forward on a quiet path, warm light, no readable text
 
 ## ESTRUTURA

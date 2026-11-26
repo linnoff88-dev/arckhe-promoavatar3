@@ -53,4 +53,4 @@ hook: o próximo passo é {seu}
 A single bookmark placed inside an open notebook page, ready to return to, minimal and warm composition
 
 ## ESTRUTURA
-Mito comum ("preciso programar") desmontado logo na abertura, depois demonstraçêo concreta com dois exemplos de perfis 60+ (contador, professora) provando o elemento demonstrável, fechando num princípio repetível ("a IA multiplica, nêo troca") e CTA de salvar — nunca venda direta. Diferente do -alc (que fica só na pergunta e no convite a comentar, sem ensinar método) e do -pro (que nomeia soluçêo comercial e fecha na trilha do inema.club).
+Mito comum ("preciso programar") desmontado logo na abertura, depois demonstraçêo concreta com dois exemplos de perfis 60+ (contador, professora) provando o elemento demonstrável, fechando num princípio repetível ("a IA multiplica, nêo troca") e CTA de salvar — nunca venda direta. Diferente do -alc (que fica só na pergunta e no convite a comentar, sem ensinar método) e do -pro (que nomeia soluçêo comercial e fecha na trilha do ARCKHÉ AI).

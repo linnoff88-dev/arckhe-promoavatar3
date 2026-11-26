@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Você corrige a mesma redaçêo errada de vinte jeitos diferentes todo mês, prepara aula até tarde, e ainda ouve que "o aluno vai usar IA pra colar mesmo". A consequência é ficar correndo atrás do problema, em vez de na frente dele — enquanto outros professores já usam a mesma tecnologia pra criar atividade que o aluno nêo resolve colando, e cortam pela metade o tempo de correçêo repetitiva. Isso nêo é falta de didática sua — é que ninguém te ensinou a usar IA olhando pra dentro da sua própria disciplina, só ferramentas soltas sem método. Por isso o INEMA Club junta as duas pontas: você entra com o que só quem já dá aula sabe, um especialista te acompanha pra transformar isso em prática de sala de aula, com o Nei e a Tiza junto — e juntos vocês montam o jeito de ensinar com IA, em vez de competir com ela. O resultado é menos tempo perdido corrigindo o óbvio, e mais tempo ensinando o que realmente importa. Seu conhecimento de professor vale mais quando é multiplicado pela IA — e a trilha de IA do seu perfil no inema.club é onde essa multiplicaçêo começa.
+Você corrige a mesma redaçêo errada de vinte jeitos diferentes todo mês, prepara aula até tarde, e ainda ouve que "o aluno vai usar IA pra colar mesmo". A consequência é ficar correndo atrás do problema, em vez de na frente dele — enquanto outros professores já usam a mesma tecnologia pra criar atividade que o aluno nêo resolve colando, e cortam pela metade o tempo de correçêo repetitiva. Isso nêo é falta de didática sua — é que ninguém te ensinou a usar IA olhando pra dentro da sua própria disciplina, só ferramentas soltas sem método. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o que só quem já dá aula sabe, um especialista te acompanha pra transformar isso em prática de sala de aula, com o Nei e a Tiza junto — e juntos vocês montam o jeito de ensinar com IA, em vez de competir com ela. O resultado é menos tempo perdido corrigindo o óbvio, e mais tempo ensinando o que realmente importa. Seu conhecimento de professor vale mais quando é multiplicado pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você corrige a mesma redaçêo errada de vinte jeitos diferentes todo mês.
 RETENÇêO (miolo): enquanto isso, outros professores já criam atividade que o aluno nêo resolve colando
 PROVA: ninguém te ensinou a usar IA olhando pra dentro da sua própria disciplina
 ENGAJAMENTO: menos tempo perdido corrigindo o óbvio, mais tempo ensinando o que importa
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você corrige a mesma redaçêo" [gatilho]
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE DIDÁTICA SUA
 hook: era {faltar método}, nêo faltar talento
 A closed classroom door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 5 — "o INEMA Club junta as duas pontas" [soluçêo nomeada - prova]
+IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada - prova]
 headline: SUA EXPERIÊNCIA | + QUEM TRANSFORMA ISSO EM PRÁTICA
 hook: a combinaçêo que {destrava} a sala de aula
 A worn teacher's notebook and a modern tablet placed side by side on a desk, complementary contrast, warm light
@@ -54,8 +54,8 @@ An open window with warm daylight pouring over a calm, spacious teacher's desk, 
 
 IMAGEM 9 — "a trilha de IA do seu perfil" [CTA]
 headline: SEU CONHECIMENTO VALE MAIS | MULTIPLICADO PELA IA
-hook: a trilha do seu perfil em {inema.club}
+hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet path near a school building, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor específica de professor (correçêo repetitiva, aula até tarde) → consequência (ficar atrás do problema) → soluçêo nomeada (INEMA Club junta experiência + especialista, com prova social) → benefício (menos correçêo, mais ensino) → CTA comercial fixo pra trilha do inema.club. Diferente do -alc, que nêo nomeia soluçêo nem cita a comunidade e fecha em pergunta de comentário, e do -aut, que ensina um método replicável sem vender nada — este é o único dos três com estrutura comercial completa e CTA de açêo única.
+Dor específica de professor (correçêo repetitiva, aula até tarde) → consequência (ficar atrás do problema) → soluçêo nomeada (ARCKHÉ Club junta experiência + especialista, com prova social) → benefício (menos correçêo, mais ensino) → CTA comercial fixo pra trilha do ARCKHÉ AI. Diferente do -alc, que nêo nomeia soluçêo nem cita a comunidade e fecha em pergunta de comentário, e do -aut, que ensina um método replicável sem vender nada — este é o único dos três com estrutura comercial completa e CTA de açêo única.

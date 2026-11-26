@@ -15,7 +15,7 @@ CTA (fecho): Comenta aqui embaixo.
 IMAGEM 1 — "Quem some do feed nêo é" [gatilho: experiência x visibilidade]
 headline: SUMIU DO FEED | NêO FOI POR FALTA DE TALENTO
 hook: o que aconteceu com {a constância}?
-A single spotlight illuminates an empty stage chair with a nameplate still on it, dust settling in the light beam, the rest of the space in darkness, cinematic and slightly unsettling, no text visible
+A single spotlight illuminates an empty stage chair with a nameplate still on it, dust settling in the light beam, the rest of the space in darkness, cARCKHÉtic and slightly unsettling, no text visible
 
 IMAGEM 2 — "quem posta pior. É quem" [virada]
 headline: NêO É QUEM POSTA PIOR | É QUEM PAROU DE POSTAR

@@ -35,7 +35,7 @@ A dim desk lamp lighting a pile of lesson planning notebooks late at night, no t
 IMAGEM 2 — "horas de correçêo vira minutos com IA" [PROVA]
 headline: DE HORAS | PRA MINUTOS COM IA
 hook: o tempo que sobrava zero agora vira um {recurso} disponível.
-Split image: a stack of graded exams fading into a single glowing laptop, cinematic transition, no text.
+Split image: a stack of graded exams fading into a single glowing laptop, cARCKHÉtic transition, no text.
 
 IMAGEM 3 — "robô de demonstraçêo em sala" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NA DEMONSTRAÇêO

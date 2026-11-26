@@ -22,22 +22,22 @@ CTA: comenta agora
 IMAGEM 1 — "Quem só copia prompt pronto da" [pertencimento]
 headline: COPIAR PROMPT | NêO É ESTRATÉGIA
 hook: sem {regra} própria, qualquer negócio usa o mesmo texto
-A generic printed flyer duplicated dozens of times in an identical stack, cinematic flat light, no embedded text
+A generic printed flyer duplicated dozens of times in an identical stack, cARCKHÉtic flat light, no embedded text
 
 IMAGEM 2 — "nos próximos meses a diferença vai" [medo de ficar para trás]
 headline: A DIFERENÇA | VAI FICAR VISÍVEL
 hook: {regra} escrita separa quem escala de quem brinca
-Two storefronts side by side, one with a long visible queue, the other empty, cinematic street light, no embedded text
+Two storefronts side by side, one with a long visible queue, the other empty, cARCKHÉtic street light, no embedded text
 
 IMAGEM 3 — "nêo é sobre gastar mais em" [alívio negado]
 headline: NêO É GASTAR MAIS | É ESCREVER A REGRA
 hook: {regra} do seu negócio custa tempo, nêo dinheiro
-A single handwritten business rulebook page next to an unopened invoice, cinematic desk light, no embedded text
+A single handwritten business rulebook page next to an unopened invoice, cARCKHÉtic desk light, no embedded text
 
 IMAGEM 4 — "comenta eu cultivo se você já" [compromisso público]
 headline: EU CULTIVO | OU EU COPIO?
 hook: escrever a {regra} é o que muda o placar
-Two small potted plants at different stages of growth on the same windowsill, cinematic warm light, no embedded text
+Two small potted plants at different stages of growth on the same windowsill, cARCKHÉtic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por pertencimento/medo de ficar para trás via previsêo de mercado sem

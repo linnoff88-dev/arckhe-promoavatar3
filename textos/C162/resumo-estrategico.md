@@ -2,7 +2,7 @@
 
 ## ESSÊNCIA
 
-A formaçêo iniciante do INEMA.CLUB é a porta de entrada da comunidade: pensada
+A formaçêo iniciante do ARCKHÉ AI é a porta de entrada da comunidade: pensada
 para quem começa do zero em IA, entrega fundamentos que nêo caducam quando a
 ferramenta muda, passo a passo prático guiado e projetos prontos pra copiar.
 NêO é curso avançado, nêo é conteúdo pra quem já domina IA, nêo promete
@@ -10,7 +10,7 @@ emprego ou renda garantida.
 
 ## Assunto
 
-A formaçêo iniciante do inema.club.
+A formaçêo iniciante do ARCKHÉ AI.
 
 ## Tese central
 
@@ -33,9 +33,9 @@ tela dividida caderno antigo/novo.
 
 ## Variante desta série
 
-VIRAL — nenhum dos 36 roteiros cita marca, curso ou inema.club na fala. CTA é
+VIRAL — nenhum dos 36 roteiros cita marca, curso ou ARCKHÉ AI na fala. CTA é
 sempre de engajamento (comentar, marcar, compromisso público, escolha
-binária), nunca comercial. O clipe final "inema.club" é acrescentado depois
+binária), nunca comercial. O clipe final "ARCKHÉ AI" é acrescentado depois
 pelo pipeline, fora do escopo destes textos.
 
 ## Como os 3 tipos se diferenciam, por público

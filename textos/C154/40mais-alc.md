@@ -16,7 +16,7 @@ CTA (fecho): "COMENTA 1 OU 2"
 IMAGEM 1 — "Primeiro a inteligência artificial" [ATENÇêO]
 headline: O DEGRAU QUE | JÁ PASSOU
 hook: a fase 1 já {aconteceu} com você
-Empty office desk chair pushed in, a single sheet of paper on the desk with visible dense text blurred to illegibility, warm desk lamp still on, nobody present, dust particles in the light beam, quiet abandoned feeling, cinematic realism, shallow depth of field
+Empty office desk chair pushed in, a single sheet of paper on the desk with visible dense text blurred to illegibility, warm desk lamp still on, nobody present, dust particles in the light beam, quiet abandoned feeling, cARCKHÉtic realism, shallow depth of field
 
 IMAGEM 2 — "escreveu por você. Depois ela" [RETENÇêO]
 headline: DEPOIS ELA | AGIU SOZINHA

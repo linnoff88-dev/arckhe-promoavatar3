@@ -23,7 +23,7 @@ CTA (fecho): salva pra testar — sem CTA comercial
 IMAGEM 1 — "troca de pergunta" [atençêo]
 headline: NêO É APRENDER | É PERGUNTAR
 hook: a pergunta certa muda {o resultado}
-A single lightbulb switching from dim to bright mid-frame, dark desk below, cinematic realism, no text
+A single lightbulb switching from dim to bright mid-frame, dark desk below, cARCKHÉtic realism, no text
 
 IMAGEM 2 — "passo um" [passo]
 headline: PASSO 1 | TROCA A PERGUNTA
@@ -43,7 +43,7 @@ A presentation slide deck thumbnail row on a monitor, timeline visible, shallow 
 IMAGEM 5 — "passo quatro, resultado" [passo]
 headline: PASSO 4 | A META DE RESULTADO
 hook: chegue {no resultado} com ajuda
-A target icon rendered in soft light on a dark office wall, single dart mid-air toward center, cinematic realism, no text
+A target icon rendered in soft light on a dark office wall, single dart mid-air toward center, cARCKHÉtic realism, no text
 
 IMAGEM 6 — "princípio" [prova]
 headline: AMPLIA | NêO SUBSTITUI
@@ -53,7 +53,7 @@ Two hands of the same size shaking, one slightly larger in scale to suggest grow
 IMAGEM 7 — "mesma pessoa mais rápida" [retençêo]
 headline: MESMA PESSOA | MAIS RÁPIDA
 hook: você continua {no comando}, só mais rápido
-A runner's silhouette mid-stride with a faint motion-blur trail, dark track, cinematic realism, no text
+A runner's silhouette mid-stride with a faint motion-blur trail, dark track, cARCKHÉtic realism, no text
 
 IMAGEM 8 — "engajamento salvar" [engajamento]
 headline: SALVA | E TESTA HOJE

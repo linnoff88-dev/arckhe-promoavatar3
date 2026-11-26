@@ -25,7 +25,7 @@ CTA (fecho): comenta: 1 ou 2?
 IMAGEM 1 — "Você testou a ferramenta nova" [gatilho ATENÇêO]
 headline: TESTOU DE NOVO | A FERRAMENTA DA SEMANA
 hook: você troca de {ferramenta} mais rápido do que ela troca de você
-A cluttered desk with dozens of browser tabs reflected in a dark monitor, sticky notes with crossed-out tool names layered over each other, a coffee cup with several rings showing it's been refilled many times. Cinematic, cool blue light, restless energy.
+A cluttered desk with dozens of browser tabs reflected in a dark monitor, sticky notes with crossed-out tool names layered over each other, a coffee cup with several rings showing it's been refilled many times. CARCKHÉtic, cool blue light, restless energy.
 
 IMAGEM 2 — "Comparou parâmetro, benchmark" [gatilho]
 headline: BENCHMARK NOVO | TODA SEMANA

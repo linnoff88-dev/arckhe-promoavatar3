@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: tentar sozinho vs. seguir método
 
 ### FALA
-Você já testou dezenas de prompt, já brincou com vários chatbots, e no fim do dia nêo tem nenhum sistema de pé. Isso cansa, e cansa mais ainda ver gente com metade do seu conhecimento já rodando agente próprio em produçêo. Sozinho, tentando por tentativa e erro, você demora meses pra entender o que é arquitetura de agente, o que é orquestraçêo, onde o pipeline quebra. Com um caminho estruturado, você aprende a montar isso direto — nêo testando ferramenta isolada, construindo sistema que resolve problema real de ponta a ponta. Tem trilha de agentic pra sair do básico, tem formaçêo de engenharia de contexto pra parar de brincar com prompt solto, tem enxame de agentes pra quem já quer coordenar mais de um. O resultado nêo é só saber usar IA. É ter portfólio técnico de verdade, ativo seu, que nêo depende de emprego nenhum. Vai na trilha de IA do seu perfil no inema.club e escolhe por onde começar a construir.
+Você já testou dezenas de prompt, já brincou com vários chatbots, e no fim do dia nêo tem nenhum sistema de pé. Isso cansa, e cansa mais ainda ver gente com metade do seu conhecimento já rodando agente próprio em produçêo. Sozinho, tentando por tentativa e erro, você demora meses pra entender o que é arquitetura de agente, o que é orquestraçêo, onde o pipeline quebra. Com um caminho estruturado, você aprende a montar isso direto — nêo testando ferramenta isolada, construindo sistema que resolve problema real de ponta a ponta. Tem trilha de agentic pra sair do básico, tem formaçêo de engenharia de contexto pra parar de brincar com prompt solto, tem enxame de agentes pra quem já quer coordenar mais de um. O resultado nêo é só saber usar IA. É ter portfólio técnico de verdade, ativo seu, que nêo depende de emprego nenhum. Vai na trilha de IA do seu perfil no ARCKHÉ AI e escolhe por onde começar a construir.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Testou dezenas de prompt e nêo tem sistema nenhum
 RETENÇêO (miolo): o que separa quem brinca de quem constrói
 PROVA: pipeline de agente ativo vs. histórico de prompts soltos
 ENGAJAMENTO: escolhe a trilha certa pro seu nível
-CTA (fecho): entra na trilha de IA do seu perfil no inema.club
+CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você já testou dezenas de"
@@ -20,7 +20,7 @@ Cluttered dark desk scene with dozens of faint overlapping chat windows scattere
 IMAGEM 2 — "Isso cansa, e cansa mais"
 headline: VER OUTROS | JÁ RODANDO EM PRODUÇêO
 hook: a distância que dói ver de {perto}
-Two contrasting glowing screens in dark space, one static and dim, one actively pulsing with live data flow, dramatic side-by-side tension, cinematic
+Two contrasting glowing screens in dark space, one static and dim, one actively pulsing with live data flow, dramatic side-by-side tension, cARCKHÉtic
 
 IMAGEM 3 — "Sozinho, tentando por tentativa e"
 headline: TENTATIVA E ERRO | LEVA MESES
@@ -45,7 +45,7 @@ Abstract glowing blocks of text organizing themselves into a structured architec
 IMAGEM 7 — "O resultado nêo é só"
 headline: NêO É SÓ SABER USAR | É TER ATIVO PRÓPRIO
 hook: o que continua seu mesmo se o {emprego} mudar
-Solid glowing geometric asset standing independently in dark space, self-sustained light source, symbolic of ownership and independence, cinematic
+Solid glowing geometric asset standing independently in dark space, self-sustained light source, symbolic of ownership and independence, cARCKHÉtic
 
 IMAGEM 8 — "Vai na trilha de IA"
 headline: ESCOLHE SUA TRILHA | E COMEÇA A CONSTRUIR
@@ -53,4 +53,4 @@ hook: o próximo passo é {sua escolha}
 Wide shot of multiple glowing paths branching from a single point in dark space toward a distant bright horizon, inviting and open composition, no text embedded
 
 ## ESTRUTURA
-Dor específica (testar sem construir) → consequência de ficar parado (meses tentando sozinho) → soluçêo nomeada (trilhas específicas do catálogo) → benefício (ativo técnico próprio) → CTA único para a trilha no inema.club.
+Dor específica (testar sem construir) → consequência de ficar parado (meses tentando sozinho) → soluçêo nomeada (trilhas específicas do catálogo) → benefício (ativo técnico próprio) → CTA único para a trilha no ARCKHÉ AI.

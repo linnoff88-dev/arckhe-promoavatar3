@@ -17,7 +17,7 @@ audience; here, it's **three** (reach, authority, promotional).
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://inematds.github.io/promoavatar3/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 Reference: `C#7`. `promoavatar` uses `A#`, and `promoclub` uses `P#`—the bot rejects
 references with the wrong prefix.
@@ -30,13 +30,13 @@ chat). Engineering decisions and the reasoning behind each one: `CLAUDE.md`.
 This split applies on both sides and avoids duplicated documentation that falls out of
 sync:
 
-| here (domain) | in [`inemaccbot`](https://github.com/inematds/inemaccbot) (engine) |
+| here (domain) | in [`ARCKHÉccbot`](https://github.com/linnoff88-dev/ARCKHÉccbot) (engine) |
 |---|---|
 | **who** the audience is (`alvos` in `flow.json`), each audience's trigger and closing | how a queue works, lease, resumption, gate |
 | **which channel** it goes to (`lives2`, `lives22`…) — by NAME, never the path | where that name lives on disk |
 | the text phase **prompt** (`prompts/`) | how a phase prompt is executed |
 | the reel **template** (`templates/`) and engine (`scripts/`) | how the `reel.montar` phase launches the engine |
-| `TEMPLATE-AVATAR` and the voice engine (`engine`, `voice_id`) | the `\| api`, `\| creditos`, and `\| estudio` routes and which wallet each draws from → [`docs/rotas-de-avatar.md`](https://github.com/inematds/inemaccbot/blob/master/docs/rotas-de-avatar.md) |
+| `TEMPLATE-AVATAR` and the voice engine (`engine`, `voice_id`) | the `\| api`, `\| creditos`, and `\| estudio` routes and which wallet each draws from → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/ARCKHÉccbot/blob/master/docs/rotas-de-avatar.md) |
 | the CTA (`cta/cta-9x16.mp4`) | installation, `.env`, systemd, chat commands |
 
 Short rule: **if it changes with the audience, it belongs here; if it changes with the machine, it belongs there.**
@@ -55,8 +55,8 @@ Short rule: **if it changes with the audience, it belongs here; if it changes wi
 | the CTA video | `cta/cta-9x16.mp4` (version-controlled since 2026-08-08) |
 
 **Nothing here has a machine-specific path.** What used to depend on (`localhost:8000` for
-inemaimg, the Groq key) became environment variables with the same defaults as before—
-`INEMAIMG_HOST`, `INEMAIMG_MODEL`, `GROQ_ENV_PATH`, documented in the bot's
+ARCKHÉimg, the Groq key) became environment variables with the same defaults as before—
+`ARCKHÉIMG_HOST`, `ARCKHÉIMG_MODEL`, `GROQ_ENV_PATH`, documented in the bot's
 `.env.example`. The regression check is for `git grep /home/ -- .` to return zero in
 version-controlled files.
 
@@ -67,7 +67,7 @@ anyone running it at home still uses the local GPU without configuring anything:
 
 | `IMG_PROVEDOR` | generator | cost | seed |
 |---|---|---|---|
-| `inemaimg` *(default)* | local GPU, `flux2-klein` | zero | **respected** |
+| `ARCKHÉimg` *(default)* | local GPU, `flux2-klein` | zero | **respected** |
 | `agnes` | Agnes AI API, `agnes-image-2.1-flash` | **US$ 0**, ~10 s/image | **not available** |
 | `kie`, `fal` | — | — | **not implemented**: the script refuses instead of pretending |
 
@@ -77,7 +77,7 @@ On the VPS: `IMG_PROVEDOR=agnes` and the key in `IMG_ENV_PATH` (a file with
 **Two things change when moving off the GPU, and neither can be fixed here:**
 
 1. **Determinism is lost.** Agnes does not accept a seed, so the same `--seed-key`
-   generates a different image each time it renders. Only inemaimg fulfills “same reel,
+   generates a different image each time it renders. Only ARCKHÉimg fulfills “same reel,
    same image”—including over a tunnel (`ssh -R 8000:localhost:8000 <vps>`), which is the
    option to consider if reproducibility matters more than independence.
 2. **The requested size becomes a suggestion.** Measured: we requested 1088x736 and got
@@ -86,7 +86,7 @@ On the VPS: `IMG_PROVEDOR=agnes` and the key in `IMG_ENV_PATH` (a file with
    because it compares dimensions to decide whether to reuse it.
 
 Provider details, including what was measured for each:
-[`inemaimg/docs/prompt-por-provedor.md`](https://github.com/inematds/inemaimg/blob/main/docs/prompt-por-provedor.md).
+[`ARCKHÉimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/ARCKHÉimg/blob/main/docs/prompt-por-provedor.md).
 
 ## The three types, and why they are not three variations
 
@@ -152,7 +152,7 @@ something else, and come from outside:
 
 The `baixar` phase prefers `video_url_caption` (the MP4 with **burned-in** captions) when
 HeyGen returns it filled in, and falls back to the clean `video_url` when it does not
-(`escolherUrl`, `inemaccbot/src/fila/tarefas/heygen.ts`). If it was recorded with captions
+(`escolherUrl`, `ARCKHÉccbot/src/fila/tarefas/heygen.ts`). If it was recorded with captions
 in the studio, the reel includes them; if it was recorded without them, it does not—the bot
 does not choose.
 
@@ -177,7 +177,7 @@ Of the four phases, **only the text phase uses an LLM**. The other three are fun
 
 Measured in promoavatar before the port: the cost per video dropped from **US$ 3,09 to
 US$ 0,18** when the avatar and reel stopped being handled by an agent. The breakdown is
-in `inemaccbot/docs/custo-por-fase-a19-a29.md`.
+in `ARCKHÉccbot/docs/custo-por-fase-a19-a29.md`.
 
 ## The reel engine lives here
 

@@ -22,7 +22,7 @@ CTA (fecho): salva agora
 IMAGEM 1 — "Todo mundo acha que IA" [ATENÇêO]
 headline: JOVEM LEVA | VANTAGEM?
 hook: o mito que ninguém {questiona}
-A cracked mirror reflecting two blurred silhouettes of different ages standing in front of a glowing screen, symbolic tension, no embedded text, moody cinematic lighting.
+A cracked mirror reflecting two blurred silhouettes of different ages standing in front of a glowing screen, symbolic tension, no embedded text, moody cARCKHÉtic lighting.
 
 IMAGEM 2 — "IA nêo dá experiência pra" [RETENÇêO]
 headline: A FERRAMENTA | NêO ENSINA
@@ -42,7 +42,7 @@ A weathered hand writing detailed notes in a notebook next to an open laptop wit
 IMAGEM 5 — "O princípio é esse: quanto mais" [PROVA]
 headline: MAIS CONTEXTO | MELHOR COMANDO
 hook: experiência de vida vira {comando melhor}
-A layered visual of transparent overlapping documents and timelines converging into a single sharp glowing point, abstract representation of accumulated knowledge, cinematic depth of field.
+A layered visual of transparent overlapping documents and timelines converging into a single sharp glowing point, abstract representation of accumulated knowledge, cARCKHÉtic depth of field.
 
 IMAGEM 6 — "Salva esse vídeo pra lembrar" [ENGAJAMENTO]
 headline: SALVA | ESSE VÍDEO

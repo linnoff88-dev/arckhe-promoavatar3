@@ -20,7 +20,7 @@ A single small gear trying to turn a massive factory machine alone, straining, v
 IMAGEM 2 — "sistema escala. Deixa eu te"
 headline: QUATRO PEÇAS | SEPARAM QUEM CRESCE
 hook: {processo próprio} é a vantagem real
-Four distinct control levers on an old film production panel, each one labeled by shape and position, cinematic studio light.
+Four distinct control levers on an old film production panel, each one labeled by shape and position, cARCKHÉtic studio light.
 
 IMAGEM 3 — "mostrar as quatro peças que"
 headline: 1. CONTEXTO | DO SEU NICHO

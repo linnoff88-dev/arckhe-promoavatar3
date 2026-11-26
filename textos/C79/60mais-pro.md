@@ -25,12 +25,12 @@ An empty wooden chair positioned near a window with soft afternoon light, quiet 
 IMAGEM 2 — "Se você evitar qualquer tela nova" [RETENÇêO]
 headline: EVITAR A TELA | TIRA VOCÊ DA DECISêO
 hook: quem nêo decide sobre a ferramenta é {decidido} por ela
-A smartphone screen glowing on a dark table, slightly out of reach, a hand pulling back instead of touching it, tense low-key lighting, cinematic close-up, no readable text on the screen
+A smartphone screen glowing on a dark table, slightly out of reach, a hand pulling back instead of touching it, tense low-key lighting, cARCKHÉtic close-up, no readable text on the screen
 
 IMAGEM 3 — "Daqui a pouco você nêo decide" [PROVA]
 headline: ESTÁBULO VAZIO | OU GARAGEM CHEIA
 hook: a mesma rua, décadas depois, mostra quem ficou {parado}
-Split-frame image: left side an abandoned empty horse stable with cobwebs, right side a full modern garage with several cars under bright light, stark visual contrast, cinematic documentary style, no text in either frame
+Split-frame image: left side an abandoned empty horse stable with cobwebs, right side a full modern garage with several cars under bright light, stark visual contrast, cARCKHÉtic documentary style, no text in either frame
 
 IMAGEM 4 — "O primeiro passo nêo é dominar" [ENGAJAMENTO]
 headline: QUAL APP VOCÊ VAI | ABRIR ESTA SEMANA?

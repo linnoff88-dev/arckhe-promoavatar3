@@ -27,7 +27,7 @@ CTA (fecho): comenta 1 ou 2
 IMAGEM 1 — "Você corrige quarenta redações" [gatilho ATENÇêO]
 headline: QUARENTA REDAÇÕES | TRÊS MINUTOS DE IA
 hook: o {aluno} terminou antes de você abrir a primeira
-A teacher's desk at night lit only by a desk lamp, a tall stack of handwritten essay papers half-graded with a red pen resting on top, a smartphone glowing beside the stack showing a finished document — the contrast between the slow paper stack and the fast glowing screen. Cinematic, warm lamp light against cool phone glow, tired atmosphere.
+A teacher's desk at night lit only by a desk lamp, a tall stack of handwritten essay papers half-graded with a red pen resting on top, a smartphone glowing beside the stack showing a finished document — the contrast between the slow paper stack and the fast glowing screen. CARCKHÉtic, warm lamp light against cool phone glow, tired atmosphere.
 
 IMAGEM 2 — "Isso nêo te assusta. O que" [gatilho]
 headline: NêO É A IA | É A VELOCIDADE

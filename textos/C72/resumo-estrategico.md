@@ -57,7 +57,7 @@ cena concreta do próprio público (ex.: `familia` usa a liçêo de casa,
 Cada trio (`-alc` / `-aut` / `-pro`) usa gancho, estrutura e fecho distintos
 entre si dentro do próprio público — confirmado arquivo a arquivo pelos
 agentes que os escreveram. Nenhum dos 36 arquivos menciona marca, curso ou
-"inema.club" na fala (a variante viral nêo usa CTA comercial em nenhum dos
+"ARCKHÉ AI" na fala (a variante viral nêo usa CTA comercial em nenhum dos
 três tipos, incluindo o `-pro`).
 
 ## Riscos de repetiçêo entre públicos (para revisêo humana)

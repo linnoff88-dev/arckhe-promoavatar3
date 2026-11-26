@@ -3,14 +3,14 @@ Formato escolhido: dor específica → consequência → soluçêo nomeada → b
 Ganchos descartados: 1) "Seu filho está treinando pra um mundo que já foi." — tom fatalista e já fecha o sentido sozinha, sem lacuna. 2) "A escola prepara seu filho pro emprego que vai sumir." — entrega a consequência inteira de uma vez, nêo precisa da frase seguinte. 3) "O medo nêo é a IA. É o despreparo." — contraste já fechado em si, autossuficiente. 4) "Você já parou pra pensar no que seu filho vai fazer daqui alguns anos, quando tudo mudar?" — longa demais, quebra o limite de 9 palavras.
 
 ### FALA
-Existe um jeito de blindar o futuro dele. A escola ensina pro mundo de ontem, e você nêo sabe como orientar seu filho pro que vem. Se nada muda, ele cresce sabendo responder prova, mas sem saber criar nada com as próprias mêos — e o mercado só valoriza quem constrói. A saída é prática de verdade: montar um projeto real com IA, do zero até funcionar, do lado de quem já passou por isso. Em cinco dias ele sai com a primeira versêo funcionando de um projeto real. Comece pela trilha de IA do seu perfil no inema.club. Quem cria o próprio projeto nunca mais depende só de decorar resposta.
+Existe um jeito de blindar o futuro dele. A escola ensina pro mundo de ontem, e você nêo sabe como orientar seu filho pro que vem. Se nada muda, ele cresce sabendo responder prova, mas sem saber criar nada com as próprias mêos — e o mercado só valoriza quem constrói. A saída é prática de verdade: montar um projeto real com IA, do zero até funcionar, do lado de quem já passou por isso. Em cinco dias ele sai com a primeira versêo funcionando de um projeto real. Comece pela trilha de IA do seu perfil no ARCKHÉ AI. Quem cria o próprio projeto nunca mais depende só de decorar resposta.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0-2s): TEM UM JEITO | DE BLINDAR O FUTURO DELE
 RETENÇêO (miolo): a escola ensina pro ontem, e agora?
 PROVA: tela de um projeto real sendo construído, do rascunho ao funcionando
 ENGAJAMENTO: marca aqui o pai ou mêe que também vive esse medo
-CTA (fecho): comece pela trilha de IA do seu perfil no inema.club
+CTA (fecho): comece pela trilha de IA do seu perfil no ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Existe um jeito de blindar o futuro" [ATENÇêO]
@@ -44,4 +44,4 @@ hook: o que ele leva depois da {prova}
 A birdcage left open with the door swung wide and no bird inside, next to a window showing open sky, sense of release and independence, warm golden hour light, no text embedded
 
 ### ESTRUTURA
-Dor específica (escola ensina pro ontem, medo de nêo saber orientar) → consequência concreta (sabe responder mas nêo cria, mercado valoriza quem constrói) → soluçêo nomeada (projeto real com IA, do zero até funcionar, guiado) → benefício (primeira versêo funcionando em 5 dias) → CTA único pro inema.club, fechando com princípio repetível.
+Dor específica (escola ensina pro ontem, medo de nêo saber orientar) → consequência concreta (sabe responder mas nêo cria, mercado valoriza quem constrói) → soluçêo nomeada (projeto real com IA, do zero até funcionar, guiado) → benefício (primeira versêo funcionando em 5 dias) → CTA único pro ARCKHÉ AI, fechando com princípio repetível.

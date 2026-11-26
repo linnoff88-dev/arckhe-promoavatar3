@@ -23,7 +23,7 @@ CTA (fecho): "RESPONDE 1 OU 2 AGORA"
 IMAGEM 1 — "Quanto mais você manda" [ATENÇêO/gancho]
 headline: QUANTO MAIS VOCÊ | MANDA, PIOR FICA
 hook: modelo mais capaz nêo precisa de mais {instruçêo}. precisa de mais {intençêo}.
-Extreme close-up of a young person's hand gripping an old wired remote control covered in dozens of unlabeled small buttons, the cable stretched taut and disappearing into darkness off-frame, visible tension in the wire, shallow depth of field, low-key cinematic lighting, photographic realism, no text or symbols anywhere in frame.
+Extreme close-up of a young person's hand gripping an old wired remote control covered in dozens of unlabeled small buttons, the cable stretched taut and disappearing into darkness off-frame, visible tension in the wire, shallow depth of field, low-key cARCKHÉtic lighting, photographic realism, no text or symbols anywhere in frame.
 
 IMAGEM 2 — "Parece errado, mas é" [contradiçêo]
 headline: PARECE ERRADO | MAS É VERDADE
@@ -38,7 +38,7 @@ A thick spiral-bound instruction manual left open on a desk, pages dense with ti
 IMAGEM 4 — "Só que os modelos ficaram" [virada]
 headline: O MODELO JÁ | PASSOU DE VOCÊ
 hook: continuar mandando demais nêo ajuda. {atrapalha}.
-A small handheld leash retractor with the cord fully extended and vibrating under strain, while the far end trails off into an open doorway flooded with bright light, suggesting something large just out of frame, cinematic contrast, no text.
+A small handheld leash retractor with the cord fully extended and vibrating under strain, while the far end trails off into an open doorway flooded with bright light, suggesting something large just out of frame, cARCKHÉtic contrast, no text.
 
 IMAGEM 5 — "Isso é uma vantagem sua" [vantagem/pertencimento]
 headline: SEU MAIOR TRUNFO | É NêO TER VÍCIO

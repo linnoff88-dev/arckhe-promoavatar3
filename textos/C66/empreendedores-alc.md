@@ -20,7 +20,7 @@ Close-up shot of a hand crossing out a long dense list of handwritten numbered i
 IMAGEM 2 — "passo 1, passo 2, passo 3" [RETENÇêO]
 headline: PASSO A PASSO | PRA QUEM JÁ SABE
 hook: instruçêo demais é {desconfiança} disfarçada
-Overhead flat lay of a torn numbered checklist paper ripped into pieces scattered on a dark table, single spotlight, high contrast shadows, cinematic, photorealistic
+Overhead flat lay of a torn numbered checklist paper ripped into pieces scattered on a dark table, single spotlight, high contrast shadows, cARCKHÉtic, photorealistic
 
 IMAGEM 3 — "tirei metade das instruções" [RETENÇêO]
 headline: CORTEI PELA METADE | E MELHOROU
@@ -30,7 +30,7 @@ Split composition photo: left side a cluttered messy desk with papers everywhere
 IMAGEM 4 — "só deixei o problema" [PROVA]
 headline: PROBLEMA + PADRêO | + PROVA NO FIM
 hook: o que sobra quando se tira o {ruído}
-Minimalist photo of a single index card on a dark table with a simple checkmark drawn on it, soft focused light beam from above, empty space around it, cinematic, photorealistic
+Minimalist photo of a single index card on a dark table with a simple checkmark drawn on it, soft focused light beam from above, empty space around it, cARCKHÉtic, photorealistic
 
 IMAGEM 5 — "você paga agência ou freela" [PROVA]
 headline: PAGA DUAS VEZES | PELO MESMO EXCESSO

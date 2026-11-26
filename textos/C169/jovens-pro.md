@@ -20,7 +20,7 @@ A young person staring at a career fair board full of job titles, uncertain expr
 IMAGEM 2 — "essa incerteza trava muita gente"
 headline: A INCERTEZA | TRAVA A DECISêO
 hook: {travar} esperando certeza total é decisêo por omissêo
-A person standing at a fork in a path, both directions foggy, symbolic hesitation, cinematic soft light.
+A person standing at a fork in a path, both directions foggy, symbolic hesitation, cARCKHÉtic soft light.
 
 IMAGEM 3 — "ficar esperando clareza total nêo resolve"
 headline: ESPERAR CLAREZA | NêO RESOLVE

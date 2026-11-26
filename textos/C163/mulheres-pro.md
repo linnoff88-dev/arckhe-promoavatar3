@@ -40,7 +40,7 @@ Two identical home desks shown side by side in one wide frame, same clock time v
 IMAGEM 4 — "2027 é o horizonte apontado" [PROVA/consequência]
 headline: 2027 | O PADRêO PODE MUDAR
 hook: o calendário da parede aponta pra um {ano} que já bate na porta
-A wall calendar page turned forward to reveal 2027 printed at the top, slightly out of focus in the background a laptop glows alone on a desk, foreground in sharp focus on the calendar date, cool evening light, cinematic depth
+A wall calendar page turned forward to reveal 2027 printed at the top, slightly out of focus in the background a laptop glows alone on a desk, foreground in sharp focus on the calendar date, cool evening light, cARCKHÉtic depth
 
 IMAGEM 5 — "primeiro passo, hoje mesmo" [açêo concreta]
 headline: HOJE | UMA TAREFA QUE SE REPETE

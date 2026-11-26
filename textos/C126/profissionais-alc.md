@@ -38,7 +38,7 @@ A cluttered office desk with paperwork stacked high, documentary style, no text.
 IMAGEM 3 — "ele, minutos" [PROVA]
 headline: AGORA É | ELE, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de quem usa a ferramenta certa.
-A younger colleague working calmly at a minimalist desk with one glowing screen, cinematic contrast, no text.
+A younger colleague working calmly at a minimalist desk with one glowing screen, cARCKHÉtic contrast, no text.
 
 IMAGEM 4 — "robô ganhando corpo" [RETENÇêO]
 headline: E O PRÓXIMO | PASSO JÁ COMEÇOU

@@ -41,7 +41,7 @@ contrária / pergunta incômoda / previsêo / mito x realidade, sem CTA
 comercial; `-aut` explica uma das duas cadeias como mecânica e fecha num
 princípio (ex.: "todo acesso de agente é uma política, nêo uma permissêo
 default"); `-pro` é problema→consequência→soluçêo nomeada→benefício→CTA único
-para "a trilha de IA do seu perfil no inema.club".
+para "a trilha de IA do seu perfil no ARCKHÉ AI".
 
 - **40mais**: dor de ficar pra trás tecnicamente apesar da experiência. `-alc`
   opiniêo contrária (moda nêo é fundamento); `-aut` modelo mental de acesso;
@@ -80,7 +80,7 @@ para "a trilha de IA do seu perfil no inema.club".
 
 ## Riscos de repetiçêo
 Os 12 `-pro` convergem para o mesmo CTA genérico ("a trilha de IA do seu
-perfil no inema.club") por design — é o CTA seguro do catálogo, já que
+perfil no ARCKHÉ AI") por design — é o CTA seguro do catálogo, já que
 nenhum curso específico do catálogo cobre exatamente "brain agent
 empresarial". Isso é esperado, mas se algum público tiver um curso mais
 específico no catálogo (ex. Claude Code / Agentes para `tecnicos` ou

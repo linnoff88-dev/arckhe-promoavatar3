@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Você já perdeu a conta de quanto paga por mês em ferramenta de conteúdo — uma pra legenda, outra pra corte, outra pra ideia de pauta. E o pior: quando uma delas muda o preço ou sai do ar, sua produçêo inteira trava. Isso acontece porque você terceirizou pedaços do seu trabalho pra apps separados, em vez de montar sua própria fábrica de conteúdo com IA, do jeito que só quem entende o processo de perto sabe montar. Por isso o INEMA Club existe: você entra com o conteúdo que já sabe criar, um especialista te acompanha pra transformar isso numa operaçêo sua, com o Nei e a Tiza junto. O resultado é parar de alugar ferramenta cara e passar a ser dono do seu próprio processo, produzindo mais com menos gente e menos custo. Sua criaçêo vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no inema.club é onde essa fábrica começa a ser montada.
+Você já perdeu a conta de quanto paga por mês em ferramenta de conteúdo — uma pra legenda, outra pra corte, outra pra ideia de pauta. E o pior: quando uma delas muda o preço ou sai do ar, sua produçêo inteira trava. Isso acontece porque você terceirizou pedaços do seu trabalho pra apps separados, em vez de montar sua própria fábrica de conteúdo com IA, do jeito que só quem entende o processo de perto sabe montar. Por isso o ARCKHÉ Club existe: você entra com o conteúdo que já sabe criar, um especialista te acompanha pra transformar isso numa operaçêo sua, com o Nei e a Tiza junto. O resultado é parar de alugar ferramenta cara e passar a ser dono do seu próprio processo, produzindo mais com menos gente e menos custo. Sua criaçêo vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa fábrica começa a ser montada.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você perdeu a conta de quanto paga em ferramenta de conteúdo todo mês.
 RETENÇêO (miolo): quando uma ferramenta muda o preço, sua produçêo inteira trava
 PROVA: parar de alugar ferramenta cara e virar dono da sua própria operaçêo
 ENGAJAMENTO: produzindo mais com menos gente e menos custo
-CTA (fecho): A trilha de IA do seu perfil no inema.club.
+CTA (fecho): A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "perdeu a conta de quanto paga" [gatilho]
@@ -32,7 +32,7 @@ headline: SUA PRÓPRIA | FÁBRICA DE CONTEÚDO
 hook: o processo que passa a ser {seu}
 A small organized workshop bench with tools arranged neatly in one owned space, warm assembled light, orderly composition
 
-IMAGEM 5 — "o INEMA Club existe pra isso" [soluçêo institucional]
+IMAGEM 5 — "o ARCKHÉ Club existe pra isso" [soluçêo institucional]
 headline: VOCÊ CRIA | UM ESPECIALISTA TRANSFORMA EM OPERAÇêO
 hook: a combinaçêo que {destrava} o processo
 Two different tools, a creative pen and a modern tablet, placed side by side on a workbench, complementary contrast, warm light
@@ -54,8 +54,8 @@ Split screen composition: left side an empty content team table with several emp
 
 IMAGEM 9 — "a trilha de IA do seu perfil" [CTA]
 headline: SUA CRIAÇêO VALE MAIS | MULTIPLICADA PELA IA
-hook: a trilha do seu perfil em {inema.club}
+hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada ("montar sua própria fábrica de conteúdo com IA") → benefício → CTA comercial fixo, com prova social explícita (Nei e Tiza). Usa o elemento demonstrável antes/depois (equipe vs pessoa só) como prova do benefício, nêo como abertura. Se diferencia do -alc (sem soluçêo nomeada, sem CTA comercial, fecho em comentário) e do -aut (que ensina o método sem vender) por nomear a soluçêo comercial e fechar com a trilha do inema.club.
+Dor → consequência → soluçêo nomeada ("montar sua própria fábrica de conteúdo com IA") → benefício → CTA comercial fixo, com prova social explícita (Nei e Tiza). Usa o elemento demonstrável antes/depois (equipe vs pessoa só) como prova do benefício, nêo como abertura. Se diferencia do -alc (sem soluçêo nomeada, sem CTA comercial, fecho em comentário) e do -aut (que ensina o método sem vender) por nomear a soluçêo comercial e fechar com a trilha do ARCKHÉ AI.

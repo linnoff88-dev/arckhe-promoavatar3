@@ -15,12 +15,12 @@ CTA (fecho): comenta e compartilha com quem também está recomeçando
 IMAGEM 1 — "Perder o emprego dói"
 headline: PERDER O EMPREGO | DÓI
 hook: mas pode ser {o início} que ninguém esperava
-A figure sitting alone on a bench outside an office building at dusk, box of belongings beside them, somber yet not defeated posture, cinematic realism, no text in scene
+A figure sitting alone on a bench outside an office building at dusk, box of belongings beside them, somber yet not defeated posture, cARCKHÉtic realism, no text in scene
 
 IMAGEM 2 — "tem gente descobrindo"
 headline: ALGUNS JÁ | DESCOBRIRAM
 hook: {a saída} virou o ponto de partida de outra coisa
-A single figure walking away from a closed office door toward an open bright horizon, symbolic transition, cinematic, no text in scene
+A single figure walking away from a closed office door toward an open bright horizon, symbolic transition, cARCKHÉtic, no text in scene
 
 IMAGEM 3 — "mandando currículo pro mesmo tipo"
 headline: MESMA VAGA | MESMO RESULTADO
@@ -35,7 +35,7 @@ A person examining an old toolbox full of well-used tools, sunlight highlighting
 IMAGEM 5 — "juntar com IA pra montar algo novo"
 headline: EXPERIÊNCIA + IA | ALGO NOVO
 hook: {o que você sabe} mais {tecnologia} abrem outra porta
-Two hands, one holding a worn notebook and the other a glowing tablet, coming together over a table, symbolic collaboration, cinematic, no text in scene
+Two hands, one holding a worn notebook and the other a glowing tablet, coming together over a table, symbolic collaboration, cARCKHÉtic, no text in scene
 
 IMAGEM 6 — "A idade ou o tempo fora"
 headline: IDADE E TEMPO FORA | IMPORTAM MENOS

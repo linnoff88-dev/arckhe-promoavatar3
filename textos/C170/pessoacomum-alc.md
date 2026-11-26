@@ -15,12 +15,12 @@ CTA: "Comenta se já aconteceu com você."
 IMAGEM 1 — "O erro que quase todo"
 headline: O ERRO QUE | QUASE TODO MUNDO COMETE
 hook: achar que existe o {prompt perfeito}
-A single glowing text box floating in complete darkness, isolated and small, cinematic wide shot, no other objects visible.
+A single glowing text box floating in complete darkness, isolated and small, cARCKHÉtic wide shot, no other objects visible.
 
 IMAGEM 2 — "mundo comete com IA é"
 headline: ACHAR QUE EXISTE | O PROMPT PERFEITO
 hook: a busca pela {frase mágica} nunca acaba
-A person's hand scrolling endlessly through a long glowing list of phrases on a phone screen in a dark room, motion blur, cinematic.
+A person's hand scrolling endlessly through a long glowing list of phrases on a phone screen in a dark room, motion blur, cARCKHÉtic.
 
 IMAGEM 3 — "Aquela frase mágica que os"
 headline: A FRASE MÁGICA | DOS VÍDEOS
@@ -35,12 +35,12 @@ Two identical typed notes side by side, one crisp and clear, the other smudged a
 IMAGEM 5 — "você acha que todo mundo"
 headline: TODO MUNDO | TIRA PROVEITO MENOS VOCÊ
 hook: a sensaçêo de ficar de fora do {avanço}
-A single person standing outside a brightly lit window looking in, silhouette against warm interior light, cinematic wide shot.
+A single person standing outside a brightly lit window looking in, silhouette against warm interior light, cARCKHÉtic wide shot.
 
 IMAGEM 6 — "Só que o prompt nunca"
 headline: O PROMPT NUNCA | FOI O SEGREDO
 hook: o {segredo} estava em outro lugar
-The golden key from before now shown small and unremarkable, while a larger glowing structure surrounds it, revealing it was never the main piece, cinematic reveal shot.
+The golden key from before now shown small and unremarkable, while a larger glowing structure surrounds it, revealing it was never the main piece, cARCKHÉtic reveal shot.
 
 IMAGEM 7 — "O segredo é o que"
 headline: O SEGREDO | É O QUE CERCA O PROMPT
@@ -50,12 +50,12 @@ Close-up of the small key now embedded inside a larger assembled mechanism with 
 IMAGEM 8 — "Sem isso, a frase mágica"
 headline: SEM ISSO | A FRASE NêO FUNCIONA
 hook: a {situaçêo} de cada um muda o resultado
-Two different rooms shown side by side through a doorway, one identical object placed in each looking completely different due to the surrounding space, cinematic split composition.
+Two different rooms shown side by side through a doorway, one identical object placed in each looking completely different due to the surrounding space, cARCKHÉtic split composition.
 
 IMAGEM 9 — "Você já tentou copiar um"
 headline: JÁ TENTOU COPIAR | E NêO FUNCIONOU?
 hook: a {frustraçêo} de tentar igual e falhar
-A person's silhouette sitting alone in front of a glowing laptop screen late at night, shoulders slightly slumped, warm lamp light, cinematic.
+A person's silhouette sitting alone in front of a glowing laptop screen late at night, shoulders slightly slumped, warm lamp light, cARCKHÉtic.
 
 ### ESTRUTURA
 Erro comum fala direto com a dor de sentir que todo mundo tira proveito da IA menos você, validando a frustraçêo antes de explicar a causa real. A retençêo vem de nomear a experiência exata (copiar frase e nêo funcionar) antes de revelar o motivo. A prova visual (mesmo prompt, contextos diferentes, resultados diferentes) é honesta e concreta. A pergunta final funciona como confronto amistoso, convidando ao comentário sem exigir nada além de reconhecer a própria experiência.

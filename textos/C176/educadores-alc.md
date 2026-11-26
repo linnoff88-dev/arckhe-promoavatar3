@@ -15,7 +15,7 @@ CTA: comenta e manda pra outro professor que vive isso
 IMAGEM 1 — "aluno resolve mais rápido" [vergonha]
 headline: O ALUNO TERMINOU | ANTES DA EXPLICAÇêO
 hook: a resposta chegou antes da {aula}
-A closed textbook on a school desk with a faint empty chair silhouette in soft afternoon light through classroom windows, dust particles floating, warm amber tones, cinematic realism, no text overlay
+A closed textbook on a school desk with a faint empty chair silhouette in soft afternoon light through classroom windows, dust particles floating, warm amber tones, cARCKHÉtic realism, no text overlay
 
 IMAGEM 2 — "você chama isso de crise"
 headline: NêO É CRISE | É FUNÇêO MUDANDO
@@ -25,7 +25,7 @@ A red apple sitting untouched on top of a stack of graded papers, dim desk lamp 
 IMAGEM 3 — "mito é saber a resposta antes"
 headline: SABER A RESPOSTA | JÁ NêO BASTA
 hook: o velho mito sobre {ensinar} caiu
-A vintage chalkboard eraser resting on a chalk tray with faded chalk dust, warm side light, cinematic still life, no visible text
+A vintage chalkboard eraser resting on a chalk tray with faded chalk dust, warm side light, cARCKHÉtic still life, no visible text
 
 IMAGEM 4 — "quem manda bem numa IA" [contexto]
 headline: NêO É PERGUNTAR | É DAR MISSêO
@@ -40,7 +40,7 @@ Two hands exchanging a folded note across a classroom desk, warm rim light, soft
 IMAGEM 6 — "mesma lógica de coordenar estagiário"
 headline: JÁ SABIA FAZER | ISSO COM GENTE
 hook: coordenar virou coordenar {agentes}
-An empty teacher's desk chair facing a row of empty student desks, warm light streaming through blinds, dust motes, cinematic composition
+An empty teacher's desk chair facing a row of empty student desks, warm light streaming through blinds, dust motes, cARCKHÉtic composition
 
 IMAGEM 7 — "organiza o pensamento da turma"
 headline: DE FISCAL DE COLA | A QUEM ORGANIZA

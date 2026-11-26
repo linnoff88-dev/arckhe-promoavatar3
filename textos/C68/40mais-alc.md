@@ -35,7 +35,7 @@ A row of empty, well-kept horse stables at the edge of a small town, harnesses s
 IMAGEM 3 — "Nêo foi porque o cavalo" [gatilho RETENÇêO]
 headline: NêO FOI O PIOR CAVALO | FOI O MAIS RÁPIDO CARRO
 hook: {qualidade} perdeu pra {velocidade}
-Split frame on one dirt road: left side a well-groomed horse standing still, right side a shiny early automobile passing it in motion blur — same road, same light, one frozen and one moving. Cinematic contrast, slightly unsettling.
+Split frame on one dirt road: left side a well-groomed horse standing still, right side a shiny early automobile passing it in motion blur — same road, same light, one frozen and one moving. CARCKHÉtic contrast, slightly unsettling.
 
 IMAGEM 4 — "Tem gente estudando como" [gatilho]
 headline: A IA CONVERSANDO COM A IA | FEZ ALGO NOVO

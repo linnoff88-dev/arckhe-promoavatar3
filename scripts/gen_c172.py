@@ -78,21 +78,21 @@ def make_alc(pub, d, idx):
     )
     segs = [
         (vencedor, emo, "SUA IA | NêO TEM CARGO", chave, "sem {k}, IA vira caos com resposta bonita",
-         "A job description paper left completely blank pinned to a corkboard, warm dim office light, cinematic photo, no embedded text"),
+         "A job description paper left completely blank pinned to a corkboard, warm dim office light, cARCKHÉtic photo, no embedded text"),
         (f"pensa em {nome}", "identificaçêo", "UMA CENA QUE VOCÊ CONHECE", chave, "a falta de {k} custa tempo real",
-         "A person surrounded by multiple glowing screens each doing something different, disconnected wires everywhere, cinematic wide shot"),
+         "A person surrounded by multiple glowing screens each doing something different, disconnected wires everywhere, cARCKHÉtic wide shot"),
         ("você contrata gente com processo", "vergonha de já ter percebido e nêo ter feito nada", "COM GENTE | VOCÊ TEM PROCESSO", chave, "com IA, a {k} some",
-         "A neat filing cabinet with labeled folders beside a messy pile of loose papers on the floor, cinematic side-by-side composition"),
+         "A neat filing cabinet with labeled folders beside a messy pile of loose papers on the floor, cARCKHÉtic side-by-side composition"),
         ("um bom funcionário tem limite claro", "medo de ficar para trás", "FUNÇêO | ENTRADA | SAÍDA | LIMITE", chave, "a {k} nasce do limite escrito",
-         "A single door with a clear warning line painted on the floor in front of it, soft dramatic light, cinematic photo, no embedded text"),
+         "A single door with a clear warning line painted on the floor in front of it, soft dramatic light, cARCKHÉtic photo, no embedded text"),
         ("documenta antes de dar a tarefa", "orgulho ferido", "DOCUMENTA | ANTES DE DELEGAR", chave, "a {k} vem antes da tarefa, nêo depois",
-         "A hand writing on a checklist before pressing a glowing start button on a console, warm light, cinematic close-up"),
+         "A hand writing on a checklist before pressing a glowing start button on a console, warm light, cARCKHÉtic close-up"),
         ("sua IA já roda sem cargo?", "injustiça (\"estêo decidindo por você\")", "JÁ RODA SEM CARGO?", chave, "descubra a {k} que falta hoje",
-         "A robotic arm operating on an assembly line with no supervisor figure in sight, dim industrial light, cinematic wide shot"),
+         "A robotic arm operating on an assembly line with no supervisor figure in sight, dim industrial light, cARCKHÉtic wide shot"),
         ("responde 1 ou 2", "pertencimento (\"os que entenderam já estêo fazendo\")", "RESPONDE 1 OU 2", chave, "diga sua {k} sem ficar em cima do muro",
-         "A hand hovering between two glowing numbered buttons, warm spotlight, cinematic composition, no embedded text"),
+         "A hand hovering between two glowing numbered buttons, warm spotlight, cARCKHÉtic composition, no embedded text"),
         ("IA sem cargo é bagunça rápida", "fecho repetível", "SEM CARGO | É BAGUNÇA RÁPIDA", chave, "a {k} é o que separa ferramenta de caos",
-         "A single steady gear working in sync with a chaotic pile of loose disconnected gears beside it, cinematic macro shot"),
+         "A single steady gear working in sync with a chaotic pile of loose disconnected gears beside it, cARCKHÉtic macro shot"),
     ]
     imgs = "\n".join(img_block(i, t, g, h, chave, hf, p) for i,(t,g,h,_,hf,p) in enumerate(segs, start=1))
     ganchos_txt = "\n".join(f'{i+1}. "{g}" [{"vencedor" if i==idx%5 else "descartado"}]' for i,g in enumerate(ganchos))
@@ -138,21 +138,21 @@ def make_aut(pub, d, idx):
     )
     segs = [
         (vencedor, "identificaçêo", "5 NÍVEIS | DE AUTONOMIA", chave, "quase ninguém usa essa {k}",
-         "Five glowing platforms rising in height side by side, only the tallest one lit fully, cinematic wide shot, no embedded text"),
+         "Five glowing platforms rising in height side by side, only the tallest one lit fully, cARCKHÉtic wide shot, no embedded text"),
         (f"{nome} nêo era a ferramenta", "vergonha de já ter percebido e nêo ter feito nada", "NêO ERA A FERRAMENTA", chave, "era falta de {k}",
-         "A tool lying broken on a table while an untouched instruction manual sits closed beside it, cinematic still life"),
+         "A tool lying broken on a table while an untouched instruction manual sits closed beside it, cARCKHÉtic still life"),
         ("nível zero consulta, um recomenda", "alívio negado (o conforto que engana)", "CONSULTA | RECOMENDA", chave, "a base da {k} é pequena e segura",
-         "A small glowing lightbulb sitting quietly on a desk beside a closed notebook, soft warm light, cinematic close-up"),
+         "A small glowing lightbulb sitting quietly on a desk beside a closed notebook, soft warm light, cARCKHÉtic close-up"),
         ("dois prepara e humano aprova, três executa", emo, "PREPARA + APROVA | EXECUTA", chave, "a {k} cresce degrau por degrau",
-         "A hand signing an approval stamp onto a glowing document before a mechanical arm proceeds, cinematic close-up"),
+         "A hand signing an approval stamp onto a glowing document before a mechanical arm proceeds, cARCKHÉtic close-up"),
         ("autonomia se conquista com desempenho", "medo de ficar para trás", "AUTONOMIA | SE CONQUISTA", chave, "sem {k} provada, sem nível maior",
-         "A single staircase where each step lights up only after weight is placed on the one before, cinematic wide shot, no embedded text"),
+         "A single staircase where each step lights up only after weight is placed on the one before, cARCKHÉtic wide shot, no embedded text"),
         ("normal, duvidoso, crítico", "orgulho ferido", "NORMAL | DUVIDOSO | CRÍTICO", chave, "cada exceçêo tem sua {k}",
-         "Three doors of different sizes, a small one for routine, a medium one guarded, a large reinforced one, cinematic composition"),
+         "Three doors of different sizes, a small one for routine, a medium one guarded, a large reinforced one, cARCKHÉtic composition"),
         ("salva pra usar na próxima IA", "pertencimento (\"os que entenderam já estêo fazendo\")", "SALVA PRA APLICAR", chave, "guarda a {k} pra próxima vez",
-         "A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cinematic close-up, no embedded text"),
+         "A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cARCKHÉtic close-up, no embedded text"),
         ("organizar por nível ganha controle", "fecho repetível", "POR NÍVEL | GANHA CONTROLE", chave, "a {k} bem dosada nêo vira problema",
-         "A calm control room with organized glowing dashboards versus a dark room with one overloaded flickering screen, cinematic wide shot"),
+         "A calm control room with organized glowing dashboards versus a dark room with one overloaded flickering screen, cARCKHÉtic wide shot"),
     ]
     imgs = "\n".join(img_block(i, t, g, h, chave, hf, p) for i,(t,g,h,_,hf,p) in enumerate(segs, start=1))
     ganchos_txt = "\n".join(f'{i+1}. "{g}" [{"vencedor" if i==idx%5 else "descartado"}]' for i,g in enumerate(ganchos))
@@ -197,21 +197,21 @@ def make_pro(pub, d, idx):
     )
     segs = [
         (vencedor, emo, "SEM DONO | TEM UM CUSTO", chave, "ninguém mostra essa {k} até estourar",
-         "An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cinematic photo, no embedded text"),
+         "An hourglass with sand turning into scattered gray dust instead of falling normally, dim warm light, cARCKHÉtic photo, no embedded text"),
         (f"{nome} vive isso agora", "identificaçêo", "UMA CENA REAL", chave, "a falta de {k} pesa todo dia",
-         "A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cinematic photo"),
+         "A single figure standing at a closed door with light seeping from underneath, warm-cold split lighting, cARCKHÉtic photo"),
         ("a IA segue sem ninguém responsável", "perda do que já é seu", "SEM RESPONSÁVEL | O RISCO CRESCE", chave, "toda semana sem {k} custa mais",
-         "Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cinematic wide shot"),
+         "Two parallel roads diverging further apart with each frame, one paved and lit, one cracked and dark, cARCKHÉtic wide shot"),
         ("nêo é montar dez agentes de uma vez", "alívio negado (o conforto que engana)", "NêO É MONTAR TUDO | É NêO ADIAR", chave, "o primeiro passo cabe numa {k}",
-         "A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cinematic composition"),
+         "A single small light switch being flipped in a dark room, gentle warm glow spreading slowly, cARCKHÉtic composition"),
         ("escolhe uma IA e escreve a funçêo dela", "medo de ficar para trás", "UMA FICHA | HOJE", chave, "começa pelo menor pedaço da {k}",
-         "A tiny seed being planted by hand in warm soil under soft golden light, cinematic macro shot, no embedded text"),
+         "A tiny seed being planted by hand in warm soil under soft golden light, cARCKHÉtic macro shot, no embedded text"),
         ("o que ela nêo pode fazer sozinha", "orgulho ferido", "O LIMITE | TAMBÉM VAI NA FICHA", chave, "sem limite escrito nêo existe {k}",
-         "A single lit window standing out among many dark ones on a building facade at night, cinematic wide shot"),
+         "A single lit window standing out among many dark ones on a building facade at night, cARCKHÉtic wide shot"),
         ("comenta qual IA vai documentar", "compromisso público", "COMENTA SUA ESCOLHA", chave, "diga em voz alta sua {k}",
-         "A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cinematic close-up"),
+         "A hand writing a short commitment note on paper under warm desk light, rest of room in soft shadow, cARCKHÉtic close-up"),
         ("quem dá cargo controla, quem solta torce", "fecho repetível", "CARGO CONTROLA | SOLTO SÓ TORCE", chave, "a {k} sólida nêo se perde",
-         "A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cinematic wide shot, no embedded text"),
+         "A small warm light growing steadily brighter along a dark path toward a distant glowing horizon, cARCKHÉtic wide shot, no embedded text"),
     ]
     imgs = "\n".join(img_block(i, t, g, h, chave, hf, p) for i,(t,g,h,_,hf,p) in enumerate(segs, start=1))
     ganchos_txt = "\n".join(f'{i+1}. "{g}" [{"vencedor" if i==idx%5 else "descartado"}]' for i,g in enumerate(ganchos))

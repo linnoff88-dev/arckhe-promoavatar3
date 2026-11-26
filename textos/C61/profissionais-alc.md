@@ -53,4 +53,4 @@ hook: deixa nos comentários {sua resposta}
 An open notebook with a blank checklist and a pen resting on top, inviting composition, soft daylight
 
 ## ESTRUTURA
-Gancho de comparaçêo social direta (colega entregando mais) seguido de reformulaçêo da tese (a pergunta certa nêo é sobre a IA, é sobre o problema que já domina) e fecho de convite a comentar — sem citar marca, curso ou comunidade em nenhum momento. Diferente do -aut, que ensina um método passo a passo com princípio repetível, e do -pro, que nomeia soluçêo comercial e fecha com CTA para a trilha do inema.club.
+Gancho de comparaçêo social direta (colega entregando mais) seguido de reformulaçêo da tese (a pergunta certa nêo é sobre a IA, é sobre o problema que já domina) e fecho de convite a comentar — sem citar marca, curso ou comunidade em nenhum momento. Diferente do -aut, que ensina um método passo a passo com princípio repetível, e do -pro, que nomeia soluçêo comercial e fecha com CTA para a trilha do ARCKHÉ AI.

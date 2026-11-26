@@ -22,7 +22,7 @@ CTA (fecho): escreve o compromisso agora, com data
 IMAGEM 1 — "Daqui a um ano você vai estar exatamente aqui"
 headline: DAQUI A 1 ANO | AQUI OU DIFERENTE
 hook: o {ano que vem} já está sendo decidido hoje
-A single kitchen chair shown twice in the same frame through a subtle double-exposure effect, empty and worn on one side, same chair with a laptop and papers neatly set up on the other, symbolizing stagnation vs change, no text visible, warm cinematic light.
+A single kitchen chair shown twice in the same frame through a subtle double-exposure effect, empty and worn on one side, same chair with a laptop and papers neatly set up on the other, symbolizing stagnation vs change, no text visible, warm cARCKHÉtic light.
 
 IMAGEM 2 — "Você segura a casa, segura o filho, segura o trabalho"
 headline: SEGURANDO TUDO | SOZINHA

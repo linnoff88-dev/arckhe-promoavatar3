@@ -25,7 +25,7 @@ CTA (fecho): salva esse vídeo e roda o teste na próxima ferramenta
 IMAGEM 1 — "Existe uma pergunta que separa" [gatilho ATENÇêO]
 headline: O QUE VOCÊ TEM | QUE NêO É A FERRAMENTA?
 hook: a pergunta que separa {sobreviver} de {desaparecer}
-A single lit window in a long dark building at night, every other window dark, the one lit window slightly ajar as if someone is still working inside. Cinematic night exterior, isolated warmth against darkness.
+A single lit window in a long dark building at night, every other window dark, the one lit window slightly ajar as if someone is still working inside. CARCKHÉtic night exterior, isolated warmth against darkness.
 
 IMAGEM 2 — "Ferramenta qualquer um aprende" [gatilho]
 headline: FERRAMENTA SE ALUGA | DISTRIBUIÇêO SE CONSTRÓI

@@ -27,32 +27,32 @@ CTA (fecho): quanto mais experiente você é, menos instruçêo e mais clareza v
 IMAGEM 1 — "Eu tratava a IA igual" [ATENÇêO/capa]
 headline: EU TRATAVA ELA | COMO ESTAGIÁRIA
 hook: quem já sabe do que fala nêo precisa de {manual de instruções}
-An older person's hands resting on a closed notebook on a wooden table, warm side light, a single folded sheet of paper beside it, calm domestic setting, shallow depth of field, cinematic photo, no text, no screens
+An older person's hands resting on a closed notebook on a wooden table, warm side light, a single folded sheet of paper beside it, calm domestic setting, shallow depth of field, cARCKHÉtic photo, no text, no screens
 
 IMAGEM 2 — "explicava tudo, passo a passo, três vezes"
 headline: PASSO A PASSO | TRÊS VEZES
 hook: repetir nêo é o mesmo que {confiar}
-Close-up of a hand writing numbered steps by hand on paper with a pen, slight motion blur on the pen tip, warm indoor light, no visible text legible, cinematic photo
+Close-up of a hand writing numbered steps by hand on paper with a pen, slight motion blur on the pen tip, warm indoor light, no visible text legible, cARCKHÉtic photo
 
 IMAGEM 3 — "por que eu instruo algo mais inteligente"
 headline: MAIS INTELIGENTE | DO QUE EU TRATO
 hook: a pergunta que muda tudo é sempre a mais {simples}
-A person sitting alone by a window at dusk, thoughtful posture, looking outward not at camera, soft golden light, contemplative mood, cinematic photo, no text
+A person sitting alone by a window at dusk, thoughtful posture, looking outward not at camera, soft golden light, contemplative mood, cARCKHÉtic photo, no text
 
 IMAGEM 4 — "testei o contrário, ficou melhor"
 headline: TESTEI O CONTRÁRIO | FICOU MELHOR
 hook: menos ordem, mais {resultado}
-A single clean open notebook page with empty lined space and one small checkmark drawn in the corner, minimalist, natural light, cinematic photo, no legible text
+A single clean open notebook page with empty lined space and one small checkmark drawn in the corner, minimalist, natural light, cARCKHÉtic photo, no legible text
 
 IMAGEM 5 — "quantas coisas eu ainda trato como estagiária"
 headline: QUANTAS COISAS | EU AINDA SUBESTIMO
 hook: experiência de vida nêo é {currículo}, é critério
-An older person looking at their own reflection in a window at dusk, city lights softly blurred outside, reflective mood, cinematic photo, no text
+An older person looking at their own reflection in a window at dusk, city lights softly blurred outside, reflective mood, cARCKHÉtic photo, no text
 
 IMAGEM 6 — "comenta 1 ou 2 aqui embaixo"
 headline: 1 OU 2? | RESPONDE AQUI
 hook: marca quem também trata a própria experiência como {estagiária}
-A wooden table with two small stones placed side by side, one slightly ahead of the other, top-down soft light, minimalist composition, no text, cinematic photo
+A wooden table with two small stones placed side by side, one slightly ahead of the other, top-down soft light, minimalist composition, no text, cARCKHÉtic photo
 
 ### ESTRUTURA
 Emoçêo do gancho: vergonha de já ter percebido e nêo ter feito nada

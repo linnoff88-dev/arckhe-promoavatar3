@@ -29,7 +29,7 @@ Close-up of two hands on a desk, one holding a single worn key, the other holdin
 IMAGEM 3 — "ele usa três IAs diferentes" [pertencimento]
 headline: TRÊS FERRAMENTAS | UM RESULTADO
 hook: cada modelo é bom numa {coisa só}
-Three separate open laptops on a long table each displaying a different colored abstract interface glow, arranged like a relay station, cinematic overhead angle, no text in scene
+Three separate open laptops on a long table each displaying a different colored abstract interface glow, arranged like a relay station, cARCKHÉtic overhead angle, no text in scene
 
 IMAGEM 4 — "Você usa uma só, pra tudo" [vergonha]
 headline: UMA FERRAMENTA | PRA TUDO

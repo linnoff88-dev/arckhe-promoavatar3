@@ -53,4 +53,4 @@ hook: a pergunta que fica é sobre {tempo}
 A single seed sprouting through soil in close-up, morning light, hopeful and simple, no text
 
 ## ESTRUTURA
-Opiniêo contrária: contesta a crença de que idade avançada é hora de recolher, e usa a virada pra abrir a dor sem citar produto. Diferencia dos outros dois do público 60mais porque o fecho é só de comentário, sem qualquer mençêo a Inemaccbot ou inema.club.
+Opiniêo contrária: contesta a crença de que idade avançada é hora de recolher, e usa a virada pra abrir a dor sem citar produto. Diferencia dos outros dois do público 60mais porque o fecho é só de comentário, sem qualquer mençêo a ARCKHÉccbot ou ARCKHÉ AI.

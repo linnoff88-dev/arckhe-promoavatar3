@@ -35,7 +35,7 @@ A creator holding up a phone with their own post on screen next to a mirror, the
 IMAGEM 5 — "Ferramenta boa executa rápido" [princípio final]
 headline: FERRAMENTA EXECUTA O QUE JÁ É SEU | NUNCA DECIDE O QUE VOCÊ É
 hook: quem manda é {quem decidiu antes de abrir o app}
-Wide shot of a creator confidently directing a glowing AI tool like a conductor directing an orchestra, tool lights following their hand gestures, cinematic golden light, no text
+Wide shot of a creator confidently directing a glowing AI tool like a conductor directing an orchestra, tool lights following their hand gestures, cARCKHÉtic golden light, no text
 
 ### ESTRUTURA
 Gancho de vergonha auto-dirigida (erro comum que o espectador provavelmente comete). Retençêo entrega método concreto em 3 passos demonstrados, nêo declarados. Engajamento é auto-classificaçêo via teste aplicado ao próprio conteúdo. Última frase é princípio repetível fora de qualquer contexto de IA específica.

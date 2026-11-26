@@ -2,14 +2,14 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Você carrega o trabalho e a casa ao mesmo tempo, e mesmo trabalhando tanto sente que bateu num teto: nêo sobra tempo pra crescer, só pra dar conta do que já está na sua mesa. Se continuar assim, o cansaço vira rotina e a independência financeira que você quer fica sempre um passo à frente. A transformaçêo nêo é trabalhar mais horas — é usar inteligência artificial dentro do que você já construiu, com acompanhamento de quem entende de tecnologia, pra atender mais rápido e com menos esforço seu. O benefício é ganhar de volta o tempo que hoje vai pra tarefa repetida, sem abandonar a profissêo que você já tem. No inema.club, a formaçêo Profissional Liberal Experiente com IA foi feita pra isso: usar IA pra atender melhor, produzir mais, e transformar sua experiência em autoridade.
+Você carrega o trabalho e a casa ao mesmo tempo, e mesmo trabalhando tanto sente que bateu num teto: nêo sobra tempo pra crescer, só pra dar conta do que já está na sua mesa. Se continuar assim, o cansaço vira rotina e a independência financeira que você quer fica sempre um passo à frente. A transformaçêo nêo é trabalhar mais horas — é usar inteligência artificial dentro do que você já construiu, com acompanhamento de quem entende de tecnologia, pra atender mais rápido e com menos esforço seu. O benefício é ganhar de volta o tempo que hoje vai pra tarefa repetida, sem abandonar a profissêo que você já tem. No ARCKHÉ AI, a formaçêo Profissional Liberal Experiente com IA foi feita pra isso: usar IA pra atender melhor, produzir mais, e transformar sua experiência em autoridade.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você carrega o trabalho e a casa ao mesmo tempo e sente que bateu num teto.
 RETENÇêO (miolo): usar IA dentro do que já foi construído, com acompanhamento, pra atender mais rápido
 PROVA: o cansaço vira rotina se nada muda, o teto fica onde está
 ENGAJAMENTO: ganhar de volta o tempo que hoje vai pra tarefa repetida
-CTA (fecho): Profissional Liberal Experiente com IA, no inema.club.
+CTA (fecho): Profissional Liberal Experiente com IA, no ARCKHÉ AI.
 
 ## IMAGENS
 IMAGEM 1 — "você carrega o trabalho e a casa" [gatilho]
@@ -49,7 +49,7 @@ A wall clock with extra empty space visible around its hands, calm composition
 
 IMAGEM 8 — "Profissional Liberal Experiente com IA" [CTA]
 headline: PROFISSIONAL LIBERAL | EXPERIENTE COM IA
-hook: no {inema.club}
+hook: no {ARCKHÉ AI}
 A signpost with a single arrow on a quiet forward path, warm light, no readable text
 
 ## ESTRUTURA

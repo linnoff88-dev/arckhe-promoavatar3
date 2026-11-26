@@ -64,7 +64,7 @@ A ladder leaning against a tall structure with three visible platforms at differ
 IMAGEM 9 — "Quem só descobre isso"
 headline: DESCOBRIR TARDE | CUSTA MAIS
 hook: a {diferença} entre aprender antes e aprender depois
-A closing door with light streaming through the last narrow gap, hallway on the other side already dark, photorealistic, high contrast, cinematic.
+A closing door with light streaming through the last narrow gap, hallway on the other side already dark, photorealistic, high contrast, cARCKHÉtic.
 
 ## ESTRUTURA
 Conceito explicado em 3 estágios que se empilham (responde → age → ocupa espaço), eixo emocional é vergonha auto-dirigida por achar que já entendeu IA; engajamento é comparaçêo técnica pedindo auto-classificaçêo no estágio.

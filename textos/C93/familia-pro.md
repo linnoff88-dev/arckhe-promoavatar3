@@ -36,7 +36,7 @@ A parent sitting beside a teenager who is pointing at a laptop screen with an ab
 IMAGEM 2 — "relógio e mundo girando rápido" [alívio da culpa]
 headline: NêO É CULPA SUA | O MUNDO ACELEROU
 hook: a velocidade mudou, nêo {a sua capacidade}
-Conceptual long-exposure style image of a spinning globe with light trails, a still calm figure standing beside it unaffected by the blur, symbolic contrast, cinematic tone, no text embedded
+Conceptual long-exposure style image of a spinning globe with light trails, a still calm figure standing beside it unaffected by the blur, symbolic contrast, cARCKHÉtic tone, no text embedded
 
 IMAGEM 3 — "vazio na mesa de estudos" [perda/pertencimento]
 headline: O VAZIO | QUE NINGUÉM PREENCHE

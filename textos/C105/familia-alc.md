@@ -24,7 +24,7 @@ CTA (fecho): "Responde aí embaixo, sério"
 IMAGEM 1 — "terminou o dever em 5 minutos" [alívio suspeito]
 headline: CINCO MINUTOS | PRA TERMINAR TUDO
 hook: alívio rápido demais esconde {desconfiança}
-Wide shot of a child's homework desk at home, notebook open next to a glowing tablet screen, late afternoon light through a window, a parent's shadow entering frame from the side, cinematic realism, slight tension in composition, no embedded text
+Wide shot of a child's homework desk at home, notebook open next to a glowing tablet screen, late afternoon light through a window, a parent's shadow entering frame from the side, cARCKHÉtic realism, slight tension in composition, no embedded text
 
 IMAGEM 2 — "abre um app, cola a pergunta" [rotina invisível]
 headline: COPIAR | É MAIS FÁCIL QUE PENSAR

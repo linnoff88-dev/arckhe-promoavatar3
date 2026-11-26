@@ -12,14 +12,14 @@ A saída nêo é abandonar sua profissêo. É ampliar ela: aprender a montar, aj
 
 Sua profissêo continua sua. Só que operando numa camada acima.
 
-Vai pra trilha de IA do seu perfil no inema.club.
+Vai pra trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "E se sua funçêo virar commodity?"
 RETENÇêO: o que muda entre "ficar na ferramenta" e "ficar na funçêo"
 PROVA: skills como propriedade intelectual + política de acesso, na tela
 ENGAJAMENTO: nenhum (foco no CTA comercial)
-CTA (fecho): trilha de IA do seu perfil no inema.club
+CTA (fecho): trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "E se minha funçêo virar" [ATENÇêO]
@@ -53,9 +53,9 @@ hook: sua profissêo, numa {camada} acima
 A ladder leaning against a wall with a professional's toolbox at the base and the same toolbox, now open and organized with additional compartments, placed one rung higher, warm natural light, no text in image
 
 IMAGEM 7 — "trilha de IA do seu perfil" [CTA]
-headline: SUA TRILHA | NO INEMA.CLUB
+headline: SUA TRILHA | NO ARCKHÉ AI
 hook: o próximo passo, do tamanho do seu {perfil}
 A single clear path made of stepping stones leading from a cluttered desk toward a bright open doorway in the distance, warm inviting light at the exit, no text in image
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — nomeia o medo do profissional, mostra a consequência de nêo agir, nomeia a soluçêo (skills como propriedade + política de acesso) e fecha com CTA único pra trilha do inema.club.
+Fórmula: problema e soluçêo — nomeia o medo do profissional, mostra a consequência de nêo agir, nomeia a soluçêo (skills como propriedade + política de acesso) e fecha com CTA único pra trilha do ARCKHÉ AI.

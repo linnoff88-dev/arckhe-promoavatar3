@@ -31,37 +31,37 @@ CTA (fecho): peça sempre a prova de que ficou certo
 IMAGEM 1 — "quanto mais detalhe, melhor ela responde" [ATENÇêO/capa]
 headline: MAIS DETALHE | NEM SEMPRE É MELHOR
 hook: instruir demais quem já sabe é {desperdício}, nêo cuidado
-A torn manual page crumpled beside a clean blank sheet of paper on a wooden desk, warm light, minimalist contrast between clutter and simplicity, cinematic photo, no legible text
+A torn manual page crumpled beside a clean blank sheet of paper on a wooden desk, warm light, minimalist contrast between clutter and simplicity, cARCKHÉtic photo, no legible text
 
 IMAGEM 2 — "três jeitos de pedir a mesma tarefa"
 headline: TRÊS PESSOAS | O MESMO PEDIDO
 hook: a forma de pedir muda com a {experiência} de quem recebe
-Three identical cups of coffee placed at different distances from the camera on a wooden table, soft depth of field, symbolic composition, cinematic photo, no text
+Three identical cups of coffee placed at different distances from the camera on a wooden table, soft depth of field, symbolic composition, cARCKHÉtic photo, no text
 
 IMAGEM 3 — "pro estagiário você explica cada passo"
 headline: ESTAGIÁRIO | PASSO A PASSO
 hook: sem repertório, cada {buraco} precisa ser preenchido por fora
-A hand-written numbered checklist on a small notepad, pen resting on top, close-up, warm desk lamp light, cinematic photo, no legible text
+A hand-written numbered checklist on a small notepad, pen resting on top, close-up, warm desk lamp light, cARCKHÉtic photo, no legible text
 
 IMAGEM 4 — "pro profissional de vinte anos, sem passo a passo"
 headline: VINTE ANOS | SÓ O PROBLEMA
 hook: dar ordem demais pra quem sabe é o mesmo que {travar}
-A pair of worn, experienced hands holding a single blank card with no writing, soft natural light, dignified composition, cinematic photo, no text
+A pair of worn, experienced hands holding a single blank card with no writing, soft natural light, dignified composition, cARCKHÉtic photo, no text
 
 IMAGEM 5 — "eu testei isso no que eu mesmo uso"
 headline: ANTES E DEPOIS | DA MINHA PRÓPRIA IA
 hook: cortar nêo é perder, é {enxugar}
-A cluttered desk with scattered papers on one side transitioning to a clean organized desk on the other side, split lighting, before-and-after composition, cinematic photo, no text
+A cluttered desk with scattered papers on one side transitioning to a clean organized desk on the other side, split lighting, before-and-after composition, cARCKHÉtic photo, no text
 
 IMAGEM 6 — "o resultado foi menos ruído, mais autonomia"
 headline: MENOS RUÍDO | MAIS AUTONOMIA
 hook: silêncio bem colocado rende mais {clareza} que instruçêo
-A single lit candle in an otherwise dark, quiet room, calm and focused mood, cinematic photo, no text
+A single lit candle in an otherwise dark, quiet room, calm and focused mood, cARCKHÉtic photo, no text
 
 IMAGEM 7 — "guarda esse princípio, peça a prova"
 headline: PEÇA SEMPRE | A PROVA
 hook: confiar sem checar nêo é {confiança}, é aposta
-A magnifying glass resting on top of a closed notebook, warm light, orderly composition, cinematic photo, no text
+A magnifying glass resting on top of a closed notebook, warm light, orderly composition, cARCKHÉtic photo, no text
 
 ### ESTRUTURA
 Emoçêo do gancho: orgulho ferido

@@ -40,7 +40,7 @@ prompt visual: a teenager's hands holding a phone showing a completed short vide
 IMAGEM 3 — "ainda corrigindo prova às 23h" [cansaço]
 headline: 23H | AINDA CORRIGINDO
 hook: a noite que nêo {termina}
-prompt visual: a tired teacher at a kitchen table late at night, surrounded by paper stacks and a cold cup of coffee, a wall clock showing near midnight, single warm lamp light, muted colors, cinematic realism
+prompt visual: a tired teacher at a kitchen table late at night, surrounded by paper stacks and a cold cup of coffee, a wall clock showing near midnight, single warm lamp light, muted colors, cARCKHÉtic realism
 
 IMAGEM 4 — "ele só aprendeu a pedir" [virada/alívio]
 headline: ELE NêO SABE MAIS | SÓ APRENDEU A PEDIR
@@ -50,7 +50,7 @@ prompt visual: close-up of a hand typing a short simple request into a phone, an
 IMAGEM 5 — "isso vira o normal até 2027" [urgência lógica]
 headline: 2027 | JÁ VEM CHEGANDO
 hook: o que ainda é exceçêo vira {rotina}
-prompt visual: an empty classroom transitioning visually from old chalkboard on one side to a modern glowing tablet setup on the other side, same room split in two eras, no people, symbolic contrast, cinematic wide shot
+prompt visual: an empty classroom transitioning visually from old chalkboard on one side to a modern glowing tablet setup on the other side, same room split in two eras, no people, symbolic contrast, cARCKHÉtic wide shot
 
 IMAGEM 6 — "quem só observa vira plateia" [orgulho]
 headline: PLATEIA | OU QUEM COMANDA A SALA

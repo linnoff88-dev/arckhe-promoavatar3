@@ -47,7 +47,7 @@ A hand holding a compass while a blurred digital map glows faintly in the backgr
 IMAGEM 4 — "U de Understand the Why" [vergonha auto-dirigida]
 headline: U — UNDERSTAND WHY | SABE POR QUE AUTOMATIZA?
 hook: sem o {porquê}, você resolve o problema errado
-A person standing before a large question mark cast as a shadow on a brick wall, moody urban lighting, contemplative posture, cinematic framing
+A person standing before a large question mark cast as a shadow on a brick wall, moody urban lighting, contemplative posture, cARCKHÉtic framing
 
 IMAGEM 5 — "L de Loop Humans In" [pertencimento]
 headline: L — LOOP HUMANS IN | QUANTO MAIS RISCO, MAIS OLHO

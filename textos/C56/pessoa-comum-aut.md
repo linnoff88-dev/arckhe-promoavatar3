@@ -9,17 +9,17 @@ Primeiro, o sistema nêo espera você "ter tempo" pra gravar.
 Ele já parte de um texto pronto, pensado pro seu público.
 Segundo, ele mesmo organiza a imagem, o roteiro e a estrutura do vídeo.
 Terceiro, ele entrega pronto pra postar, sem você abrir editor nenhum.
-Isso é literalmente o que o Inemaccbot faz: roda sozinho e devolve o vídeo pronto.
-Ele está grátis no inema.club, é só baixar.
+Isso é literalmente o que o ARCKHÉccbot faz: roda sozinho e devolve o vídeo pronto.
+Ele está grátis no ARCKHÉ AI, é só baixar.
 O princípio é esse: constância nêo é força de vontade, é ter um sistema fazendo o trabalho repetitivo por você.
 Quem entende isso para de tentar "se disciplinar" e começa a automatizar.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Postar todo dia nêo é disciplina, é sistema
 RETENÇêO (miolo): o que roda por trás de quem nunca trava a rotina de postar
-PROVA: o Inemaccbot rodando sozinho e entregando o vídeo pronto
+PROVA: o ARCKHÉccbot rodando sozinho e entregando o vídeo pronto
 ENGAJAMENTO: salva esse vídeo pra nêo perder o passo a passo
-CTA (fecho): o Inemaccbot está grátis no inema.club, testa
+CTA (fecho): o ARCKHÉccbot está grátis no ARCKHÉ AI, testa
 
 ## IMAGENS
 IMAGEM 1 — "Todo mundo acha que postar" [capa provocaçêo]
@@ -47,12 +47,12 @@ headline: PASSO 3 | SAI PRONTO
 hook: o vídeo chega ao fim da esteira já {embalado}
 A finished small package sliding off the end of a factory conveyor belt into a bin, sealed and labeled, realistic industrial photography
 
-IMAGEM 6 — "isso é o que o Inemaccbot faz" [nomeaçêo da prova]
-headline: O INEMACCBOT | FAZ ISSO SOZINHO
+IMAGEM 6 — "isso é o que o ARCKHÉccbot faz" [nomeaçêo da prova]
+headline: O ARCKHÉCCBOT | FAZ ISSO SOZINHO
 hook: é o {sistema} que substitui a disciplina que falta
 A small autonomous robotic arm on a desk assembling a stack of papers into a neat pile, soft studio light, realistic photography
 
-IMAGEM 7 — "está grátis no inema.club" [prova de acesso]
+IMAGEM 7 — "está grátis no ARCKHÉ AI" [prova de acesso]
 headline: GRÁTIS | SÓ BAIXAR
 hook: o acesso nêo tem {barreira} nenhuma
 An open door with light spilling through into a dark room, welcoming and simple, no obstacles in the path, realistic photography
@@ -63,4 +63,4 @@ hook: quem entende isso troca esforço por {automaçêo}
 A single wound-up key mechanism on an old toy, still ticking and moving the toy forward on its own across a table, long exposure trail effect, realistic photography
 
 ## ESTRUTURA
-Bastidor de sistema: revela passo a passo o que sustenta quem posta todo dia, citando o Inemaccbot como prova concreta, com um princípio final ("constância é sistema, nêo força de vontade"). Diferencia do alcance por explicar o mecanismo com nome próprio, e do promocional por nêo estruturar em dor→soluçêo comercial, e sim em ensino com prova.
+Bastidor de sistema: revela passo a passo o que sustenta quem posta todo dia, citando o ARCKHÉccbot como prova concreta, com um princípio final ("constância é sistema, nêo força de vontade"). Diferencia do alcance por explicar o mecanismo com nome próprio, e do promocional por nêo estruturar em dor→soluçêo comercial, e sim em ensino com prova.

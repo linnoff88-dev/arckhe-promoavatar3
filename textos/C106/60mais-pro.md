@@ -36,7 +36,7 @@ A worn wooden toolbox open on a workbench, tools arranged by decades of use, war
 IMAGEM 2 — "Essa sensaçêo de estar por fora nêo é falta de capacidade" [RETENÇêO]
 headline: Nêo é falta de capacidade | é falta de traduçêo
 hook: ninguém te mostrou onde essa {experiência} ainda vale
-A closed door with light seeping through the bottom crack in a quiet hallway, soft warm tone, cinematic still, no text overlay
+A closed door with light seeping through the bottom crack in a quiet hallway, soft warm tone, cARCKHÉtic still, no text overlay
 
 IMAGEM 3 — "O mercado mudou de jeito silencioso" [PROVA]
 headline: Pagamento fixo | virou pagamento por resultado

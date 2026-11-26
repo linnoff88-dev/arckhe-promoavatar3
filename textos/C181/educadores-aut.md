@@ -22,22 +22,22 @@ CTA: marca esse professor
 IMAGEM 1 — "Sua noite de prova e plano" [perda do que já é seu]
 headline: A NOITE DE PROVA | NêO PRECISA SER ASSIM
 hook: sem {critério} escrito, a noite nunca acaba
-A desk lamp still lit at a dark window with a tall stack of ungraded papers, cinematic night light, no embedded text
+A desk lamp still lit at a dark window with a tall stack of ungraded papers, cARCKHÉtic night light, no embedded text
 
 IMAGEM 2 — "escreva o critério que você usaria" [orgulho]
 headline: ESCREVA O CRITÉRIO | ANTES DE PEDIR
 hook: o {critério} é seu antes de ser da IA
-A single graded rubric card with checkmarks lying beside a blank one, cinematic close light, no embedded text
+A single graded rubric card with checkmarks lying beside a blank one, cARCKHÉtic close light, no embedded text
 
 IMAGEM 3 — "isso vira regra fixa daquela disciplina" [alívio negado]
 headline: REGRA FIXA | DA DISCIPLINA INTEIRA
 hook: {critério} escrito uma vez vale o semestre todo
-A single key duplicated into several identical copies on a workbench, cinematic macro light, no embedded text
+A single key duplicated into several identical copies on a workbench, cARCKHÉtic macro light, no embedded text
 
 IMAGEM 4 — "você nêo perde controle da correçêo" [pertencimento]
 headline: VOCÊ NêO PERDE | O CONTROLE
 hook: {critério} continua seu, a IA só executa
-A teacher's hand signing off on a stack of papers already sorted, cinematic warm desk light, no embedded text
+A teacher's hand signing off on a stack of papers already sorted, cARCKHÉtic warm desk light, no embedded text
 
 ## ESTRUTURA
 Gancho por perda do que já é seu (noites tomadas) resolvido com método;

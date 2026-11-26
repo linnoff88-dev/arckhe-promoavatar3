@@ -17,7 +17,7 @@ produto, nêo promete resultado financeiro, nêo é lista fechada.
 
 ## Assunto (fonte)
 
-Texto argumentativo sobre criar uma "INEMA Command Language" — convenções de
+Texto argumentativo sobre criar uma "ARCKHÉ Command Language" — convenções de
 prompt tipo comando (`/truth /gaps /pushback /rank`) que, encadeadas, guiam o
 raciocínio da IA em etapas (realidade → lacunas → ataque à tese → comparaçêo →
 recomendaçêo), indo além dos 5 comandos iniciais para famílias mais amplas.
@@ -43,7 +43,7 @@ ataque à própria ideia, a comparaçêo de alternativas, a recomendaçêo final
 ## Diferenciaçêo por público (gancho / estrutura / CTA)
 
 Os 36 arquivos estêo em `textos/C81/<alvo>.md`. Cada público tem dor e gatilho
-próprios (tabela da skill `inemaclub-textos`), e dentro de cada público os
+próprios (tabela da skill `ARCKHÉclub-textos`), e dentro de cada público os
 três tipos variam:
 
 - **-alc**: formato de alcance puro (afirmaçêo provocativa, pergunta

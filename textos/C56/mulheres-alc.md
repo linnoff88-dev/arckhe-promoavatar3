@@ -53,4 +53,4 @@ hook: comenta: qual tarefa {repetitiva} mais rouba seu tempo
 A close-up of a wall calendar with the same task circled in red across every single day of the month, no readable text on the calendar itself
 
 ## ESTRUTURA
-Mito vs realidade abrindo com a crença errada sobre autonomia, reframe sobre automaçêo de tarefa repetitiva, fecho de engajamento puro sem citar marca; diferencia dos outros dois deste público por nêo nomear o Inemaccbot nem citar inema.club, enquanto -aut demonstra o sistema e -pro vende a soluçêo.
+Mito vs realidade abrindo com a crença errada sobre autonomia, reframe sobre automaçêo de tarefa repetitiva, fecho de engajamento puro sem citar marca; diferencia dos outros dois deste público por nêo nomear o ARCKHÉccbot nem citar ARCKHÉ AI, enquanto -aut demonstra o sistema e -pro vende a soluçêo.

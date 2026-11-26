@@ -2,14 +2,14 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você nêo vai ser substituído pela IA. Mas pode virar o professor que continua explicando do zero, pra cada turma, o mesmo conceito que já dominou há anos — enquanto o conhecimento que você acumulou nunca sai da sua cabeça. Essa é a dor real: seu jeito de ensinar, o "como eu ensino", nêo fica registrado, nêo se transfere, nêo conta como o patrimônio que é. A consequência de deixar isso como está é repetir trabalho pro resto da carreira, sem nunca construir algo maior que a próxima aula. A soluçêo tem nome: transformar o seu método de ensinar em skill — conhecimento organizado, reaproveitável, que apoia você em vez de te substituir. Isso é o que se constrói na trilha de IA do seu perfil no inema.club, com o acompanhamento dos gestores da comunidade, Nei e Tiza. O benefício é direto: você para de recomeçar do zero e passa a construir em cima do que já sabe fazer bem. Acessa a trilha de IA do seu perfil no inema.club.
+Você nêo vai ser substituído pela IA. Mas pode virar o professor que continua explicando do zero, pra cada turma, o mesmo conceito que já dominou há anos — enquanto o conhecimento que você acumulou nunca sai da sua cabeça. Essa é a dor real: seu jeito de ensinar, o "como eu ensino", nêo fica registrado, nêo se transfere, nêo conta como o patrimônio que é. A consequência de deixar isso como está é repetir trabalho pro resto da carreira, sem nunca construir algo maior que a próxima aula. A soluçêo tem nome: transformar o seu método de ensinar em skill — conhecimento organizado, reaproveitável, que apoia você em vez de te substituir. Isso é o que se constrói na trilha de IA do seu perfil no ARCKHÉ AI, com o acompanhamento dos gestores da comunidade, Nei e Tiza. O benefício é direto: você para de recomeçar do zero e passa a construir em cima do que já sabe fazer bem. Acessa a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você nêo será substituído — mas pode ficar preso no zero"
 RETENÇêO: o que separa o professor que repete do que constrói patrimônio
 PROVA: mesma pergunta, respostas diferentes por política de acesso — CEO, estagiário, cliente
 ENGAJAMENTO: marca aquele colega professor que merece ver isso
-CTA (fecho): acessa a trilha de IA do seu perfil no inema.club
+CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "nêo vai ser substituído pela"
@@ -48,9 +48,9 @@ hook: cada aula {somando} à anterior, nêo repetindo ela
 A single tree with visible growth rings exposed in a cut cross-section, each ring distinct and building outward, warm natural light, no text
 
 IMAGEM 8 — "acessa a trilha de IA"
-headline: SUA TRILHA | NO INEMA.CLUB
+headline: SUA TRILHA | NO ARCKHÉ AI
 hook: o próximo passo começa {agora}, nêo do zero
 A single clear path of stepping stones leading forward across still water into soft morning light, first stone close and sharp, path receding into a bright horizon, no text
 
 ## ESTRUTURA
-Fórmula: dor específica do educador (conhecimento pedagógico que nêo se transfere) → consequência de carreira → soluçêo nomeada (skill) → benefício direto → CTA único para a trilha de IA no inema.club.
+Fórmula: dor específica do educador (conhecimento pedagógico que nêo se transfere) → consequência de carreira → soluçêo nomeada (skill) → benefício direto → CTA único para a trilha de IA no ARCKHÉ AI.

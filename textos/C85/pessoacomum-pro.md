@@ -34,7 +34,7 @@ A clock with visibly bent and warped hands lying on a desk next to a phone showi
 IMAGEM 2 — "a sensaçêo que fica"
 headline: TODO MUNDO | ACHOU, VOCÊ NêO
 hook: a sensaçêo de ficar pra trás no {básico}
-A single person's silhouette standing still while blurred motion streaks of other figures pass around them, dark background, motion blur emphasizing being left behind, cinematic
+A single person's silhouette standing still while blurred motion streaks of other figures pass around them, dark background, motion blur emphasizing being left behind, cARCKHÉtic
 
 IMAGEM 3 — "continuar assim tem um preço"
 headline: TEM UM PREÇO | CONTINUAR ASSIM
