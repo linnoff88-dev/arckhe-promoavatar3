@@ -17,7 +17,7 @@ son **tres** (alcance, autoridad, promocional).
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-promoavatar3/guia/es/**
 
 Referencia: `C#7`. `promoavatar` usa `A#`; `promoclub`, `P#`: el bot rechaza
 las referencias con el prefijo equivocado.

@@ -17,7 +17,7 @@ audience; here, it's **three** (reach, authority, promotional).
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-promoavatar3/guia/en/**
 
 Reference: `C#7`. `promoavatar` uses `A#`, and `promoclub` uses `P#`—the bot rejects
 references with the wrong prefix.

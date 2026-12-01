@@ -4,7 +4,7 @@
 (pessoas + processos + agentes, o novo gestor híbrido), variante viral."""
 import os
 
-BASE = "/home/nmaldaner/projetos/promoavatar3/textos/C171"
+BASE = "/home/nmaldaner/projetos/arckhe-promoavatar3/textos/C171"
 os.makedirs(BASE, exist_ok=True)
 
 # essência (tese central desta rodada, usada em todas as versões):

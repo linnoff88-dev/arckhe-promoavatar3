@@ -3,7 +3,7 @@
 """C#172 — de usar IA pra gerenciar uma equipe de IA (cargo, treino, ferramenta, autonomia, RH dos agentes). Variante viral."""
 import os
 
-BASE = "/home/nmaldaner/projetos/promoavatar3/textos/C172"
+BASE = "/home/nmaldaner/projetos/arckhe-promoavatar3/textos/C172"
 os.makedirs(BASE, exist_ok=True)
 
 PUB = {

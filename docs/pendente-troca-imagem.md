@@ -61,7 +61,7 @@ python3 scripts/montar-reel.py ... --troca-s 2.5
 | Maior trecho parado | **16,2 s** | 4,8 s |
 | Imagens geradas | 6 | 6 + 14 variações (flux2-klein local) |
 
-Vídeos para comparar: `~/projetos/output/promoavatar3/teste-troca-imagem-2026-10-02/`
+Vídeos para comparar: `~/projetos/output/arckhe-promoavatar3/teste-troca-imagem-2026-10-02/`
 (`…-ANTES.mp4` × `…-DEPOIS-troca-2.5s.mp4`).
 
 **Pendente:** o dono assistir os dois e decidir se `--troca-s 2.5` vira padrêo no `flow.json`.

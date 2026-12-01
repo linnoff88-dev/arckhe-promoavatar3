@@ -4,7 +4,7 @@
 usar IA como chat e montar o ambiente onde ela trabalha. Variante viral."""
 import os
 
-BASE = "/home/nmaldaner/projetos/promoavatar3/textos/C183"
+BASE = "/home/nmaldaner/projetos/arckhe-promoavatar3/textos/C183"
 os.makedirs(BASE, exist_ok=True)
 
 # gancho_alc (<=9 palavras), cena (2ª pessoa), reexplica (o que a pessoa repete),
