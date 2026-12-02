@@ -8,7 +8,7 @@ Continuar assim custa caro: você fica invisível enquanto o feed premia quem ap
 A soluçêo nêo é aprender a editar melhor. É parar de fazer na mêo.
 O ARCKHÉccbot roda sozinho e produz o vídeo pronto pra postar, todo dia, sem você abrir nenhum editor.
 Você ganha tempo de volta e ainda assim aparece com constância.
-Ele está grátis, no ARCKHÉ AI e no ARCKHÉ.pro, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza.
+Ele está grátis, no ARCKHÉ AI e no ARCKHÉ AI, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza.
 Baixa o ARCKHÉccbot agora e para de deixar seu conteúdo na mêo.
 Acesse o ARCKHÉ AI.
 

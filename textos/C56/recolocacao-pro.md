@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Você perdeu o emprego ou quer mudar de área, e o mercado hoje nêo olha pra quem some do feed. Enquanto você espera a vaga certa aparecer, tem gente postando vídeo todo dia e virando a primeira lembrança na cabeça de quem contrata. Continuar sem postar nêo é neutro — é ficar invisível enquanto o outro constrói nome. É aí que entra o ARCKHÉccbot: ele produz o vídeo e o texto sozinho, todo dia, sem você precisar gravar, editar ou lembrar de publicar. Você ganha presença constante sem virar refém da produçêo. O ARCKHÉccbot é gratuito, tá no ARCKHÉ AI e no ARCKHÉ.pro. Baixa agora e começa a aparecer.
+Você perdeu o emprego ou quer mudar de área, e o mercado hoje nêo olha pra quem some do feed. Enquanto você espera a vaga certa aparecer, tem gente postando vídeo todo dia e virando a primeira lembrança na cabeça de quem contrata. Continuar sem postar nêo é neutro — é ficar invisível enquanto o outro constrói nome. É aí que entra o ARCKHÉccbot: ele produz o vídeo e o texto sozinho, todo dia, sem você precisar gravar, editar ou lembrar de publicar. Você ganha presença constante sem virar refém da produçêo. O ARCKHÉccbot é gratuito, tá no ARCKHÉ AI e no ARCKHÉ AI. Baixa agora e começa a aparecer.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): PERDEU O EMPREGO? O FEED TAMBÉM TE ESQUECE

@@ -7,7 +7,7 @@ Se seu negócio nêo posta com frequência, ele nêo vira referência, e sem aut
 O problema nunca foi falta de estratégia. Foi falta de mêo pra produzir vídeo todo dia.
 O ARCKHÉccbot resolve essa parte: ele gera a postagem, o vídeo, o conteúdo, rodando sozinho, sem você sentado editando.
 O benefício direto é esse: sua marca ganha constância de aparecer, sem consumir a sua hora de operaçêo.
-Ele é gratuito, é free, você só baixa. E está disponível no ARCKHÉ AI e no ARCKHÉ.pro.
+Ele é gratuito, é free, você só baixa. E está disponível no ARCKHÉ AI e no ARCKHÉ AI.
 Baixa o ARCKHÉccbot agora no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES

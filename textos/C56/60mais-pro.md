@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: situaçêo atual e transformaçêo
 
 ### FALA
-Hoje, se você nêo posta vídeo com frequência, sua história e sua experiência ficam só dentro de casa, sem chegar em quem precisava ouvir. E quanto mais o tempo passa sem aparecer, mais difícil parece voltar a começar. A comunidade ARCKHÉ criou o ARCKHÉccbot pensando exatamente nisso: um robô que gera o vídeo e a postagem sozinho, todo dia, sem você precisar aprender ediçêo nenhuma. O que muda é simples — sua experiência passa a alcançar gente todos os dias, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza, te ajudando no caminho. O ARCKHÉccbot está disponível de graça, no ARCKHÉ AI e no ARCKHÉ.pro. Entra agora no ARCKHÉ AI e baixa o ARCKHÉccbot.
+Hoje, se você nêo posta vídeo com frequência, sua história e sua experiência ficam só dentro de casa, sem chegar em quem precisava ouvir. E quanto mais o tempo passa sem aparecer, mais difícil parece voltar a começar. A comunidade ARCKHÉ criou o ARCKHÉccbot pensando exatamente nisso: um robô que gera o vídeo e a postagem sozinho, todo dia, sem você precisar aprender ediçêo nenhuma. O que muda é simples — sua experiência passa a alcançar gente todos os dias, com o acompanhamento dos gestores da comunidade, o Nei e a Tiza, te ajudando no caminho. O ARCKHÉccbot está disponível de graça, no ARCKHÉ AI e no ARCKHÉ AI. Entra agora no ARCKHÉ AI e baixa o ARCKHÉccbot.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Se você nêo posta vídeo hoje, sua história fica só dentro de casa.
@@ -48,7 +48,7 @@ hook: você nêo caminha {sozinho}
 Two chairs placed close together near a warm window, companionship implied, soft light, no people visible, no text
 
 IMAGEM 8 — "disponível de graça, no ARCKHÉ AI" [CTA]
-headline: GRÁTIS | ARCKHÉ AI E ARCKHÉ.PRO
+headline: GRÁTIS | ARCKHÉ AI E ARCKHÉ AI
 hook: o próximo passo é {baixar}
 A simple open gift box glowing softly from inside in a dark room, warm minimal light, no text, no logos
 

@@ -8,7 +8,7 @@ E enquanto fica pra depois, seu aluno já tá vendo outro professor no feed dele
 Isso muda quando entra o ARCKHÉccbot: ele gera o vídeo e a postagem sozinho, todo dia, de graça.
 Você nêo vira editor. Você continua professor, e o conteúdo passa a sair sem depender do seu tempo livre.
 Com o Nei e a Tiza acompanhando quem já usa esse caminho na comunidade.
-Baixa o ARCKHÉccbot no ARCKHÉ AI, ele também tá no ARCKHÉ.pro.
+Baixa o ARCKHÉccbot no ARCKHÉ AI, ele também tá no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): você prepara aula e o conteúdo sempre fica pra depois

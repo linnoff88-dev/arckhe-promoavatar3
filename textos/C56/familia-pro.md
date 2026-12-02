@@ -7,7 +7,7 @@ Se ninguém em casa souber usar IA na prática, essa formaçêo fica só na mêo
 A transformaçêo começa simples: você, como pai ou mêe, aprende a usar uma ferramenta de IA de verdade, e vira exemplo prático dentro de casa.
 O ARCKHÉccbot faz isso funcionar: ele gera vídeo e postagem sozinho, todo dia, sem você precisar saber editar nada.
 Você mostra pro seu filho um sistema de IA rodando, e ele aprende olhando você usar, nêo só ouvindo você falar sobre tecnologia.
-O ARCKHÉccbot é gratuito, é free, só baixar. Está no ARCKHÉ AI e no ARCKHÉ.pro.
+O ARCKHÉccbot é gratuito, é free, só baixar. Está no ARCKHÉ AI e no ARCKHÉ AI.
 Baixa o ARCKHÉccbot agora no ARCKHÉ AI e comece a mostrar pro seu filho como se usa IA de verdade.
 
 ### SOBREPOSIÇÕES

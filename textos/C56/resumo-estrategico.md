@@ -2,7 +2,7 @@
 
 ## Assunto
 Gerar conteúdo de autoridade — para se destacar no mercado hoje é preciso gerar
-vídeos e postar constantemente. O ARCKHÉ AI e o ARCKHÉ.pro têm uma máquina de
+vídeos e postar constantemente. O ARCKHÉ AI e o ARCKHÉ AI têm uma máquina de
 gerar postagem chamada ARCKHÉccbot, gratuita, free, só baixar.
 
 ## Passo zero
@@ -17,7 +17,7 @@ postar depois de poucos dias. Nêo é urgência fabricada: é o padrêo observá
 de quem tenta sozinho.
 
 **Elemento demonstrável:** o ARCKHÉccbot rodando sozinho e produzindo o
-vídeo/postagem, disponível grátis pra baixar no ARCKHÉ AI e no ARCKHÉ.pro.
+vídeo/postagem, disponível grátis pra baixar no ARCKHÉ AI e no ARCKHÉ AI.
 
 ## Como os três tipos se diferenciam, por público
 

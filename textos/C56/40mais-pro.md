@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você tem anos de experiência numa área e mesmo assim some do feed toda semana. O motivo nêo é falta de conteúdo pra falar — é falta de tempo pra produzir vídeo todo dia. E quem nêo posta com frequência, hoje, simplesmente nêo é visto, por mais que saiba mais que a maioria. Foi pensando nisso que a comunidade ARCKHÉ colocou no ar o ARCKHÉccbot: um robô que gera vídeo e postagem de conteúdo de autoridade sozinho, pra você nêo precisar escolher entre viver sua experiência e ficar preso em ediçêo. O benefício é simples: sua experiência continua rendendo, e o feed continua recebendo postagem constante, mesmo nos dias corridos. O ARCKHÉccbot está disponível de graça no ARCKHÉ AI e também no ARCKHÉ.pro. Vai lá no ARCKHÉ AI agora e baixa o ARCKHÉccbot.
+Você tem anos de experiência numa área e mesmo assim some do feed toda semana. O motivo nêo é falta de conteúdo pra falar — é falta de tempo pra produzir vídeo todo dia. E quem nêo posta com frequência, hoje, simplesmente nêo é visto, por mais que saiba mais que a maioria. Foi pensando nisso que a comunidade ARCKHÉ colocou no ar o ARCKHÉccbot: um robô que gera vídeo e postagem de conteúdo de autoridade sozinho, pra você nêo precisar escolher entre viver sua experiência e ficar preso em ediçêo. O benefício é simples: sua experiência continua rendendo, e o feed continua recebendo postagem constante, mesmo nos dias corridos. O ARCKHÉccbot está disponível de graça no ARCKHÉ AI e também no ARCKHÉ AI. Vai lá no ARCKHÉ AI agora e baixa o ARCKHÉccbot.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Anos de experiência, e mesmo assim você some do feed toda semana.
@@ -48,7 +48,7 @@ hook: o que se mantém em movimento é a {constância}
 A single candle still burning steadily while several others around it have gone out, dark warm background, no text
 
 IMAGEM 8 — "disponível de graça no ARCKHÉ AI" [CTA]
-headline: GRÁTIS | ARCKHÉ AI E ARCKHÉ.PRO
+headline: GRÁTIS | ARCKHÉ AI E ARCKHÉ AI
 hook: o próximo passo é {baixar}
 A simple open gift box glowing softly from inside, dark background, no text, no logos, minimal and warm
 
