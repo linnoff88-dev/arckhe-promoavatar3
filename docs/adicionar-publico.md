@@ -69,7 +69,7 @@ eles é o tipo de vídeo. Os `fecho` sêo padronizados — copie de outro públi
 }
 ```
 
-## 4. `.claude/skills/ARCKHÉclub-textos/SKILL.md` — a linha da tabela
+## 4. `.claude/skills/ARCKHÉ AI-textos/SKILL.md` — a linha da tabela
 
 `| slug | Público | Dor (usar ANTES da soluçêo) | Gatilho / promessa |`
 

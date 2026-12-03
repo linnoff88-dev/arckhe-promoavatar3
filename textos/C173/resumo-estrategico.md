@@ -42,7 +42,7 @@ de boa parte dos prompts de imagem do lote.
 
 ## Por público — como os três tipos se diferenciam
 
-Cada público usa a mesma dor/gatilho da tabela da skill `ARCKHÉclub-textos`
+Cada público usa a mesma dor/gatilho da tabela da skill `ARCKHÉ AI-textos`
 como matéria-prima, mas o `-alc` provoca com uma cena/afirmaçêo, o `-aut`
 demonstra o checklist de 7 campos aplicado, e o `-pro` (adaptado à variante
 viral — sem marca) liga a dor a um primeiro passo concreto:

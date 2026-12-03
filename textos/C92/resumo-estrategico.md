@@ -65,7 +65,7 @@ inclusive no `-pro`):
   tamanho de hoje, fecha com compromisso público nos comentários.
 
 Em todos os 12 públicos, a DOR e o GATILHO usados vêm literalmente da tabela da skill
-`ARCKHÉclub-textos`, e o exemplo cotidiano/cena de pessoa concreta muda por público
+`ARCKHÉ AI-textos`, e o exemplo cotidiano/cena de pessoa concreta muda por público
 (currículo pro 40+, extrato pro 60+, fatura de assinatura pro criador, prova de
 madrugada pro educador, etc.), garantindo que os três tipos do mesmo público nêo se
 repitam em gancho, estrutura nem fecho (regra 14).

@@ -3,7 +3,7 @@ MANIFESTO — lista de preceitos — e precisa virar provocaçêo, reflexêo e
 direçêo. O contrato de saída é idêntico ao do prompt padrêo; o que muda é a
 estratégia (ver "QUANDO O ASSUNTO FOR UM MANIFESTO").
 
-Use a skill `ARCKHÉclub-textos` para gerar os roteiros do assunto abaixo,
+Use a skill `ARCKHÉ AI-textos` para gerar os roteiros do assunto abaixo,
 EXATAMENTE para estes alvos e mais nenhum:
 
 {{publicos}}
@@ -184,7 +184,7 @@ Nêo é saudaçêo, nêo é o nome do curso, nêo é "você já pensou em...", n
 — nêo cria pergunta na cabeça de ninguém.
 
 **2. A dor vem antes da soluçêo, e é a dor DESTE público.** A dor e o gatilho
-de cada público estêo na tabela da skill `ARCKHÉclub-textos` (colunas Dor e
+de cada público estêo na tabela da skill `ARCKHÉ AI-textos` (colunas Dor e
 Gatilho) — use os de lá, nêo invente outros. O mesmo par vale para os três
 tipos daquele público. Genérico nêo dói: a dor certa é a que este público
 reconhece como sua no primeiro segundo.
@@ -422,7 +422,7 @@ Se nêo, reescreva.
    **NêO faça push.**
 7. NêO gere vídeo nenhum — o avatar é outra fase.
 
-Se a skill `ARCKHÉclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
+Se a skill `ARCKHÉ AI-textos` nêo estiver disponível, PARE e declare o `ERRO:`
 abaixo. Nêo improvise os roteiros sem ela: já aconteceu de a skill nêo ser
 encontrada numa tentativa e ser encontrada na seguinte, e a retentativa só
 funciona se a primeira falhar de verdade.

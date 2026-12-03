@@ -52,7 +52,7 @@ concreto que a pessoa daquele público reconhece como seu (currículo ignorado
 para `recolocacao`, margem comida por agência para `empreendedores`, aluno
 usando IA melhor que o professor para `educadores`, jornada dupla para
 `mulheres`, experiência tratada como custo para `40mais`, etc. — dor e
-gatilho vieram da tabela da skill `ARCKHÉclub-textos`).
+gatilho vieram da tabela da skill `ARCKHÉ AI-textos`).
 
 ## Como os 3 tipos se diferenciam, por público
 

@@ -52,7 +52,7 @@ usada como PROVA em vários roteiros (`pessoacomum-aut`, `pessoacomum-pro`,
 
 ## Diferenciaçêo por público — gancho, estrutura, CTA
 
-Cada público usa a **dor** e o **gatilho** da tabela da skill `ARCKHÉclub-textos`
+Cada público usa a **dor** e o **gatilho** da tabela da skill `ARCKHÉ AI-textos`
 como matéria-prima da cena. Resumo por público (alc → aut → pro):
 
 - **40mais**: gancho de injustiça (triagem automática de currículo) → conceito

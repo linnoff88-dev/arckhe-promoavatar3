@@ -43,7 +43,7 @@ ataque à própria ideia, a comparaçêo de alternativas, a recomendaçêo final
 ## Diferenciaçêo por público (gancho / estrutura / CTA)
 
 Os 36 arquivos estêo em `textos/C81/<alvo>.md`. Cada público tem dor e gatilho
-próprios (tabela da skill `ARCKHÉclub-textos`), e dentro de cada público os
+próprios (tabela da skill `ARCKHÉ AI-textos`), e dentro de cada público os
 três tipos variam:
 
 - **-alc**: formato de alcance puro (afirmaçêo provocativa, pergunta

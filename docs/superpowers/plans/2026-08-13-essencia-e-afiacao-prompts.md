@@ -10,7 +10,7 @@ repetível, contradições internas do viral e cercas éticas.
 
 **Architecture:** Só prosa — três arquivos de prompt (`prompts/fase1-3versoes.md`,
 `prompts/fase1-promocao.md`, `prompts/fase1-viral.md`), a tabela da skill local
-(`.claude/skills/ARCKHÉclub-textos/SKILL.md`) e três campos do `flow.json`.
+(`.claude/skills/ARCKHÉ AI-textos/SKILL.md`) e três campos do `flow.json`.
 Nenhum código muda. Os três prompts compartilham ~330 linhas idênticas: toda
 ediçêo em bloco compartilhado se aplica AOS TRÊS, exceto onde a tarefa disser o
 contrário.
@@ -154,7 +154,7 @@ lugar nenhum e o modelo a inventa a cada rodada. Pior: o gatilho tabelado do
 literalmente o exemplo de NêO-gancho morno citado nos próprios prompts.
 
 **Files:**
-- Modify: `.claude/skills/ARCKHÉclub-textos/SKILL.md` (tabela, linhas 23–36)
+- Modify: `.claude/skills/ARCKHÉ AI-textos/SKILL.md` (tabela, linhas 23–36)
 - Modify: `flow.json` (campo `gatilho` dos alvos `40mais-alc`, `40mais-aut`,
   `40mais-pro`)
 - Modify: `prompts/fase1-3versoes.md`, `prompts/fase1-promocao.md`,
@@ -162,7 +162,7 @@ literalmente o exemplo de NêO-gancho morno citado nos próprios prompts.
 
 - [ ] **Step 1: Substituir a tabela de públicos da skill**
 
-Em `.claude/skills/ARCKHÉclub-textos/SKILL.md`, trocar a tabela inteira (do
+Em `.claude/skills/ARCKHÉ AI-textos/SKILL.md`, trocar a tabela inteira (do
 cabeçalho `| slug | Público | Gatilho / promessa |` até a linha do `familia`,
 inclusive) por:
 
@@ -210,7 +210,7 @@ por:
 
 ```
 **2. A dor vem antes da soluçêo, e é a dor DESTE público.** A dor e o gatilho
-de cada público estêo na tabela da skill `ARCKHÉclub-textos` (colunas Dor e
+de cada público estêo na tabela da skill `ARCKHÉ AI-textos` (colunas Dor e
 Gatilho) — use os de lá, nêo invente outros. O mesmo par vale para os três
 tipos daquele público. Genérico nêo dói: a dor certa é a que este público
 reconhece como sua no primeiro segundo.
@@ -220,8 +220,8 @@ reconhece como sua no primeiro segundo.
 
 ```bash
 cd ~/projetos/promoavatar3
-grep -c 'Dor (usar ANTES da soluçêo)' .claude/skills/ARCKHÉclub-textos/SKILL.md   # esperado: 1
-grep -c 'vale mais quando é multiplicada' flow.json .claude/skills/ARCKHÉclub-textos/SKILL.md prompts/*.md
+grep -c 'Dor (usar ANTES da soluçêo)' .claude/skills/ARCKHÉ AI-textos/SKILL.md   # esperado: 1
+grep -c 'vale mais quando é multiplicada' flow.json .claude/skills/ARCKHÉ AI-textos/SKILL.md prompts/*.md
 python3 -c "import json; json.load(open('flow.json')); print('flow.json ok')"
 ```
 Segunda linha esperada: `0` em TODOS os arquivos (a frase morna sumiu do
@@ -238,7 +238,7 @@ print('gatilho 40mais ok')"
 - [ ] **Step 5: Commit**
 
 ```bash
-git add .claude/skills/ARCKHÉclub-textos/SKILL.md flow.json prompts/
+git add .claude/skills/ARCKHÉ AI-textos/SKILL.md flow.json prompts/
 git commit -m "publicos: coluna Dor na tabela da skill; gatilho do 40mais deixa de ser a frase morna"
 ```
 
@@ -634,7 +634,7 @@ git log --oneline master@{u}..HEAD 2>/dev/null || git log --oneline -7
 git diff master@{u}..HEAD --stat 2>/dev/null || true
 ```
 Conferir: ~6 commits, tocando SOMENTE `prompts/fase1-*.md`,
-`.claude/skills/ARCKHÉclub-textos/SKILL.md` e `flow.json`.
+`.claude/skills/ARCKHÉ AI-textos/SKILL.md` e `flow.json`.
 
 - [ ] **Step 4: Push (publicaçêo = push, regra global do dono)**
 
@@ -658,7 +658,7 @@ Se o push falhar por escopo `workflow` do gh (nêo deve — nada em
 - **Portar ao promoavatar (1 formato)**: linha PROVA nas sobreposições, "motivo
   para assistir agora", e as variantes manifesto/viral. A via inversa da
   divergência — caso a caso, como registrado na memória.
-- **Alinhar o corpo da skill `ARCKHÉclub-textos` aos prompts** (a skill ainda
+- **Alinhar o corpo da skill `ARCKHÉ AI-textos` aos prompts** (a skill ainda
   descreve "3 versões num arquivo" e CTA comercial obrigatório em toda versêo;
   os prompts a sobrescrevem explicitamente, entêo funciona — mas é dívida).
 - **Deduplicar os 3 prompts** (~330 linhas idênticas): o runtime congela UM

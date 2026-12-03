@@ -62,7 +62,7 @@ atrás no básico (`pessoacomum`), medo de ser substituído por colega mais novo
 usando IA (`profissionais`), currículo ignorado e renda acabando
 (`recolocacao`), e virar testador eterno de ferramenta da moda em vez de
 construir sistema próprio (`tecnicos`) — dor e gatilho vieram da tabela da
-skill `ARCKHÉclub-textos`.
+skill `ARCKHÉ AI-textos`.
 
 ## Como os 3 tipos se diferenciam, por público
 

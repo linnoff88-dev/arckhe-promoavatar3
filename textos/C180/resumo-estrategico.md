@@ -37,7 +37,7 @@ exemplos + feedback + gestêo dos agentes.
 
 ## Por público: como os 3 tipos se diferenciam
 
-Cada público usa a Dor/Gatilho da tabela da skill `ARCKHÉclub-textos` como
+Cada público usa a Dor/Gatilho da tabela da skill `ARCKHÉ AI-textos` como
 matéria-prima, adaptado pro "jardim" mais relevante daquele público dentro do
 tema. Resumo do ângulo de cada um (gancho/estrutura/CTA variam entre os 3 tipos
 do mesmo público, conforme regra 14):

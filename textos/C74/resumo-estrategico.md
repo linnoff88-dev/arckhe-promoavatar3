@@ -62,7 +62,7 @@ dupla sem tempo (`mulheres`), sensaçêo de estar sempre atrás no básico
 (`pessoacomum`), medo de ser substituído por colega mais jovem
 (`profissionais`), currículo ignorado e conta acumulando (`recolocacao`), e
 virar testador eterno de ferramenta da moda (`tecnicos`) — dor e gatilho
-vieram da tabela da skill `ARCKHÉclub-textos`.
+vieram da tabela da skill `ARCKHÉ AI-textos`.
 
 ## Como os 3 tipos se diferenciam, por público
 
