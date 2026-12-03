@@ -53,4 +53,4 @@ hook: compete por {escala}
 A single balance scale with one side slightly higher, clean minimal composition, studio light, no text
 
 ## ESTRUTURA
-Passo a passo demonstrável: ensina os cinco movimentos concretos do assunto (identificar, juntar, automatizar, usar, entregar) e fecha com uma regra fixa e CTA de salvar — diferente do -alc (que reenquadra a ameaça em pergunta, sem ensinar mecânica) e do -pro (que nomeia o ARCKHÉ Club como soluçêo comercial com prova social).
+Passo a passo demonstrável: ensina os cinco movimentos concretos do assunto (identificar, juntar, automatizar, usar, entregar) e fecha com uma regra fixa e CTA de salvar — diferente do -alc (que reenquadra a ameaça em pergunta, sem ensinar mecânica) e do -pro (que nomeia o ARCKHÉ AI como soluçêo comercial com prova social).

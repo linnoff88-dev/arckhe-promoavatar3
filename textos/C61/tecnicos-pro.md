@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Você domina prompt, testa ferramenta nova toda semana, mas ainda nêo construiu um único sistema que roda sem você precisar operar. A consequência é clara: enquanto você segue testando, tem gente na sua área já entregando sozinha o que antes exigia equipe inteira, porque aprendeu a montar agente, nêo só a conversar com IA. Isso nêo é falta de conhecimento técnico seu — é que ninguém te mostrou como sair do prompt solto e chegar num sistema que decide e executa sozinho. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o que já sabe de lógica e processo, um especialista te acompanha na construçêo do agente, com o Nei e a Tiza junto — e juntos vocês montam um sistema que roda sozinho, nêo mais um prompt que você opera na mêo. O resultado é uma pessoa só entregando o que antes precisava de time — atendimento, dados, proposta, tudo automatizado. Seu conhecimento técnico vale mais quando vira sistema — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa construçêo começa.
+Você domina prompt, testa ferramenta nova toda semana, mas ainda nêo construiu um único sistema que roda sem você precisar operar. A consequência é clara: enquanto você segue testando, tem gente na sua área já entregando sozinha o que antes exigia equipe inteira, porque aprendeu a montar agente, nêo só a conversar com IA. Isso nêo é falta de conhecimento técnico seu — é que ninguém te mostrou como sair do prompt solto e chegar num sistema que decide e executa sozinho. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o que já sabe de lógica e processo, um especialista te acompanha na construçêo do agente, com o Nei e a Tiza junto — e juntos vocês montam um sistema que roda sozinho, nêo mais um prompt que você opera na mêo. O resultado é uma pessoa só entregando o que antes precisava de time — atendimento, dados, proposta, tudo automatizado. Seu conhecimento técnico vale mais quando vira sistema — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa construçêo começa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você domina prompt e testa ferramenta nova toda semana, mas nêo construiu nenhum sistema.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE CONHECIMENTO TÉCNICO
 hook: era {sair do prompt solto} que faltava
 A closed workshop door with tools visible through a small window, waiting to be opened, minimal composition, warm light
 
-IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SUA LÓGICA | + QUEM CONSTRÓI O AGENTE COM VOCÊ
 hook: a combinaçêo que {destrava} o sistema
 Two different tools, a precise measuring instrument and a small circuit board, placed side by side on a workbench, complementary contrast, no branding
@@ -58,4 +58,4 @@ hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor → consequência → soluçêo nomeada (ARCKHÉ Club junta lógica do técnico com construçêo do agente) → benefício → CTA comercial fixo, com prova social explícita (Nei e Tiza). Diferente do -alc, que nêo nomeia soluçêo nem vende, fechando em comentário, e do -aut, que ensina o princípio "prompt é resposta, sistema é processo" sem oferecer produto.
+Dor → consequência → soluçêo nomeada (ARCKHÉ AI junta lógica do técnico com construçêo do agente) → benefício → CTA comercial fixo, com prova social explícita (Nei e Tiza). Diferente do -alc, que nêo nomeia soluçêo nem vende, fechando em comentário, e do -aut, que ensina o princípio "prompt é resposta, sistema é processo" sem oferecer produto.

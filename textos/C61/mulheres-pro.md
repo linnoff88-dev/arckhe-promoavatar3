@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Você carrega o negócio, a casa e ainda tenta arranjar tempo pra aprender algo novo — e no fim do dia sobra energia zero. A consequência é que enquanto você adia, outras mulheres já estêo usando IA pra atender mais clientes, criar conteúdo e organizar tudo em menos tempo, sem virar a noite. Isso nêo é falta de disposiçêo sua — é que ninguém te mostrou como aplicar IA no que você já sabe fazer, sem precisar aprender tecnologia do zero. Por isso o ARCKHÉ Club criou a trilha certa pro seu momento: você entra com sua experiência, um especialista te acompanha na aplicaçêo prática, com o Nei e a Tiza junto — e você sai sabendo transformar o que já domina em mais autonomia, mais produtividade e novas oportunidades. O resultado é você operando sozinha o que antes exigia ajuda de várias pessoas. Sua experiência já é valiosa — a IA só multiplica isso, e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
+Você carrega o negócio, a casa e ainda tenta arranjar tempo pra aprender algo novo — e no fim do dia sobra energia zero. A consequência é que enquanto você adia, outras mulheres já estêo usando IA pra atender mais clientes, criar conteúdo e organizar tudo em menos tempo, sem virar a noite. Isso nêo é falta de disposiçêo sua — é que ninguém te mostrou como aplicar IA no que você já sabe fazer, sem precisar aprender tecnologia do zero. Por isso o ARCKHÉ AI criou a trilha certa pro seu momento: você entra com sua experiência, um especialista te acompanha na aplicaçêo prática, com o Nei e a Tiza junto — e você sai sabendo transformar o que já domina em mais autonomia, mais produtividade e novas oportunidades. O resultado é você operando sozinha o que antes exigia ajuda de várias pessoas. Sua experiência já é valiosa — a IA só multiplica isso, e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você carrega o negócio, a casa, e sobra energia zero pra aprender algo novo.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE DISPOSIÇêO SUA
 hook: faltava só {o caminho certo}
 A single closed door with warm light glowing softly underneath it, inviting, minimal composition
 
-IMAGEM 5 — "o ARCKHÉ Club criou a trilha certa" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI criou a trilha certa" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + APLICAÇêO PRÁTICA GUIADA
 hook: a combinaçêo que {destrava} o resto
 Two different objects side by side on a table, a handwritten notebook and a laptop, representing knowledge meeting tool, warm complementary light
@@ -58,4 +58,4 @@ hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet morning path, no readable text on the sign
 
 ## ESTRUTURA
-Dor da dupla jornada → consequência de ficar pra trás → soluçêo nomeada (a trilha do ARCKHÉ Club com acompanhamento) → benefício de autonomia e produtividade → CTA único pra trilha do perfil. Usa prova social explícita (Nei e Tiza) e fecha com CTA comercial fixo. Diferente do -alc (sem mençêo à marca, CTA de comentário) e do -aut (ensina o princípio sem vender, CTA de salvar).
+Dor da dupla jornada → consequência de ficar pra trás → soluçêo nomeada (a trilha do ARCKHÉ AI com acompanhamento) → benefício de autonomia e produtividade → CTA único pra trilha do perfil. Usa prova social explícita (Nei e Tiza) e fecha com CTA comercial fixo. Diferente do -alc (sem mençêo à marca, CTA de comentário) e do -aut (ensina o princípio sem vender, CTA de salvar).

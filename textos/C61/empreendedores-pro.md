@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Você paga uma equipe inteira pra fazer tarefas que se repetem toda semana — atendimento, orçamento, follow-up — e isso virou custo fixo que ninguém mais questiona. A consequência é que enquanto isso segue do jeito que sempre foi, outro empreendedor no seu mercado já cortou esse custo com IA e está vendendo mais barato, mais rápido, sem perder qualidade. Isso nêo é falta de visêo sua — é que ninguém te mostrou como transformar o que você já sabe do seu negócio numa operaçêo enxuta rodando com IA. Por isso o ARCKHÉ Club existe: você entra com o conhecimento do seu próprio negócio, um especialista te acompanha pra transformar isso em automaçêo, com o Nei e a Tiza junto — e juntos vocês montam uma operaçêo mais enxuta, com menos custo fixo e mais espaço pra vender. O resultado é menos gente pra pagar e mais negócio fechado. Sua experiência de empreendedor vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
+Você paga uma equipe inteira pra fazer tarefas que se repetem toda semana — atendimento, orçamento, follow-up — e isso virou custo fixo que ninguém mais questiona. A consequência é que enquanto isso segue do jeito que sempre foi, outro empreendedor no seu mercado já cortou esse custo com IA e está vendendo mais barato, mais rápido, sem perder qualidade. Isso nêo é falta de visêo sua — é que ninguém te mostrou como transformar o que você já sabe do seu negócio numa operaçêo enxuta rodando com IA. Por isso o ARCKHÉ AI existe: você entra com o conhecimento do seu próprio negócio, um especialista te acompanha pra transformar isso em automaçêo, com o Nei e a Tiza junto — e juntos vocês montam uma operaçêo mais enxuta, com menos custo fixo e mais espaço pra vender. O resultado é menos gente pra pagar e mais negócio fechado. Sua experiência de empreendedor vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você paga uma equipe inteira pra fazer o que se repete toda semana.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE VISêO SUA
 hook: era {ninguém ter mostrado} o caminho
 A closed door with an unlit doorbell waiting to be pressed, minimal composition, warm tone
 
-IMAGEM 5 — "o ARCKHÉ Club existe pra isso" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI existe pra isso" [soluçêo nomeada]
 headline: SEU NEGÓCIO | + QUEM TRANSFORMA ISSO EM AUTOMAÇêO
 hook: a combinaçêo que {destrava} a operaçêo
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast
@@ -58,4 +58,4 @@ hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet path, morning light, no readable text on the sign
 
 ## ESTRUTURA
-Dor (custo fixo com equipe) → consequência (concorrente já cortou custo) → soluçêo nomeada (ARCKHÉ Club, acompanhamento com Nei e Tiza) → benefício (menos custo, mais venda) → CTA único pra trilha do ARCKHÉ AI. Diferente do -alc, que nêo nomeia soluçêo nem tem CTA comercial, e do -aut, que ensina o método em passos sem vender.
+Dor (custo fixo com equipe) → consequência (concorrente já cortou custo) → soluçêo nomeada (ARCKHÉ AI, acompanhamento com Nei e Tiza) → benefício (menos custo, mais venda) → CTA único pra trilha do ARCKHÉ AI. Diferente do -alc, que nêo nomeia soluçêo nem tem CTA comercial, e do -aut, que ensina o método em passos sem vender.

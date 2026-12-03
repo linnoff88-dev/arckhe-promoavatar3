@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você tem quarenta e cinco, cinquenta anos, e uma tarefa repetitiva ainda rouba horas da sua semana — a mesma tarefa, o mesmo tempo perdido, todo santo mês. A consequência disso nêo é só cansaço: é menos tempo com cliente, menos tempo pra crescer, e a sensaçêo de estar competindo com quem tem metade da sua idade e mais tempo livre. Isso nêo é falta de capacidade sua — é que juntar experiência de profissêo com quem entende de IA sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o conhecimento da sua área, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês criam a versêo mais moderna do seu próprio trabalho. O resultado é tempo de volta, menos custo operacional e atendimento melhor pros seus clientes. Se sua experiência já é o ativo mais valioso que você tem, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela vira ferramenta.
+Você tem quarenta e cinco, cinquenta anos, e uma tarefa repetitiva ainda rouba horas da sua semana — a mesma tarefa, o mesmo tempo perdido, todo santo mês. A consequência disso nêo é só cansaço: é menos tempo com cliente, menos tempo pra crescer, e a sensaçêo de estar competindo com quem tem metade da sua idade e mais tempo livre. Isso nêo é falta de capacidade sua — é que juntar experiência de profissêo com quem entende de IA sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o conhecimento da sua área, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês criam a versêo mais moderna do seu próprio trabalho. O resultado é tempo de volta, menos custo operacional e atendimento melhor pros seus clientes. Se sua experiência já é o ativo mais valioso que você tem, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela vira ferramenta.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): A mesma tarefa repetitiva rouba horas da sua semana há anos.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE CAPACIDADE SUA
 hook: era {juntar as pontas} que parecia complicado
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast

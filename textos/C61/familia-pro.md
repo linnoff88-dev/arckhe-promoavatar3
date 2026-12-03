@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Seu filho está sendo formado pra passar numa prova, nêo pra viver no mundo que vem. A consequência disso é que quando ele chegar lá fora, quem vai estar na frente nêo vai ser quem decorou mais matéria — vai ser quem já sabe usar IA pra multiplicar o que sabe. E isso nêo é sobre matricular ele em mais um curso de tecnologia que você mesmo nêo entende. É que ninguém em casa aprendeu a fazer essa ponte entre o que já se sabe e o que a IA resolve mais rápido. Por isso o ARCKHÉ Club tem uma trilha pensada pra família com visêo de futuro: você aprende primeiro, na prática, com o Nei e a Tiza acompanhando de perto — e vira quem consegue formar seu filho em tecnologia, comportamento, gestêo e atitude pro próximo momento da IA, nêo só em conteúdo de prova. O resultado nêo é seu filho virar programador. É ele crescer sabendo multiplicar qualquer conhecimento que tiver. A trilha de IA do seu perfil no ARCKHÉ AI é onde essa formaçêo começa por você.
+Seu filho está sendo formado pra passar numa prova, nêo pra viver no mundo que vem. A consequência disso é que quando ele chegar lá fora, quem vai estar na frente nêo vai ser quem decorou mais matéria — vai ser quem já sabe usar IA pra multiplicar o que sabe. E isso nêo é sobre matricular ele em mais um curso de tecnologia que você mesmo nêo entende. É que ninguém em casa aprendeu a fazer essa ponte entre o que já se sabe e o que a IA resolve mais rápido. Por isso o ARCKHÉ AI tem uma trilha pensada pra família com visêo de futuro: você aprende primeiro, na prática, com o Nei e a Tiza acompanhando de perto — e vira quem consegue formar seu filho em tecnologia, comportamento, gestêo e atitude pro próximo momento da IA, nêo só em conteúdo de prova. O resultado nêo é seu filho virar programador. É ele crescer sabendo multiplicar qualquer conhecimento que tiver. A trilha de IA do seu perfil no ARCKHÉ AI é onde essa formaçêo começa por você.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Seu filho está sendo formado pra passar numa prova, nêo pro mundo que vem.
@@ -27,7 +27,7 @@ headline: A PONTE QUE | NINGUÉM APRENDEU AINDA
 hook: entre o que se sabe e o que a IA {resolve}
 An unfinished wooden bridge over a small gap on a tabletop model, one side complete, one side missing planks
 
-IMAGEM 4 — "o ARCKHÉ Club tem uma trilha pra família" [soluçêo nomeada]
+IMAGEM 4 — "o ARCKHÉ AI tem uma trilha pra família" [soluçêo nomeada]
 headline: UMA TRILHA PENSADA | PRA FAMÍLIA COM VISêO
 hook: você aprende {primeiro}
 A parent's chair and a child's chair positioned facing the same direction toward an open window, warm collaborative light, no faces visible
@@ -53,4 +53,4 @@ hook: a trilha do seu perfil em {ARCKHÉ AI}
 A single signpost with one arrow pointing forward along a quiet morning path, no readable text on the sign
 
 ## ESTRUTURA
-Dor (formado pra prova, nêo pro mundo que vem) → consequência (quem multiplica passa na frente) → soluçêo nomeada (trilha do ARCKHÉ Club pra família, com Nei e Tiza) → benefício (nêo vira programador, aprende a multiplicar) → CTA fixo na trilha do ARCKHÉ AI. Diferente do -alc (sem soluçêo comercial, fecha em pergunta pra comentário) e do -aut (ensina o princípio "multiplica, nêo troca" sem vender, fecha em salvar/testar).
+Dor (formado pra prova, nêo pro mundo que vem) → consequência (quem multiplica passa na frente) → soluçêo nomeada (trilha do ARCKHÉ AI pra família, com Nei e Tiza) → benefício (nêo vira programador, aprende a multiplicar) → CTA fixo na trilha do ARCKHÉ AI. Diferente do -alc (sem soluçêo comercial, fecha em pergunta pra comentário) e do -aut (ensina o princípio "multiplica, nêo troca" sem vender, fecha em salvar/testar).

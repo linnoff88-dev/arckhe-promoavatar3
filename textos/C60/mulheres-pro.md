@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Toda semana tem aquela tarefa que rouba suas horas, se repete sempre igual e ainda custa caro pro seu trabalho ou pro seu negócio. A consequência nêo é só cansaço: é menos tempo pra crescer, menos autonomia, e a sensaçêo de estar sempre correndo atrás enquanto outras empresas já usam inteligência artificial pra fazer o mesmo serviço mais rápido e mais barato. Isso nêo é falta de competência sua — é que juntar o conhecimento da sua área com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinha. Por isso o ARCKHÉ Club existe: você entra com o que já sabe da sua profissêo, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês transformam essa tarefa em automaçêo de verdade, usada dentro do seu próprio trabalho. O resultado é mais autonomia, mais produtividade e novas oportunidades se abrindo. Na sua área, o que você consegue transformar antes que alguém transforme por você? A trilha de IA do seu perfil no ARCKHÉ AI é o próximo passo.
+Toda semana tem aquela tarefa que rouba suas horas, se repete sempre igual e ainda custa caro pro seu trabalho ou pro seu negócio. A consequência nêo é só cansaço: é menos tempo pra crescer, menos autonomia, e a sensaçêo de estar sempre correndo atrás enquanto outras empresas já usam inteligência artificial pra fazer o mesmo serviço mais rápido e mais barato. Isso nêo é falta de competência sua — é que juntar o conhecimento da sua área com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinha. Por isso o ARCKHÉ AI existe: você entra com o que já sabe da sua profissêo, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês transformam essa tarefa em automaçêo de verdade, usada dentro do seu próprio trabalho. O resultado é mais autonomia, mais produtividade e novas oportunidades se abrindo. Na sua área, o que você consegue transformar antes que alguém transforme por você? A trilha de IA do seu perfil no ARCKHÉ AI é o próximo passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Toda semana tem uma tarefa que rouba suas horas e se repete sempre igual.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE COMPETÊNCIA SUA
 hook: era {juntar as pontas} que parecia difícil
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition, no people
 
-IMAGEM 5 — "o ARCKHÉ Club existe" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI existe" [soluçêo nomeada]
 headline: SEU CONHECIMENTO | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a well-used notebook and a small modern tablet, placed side by side on a workbench, complementary contrast

@@ -2,7 +2,7 @@ Tipo: promocional (pro)
 Formato escolhido: situaçêo e transformaçêo
 
 ### FALA
-Você entrega um trabalho bom, consistente, e mesmo assim sente que estacionou — os mesmos projetos, o mesmo ritmo, o reconhecimento que nêo vem na proporçêo do esforço. Isso nêo é falta de competência, é falta de diferenciaçêo: hoje quem se destaca nêo é só quem trabalha bem, é quem produz mais rápido e mostra isso com clareza. E é exatamente aí que a inteligência artificial entra — nêo pra substituir sua experiência, mas pra multiplicar o que você já sabe fazer. No ARCKHÉ Club você entra na trilha de IA do seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, e aprende a aplicar isso direto na sua rotina profissional. Sua experiência já é a base. Falta só o multiplicador certo. Acessa a trilha de IA do seu perfil no ARCKHÉ AI.
+Você entrega um trabalho bom, consistente, e mesmo assim sente que estacionou — os mesmos projetos, o mesmo ritmo, o reconhecimento que nêo vem na proporçêo do esforço. Isso nêo é falta de competência, é falta de diferenciaçêo: hoje quem se destaca nêo é só quem trabalha bem, é quem produz mais rápido e mostra isso com clareza. E é exatamente aí que a inteligência artificial entra — nêo pra substituir sua experiência, mas pra multiplicar o que você já sabe fazer. No ARCKHÉ AI você entra na trilha de IA do seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, e aprende a aplicar isso direto na sua rotina profissional. Sua experiência já é a base. Falta só o multiplicador certo. Acessa a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você entrega bem e mesmo assim sente que estacionou"
@@ -37,7 +37,7 @@ headline: NêO SUBSTITUI | MULTIPLICA
 hook: sua experiência ganha um {multiplicador}
 A single seed resting beside a fully grown plant sharing the same root pattern visible through transparent soil, continuity and growth in one frame, macro shot
 
-IMAGEM 6 — "No ARCKHÉ Club você entra na trilha" [PROVA]
+IMAGEM 6 — "No ARCKHÉ AI você entra na trilha" [PROVA]
 headline: TRILHA DE IA | DO SEU PERFIL
 hook: um caminho feito pro seu {momento}
 A single clear footpath forming naturally through tall grass, custom-worn by repeated steps, leading toward a well-lit clearing, warm golden hour light

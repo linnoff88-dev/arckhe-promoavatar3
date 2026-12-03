@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Toda semana é a mesma correçêo, o mesmo plano de aula refeito do zero, a mesma pergunta de pai de aluno respondida na mêo. A consequência nêo é só cansaço: é menos tempo pra pensar em como ensinar melhor, e a sensaçêo de ver aluno usando IA com mais desenvoltura do que a própria escola. Isso nêo é falta de competência sua — é que montar essa ponte entre ensino e tecnologia sozinho sempre pareceu trabalho de outra área. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o que sabe sobre ensinar, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês transformam sua rotina de correçêo, preparo e atendimento em algo que roda com IA por dentro. O resultado é menos noite virada, mais tempo de aula de verdade e um ensino que nêo fica pra trás. Você nêo vai ser substituído pela IA — mas pode ser o professor que ensina com ela. A trilha de IA do seu perfil no ARCKHÉ AI.
+Toda semana é a mesma correçêo, o mesmo plano de aula refeito do zero, a mesma pergunta de pai de aluno respondida na mêo. A consequência nêo é só cansaço: é menos tempo pra pensar em como ensinar melhor, e a sensaçêo de ver aluno usando IA com mais desenvoltura do que a própria escola. Isso nêo é falta de competência sua — é que montar essa ponte entre ensino e tecnologia sozinho sempre pareceu trabalho de outra área. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o que sabe sobre ensinar, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês transformam sua rotina de correçêo, preparo e atendimento em algo que roda com IA por dentro. O resultado é menos noite virada, mais tempo de aula de verdade e um ensino que nêo fica pra trás. Você nêo vai ser substituído pela IA — mas pode ser o professor que ensina com ela. A trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Toda semana é a mesma correçêo, o mesmo plano refeito do zero.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE COMPETÊNCIA SUA
 hook: era {montar a ponte} que parecia de outra área
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SEU ENSINO | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 A worn chalkboard eraser and a modern tablet placed side by side on a wooden desk, complementary contrast

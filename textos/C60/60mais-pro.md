@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Depois dos sessenta, tem gente com medo de virar peso pra uma tecnologia que só cresce. A consequência de esperar é clara: quem continuar trabalhando do jeito antigo vai perder espaço pra quem usa IA pra fazer o mesmo com menos custo e mais qualidade. Isso nêo é falta de capacidade sua — é que ninguém te mostrou como juntar sua experiência de vida com quem entende de IA. É isso que o ARCKHÉ Club faz: você entra com décadas de conhecimento da sua área, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em renda e propósito. A trilha de IA do seu perfil no ARCKHÉ AI é onde essa experiência vira ferramenta.
+Depois dos sessenta, tem gente com medo de virar peso pra uma tecnologia que só cresce. A consequência de esperar é clara: quem continuar trabalhando do jeito antigo vai perder espaço pra quem usa IA pra fazer o mesmo com menos custo e mais qualidade. Isso nêo é falta de capacidade sua — é que ninguém te mostrou como juntar sua experiência de vida com quem entende de IA. É isso que o ARCKHÉ AI faz: você entra com décadas de conhecimento da sua área, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em renda e propósito. A trilha de IA do seu perfil no ARCKHÉ AI é onde essa experiência vira ferramenta.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): O medo de virar peso pra uma tecnologia que só cresce.
@@ -27,7 +27,7 @@ headline: NêO É FALTA | DE CAPACIDADE SUA
 hook: era {juntar as pontas} que faltava
 A worn leather-bound notebook resting beside a modern tablet on the same desk, contrast composition, warm light
 
-IMAGEM 4 — "é isso que o ARCKHÉ Club faz" [soluçêo nomeada]
+IMAGEM 4 — "é isso que o ARCKHÉ AI faz" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast

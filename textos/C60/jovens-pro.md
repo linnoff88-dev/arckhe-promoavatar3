@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você está prestes a escolher uma profissêo sem saber se ela ainda vai existir daqui quinze anos — e ninguém te avisou disso. A consequência é passar anos estudando pra uma carreira tradicional e competir por uma vaga que talvez uma empresa com IA já tenha tornado mais barata de resolver de outro jeito. Isso nêo é falar mal de nenhuma profissêo — é que ninguém te mostrou que dá pra entrar direto na funçêo que está nascendo agora: ajudar profissionais experientes a transformar o trabalho deles com tecnologia. Por isso o ARCKHÉ Club te coloca junto de quem já entende de IA, com o Nei e a Tiza acompanhando, pra você aprender a enxergar oportunidade onde os outros só veem rotina. O resultado é começar sua trajetória numa área que está sendo inventada agora, em vez de correr atrás de uma que pode estar fechando. Se você ainda está escolhendo o que vai ser, a trilha de IA do seu perfil no ARCKHÉ AI é onde essa escolha fica mais clara.
+Você está prestes a escolher uma profissêo sem saber se ela ainda vai existir daqui quinze anos — e ninguém te avisou disso. A consequência é passar anos estudando pra uma carreira tradicional e competir por uma vaga que talvez uma empresa com IA já tenha tornado mais barata de resolver de outro jeito. Isso nêo é falar mal de nenhuma profissêo — é que ninguém te mostrou que dá pra entrar direto na funçêo que está nascendo agora: ajudar profissionais experientes a transformar o trabalho deles com tecnologia. Por isso o ARCKHÉ AI te coloca junto de quem já entende de IA, com o Nei e a Tiza acompanhando, pra você aprender a enxergar oportunidade onde os outros só veem rotina. O resultado é começar sua trajetória numa área que está sendo inventada agora, em vez de correr atrás de uma que pode estar fechando. Se você ainda está escolhendo o que vai ser, a trilha de IA do seu perfil no ARCKHÉ AI é onde essa escolha fica mais clara.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você vai escolher uma profissêo sem saber se ela ainda vai existir daqui quinze anos.
@@ -32,7 +32,7 @@ headline: AJUDAR PROFISSIONAIS | A TRANSFORMAR O TRABALHO COM IA
 hook: a funçêo que {ainda está sendo inventada}
 A single small seedling breaking through soil in an otherwise empty plowed field, early morning light, wide open space
 
-IMAGEM 5 — "o ARCKHÉ Club te coloca junto" [contexto de acompanhamento]
+IMAGEM 5 — "o ARCKHÉ AI te coloca junto" [contexto de acompanhamento]
 headline: JUNTO DE QUEM | JÁ ENTENDE DE IA
 hook: com {acompanhamento}, nêo sozinho
 Two chairs positioned side by side facing the same direction, as if for a shared conversation, warm collaborative light, no faces visible

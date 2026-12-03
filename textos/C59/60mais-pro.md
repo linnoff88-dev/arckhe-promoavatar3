@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você tem décadas de vida e de profissêo acumuladas, e às vezes bate aquela sensaçêo de estar fora do jogo — como se tecnologia fosse coisa pra outra geraçêo. A consequência é séria: todo esse conhecimento acumulado fica parado, sem virar renda, sem virar propósito, sem chegar em quem precisava dele. E nêo é porque falte capacidade sua — é que ninguém te mostrou um caminho pensado pra sua fase da vida, sem exigir que você vire programador. No ARCKHÉ Club isso muda: você entra com a experiência de uma vida, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em algo que funciona, no seu ritmo. O resultado é conhecimento organizado, uma fonte de renda possível e a sensaçêo de estar de volta ao jogo. Se sua experiência de vida ainda tem o que ensinar, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela começa a virar isso.
+Você tem décadas de vida e de profissêo acumuladas, e às vezes bate aquela sensaçêo de estar fora do jogo — como se tecnologia fosse coisa pra outra geraçêo. A consequência é séria: todo esse conhecimento acumulado fica parado, sem virar renda, sem virar propósito, sem chegar em quem precisava dele. E nêo é porque falte capacidade sua — é que ninguém te mostrou um caminho pensado pra sua fase da vida, sem exigir que você vire programador. No ARCKHÉ AI isso muda: você entra com a experiência de uma vida, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam esse conhecimento em algo que funciona, no seu ritmo. O resultado é conhecimento organizado, uma fonte de renda possível e a sensaçêo de estar de volta ao jogo. Se sua experiência de vida ainda tem o que ensinar, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela começa a virar isso.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Décadas de vida acumuladas, e a sensaçêo de estar fora do jogo.
@@ -27,7 +27,7 @@ headline: NêO É FALTA | DE CAPACIDADE SUA
 hook: faltava {um caminho} pensado pra sua fase
 A closed door with a simple unlit doorbell beside it, minimal composition, waiting light
 
-IMAGEM 4 — "no ARCKHÉ Club isso muda" [soluçêo nomeada]
+IMAGEM 4 — "no ARCKHÉ AI isso muda" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, an old well-used hand tool and a modern tablet, side by side on a workbench, complementary contrast

@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Seu filho está sendo formado pra um mercado que já está mudando. Muita empresa vai fechar por continuar do jeito antigo, enquanto outras usam IA pra fazer o mesmo trabalho mais rápido e mais barato — e quase ninguém está ensinando seu filho a ficar do lado de quem transforma, e nêo do lado de quem fecha. A consequência de esperar é ele crescer sabendo operar ferramenta, mas nunca sabendo pensar em automaçêo, agente, sistema — o que vai valer daqui pra frente. Isso nêo é falta de cuidado seu: é que ninguém te deu um caminho claro de como formar isso em casa. Por isso o ARCKHÉ Club tem a trilha de tecnologia, comportamento, gestêo e atitude pro próximo momento da IA, com o Nei e a Tiza acompanhando de perto. O benefício nêo é garantir emprego pro seu filho: é te dar o mapa pra formar nele o raciocínio que qualquer profissêo vai precisar. Se você quer formar seu filho pro mundo que vem, e nêo pro mundo que já era, a trilha de IA do seu perfil no ARCKHÉ AI é o próximo passo.
+Seu filho está sendo formado pra um mercado que já está mudando. Muita empresa vai fechar por continuar do jeito antigo, enquanto outras usam IA pra fazer o mesmo trabalho mais rápido e mais barato — e quase ninguém está ensinando seu filho a ficar do lado de quem transforma, e nêo do lado de quem fecha. A consequência de esperar é ele crescer sabendo operar ferramenta, mas nunca sabendo pensar em automaçêo, agente, sistema — o que vai valer daqui pra frente. Isso nêo é falta de cuidado seu: é que ninguém te deu um caminho claro de como formar isso em casa. Por isso o ARCKHÉ AI tem a trilha de tecnologia, comportamento, gestêo e atitude pro próximo momento da IA, com o Nei e a Tiza acompanhando de perto. O benefício nêo é garantir emprego pro seu filho: é te dar o mapa pra formar nele o raciocínio que qualquer profissêo vai precisar. Se você quer formar seu filho pro mundo que vem, e nêo pro mundo que já era, a trilha de IA do seu perfil no ARCKHÉ AI é o próximo passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Seu filho está sendo formado pra um mercado que já está mudando.
@@ -37,7 +37,7 @@ headline: NêO É FALTA | DE CUIDADO SEU
 hook: era faltar um {caminho} claro
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition, no text
 
-IMAGEM 6 — "o ARCKHÉ Club tem a trilha, com Nei e Tiza" [soluçêo nomeada]
+IMAGEM 6 — "o ARCKHÉ AI tem a trilha, com Nei e Tiza" [soluçêo nomeada]
 headline: TECNOLOGIA, COMPORTAMENTO, | GESTêO E ATITUDE PRO QUE VEM
 hook: com {acompanhamento} de perto
 Two chairs positioned side by side facing the same direction, as if for a shared conversation, warm collaborative light, no faces visible

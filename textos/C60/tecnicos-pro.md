@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você é técnico, mexe com IA todo dia, e mesmo assim segue vendendo hora de implementaçêo pra empresa que vai continuar do jeito antigo até fechar. A consequência é dupla: você fica refém de projeto avulso, e enquanto isso, tem gente menos técnica que você montando operaçêo própria só porque juntou com quem entende de área. Isso nêo é falta de técnica sua — é que ninguém te mostrou como usar essa técnica dentro de um negócio seu, em vez de vender pra fora. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o domínio de sistemas e agentes, alguém de área entra com o conhecimento do problema, com o Nei e a Tiza te acompanhando na construçêo — e juntos vocês montam uma operaçêo que entrega o mesmo serviço, mais rápido e mais barato. O resultado nêo é mais uma ferramenta vendida — é margem, escala e um negócio que é seu. Se você já sabe construir o sistema, a trilha de IA do seu perfil no ARCKHÉ AI é onde ele vira operaçêo própria.
+Você é técnico, mexe com IA todo dia, e mesmo assim segue vendendo hora de implementaçêo pra empresa que vai continuar do jeito antigo até fechar. A consequência é dupla: você fica refém de projeto avulso, e enquanto isso, tem gente menos técnica que você montando operaçêo própria só porque juntou com quem entende de área. Isso nêo é falta de técnica sua — é que ninguém te mostrou como usar essa técnica dentro de um negócio seu, em vez de vender pra fora. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o domínio de sistemas e agentes, alguém de área entra com o conhecimento do problema, com o Nei e a Tiza te acompanhando na construçêo — e juntos vocês montam uma operaçêo que entrega o mesmo serviço, mais rápido e mais barato. O resultado nêo é mais uma ferramenta vendida — é margem, escala e um negócio que é seu. Se você já sabe construir o sistema, a trilha de IA do seu perfil no ARCKHÉ AI é onde ele vira operaçêo própria.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você mexe com IA todo dia e ainda vende hora de implementaçêo.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE TÉCNICA SUA
 hook: era {usar pra dentro}, nêo vender pra fora
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SEU DOMÍNIO DE SISTEMAS | + CONHECIMENTO DE ÁREA
 hook: a combinaçêo que vira {operaçêo}
 Two different toolboxes placed side by side on a workbench, one modern and one weathered, complementary contrast

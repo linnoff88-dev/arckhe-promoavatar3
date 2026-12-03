@@ -2,7 +2,7 @@ Tipo: promocional (pro)
 Formato escolhido: problema e soluçêo
 
 ### FALA
-Você perdeu o emprego ou decidiu mudar de área, e agora trava numa pergunta: por onde eu recomeço sem jogar fora tudo que já construí? Essa trava faz muita gente ficar meses parada, mandando currículo genérico pra vaga que nem combina com o que ela sabe fazer. O problema nêo é falta de experiência. É nêo ter ainda como organizar essa experiência de um jeito que a área nova reconheça. No ARCKHÉ Club você entra numa trilha de Inteligência Artificial feita pro seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, pra transformar o que você já sabe em algo claro, apresentável e relevante pra essa nova fase. Nêo é começar do zero. É dar forma nova ao que você já tem. Acessa agora a trilha de IA do seu perfil no ARCKHÉ AI.
+Você perdeu o emprego ou decidiu mudar de área, e agora trava numa pergunta: por onde eu recomeço sem jogar fora tudo que já construí? Essa trava faz muita gente ficar meses parada, mandando currículo genérico pra vaga que nem combina com o que ela sabe fazer. O problema nêo é falta de experiência. É nêo ter ainda como organizar essa experiência de um jeito que a área nova reconheça. No ARCKHÉ AI você entra numa trilha de Inteligência Artificial feita pro seu perfil, com o acompanhamento do Nei e da Tiza, gestores da comunidade, pra transformar o que você já sabe em algo claro, apresentável e relevante pra essa nova fase. Nêo é começar do zero. É dar forma nova ao que você já tem. Acessa agora a trilha de IA do seu perfil no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Por onde recomeçar sem jogar tudo fora?"
@@ -32,7 +32,7 @@ headline: O PROBLEMA | NêO É EXPERIÊNCIA
 hook: é nêo ter ainda {como organizar} o que você sabe
 A tangled ball of colored threads on a table beside a single spool neatly wound, both made of the same thread, side by side comparison, studio light
 
-IMAGEM 5 — "No ARCKHÉ Club você entra numa trilha" [soluçêo nomeada]
+IMAGEM 5 — "No ARCKHÉ AI você entra numa trilha" [soluçêo nomeada]
 headline: TRILHA DE IA | DO SEU PERFIL
 hook: um caminho feito pra {onde você está agora}
 A single lit path made of stepping stones crossing a dark garden, each stone illuminated from within, leading toward a warm light in the distance
@@ -53,4 +53,4 @@ hook: acessa a trilha de IA do seu perfil no {ARCKHÉ AI}
 A single door left slightly open with warm light spilling out into a dim hallway, inviting first step forward, cARCKHÉtic composition
 
 ## ESTRUTURA
-Fórmula: problema e soluçêo — nomeia a trava de quem perde o emprego ou muda de área, mostra a consequência de ficar parado, apresenta a trilha de IA do ARCKHÉ Club com acompanhamento como soluçêo nomeada, fecha com CTA único.
+Fórmula: problema e soluçêo — nomeia a trava de quem perde o emprego ou muda de área, mostra a consequência de ficar parado, apresenta a trilha de IA do ARCKHÉ AI com acompanhamento como soluçêo nomeada, fecha com CTA único.

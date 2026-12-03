@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Enquanto sua empresa opera do jeito antigo, tem concorrente fazendo o mesmo serviço mais rápido, mais barato e com menos gente. A consequência chega rápido: cliente migra, margem aperta. O problema nêo é falta de vontade — é que montar a própria operaçêo com IA por dentro sempre pareceu trabalho de quem entende de tecnologia. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o conhecimento do seu negócio, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam o que mais custa caro em automaçêo. O resultado é operaçêo mais enxuta e o mesmo serviço entregue mais rápido. Se seu negócio ainda depende do jeito antigo, a trilha de IA do seu perfil no ARCKHÉ AI é onde ele vira o jeito novo.
+Enquanto sua empresa opera do jeito antigo, tem concorrente fazendo o mesmo serviço mais rápido, mais barato e com menos gente. A consequência chega rápido: cliente migra, margem aperta. O problema nêo é falta de vontade — é que montar a própria operaçêo com IA por dentro sempre pareceu trabalho de quem entende de tecnologia. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o conhecimento do seu negócio, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos transformam o que mais custa caro em automaçêo. O resultado é operaçêo mais enxuta e o mesmo serviço entregue mais rápido. Se seu negócio ainda depende do jeito antigo, a trilha de IA do seu perfil no ARCKHÉ AI é onde ele vira o jeito novo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Tem concorrente fazendo seu mesmo serviço mais rápido e mais barato.
@@ -27,7 +27,7 @@ headline: NêO É FALTA | DE VONTADE
 hook: era achar que isso é {coisa de tecnologia}
 A closed office door with an unlit doorbell beside it, waiting to be pressed, minimal composition, soft light
 
-IMAGEM 4 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 4 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SEU NEGÓCIO | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} a operaçêo
 A worn hand tool and a modern tablet placed side by side on a workbench, complementary contrast, warm light

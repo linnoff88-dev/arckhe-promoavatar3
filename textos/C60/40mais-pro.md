@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Tem uma tarefa no seu trabalho que se repete todo mês, custa caro e ninguém questiona mais — virou "assim mesmo que é". A consequência é que enquanto você segue nesse ritmo, alguém na sua área já está usando IA pra fazer o mesmo serviço mais rápido, gastando menos e entregando com mais qualidade. Isso nêo é falta de competência sua — é que juntar sua experiência de profissêo com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o que só quem já viveu a profissêo sabe, um especialista te acompanha pra transformar isso em automaçêo, com o Nei e a Tiza junto — e juntos vocês montam a versêo mais moderna do seu próprio serviço, rodando por dentro do seu próprio negócio. O resultado é a mesma entrega, ou melhor, com muito menos peso operacional. Sua experiência vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
+Tem uma tarefa no seu trabalho que se repete todo mês, custa caro e ninguém questiona mais — virou "assim mesmo que é". A consequência é que enquanto você segue nesse ritmo, alguém na sua área já está usando IA pra fazer o mesmo serviço mais rápido, gastando menos e entregando com mais qualidade. Isso nêo é falta de competência sua — é que juntar sua experiência de profissêo com quem entende de tecnologia sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o que só quem já viveu a profissêo sabe, um especialista te acompanha pra transformar isso em automaçêo, com o Nei e a Tiza junto — e juntos vocês montam a versêo mais moderna do seu próprio serviço, rodando por dentro do seu próprio negócio. O resultado é a mesma entrega, ou melhor, com muito menos peso operacional. Sua experiência vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa multiplicaçêo começa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Uma tarefa que se repete todo mês virou "assim mesmo que é".
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE COMPETÊNCIA SUA
 hook: era {juntar as pontas} que parecia complicado
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + QUEM TRANSFORMA ISSO EM AUTOMAÇêO
 hook: a combinaçêo que {destrava} o resto
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast

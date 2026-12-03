@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Você paga assinatura de ferramenta atrás de ferramenta, edita até de madrugada, e mesmo assim sente que nêo dá pra escalar sozinho. A consequência nêo é só cansaço — é ver outro criador publicando o dobro, com metade do seu esforço, porque montou uma operaçêo que roda por dentro enquanto o seu continua manual peça por peça. Isso nêo é falta de talento seu — é que juntar sua visêo de conteúdo com quem entende de IA sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o que já sabe sobre criar, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês montam sua própria fábrica de conteúdo com IA, em vez de você continuar pagando ferramenta cara pra fazer pouco. O resultado é mais vídeo publicado, menos hora trancado editando, e uma operaçêo que é sua, nêo alugada. Se sua produçêo já é o ativo mais valioso que você tem, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela vira sistema.
+Você paga assinatura de ferramenta atrás de ferramenta, edita até de madrugada, e mesmo assim sente que nêo dá pra escalar sozinho. A consequência nêo é só cansaço — é ver outro criador publicando o dobro, com metade do seu esforço, porque montou uma operaçêo que roda por dentro enquanto o seu continua manual peça por peça. Isso nêo é falta de talento seu — é que juntar sua visêo de conteúdo com quem entende de IA sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o que já sabe sobre criar, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e juntos vocês montam sua própria fábrica de conteúdo com IA, em vez de você continuar pagando ferramenta cara pra fazer pouco. O resultado é mais vídeo publicado, menos hora trancado editando, e uma operaçêo que é sua, nêo alugada. Se sua produçêo já é o ativo mais valioso que você tem, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela vira sistema.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Assinatura atrás de assinatura, ediçêo até de madrugada, e ainda sem escalar.
@@ -32,7 +32,7 @@ headline: NêO É FALTA | DE TALENTO SEU
 hook: era {juntar as pontas} que parecia complicado
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 5 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 5 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SUA VISêO DE CONTEÚDO | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} a produçêo
 Two different tools, a camera and a modern tablet, placed side by side on a workbench, complementary contrast, warm light

@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo nomeada → benefício → CTA
 
 ### FALA
-Você já perdeu a conta de quanto paga por mês em ferramenta de conteúdo — uma pra legenda, outra pra corte, outra pra ideia de pauta. E o pior: quando uma delas muda o preço ou sai do ar, sua produçêo inteira trava. Isso acontece porque você terceirizou pedaços do seu trabalho pra apps separados, em vez de montar sua própria fábrica de conteúdo com IA, do jeito que só quem entende o processo de perto sabe montar. Por isso o ARCKHÉ Club existe: você entra com o conteúdo que já sabe criar, um especialista te acompanha pra transformar isso numa operaçêo sua, com o Nei e a Tiza junto. O resultado é parar de alugar ferramenta cara e passar a ser dono do seu próprio processo, produzindo mais com menos gente e menos custo. Sua criaçêo vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa fábrica começa a ser montada.
+Você já perdeu a conta de quanto paga por mês em ferramenta de conteúdo — uma pra legenda, outra pra corte, outra pra ideia de pauta. E o pior: quando uma delas muda o preço ou sai do ar, sua produçêo inteira trava. Isso acontece porque você terceirizou pedaços do seu trabalho pra apps separados, em vez de montar sua própria fábrica de conteúdo com IA, do jeito que só quem entende o processo de perto sabe montar. Por isso o ARCKHÉ AI existe: você entra com o conteúdo que já sabe criar, um especialista te acompanha pra transformar isso numa operaçêo sua, com o Nei e a Tiza junto. O resultado é parar de alugar ferramenta cara e passar a ser dono do seu próprio processo, produzindo mais com menos gente e menos custo. Sua criaçêo vale mais quando é multiplicada pela IA — e a trilha de IA do seu perfil no ARCKHÉ AI é onde essa fábrica começa a ser montada.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Você perdeu a conta de quanto paga em ferramenta de conteúdo todo mês.
@@ -32,7 +32,7 @@ headline: SUA PRÓPRIA | FÁBRICA DE CONTEÚDO
 hook: o processo que passa a ser {seu}
 A small organized workshop bench with tools arranged neatly in one owned space, warm assembled light, orderly composition
 
-IMAGEM 5 — "o ARCKHÉ Club existe pra isso" [soluçêo institucional]
+IMAGEM 5 — "o ARCKHÉ AI existe pra isso" [soluçêo institucional]
 headline: VOCÊ CRIA | UM ESPECIALISTA TRANSFORMA EM OPERAÇêO
 hook: a combinaçêo que {destrava} o processo
 Two different tools, a creative pen and a modern tablet, placed side by side on a workbench, complementary contrast, warm light

@@ -2,7 +2,7 @@
 
 ## Assunto
 
-Mensagem de posicionamento ARCKHÉ Club / ARCKHÉ Pro. A ideia central nêo é vender
+Mensagem de posicionamento ARCKHÉ AI / ARCKHÉ AI. A ideia central nêo é vender
 IA como tecnologia — é vender reconhecimento, relevância e legado. Mensagem-mêe:
 cada pessoa já tem algo de valor (conhecimento, experiência, talento, história
 ou posiçêo); o que falta é transformar isso em algo visível, reconhecido e útil,

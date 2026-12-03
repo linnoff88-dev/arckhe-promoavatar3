@@ -48,7 +48,7 @@ trilha de IA do seu perfil no ARCKHÉ AI".
   soluçêo com prova social, sem promessa de resultado.
 - **criadores** — dor: dependência de assinatura cara, ediçêo que consome horas.
   ALC: comparaçêo tempo manual vs. automaçêo. AUT: fábrica de conteúdo em 4 passos.
-  PRO: assinatura atrás de assinatura → soluçêo ARCKHÉ Club.
+  PRO: assinatura atrás de assinatura → soluçêo ARCKHÉ AI.
 - **educadores** — dor: correçêo repetitiva, aluno usando IA melhor que o professor.
   ALC: cenário de risco que vira convite. AUT: transformar o que já faz em sala em
   algo que a IA carrega. PRO: correçêo/plano de aula repetido toda semana.

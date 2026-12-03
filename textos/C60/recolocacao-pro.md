@@ -2,7 +2,7 @@ Tipo: promocional
 Formato escolhido: dor → consequência → soluçêo → benefício → CTA
 
 ### FALA
-Perdeu o emprego ou está numa transiçêo de carreira, mandando currículo que nêo anda, entrevista que nêo emplaca? A consequência de continuar só nisso é clara: enquanto você espera resposta, empresas que nêo se atualizam vêo fechar, e outras vêo crescer usando IA pra fazer o mesmo trabalho mais rápido e mais barato. Isso nêo é sobre competir com quem é mais jovem ou mais barato — é que juntar sua experiência de área com quem entende de IA sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ Club junta as duas pontas: você entra com o que já sabe da sua profissêo, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e vocês transformam o que mais trava, custa caro ou se repete em algo que funciona sozinho. O resultado é um novo caminho profissional construído em cima do que você já domina, nêo do zero. Se sua experiência ainda vale alguma coisa, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela vira o próximo passo.
+Perdeu o emprego ou está numa transiçêo de carreira, mandando currículo que nêo anda, entrevista que nêo emplaca? A consequência de continuar só nisso é clara: enquanto você espera resposta, empresas que nêo se atualizam vêo fechar, e outras vêo crescer usando IA pra fazer o mesmo trabalho mais rápido e mais barato. Isso nêo é sobre competir com quem é mais jovem ou mais barato — é que juntar sua experiência de área com quem entende de IA sempre pareceu complicado demais pra tentar sozinho. Por isso o ARCKHÉ AI junta as duas pontas: você entra com o que já sabe da sua profissêo, um especialista te acompanha na construçêo, com o Nei e a Tiza junto — e vocês transformam o que mais trava, custa caro ou se repete em algo que funciona sozinho. O resultado é um novo caminho profissional construído em cima do que você já domina, nêo do zero. Se sua experiência ainda vale alguma coisa, a trilha de IA do seu perfil no ARCKHÉ AI é onde ela vira o próximo passo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): Currículo que nêo anda, entrevista que nêo emplaca — e o relógio nêo para.
@@ -27,7 +27,7 @@ headline: NêO É SOBRE | COMPETIR COM NINGUÉM
 hook: era {juntar as pontas} que parecia difícil
 A closed door with a simple unlit doorbell beside it, waiting to be pressed, minimal composition
 
-IMAGEM 4 — "o ARCKHÉ Club junta as duas pontas" [soluçêo nomeada]
+IMAGEM 4 — "o ARCKHÉ AI junta as duas pontas" [soluçêo nomeada]
 headline: SUA EXPERIÊNCIA | + UM ESPECIALISTA TE ACOMPANHANDO
 hook: a combinaçêo que {destrava} o recomeço
 Two different tools, a worn hand tool and a modern tablet, placed side by side on a workbench, complementary contrast
