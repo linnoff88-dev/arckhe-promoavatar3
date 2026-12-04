@@ -32,13 +32,13 @@ chat). As decisões de engenharia e o porquê de cada uma: `CLAUDE.md`.
 A divisão vale para os dois lados e evita a documentação em dobro que envelhece
 desencontrada:
 
-| aqui (domínio) | no [`arckheccbot`](https://github.com/linnoff88-dev/arckheccbot) (motor) |
+| aqui (domínio) | no [`arckheccbot`](https://github.com/linnoff88-dev/arckhe-promoavatar3) (motor) |
 |---|---|
 | **quem** é o público (`alvos` no `flow.json`), o gatilho e o fecho de cada um | como uma fila funciona, lease, retomada, portão |
 | para **qual canal** vai (`lives2`, `lives22`…) — pelo NOME, nunca o caminho | onde esse nome mora no disco |
 | o **prompt** da fase de texto (`prompts/`) | como um prompt de fase é executado |
 | o **template** de reel (`templates/`) e o motor (`scripts/`) | como a fase `reel.montar` dispara o motor |
-| o `TEMPLATE-AVATAR` e o motor de voz (`engine`, `voice_id`) | as rotas `\| api`, `\| creditos`, `\| estudio` e de que bolso cada uma sai → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/arckheccbot/blob/master/docs/rotas-de-avatar.md) |
+| o `TEMPLATE-AVATAR` e o motor de voz (`engine`, `voice_id`) | as rotas `\| api`, `\| creditos`, `\| estudio` e de que bolso cada uma sai → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/arckhe-promoavatar3/blob/master/docs/rotas-de-avatar.md) |
 | o CTA (`cta/cta-9x16.mp4`) | instalação, `.env`, systemd, comandos do chat |
 
 Regra curta: **se muda com o público, é daqui; se muda com a máquina, é de lá.**
@@ -88,7 +88,7 @@ Na VPS: `IMG_PROVEDOR=agnes` e a chave em `IMG_ENV_PATH` (arquivo com
    porque ele compara dimensão para decidir reaproveitar.
 
 Detalhe por provedor, com o que foi medido em cada um:
-[`arckheimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/arckheimg/blob/main/docs/prompt-por-provedor.md).
+[`arckheimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/arckhe-promoavatar3//blob/main/docs/prompt-por-provedor.md).
 
 ## Os três tipos, e por que não são três variações
 

@@ -30,13 +30,13 @@ chat). Las decisiones de ingeniería y el motivo de cada una: `CLAUDE.md`.
 La división se aplica a ambos lados y evita duplicar documentación que luego queda
 desactualizada de forma inconsistente:
 
-| aquí (dominio) | en [`ARCKHÉccbot`](https://github.com/linnoff88-dev/ARCKHÉccbot) (motor) |
+| aquí (dominio) | en [`ARCKHÉccbot`](https://github.com/linnoff88-dev/arckhe-inemaccbot) (motor) |
 |---|---|
 | **quién** es el público (`alvos` en `flow.json`), el disparador y el cierre de cada uno | cómo funciona una cola, lease, reanudación, portón |
 | **a qué canal** va (`lives2`, `lives22`…) — por el NOMBRE, nunca la ruta | dónde se encuentra ese nombre en el disco |
 | el **prompt** de la fase de texto (`prompts/`) | cómo se ejecuta un prompt de fase |
 | el **template** del reel (`templates/`) y el motor (`scripts/`) | cómo la fase `reel.montar` activa el motor |
-| `TEMPLATE-AVATAR` y el motor de voz (`engine`, `voice_id`) | las rutas `\| api`, `\| creditos`, `\| estudio` y de qué bolsillo sale cada una → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/ARCKHÉccbot/blob/master/docs/rotas-de-avatar.md) |
+| `TEMPLATE-AVATAR` y el motor de voz (`engine`, `voice_id`) | las rutas `\| api`, `\| creditos`, `\| estudio` y de qué bolsillo sale cada una → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/arckhe-inemaccbot/blob/master/docs/rotas-de-avatar.md) |
 | el CTA (`cta/cta-9x16.mp4`) | instalación, `.env`, systemd, comandos del chat |
 
 Regla breve: **si cambia según el público, va aquí; si cambia según la máquina, va allí.**
@@ -86,7 +86,7 @@ En la VPS: `IMG_PROVEDOR=agnes` y la clave en `IMG_ENV_PATH` (archivo con
    porque compara las dimensiones para decidir si la reutiliza.
 
 Detalle por proveedor, con lo medido en cada uno:
-[`ARCKHÉimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/ARCKHÉimg/blob/main/docs/prompt-por-provedor.md).
+[`ARCKHÉimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/arckhe-inemaimg//blob/main/docs/prompt-por-provedor.md).
 
 ## Los tres tipos y por qué no son tres variaciones
 
