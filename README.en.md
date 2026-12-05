@@ -30,13 +30,13 @@ chat). Engineering decisions and the reasoning behind each one: `CLAUDE.md`.
 This split applies on both sides and avoids duplicated documentation that falls out of
 sync:
 
-| here (domain) | in [`ARCKHÉccbot`](https://github.com/linnoff88-dev/arckhe-inemaccbot) (engine) |
+| here (domain) | in [`ARCKHÉccbot`](https://github.com/linnoff88-dev/arckhe-arckheccbot) (engine) |
 |---|---|
 | **who** the audience is (`alvos` in `flow.json`), each audience's trigger and closing | how a queue works, lease, resumption, gate |
 | **which channel** it goes to (`lives2`, `lives22`…) — by NAME, never the path | where that name lives on disk |
 | the text phase **prompt** (`prompts/`) | how a phase prompt is executed |
 | the reel **template** (`templates/`) and engine (`scripts/`) | how the `reel.montar` phase launches the engine |
-| `TEMPLATE-AVATAR` and the voice engine (`engine`, `voice_id`) | the `\| api`, `\| creditos`, and `\| estudio` routes and which wallet each draws from → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/arckhe-inemaccbot/blob/master/docs/rotas-de-avatar.md) |
+| `TEMPLATE-AVATAR` and the voice engine (`engine`, `voice_id`) | the `\| api`, `\| creditos`, and `\| estudio` routes and which wallet each draws from → [`docs/rotas-de-avatar.md`](https://github.com/linnoff88-dev/arckhe-arckheccbot/blob/master/docs/rotas-de-avatar.md) |
 | the CTA (`cta/cta-9x16.mp4`) | installation, `.env`, systemd, chat commands |
 
 Short rule: **if it changes with the audience, it belongs here; if it changes with the machine, it belongs there.**
@@ -86,7 +86,7 @@ On the VPS: `IMG_PROVEDOR=agnes` and the key in `IMG_ENV_PATH` (a file with
    because it compares dimensions to decide whether to reuse it.
 
 Provider details, including what was measured for each:
-[`ARCKHÉimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/arckhe-inemaimg//blob/main/docs/prompt-por-provedor.md).
+[`ARCKHÉimg/docs/prompt-por-provedor.md`](https://github.com/linnoff88-dev/arckhe-arckheimg//blob/main/docs/prompt-por-provedor.md).
 
 ## The three types, and why they are not three variations
 
