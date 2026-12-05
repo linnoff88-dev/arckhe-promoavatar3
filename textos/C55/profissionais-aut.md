@@ -45,7 +45,7 @@ A tailor's measuring tape wrapped precisely around a mannequin shaped to one exa
 IMAGEM 7 — "quanto mais know-how você já tem" [PRINCÍPIO]
 headline: MAIS EXPERIÊNCIA | MAIS PODER NA MêO
 hook: a ferramenta cresce junto com o seu {domínio}
-A skilled hand steadily guiding a precision instrument across fine material, close-up on control and steadiness, confident and deliberate motion, cARCKHÉtic detail
+A skilled hand steadily guiding a precision instrument across fine material, close-up on control and steadiness, confident and deliberate motion, cinematic detail
 
 IMAGEM 8 — "Guarda esse ponto e testa" [ENGAJAMENTO/CTA]
 headline: TESTA NUMA | TAREFA REAL

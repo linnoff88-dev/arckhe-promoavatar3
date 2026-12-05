@@ -31,7 +31,7 @@ Split-frame photo: left side a desk cluttered with subscription invoices and a l
 IMAGEM 2 — "canal que tinha metade dos seus inscritos" [inveja/injustiça]
 headline: ELE TINHA METADE | AGORA POSTA TODO DIA
 hook: um gráfico de crescimento ultrapassando o outro em silêncio
-Two overlapping line charts on a dark monitor screen, one line starting lower but crossing above the other sharply near the end, dramatic close-up angle, cARCKHÉtic contrast, realistic photography, no visible numbers or text
+Two overlapping line charts on a dark monitor screen, one line starting lower but crossing above the other sharply near the end, dramatic close-up angle, cinematic contrast, realistic photography, no visible numbers or text
 
 IMAGEM 3 — "mal fecha três vídeos por semana" [esgotamento]
 headline: EDITANDO SOZINHO | ATÉ TARDE
@@ -61,7 +61,7 @@ Split visual of two paths diverging from a single point, one path cluttered and 
 IMAGEM 8 — "quem parou de fazer sozinho" [fecho]
 headline: NêO É TRABALHAR MAIS | É PARAR DE FAZER SOZINHO
 hook: uma mêo soltando o controle manual
-Close-up of a hand releasing a manual lever or control stick, machinery in the background now moving on its own, symbolic composition, warm cARCKHÉtic lighting, realistic photography, no text overlay
+Close-up of a hand releasing a manual lever or control stick, machinery in the background now moving on its own, symbolic composition, warm cinematic lighting, realistic photography, no text overlay
 
 ## ESTRUTURA
 Gatilho emocional: inveja/injustiça (o canal menor que ultrapassou). Mecanismo de retençêo: comparaçêo numérica crescente que só se resolve na virada "fábrica vs. manual". Engajamento: confronto amistoso com escolha binária nomeada (1 manual / 2 fábrica), pedindo comentário do número.

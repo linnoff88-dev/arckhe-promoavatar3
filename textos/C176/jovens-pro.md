@@ -15,12 +15,12 @@ CTA: comenta "vou testar" agora
 IMAGEM 1 — "primeiro emprego nêo vai pedir" [medo de ficar pra trás]
 headline: A VAGA MUDOU | DE CRITÉRIO
 hook: currículo cheio nêo garante mais {entrevista}
-A job application form with the experience field left conspicuously blank, dim desk light, shallow focus, cARCKHÉtic realism, no visible text
+A job application form with the experience field left conspicuously blank, dim desk light, shallow focus, cinematic realism, no visible text
 
 IMAGEM 2 — "quase nenhum jovem tá treinando"
 headline: QUASE NINGUÉM | TREINA ISSO AINDA
 hook: enquanto poucos treinam, a {fila} encolhe
-An almost empty waiting room with a few scattered chairs, warm dim lighting, wide shot, cARCKHÉtic stillness, no people
+An almost empty waiting room with a few scattered chairs, warm dim lighting, wide shot, cinematic stillness, no people
 
 IMAGEM 3 — "todo mundo ainda usa IA"
 headline: PERGUNTAR RÁPIDO | E FECHAR O APP
@@ -35,12 +35,12 @@ A short handwritten list of four bullet points on paper, pen resting on top, war
 IMAGEM 5 — "compete numa fila muito menor"
 headline: MENOS GENTE | NESSA FILA
 hook: a fila certa é bem mais {curta}
-A single empty chair spotlighted at the front of a dim row of empty chairs, cARCKHÉtic contrast, symbolic composition
+A single empty chair spotlighted at the front of a dim row of empty chairs, cinematic contrast, symbolic composition
 
 IMAGEM 6 — "pegar uma tarefa chata sua"
 headline: COMEÇA POR UMA | TAREFA CHATA DESSA SEMANA
 hook: o treino cabe numa {tarefa} só
-A cluttered desk corner with one sticky note isolated and highlighted by a single beam of light, rest of desk in shadow, cARCKHÉtic still life
+A cluttered desk corner with one sticky note isolated and highlighted by a single beam of light, rest of desk in shadow, cinematic still life
 
 IMAGEM 7 — "nêo é sobre a IA"
 headline: NêO É SOBRE A IA | É SOBRE VOCÊ COMANDAR

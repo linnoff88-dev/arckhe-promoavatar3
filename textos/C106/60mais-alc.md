@@ -34,7 +34,7 @@ Two open hands side by side under warm window light, one holding a thin stack of
 IMAGEM 2 — "Nêo é sorte dela" [ATENÇêO]
 headline: Nêo é sorte | é {modelo} novo
 hook: a regra mudou antes de alguém explicar a regra nova
-A single door left slightly ajar in a dim hallway, warm light spilling through the gap onto a wooden floor, long shadow, cARCKHÉtic still, no text overlay
+A single door left slightly ajar in a dim hallway, warm light spilling through the gap onto a wooden floor, long shadow, cinematic still, no text overlay
 
 IMAGEM 3 — "As marcas pararam de pagar só por audiência" [RETENÇêO]
 headline: CACHÊ FIXO | virou COMISSêO

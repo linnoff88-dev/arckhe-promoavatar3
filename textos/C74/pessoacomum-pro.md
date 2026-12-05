@@ -15,7 +15,7 @@ CTA (fecho): comenta AQUI agora
 IMAGEM 1 — "Enquanto você ainda pergunta uma" [medo de ficar para trás]
 headline: TEM GENTE | JÁ NA FRENTE
 hook: enquanto você pergunta uma vez, {outros} automatizaram tudo
-Close-up of two paths diverging in a dim hallway, one lit and one dark, symbolic and cARCKHÉtic, no text, no logos.
+Close-up of two paths diverging in a dim hallway, one lit and one dark, symbolic and cinematic, no text, no logos.
 
 IMAGEM 2 — "colhendo o resultado de sistemas" [prova]
 headline: SISTEMAS | RODANDO SOZINHOS
@@ -55,7 +55,7 @@ Overhead shot of a single sticky note with a doodled arrow on a wooden desk, war
 IMAGEM 9 — "imaginar ela conectada, em vez" [retençêo]
 headline: CONECTADA | EM VEZ DE SOLTA
 hook: {a mesma tarefa} rende mais quando encadeada
-Close-up of a chain of small linked rings on a wooden surface, warm cARCKHÉtic light, symbolic, no text, no logos.
+Close-up of a chain of small linked rings on a wooden surface, warm cinematic light, symbolic, no text, no logos.
 
 IMAGEM 10 — "Comenta AQUI qual tarefa é" [engajamento]
 headline: COMENTA | QUAL É A SUA

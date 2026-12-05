@@ -45,7 +45,7 @@ A chess piece knocked over on its side on a board mid-game, dramatic side light,
 IMAGEM 7 — "compara caminhos antes de escolher"
 headline: COMPARA CAMINHOS | ANTES DE ESCOLHER
 hook: duas rotas, uma {vence}
-Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cARCKHÉtic wide shot
+Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cinematic wide shot
 
 IMAGEM 8 — "isso tem nome, ARCKHÉ Command Language"
 headline: TEM NOME | ARCKHÉ COMMAND LANGUAGE

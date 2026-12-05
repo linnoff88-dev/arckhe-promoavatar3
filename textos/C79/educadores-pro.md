@@ -30,7 +30,7 @@ A calendar on a classroom wall with pages appearing to grow thinner and more dis
 IMAGEM 3 — "Daqui a pouco o aluno nêo" [PROVA]
 headline: ESTÁBULO VAZIO | OU GARAGEM CHEIA
 hook: a mesma virada histórica, agora dentro da {sala}
-Split-frame image: left side an abandoned dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cARCKHÉtic documentary contrast, no text in either frame
+Split-frame image: left side an abandoned dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cinematic documentary contrast, no text in either frame
 
 IMAGEM 4 — "O primeiro passo é simples" [ENGAJAMENTO]
 headline: QUAL AULA VOCÊ VAI | REESCREVER COM IA?

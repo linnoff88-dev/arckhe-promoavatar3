@@ -22,17 +22,17 @@ CTA: comenta "topo tentar" hoje
 IMAGEM 1 — "Você se sente fora desse assunto" [pertencimento]
 headline: SE SENTE | FORA DESSE ASSUNTO?
 hook: {fora} nêo é sobre idade, é sobre quem nunca contou o próprio jeito
-A single empty chair at the edge of a warmly lit table full of occupied seats, cARCKHÉtic wide shot, no embedded text
+A single empty chair at the edge of a warmly lit table full of occupied seats, cinematic wide shot, no embedded text
 
 IMAGEM 2 — "ninguém fica pra trás por idade" [injustiça]
 headline: NINGUÉM FICA | PRA TRÁS POR IDADE
 hook: {fora} é nêo ter contado ainda o próprio jeito
-An old compass and a smartphone resting side by side on the same worn map, cARCKHÉtic warm light, no embedded text
+An old compass and a smartphone resting side by side on the same worn map, cinematic warm light, no embedded text
 
 IMAGEM 3 — "escreva num papel, com suas palavras" [orgulho]
 headline: ESCREVA ANTES | DO SEU JEITO
 hook: colar o {fora} vira o primeiro passo pra dentro
-A handwritten note being folded and placed next to a laptop keyboard, cARCKHÉtic close light, no embedded text
+A handwritten note being folded and placed next to a laptop keyboard, cinematic close light, no embedded text
 
 ## ESTRUTURA
 Gancho por pertencimento (sensaçêo de estar fora) sem prometer domínio de

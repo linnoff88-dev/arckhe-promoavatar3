@@ -32,42 +32,42 @@ CTA (fecho): salva esse vídeo agora
 IMAGEM 1 — "você nêo precisa entender de IA" [orgulho ferido]
 headline: VOCÊ NêO PRECISA | ENTENDER DE IA
 hook: precisa aprender a dar {orientaçêo} certa
-A warm-lit kitchen table with a closed notebook and a calm cup of coffee, no screens visible, cARCKHÉtic photo, no embedded text
+A warm-lit kitchen table with a closed notebook and a calm cup of coffee, no screens visible, cinematic photo, no embedded text
 
 IMAGEM 2 — "gerenciar como gerencia gente" [pertencimento]
 headline: GERENCIAR IA | É GERENCIAR GENTE
 hook: a mesma {orientaçêo} que você já domina
-Two chairs facing each other across a small wooden table in warm light, as if a conversation is about to start, cARCKHÉtic photo, no embedded text
+Two chairs facing each other across a small wooden table in warm light, as if a conversation is about to start, cinematic photo, no embedded text
 
 IMAGEM 3 — "pessoa nova numa tarefa" [identificaçêo]
 headline: TODA PESSOA NOVA | PRECISA DE REGRA
 hook: sem {orientaçêo}, ninguém acerta sozinho
-A single desk with a short handwritten instruction sheet and a pen resting on top, warm light, cARCKHÉtic close-up, no embedded text
+A single desk with a short handwritten instruction sheet and a pen resting on top, warm light, cinematic close-up, no embedded text
 
 IMAGEM 4 — "exemplo prático do agente" [prova, alívio negado resolvido]
 headline: RECEBE | PESQUISA | CLASSIFICA | RECOMENDA
 hook: cada etapa precisa da sua {orientaçêo} escrita
-A neat sequence of four labeled folders arranged in a row on a wooden desk, warm light, cARCKHÉtic overhead shot, no embedded text
+A neat sequence of four labeled folders arranged in a row on a wooden desk, warm light, cinematic overhead shot, no embedded text
 
 IMAGEM 5 — "sete perguntas" [medo de ficar pra trás, resolvido]
 headline: SETE PERGUNTAS | RESOLVEM ISSO
 hook: a {orientaçêo} completa cabe numa lista
-An open notebook with seven short handwritten lines under a warm reading lamp, cARCKHÉtic photo, no embedded text
+An open notebook with seven short handwritten lines under a warm reading lamp, cinematic photo, no embedded text
 
 IMAGEM 6 — "quando ela te chama" [alívio, segurança]
 headline: ELA SABE | QUANDO TE CHAMAR
 hook: esse é o limite da {orientaçêo} certa
-A closed door with soft warm light coming from underneath, calm atmosphere, cARCKHÉtic photo, no embedded text
+A closed door with soft warm light coming from underneath, calm atmosphere, cinematic photo, no embedded text
 
 IMAGEM 7 — "salva o vídeo" [pertencimento]
 headline: SALVA ESSE VÍDEO | AGORA
 hook: guarde a {orientaçêo} pra usar depois
-A hand placing a small bookmark into an open notebook, warm light, cARCKHÉtic close-up, no embedded text
+A hand placing a small bookmark into an open notebook, warm light, cinematic close-up, no embedded text
 
 IMAGEM 8 — "quem escreve o cargo manda" [fecho repetível, orgulho restaurado]
 headline: QUEM ESCREVE O CARGO | MANDA NA IA
 hook: sem {orientaçêo}, é a IA que manda em você
-A steady hand signing at the bottom of a short written page, warm confident light, cARCKHÉtic photo, no embedded text
+A steady hand signing at the bottom of a short written page, warm confident light, cinematic photo, no embedded text
 
 ## ESTRUTURA
 Demonstraçêo passo a passo: tira o peso de "entender de tecnologia", ensina o paralelo com gerenciar pessoas, mostra o exemplo do agente e as sete perguntas, fecha com o princípio repetível de que quem escreve o cargo manda na IA.

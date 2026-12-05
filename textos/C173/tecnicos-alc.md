@@ -31,37 +31,37 @@ CTA (fecho): comenta qual dos dois é você agora
 IMAGEM 1 — "quantos sistemas você construiu?" [medo de virar mêo de obra commodity]
 headline: TESTOU 40 | CONSTRUIU QUANTOS
 hook: {sistema} é o que separa você do resto
-A row of identical app icons glowing faintly on a dark screen, one icon detached and wired into a larger structure below it, cARCKHÉtic close-up, no embedded text
+A row of identical app icons glowing faintly on a dark screen, one icon detached and wired into a larger structure below it, cinematic close-up, no embedded text
 
 IMAGEM 2 — "testar é fácil, é o que todo mundo faz" [vergonha de saber que nêo é suficiente]
 headline: TESTAR | É O QUE TODO MUNDO FAZ
 hook: sem {sistema}, o teste nêo vira nada
-A crowded desk with dozens of browser tabs open on a monitor, each showing a different generic interface, dim office light, cARCKHÉtic wide shot
+A crowded desk with dozens of browser tabs open on a monitor, each showing a different generic interface, dim office light, cinematic wide shot
 
 IMAGEM 3 — "um agente recebe um lead" [prova concreta]
 headline: RECEBE | PESQUISA | CLASSIFICA
 hook: o {sistema} decide sozinho, dentro do limite
-A single data card moving through connected checkpoints on a dark control panel, each checkpoint lighting up in sequence, cARCKHÉtic macro shot
+A single data card moving through connected checkpoints on a dark control panel, each checkpoint lighting up in sequence, cinematic macro shot
 
 IMAGEM 4 — "sabe quando chamar um humano" [alívio negado]
 headline: SABE QUANDO | CHAMAR ALGUÉM
 hook: {sistema} sem esse limite vira risco
-A single red handoff switch on an otherwise fully automated control panel, warm dramatic spotlight, cARCKHÉtic photo, no embedded text
+A single red handoff switch on an otherwise fully automated control panel, warm dramatic spotlight, cinematic photo, no embedded text
 
 IMAGEM 5 — "cargo escrito, nêo prompt bonito" [orgulho ferido]
 headline: CARGO ESCRITO | NêO PROMPT BONITO
 hook: {sistema} nasce do que fica documentado
-A formal contract document with structured fields laid on a dark desk beside a single glowing terminal cursor, cARCKHÉtic close-up
+A formal contract document with structured fields laid on a dark desk beside a single glowing terminal cursor, cinematic close-up
 
 IMAGEM 6 — "testar te deixa raso" [medo de ficar pra trás]
 headline: TESTAR | TE DEIXA RASO
 hook: {sistema} é o próximo nível, nêo o próximo app
-A shallow puddle reflecting a tall structure rising just beyond it, dim blue hour light, cARCKHÉtic wide shot, no embedded text
+A shallow puddle reflecting a tall structure rising just beyond it, dim blue hour light, cinematic wide shot, no embedded text
 
 IMAGEM 7 — "você testa ou constrói?" [pertencimento]
 headline: TESTA | OU CONSTRÓI
 hook: diga sua resposta sobre {sistema} agora
-A hand paused between two paths on a dark floor, one path scattered with loose icons, the other leading to a single structured gate, cARCKHÉtic composition
+A hand paused between two paths on a dark floor, one path scattered with loose icons, the other leading to a single structured gate, cinematic composition
 
 ## ESTRUTURA
 Gancho de contraste entre testar ferramenta e construir sistema, prova com o exemplo do agente de leads (recebe/pesquisa/classifica/limite), vira escolha binária testa x constrói, fecha repetindo que testar deixa raso e construir tira do lote.

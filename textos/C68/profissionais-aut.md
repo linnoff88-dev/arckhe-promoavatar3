@@ -25,7 +25,7 @@ CTA (fecho): salva e testa hoje
 IMAGEM 1 — "Imagina você, dez anos" [gatilho ATENÇêO]
 headline: DEZ ANOS DE PROFISSêO | AINDA ASSIM SUBSTITUÍVEL
 hook: {competência} nêo é mais garantia de {segurança}
-A tidy professional office with certificates and awards lined neatly on the wall, but a moving box sits half-packed on the desk in front of them — success and packing up coexisting in the same frame. CARCKHÉtic, ambivalent warm-cool lighting.
+A tidy professional office with certificates and awards lined neatly on the wall, but a moving box sits half-packed on the desk in front of them — success and packing up coexisting in the same frame. Cinematic, ambivalent warm-cool lighting.
 
 IMAGEM 2 — "Nêo é porque você piorou" [gatilho]
 headline: NêO É VOCÊ | É A VELOCIDADE DA ONDA
@@ -45,7 +45,7 @@ A neatly folded stack of cash sitting on a desk next to a blank nameplate with n
 IMAGEM 5 — "E a resposta, na prática" [gatilho PROVA]
 headline: DISTRIBUIÇêO | O QUE NêO DÁ PRA COPIAR
 hook: a IA baixou o custo da execuçêo, nêo do {alcance}
-A single lit lighthouse on a cliff visible from far across dark water, its beam the only light source cutting through the night — everything else is copyable except the position and reach of that light. CARCKHÉtic wide shot, dramatic contrast.
+A single lit lighthouse on a cliff visible from far across dark water, its beam the only light source cutting through the night — everything else is copyable except the position and reach of that light. Cinematic wide shot, dramatic contrast.
 
 IMAGEM 6 — "audiência, comunidade, reputaçêo —" [gatilho]
 headline: AUDIÊNCIA E REPUTAÇêO | JÁ SêO SUAS

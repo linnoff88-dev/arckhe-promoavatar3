@@ -15,7 +15,7 @@ CTA (fecho): testa esse fluxo e segue aqui pro próximo bastidor
 IMAGEM 1 — "Deixa eu te mostrar"
 headline: AGENTE DE TESTE | OU PRODUTO REAL?
 hook: {a diferença} está em três passos, nêo em código
-A developer's desk with a terminal window glowing softly, focused hands typing, warm dim lighting, cARCKHÉtic realism, no text in scene
+A developer's desk with a terminal window glowing softly, focused hands typing, warm dim lighting, cinematic realism, no text in scene
 
 IMAGEM 2 — "você parte de um problema real"
 headline: PASSO 1 | COMECE PELO PROBLEMA

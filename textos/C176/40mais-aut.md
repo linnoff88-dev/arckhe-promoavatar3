@@ -15,27 +15,27 @@ CTA: escolhe seu lado nos comentários
 IMAGEM 1 — "Duas semanas pra aprender" [medo de ficar pra trás]
 headline: A FERRAMENTA MUDA | O MÉTODO NêO
 hook: o botêo muda, o {método} fica
-A stack of instruction manuals with one page torn out mid-air, warm dim light, dust particles, cARCKHÉtic still life, amber tones, no text overlay
+A stack of instruction manuals with one page torn out mid-air, warm dim light, dust particles, cinematic still life, amber tones, no text overlay
 
 IMAGEM 2 — "diga o resultado que você quer"
 headline: DIGA O DESTINO | NêO O CAMINHO
 hook: quem pede {resultado} chega mais rápido
-A single compass resting on an open blank notebook page, warm side light, shallow depth of field, cARCKHÉtic realism
+A single compass resting on an open blank notebook page, warm side light, shallow depth of field, cinematic realism
 
 IMAGEM 3 — "dê o contexto, o que já tentou"
 headline: CONTEXTO PRIMEIRO | ORDEM DEPOIS
 hook: sem {contexto} a resposta erra o alvo
-A cluttered desk with crossed-out drafts pinned to a corkboard, amber lighting, shallow focus, cARCKHÉtic still life
+A cluttered desk with crossed-out drafts pinned to a corkboard, amber lighting, shallow focus, cinematic still life
 
 IMAGEM 4 — "com o que ela pode trabalhar"
 headline: DÊ AS FERRAMENTAS | CERTAS
 hook: sem {acesso} certo, a missêo trava
-An open toolbox with organized compartments on a dark wood table, warm spotlight, cARCKHÉtic realism
+An open toolbox with organized compartments on a dark wood table, warm spotlight, cinematic realism
 
 IMAGEM 5 — "ponha o limite"
 headline: O LIMITE | PROTEGE OS DOIS
 hook: sem {limite}, ninguém confia no resultado
-A red velvet rope barrier stretched across a narrow hallway, dim warm lighting, cARCKHÉtic composition
+A red velvet rope barrier stretched across a narrow hallway, dim warm lighting, cinematic composition
 
 IMAGEM 6 — "combine como vai conferir"
 headline: CONFERIR NêO É | DESCONFIAR
@@ -45,7 +45,7 @@ A magnifying glass resting over a printed checklist on a desk, warm light, macro
 IMAGEM 7 — "quem já fez isso com estagiário"
 headline: VOCÊ JÁ SABE | ESSA PARTE
 hook: gerenciar gente virou treino pra {agente}
-An empty office chair beside a mentor's desk with two coffee cups, warm afternoon light, no people visible, cARCKHÉtic
+An empty office chair beside a mentor's desk with two coffee cups, warm afternoon light, no people visible, cinematic
 
 IMAGEM 8 — "escolhe seu lado" [engajamento]
 headline: ORDEM OU BOTêO | ESCOLHE UM

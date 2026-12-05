@@ -22,7 +22,7 @@ CTA (fecho): segue agora
 IMAGEM 1 — "Você acha que precisa aprender" [ATENÇêO]
 headline: NêO É SOBRE | TECNOLOGIA
 hook: o que muda é a {pergunta}
-A simple keyboard with one key glowing softly labeled with a question mark shape (no text), warm spotlight, minimalist composition, cARCKHÉtic.
+A simple keyboard with one key glowing softly labeled with a question mark shape (no text), warm spotlight, minimalist composition, cinematic.
 
 IMAGEM 2 — "Um jovem de vinte anos pergunta" [RETENÇêO]
 headline: PERGUNTA RÁPIDA | RESPOSTA RASA
@@ -42,7 +42,7 @@ A warm kitchen scene with a tablet propped up showing a structured detailed reci
 IMAGEM 5 — "IA responde na profundidade da" [PROVA]
 headline: PROFUNDIDADE | DA PERGUNTA
 hook: a resposta espelha {quem pergunta}
-An abstract visual of a shallow ripple versus a deep ripple on water surface side by side, symbolic of shallow versus deep engagement, cARCKHÉtic lighting, no text.
+An abstract visual of a shallow ripple versus a deep ripple on water surface side by side, symbolic of shallow versus deep engagement, cinematic lighting, no text.
 
 IMAGEM 6 — "Segue esse perfil pra ver mais" [ENGAJAMENTO]
 headline: SEGUE | PRA VER MAIS

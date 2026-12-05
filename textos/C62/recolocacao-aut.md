@@ -15,17 +15,17 @@ CTA (fecho): segue esse perfil pra ver como dar esse passo
 IMAGEM 1 — "Quando você perde o emprego"
 headline: PRIMEIRA REAÇêO | GERALMENTE ERRADA
 hook: {competir pela mesma vaga} raramente funciona
-A crowded waiting room with many people holding identical folders, tense atmosphere, cARCKHÉtic realism, no text in scene
+A crowded waiting room with many people holding identical folders, tense atmosphere, cinematic realism, no text in scene
 
 IMAGEM 2 — "tem gente mais jovem e mais barata"
 headline: MAIS GENTE | MENOS VAGAS
 hook: {a disputa} fica mais dura a cada mês
-A long line of silhouettes stretching toward a single small doorway, symbolic of competition, dim cARCKHÉtic lighting, no text in scene
+A long line of silhouettes stretching toward a single small doorway, symbolic of competition, dim cinematic lighting, no text in scene
 
 IMAGEM 3 — "quem para de competir"
 headline: CAUSA | PARAR DE COMPETIR
 hook: {sair da fila} muda tudo o que vem depois
-A single figure stepping out of a line of people and walking a different direction toward open light, symbolic, cARCKHÉtic, no text in scene
+A single figure stepping out of a line of people and walking a different direction toward open light, symbolic, cinematic, no text in scene
 
 IMAGEM 4 — "constrói algo com o que sabe"
 headline: EFEITO | UM CAMINHO PRÓPRIO
@@ -35,12 +35,12 @@ A person setting up a small workspace with tools representing their old professi
 IMAGEM 5 — "juntar com uma ferramenta de IA"
 headline: A MISTURA | QUE NINGUÉM MAIS TEM
 hook: {experiência} mais {tecnologia} — combinaçêo rara
-Close-up of two distinct objects merging visually, an old professional tool and a glowing digital interface, symbolic fusion, cARCKHÉtic, no text in scene
+Close-up of two distinct objects merging visually, an old professional tool and a glowing digital interface, symbolic fusion, cinematic, no text in scene
 
 IMAGEM 6 — "A consequência é sair da disputa"
 headline: RESULTADO | FORA DA FILA
 hook: {o novo caminho} nêo compete com ninguém
-A figure walking confidently on an open road away from the crowded line seen earlier, warm sunrise light, cARCKHÉtic, no text in scene
+A figure walking confidently on an open road away from the crowded line seen earlier, warm sunrise light, cinematic, no text in scene
 
 IMAGEM 7 — "Segue esse perfil"
 headline: SEGUE AQUI | PRO PRÓXIMO PASSO

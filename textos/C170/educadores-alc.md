@@ -15,7 +15,7 @@ CTA: "Comenta 1 ou 2 agora"
 IMAGEM 1 — "O aluno que manda bem"
 headline: O ALUNO NêO É | MAIS ESPERTO
 hook: ele só decorou um {prompt} que achou pronto
-Empty classroom desk at night with a phone glowing face-down, a single sheet of paper with a highlighted sentence circled in red, harsh fluorescent light overhead, tension of something copied and hidden, cARCKHÉtic realism, shallow depth of field
+Empty classroom desk at night with a phone glowing face-down, a single sheet of paper with a highlighted sentence circled in red, harsh fluorescent light overhead, tension of something copied and hidden, cinematic realism, shallow depth of field
 
 IMAGEM 2 — "com uma frase mágica que nem"
 headline: DECORAR NêO É | ENTENDER

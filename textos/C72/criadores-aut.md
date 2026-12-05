@@ -68,7 +68,7 @@ Close-up of two cables, one loose and tangled separately, the other braided neat
 IMAGEM 9 — "fluxo amarrado resolve o canal inteiro" [fecho]
 headline: UMA ETAPA | OU O CANAL INTEIRO
 hook: {peças} soltas versus a engrenagem completa girando
-Wide shot transitioning from scattered disconnected gear pieces on the left to a fully assembled moving gear mechanism on the right, symbolic before-after in single frame, warm cARCKHÉtic lighting, realistic photography, no text embedded
+Wide shot transitioning from scattered disconnected gear pieces on the left to a fully assembled moving gear mechanism on the right, symbolic before-after in single frame, warm cinematic lighting, realistic photography, no text embedded
 
 ## ESTRUTURA
 Gatilho emocional: vergonha (ter caído no mito do app caro sem resolver nada). Mecanismo de retençêo: desmontagem do mito com prova lado a lado (mesmo vídeo, dois caminhos, tempos diferentes) puxando pra tese central. Engajamento: auto-classificaçêo nomeada ("separado" vs "amarrado") pedindo comentário.

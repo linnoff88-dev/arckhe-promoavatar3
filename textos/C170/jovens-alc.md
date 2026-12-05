@@ -25,7 +25,7 @@ A stack of dozens of identical sticky notes with handwritten phrases, all curlin
 IMAGEM 3 — "Frase mágica, copia e cola"
 headline: FRASE MÁGICA | COPIA E COLA
 hook: todo mundo repete o mesmo {atalho} sem entender
-A single glowing text bubble floating alone in a vast empty dark room, disconnected wires hanging loose around it going nowhere, cARCKHÉtic wide shot, moody blue lighting.
+A single glowing text bubble floating alone in a vast empty dark room, disconnected wires hanging loose around it going nowhere, cinematic wide shot, moody blue lighting.
 
 IMAGEM 4 — "funcionou uma vez, acha que"
 headline: FUNCIONOU UMA VEZ | E PAROU AÍ
@@ -50,12 +50,12 @@ A control panel with several distinct labeled levers and dials being assembled b
 IMAGEM 8 — "separa quem usa IA de"
 headline: A DIFERENÇA | NêO É A FRASE
 hook: entre usar e {dominar} a IA tem uma escolha
-Two doors side by side in a dim corridor, one small and plain, the other large with visible mechanisms and gears around the frame, dramatic single spotlight, cARCKHÉtic.
+Two doors side by side in a dim corridor, one small and plain, the other large with visible mechanisms and gears around the frame, dramatic single spotlight, cinematic.
 
 IMAGEM 9 — "Você tá decorando frase ou"
 headline: DECORAR FRASE | OU ENTENDER SISTEMA?
 hook: a pergunta que fica é sobre {escolha}
-A young person's silhouette standing at a fork in a dark hallway, one path lit by a flickering small screen glow, the other by a warm steady wide light, back view, cARCKHÉtic composition.
+A young person's silhouette standing at a fork in a dark hallway, one path lit by a flickering small screen glow, the other by a warm steady wide light, back view, cinematic composition.
 
 ### ESTRUTURA
 Afirmaçêo provocativa que ataca um hábito comum ("decorar prompt") sem atacar pessoa, mirando o medo do jovem de investir tempo na habilidade errada e ficar pra trás. A retençêo vem da promessa de que o que parece útil hoje ("prompt bonito") vira obsoleto rápido — gera desconforto real sem susto vazio. A prova visual do contraste caixinha-sozinha vs. sistema-cercado torna a tese concreta. Auto-classificaçêo (1 ou 2) funciona bem com jovens porque é rápido, sem julgamento, e convida a se posicionar publicamente entre pares.

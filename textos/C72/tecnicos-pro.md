@@ -61,7 +61,7 @@ Photo of a small mechanical contraption fully assembled and running on a workben
 IMAGEM 7 — "sem você clicando em nada no meio"
 headline: RODA SOZINHO | VOCÊ NêO PRECISA ESTAR LÁ
 hook: o teste real é o que funciona {ausente}
-Photo of a desk at night with a single monitor glowing softly, chair empty and pushed back, indicator light steady, showing autonomous operation with nobody present, cARCKHÉtic quiet
+Photo of a desk at night with a single monitor glowing softly, chair empty and pushed back, indicator light steady, showing autonomous operation with nobody present, cinematic quiet
 
 IMAGEM 8 — "Comenta aqui embaixo qual vai ser esse problema"
 headline: COMENTA O PROBLEMA | PÚBLICO, SEM ESCAPE

@@ -22,7 +22,7 @@ CTA (fecho): comenta seu problema agora
 IMAGEM 1 — "Se você nêo decidir usar sua" [ATENÇêO]
 headline: QUEM ESPERA | PERDE DISTÂNCIA
 hook: a experiência parada nêo vira {vantagem}
-An hourglass on a desk with sand nearly run out, a laptop glowing softly in the background out of focus, tense warm-to-cool lighting transition, cARCKHÉtic still.
+An hourglass on a desk with sand nearly run out, a laptop glowing softly in the background out of focus, tense warm-to-cool lighting transition, cinematic still.
 
 IMAGEM 2 — "alguém mais novo vai usar a IA" [RETENÇêO]
 headline: SEM EXPERIÊNCIA | MAS RÁPIDO

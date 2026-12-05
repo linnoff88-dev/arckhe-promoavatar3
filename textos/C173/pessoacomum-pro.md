@@ -31,47 +31,47 @@ CTA (fecho): comenta o compromisso "vou escrever minhas quatro linhas hoje"
 IMAGEM 1 — "todo mundo fala que usa IA" [vergonha]
 headline: TODO MUNDO USA | POUCOS SABEM MANDAR
 hook: a diferença nêo é a {ferramenta}, é a {instruçêo}
-A crowded room full of people looking at their phones, one person standing out writing calmly in a notebook, cARCKHÉtic wide shot, no embedded text
+A crowded room full of people looking at their phones, one person standing out writing calmly in a notebook, cinematic wide shot, no embedded text
 
 IMAGEM 2 — "pergunta qualquer coisa, recebe qualquer resposta" [vergonha]
 headline: PERGUNTA SOLTA | RESPOSTA SOLTA
 hook: sem {instruçêo}, o resultado é sorte
-A hand shrugging while looking at a blurry unclear screen, dim light, cARCKHÉtic close-up, no embedded text
+A hand shrugging while looking at a blurry unclear screen, dim light, cinematic close-up, no embedded text
 
 IMAGEM 3 — "o trabalho continua manual" [medo de ficar para trás]
 headline: O TRABALHO | CONTINUA MANUAL
 hook: sem {instruçêo}, nada muda de verdade
-A stack of paper documents piling up on a desk beside an untouched glowing laptop, warm dim light, cARCKHÉtic photo
+A stack of paper documents piling up on a desk beside an untouched glowing laptop, warm dim light, cinematic photo
 
 IMAGEM 4 — "quem sabia mandar já resolveu" [injustiça]
 headline: OUTROS JÁ | RESOLVERAM EM MINUTOS
 hook: a {instruçêo} certa corta o tempo pela metade
-Two clocks side by side, one hand spinning fast and one barely moving, cARCKHÉtic split composition, no embedded text
+Two clocks side by side, one hand spinning fast and one barely moving, cinematic split composition, no embedded text
 
 IMAGEM 5 — "quatro linhas antes de pedir" [alívio negado]
 headline: 4 LINHAS | ANTES DE PEDIR
 hook: escreva a {instruçêo} antes da pergunta
-A hand writing four short numbered lines on an index card, warm desk light, cARCKHÉtic close-up, no embedded text
+A hand writing four short numbered lines on an index card, warm desk light, cinematic close-up, no embedded text
 
 IMAGEM 6 — "trate como o primeiro dia de trabalho" [pertencimento]
 headline: PRIMEIRO DIA | INSTRUÇêO CLARA
 hook: a {instruçêo} substitui a sorte
-A mentor pointing at a printed onboarding sheet for a new employee at a desk, warm light, cARCKHÉtic medium shot
+A mentor pointing at a printed onboarding sheet for a new employee at a desk, warm light, cinematic medium shot
 
 IMAGEM 7 — "nêo precisa entender termo técnico" [alívio negado]
 headline: SEM TERMO TÉCNICO | SÓ CLAREZA
 hook: a {instruçêo} é simples, nêo complicada
-A simple handwritten note replacing a complex tangled diagram on a wall, soft light, cARCKHÉtic wide shot, no embedded text
+A simple handwritten note replacing a complex tangled diagram on a wall, soft light, cinematic wide shot, no embedded text
 
 IMAGEM 8 — "a diferença entre usar e passar a mêo" [orgulho ferido]
 headline: USAR DE VERDADE | OU SÓ PASSAR A MêO
 hook: a {instruçêo} decide de que lado você fica
-A person's hand firmly gripping a tool versus another hand barely touching it, cARCKHÉtic close-up comparison, no embedded text
+A person's hand firmly gripping a tool versus another hand barely touching it, cinematic close-up comparison, no embedded text
 
 IMAGEM 9 — "vou escrever minhas quatro linhas hoje" [compromisso público]
 headline: VOU ESCREVER | HOJE
 hook: assuma a {instruçêo} em público
-A single pen resting on a blank open notebook page under a warm spotlight, cARCKHÉtic close-up, no embedded text
+A single pen resting on a blank open notebook page under a warm spotlight, cinematic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho de vergonha (usar x saber mandar), mostra a consequência de pedir sem instruçêo, entrega o primeiro passo nomeado (quatro linhas), fecha com CTA de compromisso público no comentário.

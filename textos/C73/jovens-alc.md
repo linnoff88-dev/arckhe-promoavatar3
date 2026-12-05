@@ -15,7 +15,7 @@ CTA (fecho): Comenta 1 ou 2 aqui embaixo
 IMAGEM 1 — "Ninguém te ensinou a profissêo" [medo de ficar pra trás]
 headline: A PROFISSêO | AINDA NEM EXISTE
 hook: painel em branco com {profissêo} piscando
-Extreme close-up of a young person's hands hovering over a blank notebook page, soft window light, shallow depth of field, muted teal and amber tones, no text visible, cARCKHÉtic realism
+Extreme close-up of a young person's hands hovering over a blank notebook page, soft window light, shallow depth of field, muted teal and amber tones, no text visible, cinematic realism
 
 IMAGEM 2 — "currículo, capital, experiência que"
 headline: SEM CURRÍCULO | SEM CAPITAL

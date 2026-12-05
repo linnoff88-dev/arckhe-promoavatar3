@@ -46,7 +46,7 @@ A finished small working prototype displayed proudly under warm light on a clean
 IMAGEM 7 — "Entra no ARCKHÉ AI" [CTA]
 headline: ARCKHÉ AI | SUA TRILHA DE IA
 hook: sua experiência já é a {vantagem} — falta o projeto
-An open door with warm light spilling out into a darker room, a single path of footprints leading toward it, symbolic of a clear next step without urgency or hype, cARCKHÉtic but calm lighting
+An open door with warm light spilling out into a darker room, a single path of footprints leading toward it, symbolic of a clear next step without urgency or hype, cinematic but calm lighting
 
 ### ESTRUTURA
 Dor específica (entrega ideia, nêo projeto) → consequência concreta (some da mesa, nêo é chamado) → soluçêo nomeada (virar quem constrói com IA, via a trilha do perfil no ARCKHÉ AI) → benefício (experiência como direçêo, projeto com seu nome) → princípio + CTA único.

@@ -20,7 +20,7 @@ A young person sitting alone at night looking at a blank open notebook under a s
 IMAGEM 2 — "uma que vai sumir"
 headline: A PROFISSêO QUE | PODE SUMIR
 hook: o medo real é {escolher e perder}
-Empty office chairs and desks fading into shadow at the back of a frame, one lit desk in the foreground, symbolic contrast, cARCKHÉtic tone
+Empty office chairs and desks fading into shadow at the back of a frame, one lit desk in the foreground, symbolic contrast, cinematic tone
 
 IMAGEM 3 — "ajudasse a criar uma"
 headline: E SE VOCÊ | AJUDASSE A CRIAR

@@ -28,7 +28,7 @@ CTA (fecho): Comenta o número — 1, 2 ou 3
 IMAGEM 1 — "O aluno já usa IA" [gatilho]
 headline: O ALUNO JÁ TE PASSOU | E NEM PERCEBEU
 hook: a caneta vermelha nêo segura mais o {ritmo}
-Extreme close-up of a red teacher's pen resting motionless on top of a thick stack of ungraded papers at night, desk lamp harsh light, exhausted atmosphere, photorealistic, cARCKHÉtic.
+Extreme close-up of a red teacher's pen resting motionless on top of a thick stack of ungraded papers at night, desk lamp harsh light, exhausted atmosphere, photorealistic, cinematic.
 
 IMAGEM 2 — "Isso já dói. Mas nêo é"
 headline: ISSO É SÓ | O PRIMEIRO DEGRAU

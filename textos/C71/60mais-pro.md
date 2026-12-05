@@ -27,7 +27,7 @@ A dusty old box of photographs sitting closed on a shelf, soft light falling on 
 IMAGEM 2 — "alguém vai continuar achando que" [RETENÇêO]
 headline: A CRENÇA | QUE PRECISA ACABAR
 hook: o preconceito silencioso sobre {idade e tecnologia}
-Two empty chairs facing each other in a softly lit room, one modern one older, symbolic of a conversation not yet happening, cARCKHÉtic composition, no text.
+Two empty chairs facing each other in a softly lit room, one modern one older, symbolic of a conversation not yet happening, cinematic composition, no text.
 
 IMAGEM 3 — "Cada história que você nêo registra" [RETENÇêO]
 headline: HISTÓRIA NêO CONTADA | HISTÓRIA PERDIDA

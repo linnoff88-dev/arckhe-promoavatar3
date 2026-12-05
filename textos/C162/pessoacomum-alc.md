@@ -50,7 +50,7 @@ A jigsaw puzzle half assembled with pieces from different images mixed together,
 IMAGEM 5 — "cansa ver os outros" [orgulho ferido]
 headline: OS OUTROS PARECEM | JÁ SABER
 hook: ninguém nasce sabendo, alguém só {começou antes}
-Two silhouettes walking on parallel paths at dusk, one further ahead but both walking the same direction, wide shot, cARCKHÉtic
+Two silhouettes walking on parallel paths at dusk, one further ahead but both walking the same direction, wide shot, cinematic
 
 IMAGEM 6 — "responde 1 ou 2" [engajamento]
 headline: 1 OU 2 | VOCÊ ESCOLHE

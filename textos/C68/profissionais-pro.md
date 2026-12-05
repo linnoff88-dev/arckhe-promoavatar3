@@ -25,7 +25,7 @@ CTA (fecho): escreve seu canal nos comentários
 IMAGEM 1 — "Você é bom no que" [gatilho ATENÇêO]
 headline: VOCÊ É BOM | SÓ QUE NINGUÉM SABE
 hook: {competência} sem {visibilidade} fica invisível
-A skilled craftsperson's finished work displayed neatly on a shelf inside a closed, unmarked storage room with no window and the door slightly ajar — excellent work, but sealed away from anyone passing by. CARCKHÉtic, dim warm light, quiet frustration.
+A skilled craftsperson's finished work displayed neatly on a shelf inside a closed, unmarked storage room with no window and the door slightly ajar — excellent work, but sealed away from anyone passing by. Cinematic, dim warm light, quiet frustration.
 
 IMAGEM 2 — "quase ninguém fora do seu" [gatilho]
 headline: SEU CÍRCULO SABE | O RESTO DO MERCADO NêO
@@ -45,7 +45,7 @@ A trophy case visible only through the internal window of an office corridor, co
 IMAGEM 5 — "você começa do zero —" [gatilho PROVA]
 headline: SEM REDE | VOCÊ RECOMEÇA DO ZERO
 hook: perder o {cargo} custa mais quando falta {rede própria}
-A single moving box sitting alone in an empty elevator, doors about to close, the corridor behind fading into shadow — a clean, sudden departure with nothing built outside to land on. CARCKHÉtic, cold fluorescent light.
+A single moving box sitting alone in an empty elevator, doors about to close, the corridor behind fading into shadow — a clean, sudden departure with nothing built outside to land on. Cinematic, cold fluorescent light.
 
 IMAGEM 6 — "O primeiro passo nêo é" [gatilho]
 headline: O PASSO NêO É | MAIS UMA FERRAMENTA

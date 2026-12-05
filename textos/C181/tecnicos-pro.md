@@ -22,17 +22,17 @@ CTA: monta o arquivo hoje
 IMAGEM 1 — "Você virou testador de ferramenta da" [alívio negado]
 headline: VIROU TESTADOR | DE FERRAMENTA DA MODA
 hook: sem {sistema}, o teste nunca vira produto
-A shelf of half-opened software boxes, each abandoned mid-setup, cARCKHÉtic flat light, no embedded text
+A shelf of half-opened software boxes, each abandoned mid-setup, cinematic flat light, no embedded text
 
 IMAGEM 2 — "se continuar só testando lançamento atrás" [medo de ficar para trás]
 headline: LANÇAMENTO ATRÁS | DE LANÇAMENTO
 hook: sem {sistema}, cada um começa do zero de novo
-A calendar with the same "try new tool" note repeated on every month, cARCKHÉtic flat light, no embedded text
+A calendar with the same "try new tool" note repeated on every month, cinematic flat light, no embedded text
 
 IMAGEM 3 — "escreva hoje um arquivo com as" [pertencimento]
 headline: ESCREVA HOJE | AS REGRAS DO PROJETO
 hook: {sistema} escrito atravessa qualquer ferramenta nova
-A single labeled project rules file icon standing out among generic unlabeled ones, cARCKHÉtic spotlight, no embedded text
+A single labeled project rules file icon standing out among generic unlabeled ones, cinematic spotlight, no embedded text
 
 ## ESTRUTURA
 Gancho por alívio negado (testador de moda) sem culpar o técnico; direçêo liga

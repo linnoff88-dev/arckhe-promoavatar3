@@ -37,7 +37,7 @@ A parent's face partially lit, watching over a child's shoulder with a concerned
 IMAGEM 4 — "A pergunta nêo é se ele vai" [PROVA]
 headline: NêO É SE VAI USAR | É SE VAI SABER PENSAR
 hook: a pergunta certa {muda tudo}
-Two paths diverging on a simple visual: one leading to a glowing empty answer bubble, the other to a thoughtful open notebook, symbolic and cARCKHÉtic, no text.
+Two paths diverging on a simple visual: one leading to a glowing empty answer bubble, the other to a thoughtful open notebook, symbolic and cinematic, no text.
 
 IMAGEM 5 — "isso nêo se ensina proibindo" [PROVA]
 headline: NêO É PROIBIR | É MOSTRAR A DIFERENÇA

@@ -32,7 +32,7 @@ A child's drawing of a future career pinned on a wall, half of the drawing fadin
 IMAGEM 2 — "robô que trabalha por um dólar a hora"
 headline: 1 DÓLAR | POR HORA
 hook: o preço do trabalho está {caindo rápido}
-A humanoid robot working alone on a factory floor at night, the only light source coming from its work area, long shadows stretching across empty space, cARCKHÉtic
+A humanoid robot working alone on a factory floor at night, the only light source coming from its work area, long shadows stretching across empty space, cinematic
 
 IMAGEM 3 — "um aprende e esse aprendizado se espalha"
 headline: UM APRENDE | MIL HERDAM

@@ -25,7 +25,7 @@ A pair of shoes left by the door, worn soles visible, evening light coming throu
 IMAGEM 3 — "Ninguém revisa, ninguém sugere" [consequência]
 headline: NINGUÉM REVISA | O QUE VOCÊ FAZ
 hook: trabalhar sem ninguém por perto {custa} caro
-An empty chair facing a desk from across the room, as if waiting for someone who never arrives, muted cARCKHÉtic lighting
+An empty chair facing a desk from across the room, as if waiting for someone who never arrives, muted cinematic lighting
 
 IMAGEM 4 — "O problema nêo é falta de conhecimento" [virada]
 headline: NêO FALTA | CONHECIMENTO
@@ -50,7 +50,7 @@ A single lit candle placed beside a small cluster of new candles lighting from i
 IMAGEM 8 — "mais tempo, mais alcance e reconhecimento" [ENGAJAMENTO]
 headline: COMECE PELA | TRILHA DO SEU PERFIL
 hook: o próximo passo é {pequeno} e já está pronto
-A single open door at the end of a softly lit hallway, warm light spilling through, inviting and calm, cARCKHÉtic
+A single open door at the end of a softly lit hallway, warm light spilling through, inviting and calm, cinematic
 
 IMAGEM 9 — "a trilha de IA do seu perfil no ARCKHÉ AI" [CTA]
 headline: TRILHA DE IA | NO ARCKHÉ AI

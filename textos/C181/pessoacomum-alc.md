@@ -22,22 +22,22 @@ CTA: escreve suas 3 regras hoje
 IMAGEM 1 — "O erro nêo é usar IA" [perda do que já é seu]
 headline: O ERRO NêO É | USAR POUCO
 hook: é usar sempre do {zero} de novo
-A single footprint pressed into fresh sand, then the tide erasing it completely in the next frame within the same image, cARCKHÉtic beach light, no embedded text
+A single footprint pressed into fresh sand, then the tide erasing it completely in the next frame within the same image, cinematic beach light, no embedded text
 
 IMAGEM 2 — "você abre o chat, pede uma" [vergonha auto-dirigida]
 headline: MESMA PERGUNTA | RESPOSTA MEDIANA
 hook: sem sair do {zero}, o resultado nêo sobe
-A blank search bar shown three times in a row on the same screen, cARCKHÉtic flat light, no embedded text
+A blank search bar shown three times in a row on the same screen, cinematic flat light, no embedded text
 
 IMAGEM 3 — "todo mundo que parece bom com" [alívio negado]
 headline: NêO SABEM | MAIS QUE VOCÊ
 hook: só pararam de voltar ao {zero}
-Two identical starting lines on a track, one runner already several steps ahead, cARCKHÉtic wide shot, no embedded text
+Two identical starting lines on a track, one runner already several steps ahead, cinematic wide shot, no embedded text
 
 IMAGEM 4 — "escreve três regras fixas —" [pertencimento]
 headline: 3 REGRAS FIXAS | MUDAM O JOGO
 hook: sair do {zero} começa com 3 linhas escritas
-A short handwritten list of exactly three lines on a small card, cARCKHÉtic warm light, no embedded text
+A short handwritten list of exactly three lines on a small card, cinematic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por perda do que já é seu (esquecer o que funcionou) via erro comum;

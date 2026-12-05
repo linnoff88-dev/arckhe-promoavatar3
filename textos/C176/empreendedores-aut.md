@@ -15,7 +15,7 @@ CTA: comenta o número do passo que falta pra você
 IMAGEM 1 — "quatro passos, maioria pula todos" [medo de ficar pra trás]
 headline: SêO QUATRO PASSOS | QUASE NINGUÉM SEGUE
 hook: pular passo custa {tempo} depois
-Four numbered blank cards laid out on a dark desk, only one slightly out of line, warm side light, cARCKHÉtic realism, no text overlay
+Four numbered blank cards laid out on a dark desk, only one slightly out of line, warm side light, cinematic realism, no text overlay
 
 IMAGEM 2 — "diga o resultado esperado"
 headline: RESULTADO PRIMEIRO | NêO O PROCESSO
@@ -35,12 +35,12 @@ A red line drawn across half of a checklist paper, warm desk light, macro shallo
 IMAGEM 5 — "combine como vai conferir"
 headline: CONFERIR ANTES | DE PUBLICAR
 hook: comparar com o que já {vendeu}
-A magnifying glass resting over a printed page on a dark table, warm spotlight, shallow depth of field, cARCKHÉtic still life
+A magnifying glass resting over a printed page on a dark table, warm spotlight, shallow depth of field, cinematic still life
 
 IMAGEM 6 — "gerenciar, nêo perguntar"
 headline: GERENCIAR NêO É | SÓ PERGUNTAR
 hook: a diferença está no {método}
-An empty desk chair facing a small meeting table, warm light through blinds, dust motes floating, cARCKHÉtic composition, no people
+An empty desk chair facing a small meeting table, warm light through blinds, dust motes floating, cinematic composition, no people
 
 IMAGEM 7 — "treinar uma vez, delegar de verdade"
 headline: TREINAR UMA VEZ | DELEGAR DE VERDADE

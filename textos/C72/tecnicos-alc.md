@@ -31,7 +31,7 @@ Wide shot of a cluttered desk at night, a laptop screen showing dozens of small 
 IMAGEM 2 — "Quantas você usa hoje?"
 headline: TESTOU TUDO | USA QUASE NADA
 hook: a pergunta que {ninguém} responde de cara
-Close-up of a hand hovering over a trackpad, screen reflection showing faint rows of unopened browser tabs, shallow depth of field, cool blue monitor glow on face partially in frame, cARCKHÉtic realism
+Close-up of a hand hovering over a trackpad, screen reflection showing faint rows of unopened browser tabs, shallow depth of field, cool blue monitor glow on face partially in frame, cinematic realism
 
 IMAGEM 3 — "A maioria testa, elogia no grupo"
 headline: ELOGIA NO GRUPO | VOLTA PRO VELHO JEITO
@@ -46,7 +46,7 @@ Split composition: left side a person casually tapping a tablet screen, right si
 IMAGEM 5 — "tem gente construindo agente que roda sozinho"
 headline: RODANDO SEM VOCÊ | ENQUANTO VOCÊ COMPARA
 hook: o {agente} nêo espera decisêo
-Photo of a server rack or home automation hub with status lights glowing green in a dim room, subtle motion blur suggesting activity, nobody present in frame, slightly unsettling emptiness, cARCKHÉtic
+Photo of a server rack or home automation hub with status lights glowing green in a dim room, subtle motion blur suggesting activity, nobody present in frame, slightly unsettling emptiness, cinematic
 
 IMAGEM 6 — "A diferença nêo é curiosidade"
 headline: NêO É CURIOSIDADE | É MÉTODO

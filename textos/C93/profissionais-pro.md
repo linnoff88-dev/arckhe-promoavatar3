@@ -23,7 +23,7 @@ CTA (fecho): compromisso público — escolhe a tarefa e comenta qual foi
 IMAGEM 1 — "quem usa, nêo a máquina" [medo/injustiça]
 headline: NêO É A IA | É QUEM USA
 hook: {quem usa} sai na frente, nêo a máquina
-A hand reaching to turn off a glowing monitor, but another hand from off-frame already holding it steady, dark office, cARCKHÉtic realism, no text
+A hand reaching to turn off a glowing monitor, but another hand from off-frame already holding it steady, dark office, cinematic realism, no text
 
 IMAGEM 2 — "rotina que repete" [consequência]
 headline: A MESMA DESCULPA | UM ANO DEPOIS
@@ -43,7 +43,7 @@ A pair of hands gently widening the frame of a photograph, revealing more of the
 IMAGEM 5 — "esperar ter tempo" [tensêo]
 headline: ESPERAR TER TEMPO | NUNCA CHEGA
 hook: {o tempo} certo nêo chega sozinho
-An hourglass on a cluttered desk with sand nearly out, out-of-focus stack of papers behind it, cARCKHÉtic realism, no text
+An hourglass on a cluttered desk with sand nearly out, out-of-focus stack of papers behind it, cinematic realism, no text
 
 IMAGEM 6 — "primeiro passo nomeado" [primeiro passo]
 headline: UMA TAREFA | SÓ UMA

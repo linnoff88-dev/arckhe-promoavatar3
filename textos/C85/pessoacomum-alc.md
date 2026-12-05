@@ -33,7 +33,7 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "você tá caçando o prompt" [tensêo]
 headline: O PROMPT CERTO | NêO EXISTE
 hook: você troca de {prompt} today e amanhê ele já mudou de novo
-Extreme close-up of a hand mid-air about to tap a phone screen showing a chat app, screen glowing faintly, hand frozen mid-motion, dramatic side lighting, shallow depth of field, cARCKHÉtic tension, muted dark background
+Extreme close-up of a hand mid-air about to tap a phone screen showing a chat app, screen glowing faintly, hand frozen mid-motion, dramatic side lighting, shallow depth of field, cinematic tension, muted dark background
 
 IMAGEM 2 — "todo mundo procurando aquela fórmula"
 headline: TODO MUNDO | CAÇANDO A MESMA COISA

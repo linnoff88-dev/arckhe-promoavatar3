@@ -15,7 +15,7 @@ CTA: comenta 1 ou 2 agora
 IMAGEM 1 — "Você já testou toda ferramenta" [gatilho ATENÇêO]
 headline: TESTAR FERRAMENTA | VIROU SEU TRABALHO?
 hook: painel mostra {tempo perdido} testando o que nunca vira sistema
-Wide shot of a cluttered desk at night, multiple laptop and phone screens each showing a different generic chat interface, scattered sticky notes with crossed-out app names, exhausted posture implied by a half-empty coffee cup and slumped chair, cool blue monitor glow, no text embedded, cARCKHÉtic realism
+Wide shot of a cluttered desk at night, multiple laptop and phone screens each showing a different generic chat interface, scattered sticky notes with crossed-out app names, exhausted posture implied by a half-empty coffee cup and slumped chair, cool blue monitor glow, no text embedded, cinematic realism
 
 IMAGEM 2 — "Testar ferramenta virou seu trabalho" [RETENÇêO]
 headline: FERRAMENTA NêO É | SISTEMA

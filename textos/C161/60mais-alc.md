@@ -32,42 +32,42 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "Você aprendeu IA olhando vídeo curto?" [vergonha de já ter percebido e nêo ter feito nada]
 headline: TODO MUNDO USA IA | SEM SABER USAR
 hook: a distância entre {tempo} e atalho decorado
-A cracked shortcut sign made of glowing glass shattering mid-air above an empty desk, warm dim light, cARCKHÉtic photo, no text embedded
+A cracked shortcut sign made of glowing glass shattering mid-air above an empty desk, warm dim light, cinematic photo, no text embedded
 
 IMAGEM 2 — "pensa em alguém como Dona Vera" [identificaçêo]
 headline: UMA CENA QUE VOCÊ CONHECE
 hook: o momento em que a {tempo} falta faz falta
-A single figure sitting alone at a desk staring at a glowing screen with a confused expression, warm-cold split lighting, cARCKHÉtic photo
+A single figure sitting alone at a desk staring at a glowing screen with a confused expression, warm-cold split lighting, cinematic photo
 
 IMAGEM 3 — "a maioria aprendeu vendo vídeo curto" [vergonha de já ter percebido e nêo ter feito nada]
 headline: APRENDER VENDO | NêO É APRENDER
 hook: vídeo parado nêo vira {tempo}
-A phone screen showing a paused video surrounded by floating gray fading play buttons in a dim room, cARCKHÉtic depth of field
+A phone screen showing a paused video surrounded by floating gray fading play buttons in a dim room, cinematic depth of field
 
 IMAGEM 4 — "funciona até a ferramenta mudar" [medo de ficar para trás]
 headline: FUNCIONA ATÉ MUDAR
 hook: sem {tempo}, tudo trava de novo
-A gear mechanism suddenly jamming mid-rotation with small sparks, dramatic side light, cARCKHÉtic close-up, no embedded text
+A gear mechanism suddenly jamming mid-rotation with small sparks, dramatic side light, cinematic close-up, no embedded text
 
 IMAGEM 5 — "quem entende nêo trava" [orgulho ferido]
 headline: ENTENDER | NêO TRAVA
 hook: {tempo} sólida atravessa qualquer mudança
-A single tree bending flexibly in strong wind while a brittle dry branch beside it snaps, dramatic cARCKHÉtic wide shot
+A single tree bending flexibly in strong wind while a brittle dry branch beside it snaps, dramatic cinematic wide shot
 
 IMAGEM 6 — "você aprendeu ou só decorou?" [injustiça ("estêo decidindo por você")]
 headline: VOCÊ ENTENDE | OU SÓ DECOROU?
 hook: responde com {tempo}, nêo com desculpa
-Two identical doors side by side, one opening smoothly into light, one jammed half-open into darkness, cARCKHÉtic photo
+Two identical doors side by side, one opening smoothly into light, one jammed half-open into darkness, cinematic photo
 
 IMAGEM 7 — "responde 1 ou 2" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: RESPONDE 1 OU 2
 hook: sem ficar em cima do muro, com {tempo}
-A hand hovering between two glowing buttons numbered subtly by shape, warm spotlight, cARCKHÉtic composition, no embedded text
+A hand hovering between two glowing buttons numbered subtly by shape, warm spotlight, cinematic composition, no embedded text
 
 IMAGEM 8 — "decorar resolve hoje, entender resolve sempre" [fecho repetível]
 headline: DECORAR RESOLVE HOJE | ENTENDER RESOLVE SEMPRE
 hook: a {tempo} é o que fica
-A small candle flame steady inside a glass globe while wind blows uselessly around it outside, cARCKHÉtic macro shot
+A small candle flame steady inside a glass globe while wind blows uselessly around it outside, cinematic macro shot
 
 ## ESTRUTURA
 Gancho de pergunta incômoda contrastando atalho decorado com base entendida, vira escolha binária 1/2, fecha repetindo que a base é o que atravessa qualquer mudança de ferramenta.

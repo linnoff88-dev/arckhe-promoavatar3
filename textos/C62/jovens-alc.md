@@ -15,7 +15,7 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "Daqui a cinco anos vai existir" [jovens]
 headline: A PROFISSêO QUE | AINDA NêO TEM NOME
 hook: quem chega primeiro nêo carrega o {vício antigo}
-A young person standing at the edge of an empty modern office floor at dawn, looking toward a wall where new job titles are being written in bright light, warm optimistic tone, wide shot, no text in scene, cARCKHÉtic photography style
+A young person standing at the edge of an empty modern office floor at dawn, looking toward a wall where new job titles are being written in bright light, warm optimistic tone, wide shot, no text in scene, cinematic photography style
 
 IMAGEM 2 — "quem começar antes vai estar" [jovens]
 headline: COMEÇAR CEDO | MUDA O JOGO
@@ -40,7 +40,7 @@ Close-up of a printed task list on a table, several items being crossed out with
 IMAGEM 6 — "nêo precisa escolher uma profissêo que já existe"
 headline: A PROFISSêO NOVA | JÁ TÁ ABERTA
 hook: dá pra escolher o que ainda está {nascendo}
-Wide shot of a bright open workspace at sunrise with a single desk set up facing an empty horizon, symbolic of new beginning, cARCKHÉtic warm tone
+Wide shot of a bright open workspace at sunrise with a single desk set up facing an empty horizon, symbolic of new beginning, cinematic warm tone
 
 ## ESTRUTURA
 Previsêo como gancho (profissêo sem nome ainda), inverte a dor da falta de experiência transformando em vantagem, mostra a mecânica em uma cena simples de lista sendo riscada, fecha com convite de comentário, sem qualquer CTA comercial.

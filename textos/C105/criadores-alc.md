@@ -32,7 +32,7 @@ CTA (fecho): "Marca aquele criador agora, com o motivo."
 IMAGEM 1 — "Eu quase deixei um robô" [vergonha auto-dirigida]
 headline: EU QUASE DEIXEI UM ROBÔ | ESCREVER TUDO SOZINHO
 hook: eu quase publiquei um {erro} sem nem ler
-prompt: a creator sitting at a desk at night, hand frozen just above a laptop trackpad, screen glow reflecting worry on their face, phone with a notification bubble visible nearby, cARCKHÉtic low light, photorealistic, no on-screen text, no robot imagery
+prompt: a creator sitting at a desk at night, hand frozen just above a laptop trackpad, screen glow reflecting worry on their face, phone with a notification bubble visible nearby, cinematic low light, photorealistic, no on-screen text, no robot imagery
 
 IMAGEM 2 — "Roteiro, legenda, resposta" [alívio negado]
 headline: ROTEIRO, LEGENDA, RESPOSTA | TUDO NO PILOTO AUTOMÁTICO

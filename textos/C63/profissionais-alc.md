@@ -15,7 +15,7 @@ CTA (fecho): comenta e compartilha com quem trabalha na sua área
 IMAGEM 1 — "Todo profissional que só executa"
 headline: SEU CONCORRENTE | JÁ ESTÁ RODANDO
 hook: a rotina que você repete todo dia já tem um {substituto} treinado
-Wide cARCKHÉtic shot of a professional at a cluttered desk, tense posture, stack of repetitive paperwork, warm amber office light, shallow depth of field, photographic realism, no text overlay
+Wide cinematic shot of a professional at a cluttered desk, tense posture, stack of repetitive paperwork, warm amber office light, shallow depth of field, photographic realism, no text overlay
 
 IMAGEM 2 — "concorrente rodando — e nêo é"
 headline: NêO É A PROFISSêO | QUE VAI ACABAR
@@ -50,7 +50,7 @@ Professional pausing mid-task, thoughtful expression, hand on chin, dim contempl
 IMAGEM 8 — "no seu dia a dia, você"
 headline: NO SEU DIA A DIA | O QUE VOCÊ TREINA?
 hook: cada tarefa escolhida hoje define seu {papel} amanhê
-Two professionals side by side, one repeating a mechanical task, the other leading a discussion pointing at a whiteboard, contrasting body language, warm cARCKHÉtic light, photographic realism
+Two professionals side by side, one repeating a mechanical task, the other leading a discussion pointing at a whiteboard, contrasting body language, warm cinematic light, photographic realism
 
 ## ESTRUTURA
 Consequência inesperada: inverte a ameaça comum ("IA vai acabar com sua profissêo") mostrando que o risco real é específico — só quem executa sem decidir. Fecha com pergunta de comentário, sem CTA comercial, coerente com o tipo alcance.

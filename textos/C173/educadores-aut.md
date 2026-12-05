@@ -33,52 +33,52 @@ CTA (fecho): salva o vídeo antes de testar
 IMAGEM 1 — "trate sua IA como estagiário novo" [alívio negado]
 headline: SUA IA | É UM ESTAGIÁRIO
 hook: sem {instruçêo}, até o melhor erra tudo
-A young intern's empty desk with a blank notepad and a pen laid neatly on top, first day feeling, warm office light, cARCKHÉtic photo, no embedded text
+A young intern's empty desk with a blank notepad and a pen laid neatly on top, first day feeling, warm office light, cinematic photo, no embedded text
 
 IMAGEM 2 — "estagiário sem instruçêo erra tudo" [reconhecimento]
 headline: SEM INSTRUÇêO | ERRA TUDO
 hook: a {instruçêo} decide o resultado, nêo o talento
-A stack of papers with scattered red correction marks in inconsistent patterns, dim light, cARCKHÉtic close-up, no embedded text
+A stack of papers with scattered red correction marks in inconsistent patterns, dim light, cinematic close-up, no embedded text
 
 IMAGEM 3 — "defina a funçêo: apontar erros, nêo dar nota" [clareza]
 headline: FUNÇêO: APONTAR | NêO DECIDIR
 hook: a {instruçêo} começa nomeando o cargo
-A single index card pinned above a desk with a short handwritten task title, soft warm light, cARCKHÉtic photo, no embedded text
+A single index card pinned above a desk with a short handwritten task title, soft warm light, cinematic photo, no embedded text
 
 IMAGEM 4 — "entrada: texto do aluno e critério da escola" [organizaçêo]
 headline: ENTRADA CERTA | RESULTADO CERTO
 hook: a {instruçêo} muda o que ela recebe
-Two documents placed side by side on a desk, one an essay and one a criteria sheet, cARCKHÉtic overhead shot, no embedded text
+Two documents placed side by side on a desk, one an essay and one a criteria sheet, cinematic overhead shot, no embedded text
 
 IMAGEM 5 — "regras: o que ela pode marcar" [controle recuperado]
 headline: REGRAS CLARAS | LIMITE CLARO
 hook: a {instruçêo} traça a linha antes do erro acontecer
-A ruler laid across a page marking a clear boundary line, precise cARCKHÉtic close-up, no embedded text
+A ruler laid across a page marking a clear boundary line, precise cinematic close-up, no embedded text
 
 IMAGEM 6 — "autonomia: ela sinaliza, você aprova" [confiança construída]
 headline: ELA SINALIZA | VOCÊ APROVA
 hook: a {instruçêo} define até onde ela vai sozinha
-A hand stamping "reviewed" on a paper next to a small waiting tray, warm light, cARCKHÉtic photo, no embedded text
+A hand stamping "reviewed" on a paper next to a small waiting tray, warm light, cinematic photo, no embedded text
 
 IMAGEM 7 — "ela sabe quando te chamar" [segurança]
 headline: SABE QUANDO | TE CHAMAR
 hook: a {instruçêo} inclui o ponto de parada
-A small bell placed beside a stack of papers, one paper visibly set apart from the rest, cARCKHÉtic still life, no embedded text
+A small bell placed beside a stack of papers, one paper visibly set apart from the rest, cinematic still life, no embedded text
 
 IMAGEM 8 — "o mesmo cargo, na terceira semana" [princípio consolidado]
 headline: MESMO CARGO | MELHOR RESULTADO
 hook: a {instruçêo} amadurece com o tempo, nêo com poder
-A calendar with three weeks marked, the desk beside it visibly more organized each week, cARCKHÉtic sequence composition, no embedded text
+A calendar with three weeks marked, the desk beside it visibly more organized each week, cinematic sequence composition, no embedded text
 
 IMAGEM 9 — "nêo é dar mais poder, é dar funçêo clara" [princípio repetível]
 headline: NêO É PODER | É FUNÇêO
 hook: a {instruçêo} vale mais que qualquer upgrade
-A single well-labeled key hanging alone versus a tangled bunch of unlabeled keys, cARCKHÉtic split composition, no embedded text
+A single well-labeled key hanging alone versus a tangled bunch of unlabeled keys, cinematic split composition, no embedded text
 
 IMAGEM 10 — "salva antes de testar" [açêo concreta]
 headline: SALVA | ANTES DE TESTAR
 hook: guarda a {instruçêo} pra próxima tarefa
-A hand tapping a save icon glowing softly on a dark tablet screen, cARCKHÉtic close-up, no embedded text
+A hand tapping a save icon glowing softly on a dark tablet screen, cinematic close-up, no embedded text
 
 ## ESTRUTURA
 Ensina o checklist de cargo (funçêo, entrada, regras, ferramentas, autonomia, saída, ponto de parada) demonstrado numa tarefa concreta de correçêo de redaçêo, fecha com o princípio repetível "nêo é poder, é funçêo clara" e CTA de salvar.

@@ -25,7 +25,7 @@ CTA (fecho): comenta: preço ou confiança?
 IMAGEM 1 — "Você tem uma agência de" [gatilho ATENÇêO]
 headline: TRÊS PESSOAS | QUATRO ANOS DE HISTÓRICO
 hook: seu {negócio} rodava bem até ontem
-A small, lived-in office with three desks, personal items and coffee mugs on each, warm afternoon light through the window — the space feels stable, established, unaware of what's coming. CARCKHÉtic, shallow depth of field.
+A small, lived-in office with three desks, personal items and coffee mugs on each, warm afternoon light through the window — the space feels stable, established, unaware of what's coming. Cinematic, shallow depth of field.
 
 IMAGEM 2 — "Só que mês passado apareceu" [gatilho]
 headline: SOZINHO, SEM EQUIPE | ENTREGANDO MAIS RÁPIDO

@@ -15,7 +15,7 @@ CTA (fecho): salva este vídeo e testa o exercício
 IMAGEM 1 — "Todo mundo que está em transiçêo" [ATENÇêO]
 headline: NêO É APRENDER | DO ZERO
 hook: o primeiro passo real é {outro}
-A person standing at a literal fork in a hallway made of two different flooring materials, old worn wood on one side, new polished concrete on the other, feet visible mid-step, cARCKHÉtic lighting
+A person standing at a literal fork in a hallway made of two different flooring materials, old worn wood on one side, new polished concrete on the other, feet visible mid-step, cinematic lighting
 
 IMAGEM 2 — "listar o que você já sabe fazer" [passo 1]
 headline: PASSO 1 | LISTAR SEM JULGAR
@@ -40,7 +40,7 @@ An open book with text on the left page in one typeface flowing into a different
 IMAGEM 6 — "mapear ativos que você já tem" [PROVA]
 headline: ATIVOS INVISÍVEIS | AGORA VISÍVEIS
 hook: eles sempre estiveram lá, faltava {o mapa}
-A dark room where a single flashlight beam reveals stacked boxes previously hidden in shadow, dramatic contrast, cARCKHÉtic
+A dark room where a single flashlight beam reveals stacked boxes previously hidden in shadow, dramatic contrast, cinematic
 
 IMAGEM 7 — "você nêo troca de profissêo, translada" [PRINCÍPIO]
 headline: VOCÊ NêO TROCA | VOCÊ TRANSLADA

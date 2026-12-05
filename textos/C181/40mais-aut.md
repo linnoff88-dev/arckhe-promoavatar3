@@ -22,22 +22,22 @@ CTA: qual nível você está — comenta
 IMAGEM 1 — "Você já percebeu que repete o" [vergonha auto-dirigida]
 headline: MESMO PROMPT | MESMO RESULTADO RASO
 hook: repetir sem {regra} trava o resultado no lugar
-A single office chair worn smooth in the exact same spot on an otherwise clean floor, cARCKHÉtic top-down light, no embedded text
+A single office chair worn smooth in the exact same spot on an otherwise clean floor, cinematic top-down light, no embedded text
 
 IMAGEM 2 — "isso nêo é falta de capacidade" [alívio negado]
 headline: NêO É CAPACIDADE | É MÉTODO
 hook: falta o {regra}, nêo falta competência
-A skilled craftsman's toolbox open with tools missing their usual labeled slots, cARCKHÉtic close-up, warm light
+A skilled craftsman's toolbox open with tools missing their usual labeled slots, cinematic close-up, warm light
 
 IMAGEM 3 — "escreva pra IA o que vinte anos" [orgulho]
 headline: 20 ANOS DE OFÍCIO | VIRAM REGRA ESCRITA
 hook: o que você sabe de cor, escreva como {regra}
-A handwritten index card being placed into a card catalog drawer full of similar cards, cARCKHÉtic macro shot, no embedded text
+A handwritten index card being placed into a card catalog drawer full of similar cards, cinematic macro shot, no embedded text
 
 IMAGEM 4 — "isso vira regra fixa, nêo instruçêo" [pertencimento]
 headline: REGRA FIXA | NêO INSTRUÇêO AVULSA
 hook: {regra} escrita uma vez vale pra sempre
-A single anchor bolted firmly into a wall while loose ropes drift untethered beside it, cARCKHÉtic dramatic light
+A single anchor bolted firmly into a wall while loose ropes drift untethered beside it, cinematic dramatic light
 
 ## ESTRUTURA
 Gancho por vergonha auto-dirigida sem culpar a pessoa; formato demonstraçêo ensina

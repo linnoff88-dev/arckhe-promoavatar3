@@ -22,17 +22,17 @@ CTA: comenta 1 ou 2
 IMAGEM 1 — "Sua jornada dupla nêo deixa tempo" [perda do que já é seu]
 headline: JORNADA DUPLA | SEM TEMPO SOBRANDO
 hook: o {contexto} escrito uma vez poupa o resto
-A single alarm clock next to a stack of folded laundry and an open laptop, cARCKHÉtic early morning light, no embedded text
+A single alarm clock next to a stack of folded laundry and an open laptop, cinematic early morning light, no embedded text
 
 IMAGEM 2 — "se você continuar reexplicando sua rotina" [alívio negado]
 headline: REEXPLICAR | REFORÇA A CRENÇA ERRADA
 hook: sem {contexto}, parece que IA é só pra quem tem tempo
-A calendar page with every single day marked full, no empty squares, cARCKHÉtic flat light, no embedded text
+A calendar page with every single day marked full, no empty squares, cinematic flat light, no embedded text
 
 IMAGEM 3 — "escreva, uma vez só, o contexto" [pertencimento]
 headline: ESCREVA UMA VEZ | O CONTEXTO DA ROTINA
 hook: {contexto} escrito hoje muda a próxima conversa
-A short handwritten routine list next to a phone open on a blank chat, cARCKHÉtic warm light, no embedded text
+A short handwritten routine list next to a phone open on a blank chat, cinematic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por perda do que já é seu (tempo escasso) sem prometer resultado; direçêo

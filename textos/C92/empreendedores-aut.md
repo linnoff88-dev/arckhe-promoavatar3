@@ -29,7 +29,7 @@ An invoice with a red circled total on a cluttered desk, harsh overhead light, p
 IMAGEM 2 — "empreendedores — tensêo" [tensêo]
 headline: O QUE CUSTA | ESPERAR
 hook: {o tempo} nêo espera ninguém
-Two storefronts side by side at night, one dimly lit and quiet, the other bright with a small line outside, cARCKHÉtic realism, no text
+Two storefronts side by side at night, one dimly lit and quiet, the other bright with a small line outside, cinematic realism, no text
 
 IMAGEM 3 — "empreendedores — prova concreta" [prova concreta]
 headline: O QUE PROVA | TODO DIA

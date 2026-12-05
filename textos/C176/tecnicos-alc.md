@@ -15,7 +15,7 @@ CTA: comenta agora, direto
 IMAGEM 1 — "quem só testa ferramenta nova" [medo de ficar pra trás]
 headline: TESTAR | VIROU FÁCIL DE TROCAR
 hook: qualquer um {testa}, poucos {constroem}
-A single generic tool lying unused on a workbench next to a half-assembled mechanism, warm workshop light, shallow depth of field, cARCKHÉtic realism, no text overlay
+A single generic tool lying unused on a workbench next to a half-assembled mechanism, warm workshop light, shallow depth of field, cinematic realism, no text overlay
 
 IMAGEM 2 — "testar é o degrau mais baixo"
 headline: CLICAR E POSTAR | NêO É CONSTRUIR
@@ -30,7 +30,7 @@ Several small gears of different sizes arranged mid-assembly on a workbench, war
 IMAGEM 4 — "testador espera a ferramenta fazer"
 headline: ESPERAR MÁGICA | NêO É ESTRATÉGIA
 hook: quem espera {mágica} fica esperando
-An empty stage spotlight illuminating an empty chair, dim theater background, cARCKHÉtic composition, symbolic still life
+An empty stage spotlight illuminating an empty chair, dim theater background, cinematic composition, symbolic still life
 
 IMAGEM 5 — "dá uma missêo pra ela: define"
 headline: MISSêO CLARA | NêO CLIQUE SOLTO

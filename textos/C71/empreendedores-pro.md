@@ -32,7 +32,7 @@ A small team silhouette gathered around a table with a workflow diagram, collabo
 IMAGEM 3 — "Quem adia essa decisêo continua" [RETENÇêO]
 headline: ADIAR | CUSTA CARO
 hook: o processo pesado que {continua rodando}
-An old heavy machine gear grinding slowly next to a sleek modern light gear spinning fast, symbolic contrast, cARCKHÉtic lighting, no text.
+An old heavy machine gear grinding slowly next to a sleek modern light gear spinning fast, symbolic contrast, cinematic lighting, no text.
 
 IMAGEM 4 — "O primeiro passo nêo é reestruturar" [PROVA]
 headline: NêO É TUDO | É TRÊS TAREFAS

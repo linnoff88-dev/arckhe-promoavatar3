@@ -25,7 +25,7 @@ Split scene of a cluttered kitchen counter transitioning into a cluttered work d
 IMAGEM 3 — "empresa que continua no jeito antigo"
 headline: JEITO ANTIGO | PERDENDO TERRENO
 hook: quem nêo muda o método fica pra trás, {também em casa}
-An old dusty file cabinet fading into shadow beside a bright simple automated workflow diagram on paper, cARCKHÉtic contrast lighting
+An old dusty file cabinet fading into shadow beside a bright simple automated workflow diagram on paper, cinematic contrast lighting
 
 IMAGEM 4 — "dá pra usar essa mesma IA"
 headline: A MESMA IA | PODE SER SUA ALIADA

@@ -46,7 +46,7 @@ A child's hand copying a formula from a chalkboard into a notebook, chalk dust f
 IMAGEM 3 — "Amanhê o mundo vai pedir"
 headline: O MUNDO NêO VAI PEDIR RESPOSTA DECORADA | VAI PEDIR RESULTADO PRONTO
 hook: o que acontece quando o pedido chega antes da {resposta certa}
-A teenager's empty desk chair pushed back in a hurry, laptop still open showing a half-typed request, morning light through a window, an out-of-place courier bag by the door suggesting urgency and departure, no text, cARCKHÉtic realism.
+A teenager's empty desk chair pushed back in a hurry, laptop still open showing a half-typed request, morning light through a window, an out-of-place courier bag by the door suggesting urgency and departure, no text, cinematic realism.
 
 IMAGEM 4 — "Imagina ele aos quinze, escolhendo"
 headline: A FACULDADE QUE ELE ESCOLHER | PODE JÁ ESTAR DESAPARECENDO

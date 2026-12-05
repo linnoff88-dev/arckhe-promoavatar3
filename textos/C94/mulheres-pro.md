@@ -34,7 +34,7 @@ CTA (fecho): compromisso público — escreve "eu abro hoje"
 IMAGEM 1 — "cadeira vazia, luz de outra pessoa entrando" [perda]
 headline: ALGUÉM ABRE | POR VOCÊ
 hook: a cadeira {fica vazia}
-An empty chair at a desk with warm light spilling in from a doorway where someone else's shadow is entering, dim room, cARCKHÉtic contrast, no text.
+An empty chair at a desk with warm light spilling in from a doorway where someone else's shadow is entering, dim room, cinematic contrast, no text.
 
 IMAGEM 2 — "celular rolando feed infinito" [tempo roubado]
 headline: O TEMPO QUE SOBRA | VIRA ROLAGEM DE TELA

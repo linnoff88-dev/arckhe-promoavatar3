@@ -31,42 +31,42 @@ CTA (fecho): salva agora
 IMAGEM 1 — "Você sabe qual etapa de gerir gente vira gerir agente?" [identificaçêo]
 headline: USAR IA | GERENCIAR IA
 hook: a distância entre os dois é a {cargo}
-A person's hand pressing a glowing button without seeing the mechanism behind the wall, dim warm light, cARCKHÉtic photo
+A person's hand pressing a glowing button without seeing the mechanism behind the wall, dim warm light, cinematic photo
 
 IMAGEM 2 — "Bruno achou que era falta de ferramenta" [vergonha de já ter percebido e nêo ter feito nada]
 headline: ACHOU QUE ERA A FERRAMENTA
 hook: quase sempre é falta de {cargo}
-A tool lying broken on a table while an untouched instruction manual sits closed beside it, cARCKHÉtic still life, no embedded text
+A tool lying broken on a table while an untouched instruction manual sits closed beside it, cinematic still life, no embedded text
 
 IMAGEM 3 — "no lugar de contratar, você escolhe o agente" [alívio negado (o conforto que engana)]
 headline: CONTRATAR | VIRA ESCOLHER O AGENTE
 hook: a {cargo} muda de forma, nêo de lógica
-A hand selecting one glowing card from several floating options above a desk, cARCKHÉtic close-up, no embedded text
+A hand selecting one glowing card from several floating options above a desk, cinematic close-up, no embedded text
 
 IMAGEM 4 — "no lugar de treinar, você dá contexto" [orgulho ferido]
 headline: TREINAR | VIRA DAR CONTEXTO
 hook: sem {cargo}, o agente trabalha às cegas
-A lantern being handed from one figure to a robotic figure standing in the dark, warm light spreading, cARCKHÉtic wide shot
+A lantern being handed from one figure to a robotic figure standing in the dark, warm light spreading, cinematic wide shot
 
 IMAGEM 5 — "no lugar de delegar tarefa, você delega objetivo" [medo de ficar para trás]
 headline: DELEGAR TAREFA | VIRA DELEGAR OBJETIVO
 hook: a {cargo} amplia o alcance de cada pedido
-A single arrow released from a bow splitting into several glowing arrows mid-flight toward the same target, cARCKHÉtic wide shot
+A single arrow released from a bow splitting into several glowing arrows mid-flight toward the same target, cinematic wide shot
 
 IMAGEM 6 — "acompanhar continua sendo etapa obrigatória" [orgulho ferido]
 headline: ACOMPANHAR | NUNCA SAI DA LISTA
 hook: a {cargo} nêo dispensa supervisêo
-A supervisor figure watching several glowing screens of activity from behind, calm cARCKHÉtic wide shot
+A supervisor figure watching several glowing screens of activity from behind, calm cinematic wide shot
 
 IMAGEM 7 — "salva pra comparar no próximo agente" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SALVA PRA COMPARAR DEPOIS
 hook: guarda a {cargo} pra próxima vez
-A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cARCKHÉtic close-up, no embedded text
+A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cinematic close-up, no embedded text
 
 IMAGEM 8 — "gestêo, nêo só configuraçêo, monta o time que funciona" [fecho repetível]
 headline: GESTêO | NêO SÓ CONFIGURAÇêO
 hook: a {cargo} sustenta o time inteiro
-Multiple small lights arranging themselves into a steady formation across a dark room, cARCKHÉtic wide shot, no embedded text
+Multiple small lights arranging themselves into a steady formation across a dark room, cinematic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho de demonstraçêo traduzindo etapas da gestêo de pessoas para a gestêo de agentes de IA, demonstra com o caso de Bruno, fecha com o princípio repetível de que é gestêo, nêo configuraçêo.

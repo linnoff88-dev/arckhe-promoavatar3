@@ -40,7 +40,7 @@ prompt: a cluttered desktop monitor showing many separate browser tabs open side
 IMAGEM 3 — "Quem entende o processo monta um agente" [orgulho]
 headline: UM SISTEMA PRÓPRIO | SUBSTITUI DEZ PAINÉIS
 hook: o roteiro, o corte e a postagem saem de {um só lugar}
-prompt: the same corkboard from before but now consolidated into a single clean flowchart drawn on one large sheet of paper with connected arrows, a hand pinning the final card into place, cARCKHÉtic light, photorealistic, no readable text, no futuristic HUD
+prompt: the same corkboard from before but now consolidated into a single clean flowchart drawn on one large sheet of paper with connected arrows, a hand pinning the final card into place, cinematic light, photorealistic, no readable text, no futuristic HUD
 
 IMAGEM 4 — "Nêo é sobre gastar menos" [orgulho]
 headline: NêO É GASTAR MENOS | É SER DONO DA LINHA INTEIRA

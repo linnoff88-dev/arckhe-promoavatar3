@@ -15,7 +15,7 @@ CTA: comenta seu número agora
 IMAGEM 1 — "três jeitos de usar IA" [vergonha auto-dirigida]
 headline: VOCÊ USA IA | NO NÍVEL 1
 hook: existe um {nível} que você nêo testou
-Three stacked wooden shelves in a dark room, only the bottom one lit and in use, the top two empty and dim, cARCKHÉtic depth, no text overlay
+Three stacked wooden shelves in a dark room, only the bottom one lit and in use, the top two empty and dim, cinematic depth, no text overlay
 
 IMAGEM 2 — "perguntar e copiar a resposta"
 headline: PERGUNTAR E COPIAR | É SÓ O COMEÇO
@@ -35,12 +35,12 @@ A short handwritten checklist on paper with four blank lines, pen resting beside
 IMAGEM 5 — "ferramentas que ela pode usar"
 headline: CONTEXTO, LIMITE | E FORMA DE CONFERIR
 hook: sem {limite} a missêo nêo fecha
-A single closed gate in a wooden fence with warm backlight behind it, cARCKHÉtic silhouette, no text
+A single closed gate in a wooden fence with warm backlight behind it, cinematic silhouette, no text
 
 IMAGEM 6 — "lógica exata de gerenciar um"
 headline: VOCÊ JÁ VIU | ISSO FUNCIONAR ANTES
 hook: gerenciar gente virou gerenciar {agentes}
-An empty desk chair pushed in at a tidy workstation, warm morning light through blinds, cARCKHÉtic stillness, no people
+An empty desk chair pushed in at a tidy workstation, warm morning light through blinds, cinematic stillness, no people
 
 IMAGEM 7 — "coordenar trabalho nêo sai de" [prova]
 headline: FERRAMENTA MUDA | COORDENAR NêO SAI DE MODA

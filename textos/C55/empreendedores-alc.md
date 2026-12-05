@@ -35,7 +35,7 @@ A single plant growing inside a glass jar with a lid tightly closed, roots circl
 IMAGEM 5 — "esse mesmo conhecimento, hoje" [virada]
 headline: O MESMO SABER | PODE VIRAR ATIVO
 hook: o que trava também pode {multiplicar}
-The same glass jar now open, lid removed and set aside, a thin trail of light escaping upward from the plant inside, hopeful transition, cARCKHÉtic
+The same glass jar now open, lid removed and set aside, a thin trail of light escaping upward from the plant inside, hopeful transition, cinematic
 
 IMAGEM 6 — "trabalha mesmo quando você nêo está" [benefício]
 headline: TRABALHA | MESMO SEM VOCÊ

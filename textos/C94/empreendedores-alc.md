@@ -29,7 +29,7 @@ CTA (fecho): comenta e compartilha com quem terceiriza demais
 IMAGEM 1 — "Todo mês você paga por" [vergonha]
 headline: VOCÊ PAGA | POR ALGO GRÁTIS
 hook: a fatura que nêo precisava existir com {conhecimento}
-Wide shot of a small business owner's desk at night, a stack of unpaid-looking invoices fanned out under a single desk lamp, laptop screen glowing faintly in the dark, tense composition, cARCKHÉtic realism, moody blue-orange contrast
+Wide shot of a small business owner's desk at night, a stack of unpaid-looking invoices fanned out under a single desk lamp, laptop screen glowing faintly in the dark, tense composition, cinematic realism, moody blue-orange contrast
 
 IMAGEM 2 — "por algo que dá pra" [injustiça]
 headline: FREELA | AGÊNCIA | "ESPECIALISTA"
@@ -39,7 +39,7 @@ Close-up of a hand hovering over a calculator with a rising total, small busines
 IMAGEM 3 — "e enquanto isso, o concorrente" [medo de ficar pra trás]
 headline: ENQUANTO ISSO | ELE JÁ ENTREGOU
 hook: o {tempo} que separa quem aprendeu de quem esperou
-Split-second street scene, one storefront with a delivery van already pulling away at dawn, another storefront still dark and closed, wide angle, cARCKHÉtic contrast, documentary photography
+Split-second street scene, one storefront with a delivery van already pulling away at dawn, another storefront still dark and closed, wide angle, cinematic contrast, documentary photography
 
 IMAGEM 4 — "aprendeu a fazer sozinho corta" [orgulho ferido]
 headline: MENOS CUSTO | MAIS MARGEM
@@ -49,22 +49,22 @@ Overhead shot of a small business ledger book, red numbers being replaced by gre
 IMAGEM 5 — "a diferença nêo é dinheiro" [alívio negado]
 headline: NêO É DINHEIRO | É DECISêO
 hook: a escolha que custa zero e vale {tudo}
-Portrait of an entrepreneur's hands closing a laptop firmly, determined posture implied by frame, warm rim light against dark background, cARCKHÉtic, shallow depth of field
+Portrait of an entrepreneur's hands closing a laptop firmly, determined posture implied by frame, warm rim light against dark background, cinematic, shallow depth of field
 
 IMAGEM 6 — "ele decidiu aprender de verdade" [pertencimento]
 headline: APRENDER DE VERDADE | NêO SÓ OUVIR FALAR
 hook: a linha fina entre {saber} e fingir que sabe
-Silhouette of a person typing intently on a laptop in a small home office at night, screen light illuminating focused face, cARCKHÉtic realism, deep shadows
+Silhouette of a person typing intently on a laptop in a small home office at night, screen light illuminating focused face, cinematic realism, deep shadows
 
 IMAGEM 7 — "isso muda quando você para" [alívio negado]
 headline: PARA DE PAGAR | PRA TERCEIRIZAR
 hook: o dia em que {parar} de pagar vira o dia de {aprender}
-Wide shot of an empty invoice folder being closed and set aside on a desk, laptop open and glowing beside it, transition of light from cold to warm, cARCKHÉtic
+Wide shot of an empty invoice folder being closed and set aside on a desk, laptop open and glowing beside it, transition of light from cold to warm, cinematic
 
 IMAGEM 8 — "de terceirizar o que dá pra" [pertencimento]
 headline: DOMINAR | EM VEZ DE DEPENDER
 hook: quem domina nêo espera {orçamento}
-Confident entrepreneur silhouette standing in a small shop at opening hour, door light streaming in, sense of control and readiness, cARCKHÉtic wide shot, golden hour tones
+Confident entrepreneur silhouette standing in a small shop at opening hour, door light streaming in, sense of control and readiness, cinematic wide shot, golden hour tones
 
 ## ESTRUTURA
 Gancho vergonha auto-dirigida sobre custo → contraste com concorrente que aprendeu → virada de decisêo, sem resolver comercialmente, fecha repetível no "para de pagar pra terceirizar o que dá pra dominar".

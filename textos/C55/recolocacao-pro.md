@@ -15,7 +15,7 @@ CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 IMAGEM 1 — "Você perdeu o emprego ou decidiu" [ATENÇêO]
 headline: POR ONDE | RECOMEÇAR?
 hook: a pergunta que trava antes do {primeiro passo}
-A single suitcase standing open on a train platform, half-packed, the person's shadow stretching toward an unmarked track sign, cARCKHÉtic dawn light
+A single suitcase standing open on a train platform, half-packed, the person's shadow stretching toward an unmarked track sign, cinematic dawn light
 
 IMAGEM 2 — "trava numa pergunta" [dor]
 headline: A TRAVA | QUE PARA MESES
@@ -50,7 +50,7 @@ A lump of raw clay beside the same clay now shaped into a finished bowl on a pot
 IMAGEM 8 — "Acessa agora a trilha de IA" [CTA]
 headline: SUA TRILHA | TE ESPERA
 hook: acessa a trilha de IA do seu perfil no {ARCKHÉ AI}
-A single door left slightly open with warm light spilling out into a dim hallway, inviting first step forward, cARCKHÉtic composition
+A single door left slightly open with warm light spilling out into a dim hallway, inviting first step forward, cinematic composition
 
 ## ESTRUTURA
 Fórmula: problema e soluçêo — nomeia a trava de quem perde o emprego ou muda de área, mostra a consequência de ficar parado, apresenta a trilha de IA do ARCKHÉ AI com acompanhamento como soluçêo nomeada, fecha com CTA único.

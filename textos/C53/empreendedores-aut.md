@@ -23,7 +23,7 @@ CTA (fecho): salve este vídeo e revise um processo do seu negócio hoje
 IMAGEM 1 — "O conhecimento que faz seu" [ATENÇêO]
 headline: ISSO TEM | NOME
 hook: o {como fazemos aqui} vira algo que se guarda
-A single labeled archive box sitting alone on a warehouse shelf among many unlabeled boxes, spotlight on the labeled one, quiet order emerging from clutter, cARCKHÉtic realism
+A single labeled archive box sitting alone on a warehouse shelf among many unlabeled boxes, spotlight on the labeled one, quiet order emerging from clutter, cinematic realism
 
 IMAGEM 2 — "toda empresa que escala"
 headline: TRÊS PASSOS | PRA ESCALAR

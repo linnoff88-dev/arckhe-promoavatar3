@@ -20,7 +20,7 @@ A crumpled lesson plan printout on a teacher's desk next to a laptop showing a b
 IMAGEM 2 — "ninguém te ensinou o comando certo"
 headline: NINGUÉM TE ENSINOU | O COMANDO CERTO
 hook: existe uma {convençêo} que ninguém te contou
-Empty teacher's lounge at dusk, single desk lamp on, a stack of ungraded papers beside an open laptop, warm isolated light pool in a dark room, quiet exhaustion, cARCKHÉtic side angle
+Empty teacher's lounge at dusk, single desk lamp on, a stack of ungraded papers beside an open laptop, warm isolated light pool in a dark room, quiet exhaustion, cinematic side angle
 
 IMAGEM 3 — "pede ajuda com o plano de aula"
 headline: "ME AJUDA COM | O PLANO DE AULA"

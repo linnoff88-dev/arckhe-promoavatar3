@@ -20,7 +20,7 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Aprender mais rápido que a mudança" [ATENÇêO]
 headline: APRENDER MAIS RÁPIDO | QUE A MUDANÇA
 hook: nêo é frase de motivaçêo, é {método}
-Close-up of a person's focused eyes reflecting a soft screen glow in a dark room, determined expression, cARCKHÉtic low-key lighting, no text visible anywhere in frame
+Close-up of a person's focused eyes reflecting a soft screen glow in a dark room, determined expression, cinematic low-key lighting, no text visible anywhere in frame
 
 IMAGEM 2 — "Quem esperou ficar claro que o" [RETENÇêO]
 headline: QUEM ESPEROU FICAR CLARO | FICOU PRA TRÁS
@@ -35,5 +35,5 @@ Split-frame concept: left side a calm person casually experimenting with a lapto
 IMAGEM 4 — "Quem testa cedo erra pouco e" [ENGAJAMENTO]
 headline: O QUE VOCÊ TESTOU | ESTE MÊS?
 hook: comenta a última ferramenta que você {experimentou}
-Young person's hands opening a new application on a laptop, curious expression reflected faintly in the screen glow, cozy home office at dusk, warm cARCKHÉtic tones, no visible on-screen text
+Young person's hands opening a new application on a laptop, curious expression reflected faintly in the screen glow, cozy home office at dusk, warm cinematic tones, no visible on-screen text
 

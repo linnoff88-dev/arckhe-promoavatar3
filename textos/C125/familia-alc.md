@@ -27,7 +27,7 @@ CTA (fecho): comenta: sabe ou nêo sabe
 IMAGEM 1 — "Seu filho está treinando" [medo de ficar pra trás]
 headline: TREINANDO PRA UM MUNDO | QUE JÁ ACABOU
 hook: a escola prepara pro ontem, e o {amanhê} nêo avisa
-Empty classroom desks facing an old chalkboard, while outside the window a faint holographic grid of light overlays the sky, symbolic contrast between analog past and digital future, no text, cARCKHÉtic, muted colors
+Empty classroom desks facing an old chalkboard, while outside the window a faint holographic grid of light overlays the sky, symbolic contrast between analog past and digital future, no text, cinematic, muted colors
 
 IMAGEM 2 — "Escola ensina resposta certa" [injustiça]
 headline: RESPOSTA CERTA | NêO BASTA MAIS

@@ -15,12 +15,12 @@ CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 IMAGEM 1 — "Você nêo quer ficar de fora"
 headline: VOCÊ NêO QUER | FICAR DE FORA
 hook: continuar {relevante} é a meta, nêo a idade
-An older person standing confidently at the center of a warmly lit room while others engage around them, sense of continued relevance and presence, cARCKHÉtic photography, no text in scene
+An older person standing confidently at the center of a warmly lit room while others engage around them, sense of continued relevance and presence, cinematic photography, no text in scene
 
 IMAGEM 2 — "empresas do jeito antigo perdendo espaço"
 headline: JEITO ANTIGO | PERDENDO ESPAÇO AGORA
 hook: o risco já está em {curso}
-Two small storefronts at dusk, one dim and empty, the other softly glowing with visible activity, symbolic of falling behind versus adapting, cARCKHÉtic photography, no text in scene
+Two small storefronts at dusk, one dim and empty, the other softly glowing with visible activity, symbolic of falling behind versus adapting, cinematic photography, no text in scene
 
 IMAGEM 3 — "juntar tudo que você viveu com quem entende de tecnologia"
 headline: SUA HISTÓRIA + TECNOLOGIA
@@ -30,12 +30,12 @@ An older professional and a younger tech-savvy person at a table, warm collabora
 IMAGEM 4 — "transformar isso em renda e propósito de novo"
 headline: RENDA E PROPÓSITO | DE NOVO
 hook: o conhecimento antigo vira {resultado novo}
-A pair of hands opening a small wooden box revealing warm light, symbolic of unlocking value from something already owned, cARCKHÉtic still life, no text in scene
+A pair of hands opening a small wooden box revealing warm light, symbolic of unlocking value from something already owned, cinematic still life, no text in scene
 
 IMAGEM 5 — "a trilha de IA do seu perfil no ARCKHÉ AI"
 headline: SUA TRILHA | NO ARCKHÉ AI
 hook: no seu {tempo}, sem enrolaçêo técnica
-A single warmly lit open pathway leading toward a bright horizon, inviting and calm, symbolic of a guided accessible next step, cARCKHÉtic wide shot, no text in scene
+A single warmly lit open pathway leading toward a bright horizon, inviting and calm, symbolic of a guided accessible next step, cinematic wide shot, no text in scene
 
 ## ESTRUTURA
 Desejo e próximo passo: nomeia o desejo real (continuar relevante), mostra o risco de ficar de fora do jeito antigo, nomeia o caminho (juntar experiência com tecnologia), fecha com CTA único pro ARCKHÉ AI.

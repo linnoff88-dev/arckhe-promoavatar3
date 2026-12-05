@@ -31,7 +31,7 @@ CTA (fecho): comenta aqui
 IMAGEM 1 — "Você nêo tem tempo" [tensêo]
 headline: O PROMPT MÁGICO | JÁ VAI SUMIR
 hook: enquanto todo mundo cata {prompt}, a ferramenta muda de novo
-A cracked smartphone screen propped against a kitchen counter showing a repetitive AI chat query typed over and over, while in the background a woman's hand reaches past it to catch a falling pot — the phone glowing uselessly, ignored mid-crisis, warm domestic kitchen lighting, slightly messy counter, cARCKHÉtic depth of field
+A cracked smartphone screen propped against a kitchen counter showing a repetitive AI chat query typed over and over, while in the background a woman's hand reaches past it to catch a falling pot — the phone glowing uselessly, ignored mid-crisis, warm domestic kitchen lighting, slightly messy counter, cinematic depth of field
 
 IMAGEM 2 — "Todo mundo tá caçando" [contraste]
 headline: A CAÇA AO | PROMPT PERFEITO

@@ -23,7 +23,7 @@ CTA (fecho): salva esse vídeo antes de sumir do seu feed também
 IMAGEM 1 — "Enquanto você edita" [consequência]
 headline: 3 JÁ POSTARAM | ENQUANTO VOCÊ EDITAVA
 hook: o feed nêo espera {ninguém} terminar de editar
-A cracked hourglass on a desk, sand spilling out fast, a laptop screen behind it showing a stalled video timeline frozen mid-edit, dramatic side light, cARCKHÉtic tension, no text on screen
+A cracked hourglass on a desk, sand spilling out fast, a laptop screen behind it showing a stalled video timeline frozen mid-edit, dramatic side light, cinematic tension, no text on screen
 
 IMAGEM 2 — "O algoritmo nêo pergunta" [tensêo]
 headline: NêO PERGUNTA | SE VOCÊ TAVA OCUPADO
@@ -33,7 +33,7 @@ A phone lying face down on a cluttered desk, notification light blinking unseen,
 IMAGEM 3 — "Quem posta todo dia" [virada]
 headline: POSTA TODO DIA | VIRA REFERÊNCIA
 hook: constância bate {talento} isolado
-A single lit window glowing in a dark building at night among rows of dark windows, symbolizing the one who kept showing up, cARCKHÉtic wide shot, no text
+A single lit window glowing in a dark building at night among rows of dark windows, symbolizing the one who kept showing up, cinematic wide shot, no text
 
 IMAGEM 4 — "Quem trava na ediçêo" [consequência]
 headline: TRAVOU NA EDIÇêO | SUMIU DO FEED

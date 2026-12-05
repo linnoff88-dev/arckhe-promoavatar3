@@ -26,7 +26,7 @@ Empty market stall with a "closed" sign lying knocked over on the ground, while 
 IMAGEM 2 — "Isso nêo é opiniêo. É o algoritmo" [tensêo]
 headline: NêO É SORTE | É MATEMÁTICA
 hook: o feed decide quem aparece por {frequência}
-A single lit window still glowing at night in an otherwise dark apartment building, all other windows dark, wide shot from the street, cARCKHÉtic contrast, no embedded text.
+A single lit window still glowing at night in an otherwise dark apartment building, all other windows dark, wide shot from the street, cinematic contrast, no embedded text.
 
 IMAGEM 3 — "Quem publica vídeo com IA todo dia" [virada]
 headline: POSTAR TODO DIA | VIRA AUTORIDADE

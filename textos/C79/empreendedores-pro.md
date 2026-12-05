@@ -22,19 +22,19 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Todo mês você perde orçamento" [ATENÇêO]
 headline: VOCÊ PERDE ORÇAMENTO | TODO MÊS
 hook: o motivo real nêo é o {preço}
-Close-up of a rejected business proposal folder on a desk, red "declined" stamp mark visible only as a shape not text, dim office lighting, cARCKHÉtic and tense, no legible words
+Close-up of a rejected business proposal folder on a desk, red "declined" stamp mark visible only as a shape not text, dim office lighting, cinematic and tense, no legible words
 
 IMAGEM 2 — "Cliente nêo espera" [RETENÇêO]
 headline: CLIENTE NêO ESPERA | ELE JÁ FECHOU
 hook: quem responde primeiro leva o {contrato}
-Two phones on a table, one screen glowing with a fast reply notification, the other dark and untouched, tense split lighting, cARCKHÉtic macro shot, no readable text on screens
+Two phones on a table, one screen glowing with a fast reply notification, the other dark and untouched, tense split lighting, cinematic macro shot, no readable text on screens
 
 IMAGEM 3 — "O primeiro passo nêo é trocar" [PROVA]
 headline: 1 ETAPA | NêO A EQUIPE INTEIRA
 hook: comece pela etapa que mais {atrasa}
-Overhead view of a workflow diagram drawn on paper with one single step circled in orange marker among many gray steps, warm desk lamp light, cARCKHÉtic detail shot, no legible labels
+Overhead view of a workflow diagram drawn on paper with one single step circled in orange marker among many gray steps, warm desk lamp light, cinematic detail shot, no legible labels
 
 IMAGEM 4 — "Depois de rodar essa" [ENGAJAMENTO]
 headline: QUAL ETAPA | VOCÊ AUTOMATIZA ESTA SEMANA?
 hook: escreve nos comentários o seu {compromisso}
-Entrepreneur writing a commitment note on a whiteboard, determined posture, warm confident lighting, cARCKHÉtic medium shot, no legible handwriting visible
+Entrepreneur writing a commitment note on a whiteboard, determined posture, warm confident lighting, cinematic medium shot, no legible handwriting visible

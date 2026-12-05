@@ -32,7 +32,7 @@ CTA (fecho): comenta 1 ou 2 aqui embaixo agora
 IMAGEM 1 — "Você abre o chat e só pede receita" [vergonha]
 headline: VOCÊ USA A IA ERRADO | E NEM SABE
 hook: o {comando} que você nunca digitou
-A phone screen glowing in a dim kitchen at night, showing a plain text chat with a short question typed in, while on the counter beside it a stack of finished printed materials (posters, labels, a notebook) sits untouched in shadow, contrast between the tiny question and the unused finished pile, cARCKHÉtic side light, no text overlays in the scene
+A phone screen glowing in a dim kitchen at night, showing a plain text chat with a short question typed in, while on the counter beside it a stack of finished printed materials (posters, labels, a notebook) sits untouched in shadow, contrast between the tiny question and the unused finished pile, cinematic side light, no text overlays in the scene
 
 IMAGEM 2 — "Isso é o erro mais comum de quem usa IA" [vergonha]
 headline: O ERRO | QUASE NINGUÉM VÊ

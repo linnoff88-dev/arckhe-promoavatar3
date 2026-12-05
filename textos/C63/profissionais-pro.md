@@ -45,12 +45,12 @@ Professional calmly leading a meeting, confident posture, IA-generated report vi
 IMAGEM 7 — "é isso que a trilha"
 headline: UM CAMINHO FEITO | PRA SUA PROFISSêO
 hook: aprender direcionado poupa {tempo} e ansiedade
-Professional focused and calm, studying on a tablet at a well-lit desk, organized workspace, warm cARCKHÉtic light, photographic realism
+Professional focused and calm, studying on a tablet at a well-lit desk, organized workspace, warm cinematic light, photographic realism
 
 IMAGEM 8 — "Nêo abandone sua profissêo. Aprenda"
 headline: NêO ABANDONE | AMPLIE SUA PROFISSêO
 hook: continuar na área exige {ampliar}, nêo trocar
-Professional standing confidently in their real work environment (office, clinic, studio — profession-neutral), warm assured expression, cARCKHÉtic light, photographic realism
+Professional standing confidently in their real work environment (office, clinic, studio — profession-neutral), warm assured expression, cinematic light, photographic realism
 
 IMAGEM 9 — "a trilha de IA do"
 headline: A TRILHA DO | SEU PERFIL

@@ -43,7 +43,7 @@ Empty classroom, chalkboard half-erased with faded generic diagram, afternoon li
 IMAGEM 3 — "redaçêo impressa saindo de impressora" [hoje]
 headline: HOJE ELE PERGUNTA | "COMO A IA ESCREVE"
 hook: o {atalho} virou rotina de aluno
-A printed essay page sliding out of a home printer on a bedroom desk at night, phone propped against a lamp showing a chat interface glow (no readable text), backpack open nearby, cARCKHÉtic warm-cool contrast
+A printed essay page sliding out of a home printer on a bedroom desk at night, phone propped against a lamp showing a chat interface glow (no readable text), backpack open nearby, cinematic warm-cool contrast
 
 IMAGEM 4 — "professor corrigindo provas à noite" [consequência]
 headline: VOCÊ AINDA ENSINA | O QUE É IA

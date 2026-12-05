@@ -62,7 +62,7 @@ A pair of scissors mid-cut through a long printed strip of instructions, half al
 IMAGEM 8 — "regra que nêo serve mais" [fecho]
 headline: REGRA VELHA | VIRA PESO NOVO
 hook: quando ensinar demais é {atrapalhar}
-A single clean glowing screen with sparse text, surrounded by empty space where paper used to be, calm cARCKHÉtic lighting, wide shot, photorealistic
+A single clean glowing screen with sparse text, surrounded by empty space where paper used to be, calm cinematic lighting, wide shot, photorealistic
 
 ### ESTRUTURA
 Gancho desmonta uma crença que o público tem por certa (mais regra = melhor) -> retençêo explica o porquê estrutural (a IA mudou) -> prova é o teste real de corte de regras -> princípio repetível fecha o ensinamento -> engajamento pede açêo concreta e verificável. Serve à autoridade porque ensina o mecanismo, nêo só afirma a conclusêo.

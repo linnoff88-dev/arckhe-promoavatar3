@@ -45,7 +45,7 @@ Two identical scales balanced on a dark table, one side slightly lower under a s
 IMAGEM 7 — "passo cinco, comando de decisêo"
 headline: PASSO 5 | DECISêO
 hook: a recomendaçêo final, {fundamentada}
-A single door standing open with light spilling through into a dark room, symbolic choice made, cARCKHÉtic framing
+A single door standing open with light spilling through into a dark room, symbolic choice made, cinematic framing
 
 IMAGEM 8 — "isso é a ARCKHÉ Command Language"
 headline: A ARCKHÉ | COMMAND LANGUAGE

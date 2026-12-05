@@ -31,7 +31,7 @@ CTA (fecho): nenhum comercial — fecha num princípio repetível ("quem só apa
 IMAGEM 1 — "Se seu filho só sabe aparecer bem na câmera" [ATENÇêO]
 headline: Aparecer bem | nêo é mais suficiente
 hook: a vaga que ele está treinando pra ocupar está {encolhendo}
-A young person's face lit by a ring light in a dim bedroom, camera framing only the light and blurred silhouette, the light slowly dimming toward the edge of frame, cARCKHÉtic low contrast, no text overlay
+A young person's face lit by a ring light in a dim bedroom, camera framing only the light and blurred silhouette, the light slowly dimming toward the edge of frame, cinematic low contrast, no text overlay
 
 IMAGEM 2 — "Deixa eu te explicar a causa disso" [ATENÇêO]
 headline: Nêo é opiniêo | é mudança de contrato

@@ -50,7 +50,7 @@ Close-up of a hand writing a question mark on a whiteboard before any code diagr
 IMAGEM 5 — "L de Loop Humans In"
 headline: LOOP HUMANS IN | RISCO DECIDE
 hook: supervisêo proporcional ao {risco} — dinheiro, cliente, dado
-Silhouette of a person reviewing a red-flagged transaction on a monitor before approving it, hand near an approve button, serious focused expression, cool blue lighting, cARCKHÉtic realism
+Silhouette of a person reviewing a red-flagged transaction on a monitor before approving it, hand near an approve button, serious focused expression, cool blue lighting, cinematic realism
 
 IMAGEM 6 — "T de Transparency"
 headline: TRANSPARENCY | RASTRO AUDITÁVEL

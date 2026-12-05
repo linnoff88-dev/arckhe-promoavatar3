@@ -15,7 +15,7 @@ CTA (fecho): comenta e marca um colega que também precisa ver isso.
 IMAGEM 1 — "A parte mais assustadora nêo é" [tensêo]
 headline: MêO QUE | ASSUSTA
 hook: a força vira {precisêo} em segundos
-Photorealistic close-up of a sleek white humanoid robot hand gently cradling a single egg, dramatic side lighting, dark neutral background, shallow depth of field, cARCKHÉtic tension, high detail on articulated fingers
+Photorealistic close-up of a sleek white humanoid robot hand gently cradling a single egg, dramatic side lighting, dark neutral background, shallow depth of field, cinematic tension, high detail on articulated fingers
 
 IMAGEM 2 — "segundos antes, a mesma mêo" [contraste]
 headline: SEGUNDOS ANTES | CARREGAVA PESO

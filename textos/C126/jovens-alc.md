@@ -38,7 +38,7 @@ A senior professional's cluttered desk with paperwork stacked high, documentary 
 IMAGEM 3 — "qualquer pessoa, minutos" [PROVA]
 headline: AGORA É | QUALQUER PESSOA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de quem está começando.
-A young person sitting calmly at a minimalist desk with one glowing screen, cARCKHÉtic contrast, no text.
+A young person sitting calmly at a minimalist desk with one glowing screen, cinematic contrast, no text.
 
 IMAGEM 4 — "robô ganhando corpo" [RETENÇêO]
 headline: E O PRÓXIMO | PASSO JÁ COMEÇOU

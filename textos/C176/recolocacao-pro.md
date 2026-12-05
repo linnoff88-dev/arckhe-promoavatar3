@@ -15,7 +15,7 @@ CTA: comenta agora, sem esperar amanhê
 IMAGEM 1 — "Currículo bom, vaga pedindo o" [injustiça]
 headline: CURRÍCULO BOM | VAGA PEDINDO OUTRA COISA
 hook: o descompasso nêo é sua {culpa}, é o formato
-A single sheet of paper with printed text partially crossed out lying on a desk beside a job posting flyer, warm dim light, cARCKHÉtic realism, no readable text overlay
+A single sheet of paper with printed text partially crossed out lying on a desk beside a job posting flyer, warm dim light, cinematic realism, no readable text overlay
 
 IMAGEM 2 — "renda acabando enquanto a resposta"
 headline: O TEMPO | NêO ESPERA

@@ -53,7 +53,7 @@ A blank notebook page with a single pen resting diagonally across it, warm desk 
 IMAGEM 6 — "Quem nomeia o primeiro passo" [fecho]
 headline: NOMEIA O PASSO | SAI DO SILÊNCIO
 hook: o silêncio quebra quando alguém {nomeia o primeiro passo}
-A single door slightly ajar with warm light spilling through the gap into a dim hallway, cARCKHÉtic realism, no text
+A single door slightly ajar with warm light spilling through the gap into a dim hallway, cinematic realism, no text
 
 ### ESTRUTURA
 

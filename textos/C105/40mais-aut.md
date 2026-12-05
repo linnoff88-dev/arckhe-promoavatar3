@@ -33,12 +33,12 @@ CTA (fecho): sistema bom nêo é o mais automático, é o mais verificável
 IMAGEM 1 — "gerente de operações há trinta anos" [capa/tensêo]
 headline: 55 ANOS | "COLOCA IA EM TUDO"
 hook: {trinta anos} de experiência contra um pedido vago
-A middle-aged professional's desk viewed from above, showing an old detailed handwritten ledger book next to a closed laptop, the laptop screen reflecting empty office lights, symbolic tension, cARCKHÉtic overhead shot
+A middle-aged professional's desk viewed from above, showing an old detailed handwritten ledger book next to a closed laptop, the laptop screen reflecting empty office lights, symbolic tension, cinematic overhead shot
 
 IMAGEM 2 — "checklist de um banco gigante de Wall Street" [prova]
 headline: O CHECKLIST | DE UM BANCO GIGANTE
 hook: cinco letras, {cinco} perguntas antes de confiar
-A heavy bank vault door slightly ajar, warm light spilling out from inside, dramatic contrast between cold steel and warm glow, cARCKHÉtic photography
+A heavy bank vault door slightly ajar, warm light spilling out from inside, dramatic contrast between cold steel and warm glow, cinematic photography
 
 IMAGEM 3 — "V de Verificar" [explicaçêo]
 headline: V | VERIFICAR
@@ -73,7 +73,7 @@ A pair of worn work gloves resting next to a brand new unopened pair, both on a 
 IMAGEM 9 — "nêo é a idade que atrasa" [consequência]
 headline: NêO É A IDADE | É ACHAR QUE JULGAMENTO ACABOU
 hook: {verificar} é a habilidade que ninguém automatiza
-An hourglass on a desk with sand that has stopped mid-fall, frozen in time, symbolic and slightly surreal, cARCKHÉtic still life
+An hourglass on a desk with sand that has stopped mid-fall, frozen in time, symbolic and slightly surreal, cinematic still life
 
 ## ESTRUTURA
 Cena concreta em segunda pessoa/hipótese (gerente 55 anos) ancora o gancho na dor de "IA em tudo" sem experiência. Corpo ensina as 5 letras do VAULT de forma verificável e nomeada, cumprindo autoridade demonstrada (nêo declarada). Retençêo mantém cada letra curta com uma açêo prática. Vira no final ligando as 5 letras ao que a experiência do público já treina, sem prometer emprego. Fecho é princípio repetível.

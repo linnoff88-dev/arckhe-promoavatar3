@@ -15,7 +15,7 @@ CTA: "Comenta quantos você tem parado"
 IMAGEM 1 — "O curso vitalício que você"
 headline: SEU CURSO | JÁ MORREU
 hook: {vitalício} prometeu pra sempre — só esqueceram de dizer que o conteúdo nêo é
-A dusty laptop open on a desk displaying a frozen outdated software interface, layer of visible dust on the keyboard, cold abandoned light, cARCKHÉtic realism, no embedded text.
+A dusty laptop open on a desk displaying a frozen outdated software interface, layer of visible dust on the keyboard, cold abandoned light, cinematic realism, no embedded text.
 
 IMAGEM 2 — "acesso nunca acaba — mas o conteúdo"
 headline: ACESSO ETERNO | CONTEÚDO PARADO

@@ -82,7 +82,7 @@ Five different colored arrows painted on pavement all converging into one single
 IMAGEM 10 — "Comenta 1 ou 2 agora"
 headline: 1 OU 2? | RESPONDE AQUI
 hook: A resposta que você dá agora mostra onde você {está}
-A single wooden signpost with two blank arrow signs pointing opposite directions in an open field, golden hour light, no text on the signs, cARCKHÉtic still life
+A single wooden signpost with two blank arrow signs pointing opposite directions in an open field, golden hour light, no text on the signs, cinematic still life
 
 ## ESTRUTURA
 Formato de comparaçêo "antes perguntava X, hoje pergunta Y", usando a contagem das 5 perguntas reais como prova concreta na tela. Eixo emocional: vergonha/orgulho ferido auto-dirigido combinado com medo de ficar pra trás — reforçado pela cena de "gente da sua idade já fazendo". Retençêo pela contagem regressiva das 5 perguntas, cada uma abrindo uma lacuna nova. Engajamento por escolha binária numerada e nomeada, falada e escrita.

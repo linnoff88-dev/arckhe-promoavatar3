@@ -23,7 +23,7 @@ CTA (fecho): vá até a trilha de IA do seu perfil no ARCKHÉ AI
 IMAGEM 1 — "Você já sentiu medo de" [ATENÇêO]
 headline: MEDO DE DAR | ACESSO DEMAIS
 hook: {a IA} pode fazer mais do que você autorizou
-A single unlocked door left ajar in a long hallway of closed identical doors, dim security lighting, unsettling openness, cARCKHÉtic realism
+A single unlocked door left ajar in a long hallway of closed identical doors, dim security lighting, unsettling openness, cinematic realism
 
 IMAGEM 2 — "tanta empresa trava e nêo"
 headline: O MEDO | TRAVA A EMPRESA
@@ -38,7 +38,7 @@ A single key hanging on a hook, no spare copies anywhere on the empty keyring ra
 IMAGEM 4 — "Se ninguém resolve isso"
 headline: VOCÊ CONTINUA | REFÉM
 hook: {o controle} nunca chega enquanto ninguém decide
-A ship anchored motionless in open water, chain taut, horizon empty in every direction, calm but stuck, wide cARCKHÉtic shot
+A ship anchored motionless in open water, chain taut, horizon empty in every direction, calm but stuck, wide cinematic shot
 
 IMAGEM 5 — "A soluçêo tem nome"
 headline: POLÍTICA DE | ACESSO

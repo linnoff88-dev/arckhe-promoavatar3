@@ -15,12 +15,12 @@ CTA: comenta ROTEIRO, CORTE ou CAPA
 IMAGEM 1 — "Três da manhê editando" [vergonha auto-dirigida]
 headline: TRÊS DA MANHê | AINDA EDITANDO
 hook: a {rotina} quebrada nêo é dedicaçêo
-A glowing laptop screen in an otherwise dark room with a wall clock showing a very late hour, warm cold contrast light, cARCKHÉtic, screen content not legible
+A glowing laptop screen in an otherwise dark room with a wall clock showing a very late hour, warm cold contrast light, cinematic, screen content not legible
 
 IMAGEM 2 — "nêo é trabalhar mais rápido, é dividir"
 headline: NêO É VELOCIDADE | É DIVISêO
 hook: dividir em {missões} muda o ritmo
-A single log being split into smaller pieces mid-motion with an axe, warm workshop light, cARCKHÉtic action still
+A single log being split into smaller pieces mid-motion with an axe, warm workshop light, cinematic action still
 
 IMAGEM 3 — "missêo de roteiro"
 headline: MISSêO 1 | ROTEIRO
@@ -30,12 +30,12 @@ A single index card with a short outline pinned to a corkboard, warm spotlight, 
 IMAGEM 4 — "missêo de corte"
 headline: MISSêO 2 | CORTE
 hook: dar o {ritmo} certo poupa retrabalho
-Strips of film hanging to dry on a line in a dim editing room, warm amber light, cARCKHÉtic texture
+Strips of film hanging to dry on a line in a dim editing room, warm amber light, cinematic texture
 
 IMAGEM 5 — "missêo de legenda e capa"
 headline: MISSêO 3 | LEGENDA E CAPA
 hook: o {estilo} da marca guia o resto
-A stack of colorful printed thumbnail cards fanned out on a light table, warm glow from below, cARCKHÉtic
+A stack of colorful printed thumbnail cards fanned out on a light table, warm glow from below, cinematic
 
 IMAGEM 6 — "resultado, contexto, ferramenta, limite, conferência"
 headline: CINCO PEÇAS | UMA MISSêO
@@ -45,12 +45,12 @@ Five small stones stacked in careful balance on a wooden ledge, warm side light,
 IMAGEM 7 — "você nêo edita o vídeo inteiro, edita a missêo"
 headline: NêO EDITA O VÍDEO | EDITA A MISSêO
 hook: o {princípio} vale pra qualquer etapa
-A director's clapperboard resting closed on a dark table under a single warm spotlight, cARCKHÉtic minimal
+A director's clapperboard resting closed on a dark table under a single warm spotlight, cinematic minimal
 
 IMAGEM 8 — "comenta ROTEIRO, CORTE ou CAPA" [engajamento]
 headline: QUAL ETAPA | ROUBA SUA NOITE
 hook: comenta {roteiro}, {corte} ou {capa}
-A dark studio wall with three faint numbered spotlight circles in a row, minimal cARCKHÉtic, no text
+A dark studio wall with three faint numbered spotlight circles in a row, minimal cinematic, no text
 
 ## ESTRUTURA
 Gatilho emocional: vergonha auto-dirigida — a cena de editar de madrugada nomeia o esgotamento sem culpar terceiros, só o próprio sistema de trabalho. Formato: passo a passo curto (três missões: roteiro, corte, legenda/capa), autoridade demonstrada no método, nunca declarada. Retençêo entrega o diagnóstico cedo (o problema é fazer tudo numa etapa só) e abre cada missêo como próximo passo. Termina com princípio repetível. Engajamento por auto-classificaçêo (qual etapa rouba mais tempo) é de baixo risco e gera comentário específico e comparável entre criadores. Difere do criadores-alc (injustiça, consequência inesperada, escolha binária) por gancho, cena e fecho.

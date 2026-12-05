@@ -20,7 +20,7 @@ Cluttered dark desk scene with dozens of faint overlapping chat windows scattere
 IMAGEM 2 — "Isso cansa, e cansa mais"
 headline: VER OUTROS | JÁ RODANDO EM PRODUÇêO
 hook: a distância que dói ver de {perto}
-Two contrasting glowing screens in dark space, one static and dim, one actively pulsing with live data flow, dramatic side-by-side tension, cARCKHÉtic
+Two contrasting glowing screens in dark space, one static and dim, one actively pulsing with live data flow, dramatic side-by-side tension, cinematic
 
 IMAGEM 3 — "Sozinho, tentando por tentativa e"
 headline: TENTATIVA E ERRO | LEVA MESES
@@ -45,7 +45,7 @@ Abstract glowing blocks of text organizing themselves into a structured architec
 IMAGEM 7 — "O resultado nêo é só"
 headline: NêO É SÓ SABER USAR | É TER ATIVO PRÓPRIO
 hook: o que continua seu mesmo se o {emprego} mudar
-Solid glowing geometric asset standing independently in dark space, self-sustained light source, symbolic of ownership and independence, cARCKHÉtic
+Solid glowing geometric asset standing independently in dark space, self-sustained light source, symbolic of ownership and independence, cinematic
 
 IMAGEM 8 — "Vai na trilha de IA"
 headline: ESCOLHE SUA TRILHA | E COMEÇA A CONSTRUIR

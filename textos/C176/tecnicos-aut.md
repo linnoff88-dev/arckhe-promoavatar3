@@ -15,7 +15,7 @@ CTA: comenta o número da camada agora
 IMAGEM 1 — "Toda ferramenta de IA nova" [orgulho ferido]
 headline: A FERRAMENTA | NêO É O DIFERENCIAL
 hook: em um mês, toda ferramenta vira {igual}
-Three identical rectangular panels glowing faintly in a dark room, arranged in a row, minimalist cARCKHÉtic composition, no text overlay
+Three identical rectangular panels glowing faintly in a dark room, arranged in a row, minimalist cinematic composition, no text overlay
 
 IMAGEM 2 — "existem três camadas, e a maioria"
 headline: TRÊS CAMADAS | A MAIORIA FICA NA PRIMEIRA

@@ -50,7 +50,7 @@ A small sealed capsule glowing faintly on a table, about to be opened, warm anti
 IMAGEM 8 — "agora aprende a fazer isso virar" [CTA]
 headline: A TRILHA DE IA | DO SEU PERFIL
 hook: no {ARCKHÉ AI}
-An open door leading from a cluttered workshop into a bright organized studio space beyond, clear threshold, warm light spilling through, cARCKHÉtic depth
+An open door leading from a cluttered workshop into a bright organized studio space beyond, clear threshold, warm light spilling through, cinematic depth
 
 ## ESTRUTURA
 Fórmula: problema e soluçêo — nomeia o custo de dominar técnica sem visibilidade, apresenta a trilha como o lugar de consolidar isso em reconhecimento, fecha com CTA único para o ARCKHÉ AI.

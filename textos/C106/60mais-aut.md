@@ -58,7 +58,7 @@ A wide table covered with dozens of identical smartphones all lit up at once, to
 IMAGEM 6 — "O que fica caro é o que nêo dá pra fabricar rápido" [RETENÇêO]
 headline: Fácil de copiar | barato
 hook: o que exige {tempo} pra construir é o que fica raro agora
-A single aged oak tree standing alone in an open field, golden hour light, long shadow, cARCKHÉtic still, no text overlay
+A single aged oak tree standing alone in an open field, golden hour light, long shadow, cinematic still, no text overlay
 
 IMAGEM 7 — "Décadas de vivência sêo prova acumulada" [RETENÇêO]
 headline: Décadas | viram prova, nêo currículo velho

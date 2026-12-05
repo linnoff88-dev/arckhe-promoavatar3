@@ -22,22 +22,22 @@ CTA: marca essa pessoa e pergunta o segredo
 IMAGEM 1 — "O colega mais novo que produz" [alívio negado]
 headline: NêO TEM | PROMPT SECRETO
 hook: sem {regra} escrita, o talento nêo explica tudo
-Two identical office desks, one bare, the other with a single visible index card propped up, cARCKHÉtic office light, no embedded text
+Two identical office desks, one bare, the other with a single visible index card propped up, cinematic office light, no embedded text
 
 IMAGEM 2 — "ele nêo sabe mais que você" [injustiça]
 headline: NêO SABE | MAIS QUE VOCÊ
 hook: {regra} escrita é o que ele tem a mais
-A senior employee's badge and a junior employee's badge lying side by side, identical in design, cARCKHÉtic flat light, no embedded text
+A senior employee's badge and a junior employee's badge lying side by side, identical in design, cinematic flat light, no embedded text
 
 IMAGEM 3 — "vocês usam o mesmo modelo. a" [pertencimento]
 headline: MESMO MODELO | REGRA DIFERENTE
 hook: {regra} escrita uma vez, reusada sempre
-A single laminated card of rules taped inside a desk drawer, cARCKHÉtic close light, no embedded text
+A single laminated card of rules taped inside a desk drawer, cinematic close light, no embedded text
 
 IMAGEM 4 — "marca aquele colega que você acha" [confronto amistoso]
 headline: MARCA QUEM | VOCÊ ACHA QUE MANJA MAIS
 hook: o {regra} dele provavelmente é simples
-Two coworkers' chairs turned toward each other across a shared desk, cARCKHÉtic warm office light, no embedded text
+Two coworkers' chairs turned toward each other across a shared desk, cinematic warm office light, no embedded text
 
 ## ESTRUTURA
 Gancho por alívio negado (nêo é talento); comparaçêo direta desmistifica o

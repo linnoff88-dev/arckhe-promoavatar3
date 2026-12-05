@@ -35,7 +35,7 @@ A framed diploma hanging slightly crooked on a wall, a thin layer of dust visibl
 IMAGEM 3 — "Ninguém avisa, porque a mudança" [gatilho RETENÇêO]
 headline: A MUDANÇA NêO BATE | NA PORTA COM AVISO
 hook: ela nêo {anuncia}, ela {substitui}
-A front door of a house with no doorbell sign or notice, just a shadow of someone already having walked past it into the house, captured mid-motion, slightly blurred. Tense, cARCKHÉtic, dusk lighting.
+A front door of a house with no doorbell sign or notice, just a shadow of someone already having walked past it into the house, captured mid-motion, slightly blurred. Tense, cinematic, dusk lighting.
 
 IMAGEM 4 — "O que separa quem se" [gatilho PROVA]
 headline: NêO É QUEM ESTUDOU MAIS | É QUEM JÁ É VISTO

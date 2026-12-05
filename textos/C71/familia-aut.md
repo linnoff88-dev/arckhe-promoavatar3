@@ -42,7 +42,7 @@ A child and parent looking at a tablet together, the child pointing at the scree
 IMAGEM 5 — "desenvolve o músculo que falta" [PROVA]
 headline: O MÚSCULO | QUE FALTA
 hook: pensar com a ferramenta, {nêo pela ferramenta}
-An abstract visual of a brain shape formed by intertwined light lines and a small tool icon shape connected but distinct, avoiding literal circuit-brain cliché, soft cARCKHÉtic glow, no text.
+An abstract visual of a brain shape formed by intertwined light lines and a small tool icon shape connected but distinct, avoiding literal circuit-brain cliché, soft cinematic glow, no text.
 
 IMAGEM 6 — "Segue esse perfil pra ver mais" [ENGAJAMENTO]
 headline: SEGUE | PRA MAIS EXEMPLOS

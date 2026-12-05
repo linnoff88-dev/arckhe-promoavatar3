@@ -15,7 +15,7 @@ CTA (fecho): começa pela trilha de IA do seu perfil no ARCKHÉ AI
 IMAGEM 1 — "Você carrega conhecimento, experiência" [ATENÇêO]
 headline: VOCÊ PEDE LICENÇA | PRA OCUPAR ESPAÇO
 hook: seu {talento} nêo precisa de permissêo
-A woman's shadow standing just outside a doorway of light, hesitating at the threshold without stepping in, cARCKHÉtic contrast, warm interior glow
+A woman's shadow standing just outside a doorway of light, hesitating at the threshold without stepping in, cinematic contrast, warm interior glow
 
 IMAGEM 2 — "sente que precisa pedir licença" [dor]
 headline: OCUPAR ESPAÇO | NêO DEVERIA PEDIR LICENÇA
@@ -45,7 +45,7 @@ Two pairs of hands, one guiding the other over an open notebook on a table, warm
 IMAGEM 7 — "mais autonomia, mais produtividade" [benefício]
 headline: AUTONOMIA | E RECONHECIMENTO
 hook: reconhecimento que nêo depende de {aprovaçêo}
-A woman's hand placing a nameplate on a desk that was previously empty, deliberate confident gesture, warm cARCKHÉtic light
+A woman's hand placing a nameplate on a desk that was previously empty, deliberate confident gesture, warm cinematic light
 
 IMAGEM 8 — "começa agora pela trilha de IA" [CTA]
 headline: COMECE PELA TRILHA | DO SEU PERFIL

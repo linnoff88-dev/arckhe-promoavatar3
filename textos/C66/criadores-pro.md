@@ -27,7 +27,7 @@ CTA (fecho): corta a instruçêo pela metade, hoje
 IMAGEM 1 — "Você paga ferramenta cara" [ATENÇêO/capa]
 headline: FERRAMENTA CARA | PROMPT DE ESTAGIÁRIO
 hook: pagar mais nêo é falar {melhor}
-A premium subscription invoice receipt torn in half on a dark desk next to a cheap crumpled notepad, dramatic side light, cARCKHÉtic still, no embedded text
+A premium subscription invoice receipt torn in half on a dark desk next to a cheap crumpled notepad, dramatic side light, cinematic still, no embedded text
 
 IMAGEM 2 — "canal menor que você crescendo" [dor/injustiça]
 headline: O MENOR | TE ULTRAPASSANDO

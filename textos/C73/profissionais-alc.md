@@ -15,7 +15,7 @@ CTA (fecho): comenta Tipo 1 ou Tipo 2
 IMAGEM 1 — "Todo mundo corre pra colocar" [medo de ficar pra trás]
 headline: TODO MUNDO CORRE | PRA COLOCAR IA
 hook: quem começa pela {tecnologia} constrói pra um problema que nêo existe
-Close-up of a person's hands hovering over a laptop keyboard at a kitchen table at night, screen glow on their face, tense posture, no visible text on screen, cARCKHÉtic soft light
+Close-up of a person's hands hovering over a laptop keyboard at a kitchen table at night, screen glow on their face, tense posture, no visible text on screen, cinematic soft light
 
 IMAGEM 2 — "vira isso ao contrário" [alívio negado]
 headline: DÁ PRA VIRAR | AO CONTRÁRIO

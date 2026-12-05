@@ -22,17 +22,17 @@ CTA: começa o arquivo agora
 IMAGEM 1 — "Seu currículo está sendo ignorado, e" [perda do que já é seu]
 headline: IGNORADO | ENQUANTO A RENDA ACABA
 hook: sem {contexto} próprio, o currículo nêo se destaca
-An inbox icon showing zero new messages next to a stack of sent application envelopes, cARCKHÉtic flat light, no embedded text
+An inbox icon showing zero new messages next to a stack of sent application envelopes, cinematic flat light, no embedded text
 
 IMAGEM 2 — "se você continuar pedindo pra IA" [injustiça]
 headline: PEDIR PRA MELHORAR | NêO BASTA
 hook: sem {contexto}, o resultado continua genérico
-A generic template resume repeated identically across a row of open browser tabs, cARCKHÉtic screen light, no embedded text
+A generic template resume repeated identically across a row of open browser tabs, cinematic screen light, no embedded text
 
 IMAGEM 3 — "hoje, escreva num arquivo sua trajetória" [pertencimento]
 headline: ESCREVA HOJE | SUA TRAJETÓRIA INTEIRA
 hook: {contexto} fixo muda toda candidatura daqui pra frente
-A single thick personal file folder placed on top of a stack of thin generic ones, cARCKHÉtic warm light, no embedded text
+A single thick personal file folder placed on top of a stack of thin generic ones, cinematic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por perda do que já é seu (renda acabando) sem prometer emprego; direçêo

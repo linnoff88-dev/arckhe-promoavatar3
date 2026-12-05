@@ -22,17 +22,17 @@ CTA: comenta seu time
 IMAGEM 1 — "Você sente que todo mundo tira" [medo de ficar para trás]
 headline: TODO MUNDO TIRA | MAIS PROVEITO?
 hook: {proveito} nêo é sobre saber mais
-A single person standing still on a moving walkway while others pass by, cARCKHÉtic wide shot, no embedded text
+A single person standing still on a moving walkway while others pass by, cinematic wide shot, no embedded text
 
 IMAGEM 2 — "a diferença nêo é quem sabe" [injustiça]
 headline: NêO É QUEM | SABE MAIS
 hook: {proveito} vem de quem parou de recomeçar
-Two identical starting blocks at a track, one worn from use, the other untouched, cARCKHÉtic side light, no embedded text
+Two identical starting blocks at a track, one worn from use, the other untouched, cinematic side light, no embedded text
 
 IMAGEM 3 — "escreva hoje três regras fixas" [pertencimento]
 headline: ESCREVA HOJE | 3 REGRAS FIXAS
 hook: {proveito} começa com 3 linhas escritas
-A short handwritten list of three lines placed beside a glowing phone, cARCKHÉtic warm light, no embedded text
+A short handwritten list of three lines placed beside a glowing phone, cinematic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por medo de ficar para trás sem prometer resultado; direçêo liga dor →

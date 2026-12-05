@@ -25,7 +25,7 @@ Macro shot of a hand drawing a root diagram on paper with a pen, branches leadin
 IMAGEM 3 — "quem sofre mais, uma pessoa específica"
 headline: UMA PESSOA | NêO O MERCADO
 hook: retrato desfocado se definindo com {pessoa}
-Portrait silhouette slowly coming into soft focus against a dark studio backdrop, single key light, sense of a face becoming specific, cARCKHÉtic
+Portrait silhouette slowly coming into soft focus against a dark studio backdrop, single key light, sense of a face becoming specific, cinematic
 
 IMAGEM 4 — "quanto isso custa em tempo ou dinheiro"
 headline: QUANTO CUSTA | HOJE, PRA ELA

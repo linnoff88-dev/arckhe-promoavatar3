@@ -22,22 +22,22 @@ CTA: comenta sua resposta
 IMAGEM 1 — "O problema nunca foi falta de" [medo de ficar para trás]
 headline: NêO É FALTA | DE TEMPO
 hook: o {tempo} some reexplicando o que já foi dito
-A kitchen counter with a phone glowing beside an overflowing to-do list, early morning light, cARCKHÉtic still life, no embedded text
+A kitchen counter with a phone glowing beside an overflowing to-do list, early morning light, cinematic still life, no embedded text
 
 IMAGEM 2 — "mas o que realmente falta nêo" [injustiça]
 headline: FALTA A IA | LEMBRAR DE VOCÊ
 hook: sem {tempo} guardado em contexto, tudo se repete
-A single sticky note repeated word for word on three different pages, cARCKHÉtic flat light, no embedded text
+A single sticky note repeated word for word on three different pages, cinematic flat light, no embedded text
 
 IMAGEM 3 — "quando você escreve, uma vez, o" [alívio negado]
 headline: ESCREVA UMA VEZ | A SUA ROTINA
 hook: {tempo} escrito uma vez, usado sempre
-A short handwritten daily schedule pinned above a small desk, cARCKHÉtic warm light, no embedded text
+A short handwritten daily schedule pinned above a small desk, cinematic warm light, no embedded text
 
 IMAGEM 4 — "você já escreveu sua rotina pra" [auto-classificaçêo]
 headline: JÁ ESCREVEU | OU SEMPRE REEXPLICA?
 hook: {tempo} reexplicado é tempo perdido de novo
-A clock face with the same hour circled on three consecutive days of a calendar, cARCKHÉtic close light, no embedded text
+A clock face with the same hour circled on three consecutive days of a calendar, cinematic close light, no embedded text
 
 ## ESTRUTURA
 Gancho por medo de ficar para trás via opiniêo contrária (nêo é falta de tempo);

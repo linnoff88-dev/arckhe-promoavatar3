@@ -39,7 +39,7 @@ An empty desk in a shared bedroom with textbooks stacked unopened, morning light
 IMAGEM 4 — "jovens — virada" [virada]
 headline: O QUE VIRA | DE LADO
 hook: {a escolha} nêo espera ninguém
-Two doors side by side in a hallway, one slightly open with light spilling out, the other closed, cARCKHÉtic realism
+Two doors side by side in a hallway, one slightly open with light spilling out, the other closed, cinematic realism
 
 IMAGEM 5 — "jovens — consequência" [consequência]
 headline: O QUE SEGUE | SEM VOCÊ

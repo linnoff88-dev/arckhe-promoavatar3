@@ -32,7 +32,7 @@ A measuring tape stretched across a job application form, but only the first fif
 IMAGEM 2 — "acha que já está fazendo" [máximo que dá]
 headline: VOCÊ ACHA QUE JÁ FAZ O MÁXIMO | NêO FAZ
 hook: entre achar que sabe e {usar} de verdade tem uma lacuna
-A person's hand reaching for a light switch on a wall, but the switch is one of twenty identical switches in a row and only the very first one is flipped on, dim hallway, single small light illuminated at the far end, cARCKHÉtic wide shot.
+A person's hand reaching for a light switch on a wall, but the switch is one of twenty identical switches in a row and only the very first one is flipped on, dim hallway, single small light illuminated at the far end, cinematic wide shot.
 
 IMAGEM 3 — "ela reescreve o que já existe" [nêo procura vaga]
 headline: REESCREVE O TEXTO | NêO RESOLVE O PROBLEMA

@@ -35,7 +35,7 @@ Close shot of a floating panel displaying trending topics being sorted automatic
 IMAGEM 5 — "outro rascunha três variações" [gatilho PROVA parte 2]
 headline: TRÊS VARIAÇÕES | PRONTAS AO MESMO TEMPO
 hook: o mesmo vídeo vira três {caminhos} sem refazer nada
-Wide shot of a command desk with three parallel task panels each showing a different caption draft completing simultaneously, cARCKHÉtic blue-toned lighting
+Wide shot of a command desk with three parallel task panels each showing a different caption draft completing simultaneously, cinematic blue-toned lighting
 
 IMAGEM 6 — "ele só entra pra aprovar" [gatilho virada de papel]
 headline: VOCÊ NêO OPERA | VOCÊ APROVA

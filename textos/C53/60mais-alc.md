@@ -15,37 +15,37 @@ CTA (fecho): nenhum CTA comercial
 IMAGEM 1 — "Todo mundo acha que quem" [ATENÇêO]
 headline: NINGUÉM FICOU | PRA TRÁS
 hook: a régua mudou de {lugar}, nêo de {pessoa}
-An empty leather executive chair at the head of a long boardroom table, the table's polished surface reflecting the chair but showing no reflection of anyone standing near it, morning light through blinds casting long shadows across the wood, cARCKHÉtic realism
+An empty leather executive chair at the head of a long boardroom table, the table's polished surface reflecting the chair but showing no reflection of anyone standing near it, morning light through blinds casting long shadows across the wood, cinematic realism
 
 IMAGEM 2 — "Décadas de gestêo, de decisêo" [RETENÇêO]
 headline: EXPERIÊNCIA NêO | VIROU INÚTIL
 hook: décadas de decisêo viram {matéria-prima}, nêo {peso morto}
-A weathered leather ledger book with decades of handwritten entries sitting open on a modern glass desk next to a sleek laptop, the old pages slightly curled and the laptop screen glowing, contrast between eras in one frame, cARCKHÉtic realism
+A weathered leather ledger book with decades of handwritten entries sitting open on a modern glass desk next to a sleek laptop, the old pages slightly curled and the laptop screen glowing, contrast between eras in one frame, cinematic realism
 
 IMAGEM 3 — "Empresa nenhuma treina uma" [RETENÇêO]
 headline: NINGUÉM TREINA IA | COM ISSO
 hook: o que você viveu nêo está em nenhum {banco de dados}
-Close-up of a hand placing an old brass compass on top of a stack of blank white paper, the compass needle steady while the papers are completely empty, warm directional light, cARCKHÉtic realism
+Close-up of a hand placing an old brass compass on top of a stack of blank white paper, the compass needle steady while the papers are completely empty, warm directional light, cinematic realism
 
 IMAGEM 4 — "conectam conhecimento, dados e" [PROVA]
 headline: PESSOAS | CANAIS | AGENTE
 hook: a cadeia liga {gente} até {açêo}, sem pular etapa
-A physical chain of brass links laid out on a dark wooden table forming a path from a small figurine of a person toward a glowing cube at the far end, each link distinct and tactile, dramatic side lighting, cARCKHÉtic realism
+A physical chain of brass links laid out on a dark wooden table forming a path from a small figurine of a person toward a glowing cube at the far end, each link distinct and tactile, dramatic side lighting, cinematic realism
 
 IMAGEM 5 — "essa camada precisa de critério" [PROVA]
 headline: MESMA PERGUNTA | RESPOSTA DIFERENTE
 hook: {três pessoas}, {três respostas}, a política decide
-Three identical wooden mail slots side by side, each with a different colored envelope halfway inserted, one gold, one silver, one plain, symmetrical composition, studio lighting, cARCKHÉtic realism
+Three identical wooden mail slots side by side, each with a different colored envelope halfway inserted, one gold, one silver, one plain, symmetrical composition, studio lighting, cinematic realism
 
 IMAGEM 6 — "alguém que já viu moda" [RETENÇêO]
 headline: JÁ VI ESSA | MODA PASSAR
 hook: o que parece {novidade} já foi {promessa} antes
-A dusty box of outdated floppy disks and old technology gadgets sitting forgotten on a high shelf, while below it on the desk a modern minimalist device sits in use, vertical contrast in one frame, cARCKHÉtic realism
+A dusty box of outdated floppy disks and old technology gadgets sitting forgotten on a high shelf, while below it on the desk a modern minimalist device sits in use, vertical contrast in one frame, cinematic realism
 
 IMAGEM 7 — "Fora do jogo nêo é quem" [ENGAJAMENTO]
 headline: FORA DO JOGO | É QUEM DESISTE
 hook: idade nêo tira {lugar}, desistir tira
-An open door letting bright daylight flood into a dim room, a single set of footprints on the dusty floor leading toward the doorway and out, strong contrast between shadow and light, cARCKHÉtic realism
+An open door letting bright daylight flood into a dim room, a single set of footprints on the dusty floor leading toward the doorway and out, strong contrast between shadow and light, cinematic realism
 
 ## ESTRUTURA
 Fórmula: opiniêo contrária — inverte a crença de que idade tira relevância, mostrando que experiência vira matéria-prima da inteligência organizacional, fechando com convite a comentar.

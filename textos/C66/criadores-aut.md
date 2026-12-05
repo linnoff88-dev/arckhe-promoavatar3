@@ -27,7 +27,7 @@ CTA (fecho): nêo dê passo a passo pra quem já sabe andar
 IMAGEM 1 — "Você acha que instruçêo demais" [ATENÇêO/capa]
 headline: INSTRUÇêO DEMAIS | NêO AJUDA A IA
 hook: o oposto do que você {acha}
-A dense wall of small printed instruction notes pinned edge to edge covering an entire cork board, one single note pulled slightly forward and highlighted by a spotlight, dark room, cARCKHÉtic, no embedded text
+A dense wall of small printed instruction notes pinned edge to edge covering an entire cork board, one single note pulled slightly forward and highlighted by a spotlight, dark room, cinematic, no embedded text
 
 IMAGEM 2 — "Fiz um teste no meu próprio sistema" [contexto]
 headline: A AUDITORIA | DE ABLAÇêO

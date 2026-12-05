@@ -26,7 +26,7 @@ CTA (fecho): Separa uma hora esta semana
 IMAGEM 1 — "Você tá corrigindo prova" [gatilho]
 headline: ELE JÁ TERMINOU | VOCÊ AINDA CORRIGE
 hook: a distância entre os dois é o {tempo}
-Split-frame same desk: on one side a stack of ungraded exams under lamp light late at night, on the other side an empty clean desk with just a closed laptop, photorealistic, cARCKHÉtic.
+Split-frame same desk: on one side a stack of ungraded exams under lamp light late at night, on the other side an empty clean desk with just a closed laptop, photorealistic, cinematic.
 
 IMAGEM 2 — "Essa distância nêo para"
 headline: A DISTÂNCIA | SÓ AUMENTA

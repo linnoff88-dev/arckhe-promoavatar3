@@ -35,7 +35,7 @@ A small ring of keys resting beside a single labeled drawer, warm directional li
 IMAGEM 5 — "limite o que ela nunca"
 headline: QUARTO, O LIMITE | O QUE ELA NêO DECIDE
 hook: um {limite} claro evita susto depois
-A closed wooden gate with warm light behind the slats, cARCKHÉtic silhouette, dark foreground, no text
+A closed wooden gate with warm light behind the slats, cinematic silhouette, dark foreground, no text
 
 IMAGEM 6 — "como você vai conferir o"
 headline: QUINTO, A CONFERÊNCIA | O QUE PRECISA ESTAR CERTO

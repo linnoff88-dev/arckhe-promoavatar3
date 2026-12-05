@@ -27,7 +27,7 @@ CTA (fecho): responde aqui embaixo
 IMAGEM 1 — "Quantas ferramentas novas você testou" [vergonha auto-dirigida]
 headline: QUANTAS VOCÊ | TESTOU ESSE MÊS?
 hook: cada ferramenta nova é uma {aba} a mais, nêo um passo a mais
-A desk with a phone showing dozens of app icons in a messy grid, screen glow reflecting on a tired face half in shadow, cARCKHÉtic close crop, no visible text on screen
+A desk with a phone showing dozens of app icons in a messy grid, screen glow reflecting on a tired face half in shadow, cinematic close crop, no visible text on screen
 
 IMAGEM 2 — "Três? Cinco? Uma por semana?" [injustiça / autoconfronto]
 headline: TRÊS. CINCO. | UMA POR SEMANA.

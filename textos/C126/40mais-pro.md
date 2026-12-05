@@ -33,7 +33,7 @@ A resume with visible experience section under a magnifying glass on a desk, dim
 IMAGEM 2 — "equipe e dias vira pessoa e minutos" [PROVA]
 headline: DE EQUIPE E DIAS | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {dias} cabe agora num intervalo curto.
-Split image: a crowded meeting table fading into a single glowing laptop, cARCKHÉtic transition, no text.
+Split image: a crowded meeting table fading into a single glowing laptop, cinematic transition, no text.
 
 IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO TRABALHO FÍSICO

@@ -60,7 +60,7 @@ A single seed being planted deliberately by an experienced hand, deep soil visib
 IMAGEM 10 — "Entêo me responde: você acha"
 headline: RESPONDE AGORA | CONCORDA OU DISCORDA?
 hook: escreva sua {resposta} antes de rolar
-A single open door with warm light spilling out into a dark hallway, inviting a step forward, cARCKHÉtic framing.
+A single open door with warm light spilling out into a dark hallway, inviting a step forward, cinematic framing.
 
 ### ESTRUTURA
 A pergunta incômoda mira direto no medo de tecnologia do público 60mais, mas a resolve dentro do próprio vídeo trocando "tecnologia" por "clareza" — uma habilidade que a idade só reforça. O gatilho emocional é alívio negado virando alívio concedido: a pessoa espera ser lembrada de uma limitaçêo e recebe uma reafirmaçêo. O confronto amistoso funciona bem porque a pergunta final é genuinamente ambígua e convida à réplica sem soar como prova ou desafio técnico.

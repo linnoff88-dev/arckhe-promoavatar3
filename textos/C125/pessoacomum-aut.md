@@ -31,7 +31,7 @@ CTA (fecho): testa agora, antes de mandar a próxima
 IMAGEM 1 — "imagina a cena: você vai" [vergonha auto-dirigida]
 headline: JÁ ACONTECEU COM VOCÊ | E QUASE NINGUÉM PERCEBE
 hook: até quem se acha atento cai na {armadilha} às vezes
-A person's face lit by a phone screen in a dark room, expression of quiet realization, close-up, cARCKHÉtic and honest, no text embedded
+A person's face lit by a phone screen in a dark room, expression of quiet realization, close-up, cinematic and honest, no text embedded
 
 IMAGEM 2 — "cola, copia, manda" [alívio negado]
 headline: COLA. COPIA. MANDA. | SEM PENSAR UMA VEZ

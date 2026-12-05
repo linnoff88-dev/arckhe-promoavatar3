@@ -33,7 +33,7 @@ A near-empty wallet resting on a kitchen table beside unpaid bills, dim light, n
 IMAGEM 2 — "profissional e um dia vira pessoa e minutos" [PROVA]
 headline: DE UM DIA | PRA UMA PESSOA, MINUTOS
 hook: o mesmo trabalho que levava {tempo} cabe agora num intervalo curto.
-Split image: a cluttered professional desk fading into a single glowing laptop, cARCKHÉtic transition, no text.
+Split image: a cluttered professional desk fading into a single glowing laptop, cinematic transition, no text.
 
 IMAGEM 3 — "robô entrando em fábrica e serviço" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO TRABALHO FÍSICO

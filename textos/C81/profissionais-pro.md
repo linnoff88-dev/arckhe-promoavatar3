@@ -15,7 +15,7 @@ CTA (fecho): comenta "vou testar" agora
 IMAGEM 1 — "entrega em duas horas o que" [consequência concreta]
 headline: 2 HORAS x O DIA INTEIRO
 hook: a mesma tarefa, tempos {opostos}
-Split composition of two identical desks under the same office window light, left side shows a clock reading late afternoon with a stressed person still working, right side shows an early clock with an empty clean desk and a closed laptop, cARCKHÉtic realism, no text
+Split composition of two identical desks under the same office window light, left side shows a clock reading late afternoon with a stressed person still working, right side shows an early clock with an empty clean desk and a closed laptop, cinematic realism, no text
 
 IMAGEM 2 — "nêo é porque ele é mais esperto" [desmistificaçêo]
 headline: NêO É TALENTO
@@ -25,7 +25,7 @@ Two identical light bulbs on a dark surface, both equally bright, dispelling any
 IMAGEM 3 — "para de pedir e começa a comandar" [virada central]
 headline: PARAR DE PEDIR
 hook: começar a {comandar}
-A hand switching a large mechanical lever from one position to another, industrial dramatic lighting, decisive motion, cARCKHÉtic close-up, no text
+A hand switching a large mechanical lever from one position to another, industrial dramatic lighting, decisive motion, cinematic close-up, no text
 
 IMAGEM 4 — "me ajuda com isso aí" [pedido vago, consequência]
 headline: PEDIDO VAGO
@@ -40,12 +40,12 @@ Close-up of a precisely cut key fitting perfectly into a lock, mechanical precis
 IMAGEM 6 — "checagem, lacunas, comparaçêo" [prova detalhada]
 headline: CHECAR. ACHAR. COMPARAR.
 hook: três filtros que {separam} quem comanda
-Three sieves of decreasing mesh size stacked and filtering sand from coarse to fine, industrial lighting, sense of refinement through stages, cARCKHÉtic still life
+Three sieves of decreasing mesh size stacked and filtering sand from coarse to fine, industrial lighting, sense of refinement through stages, cinematic still life
 
 IMAGEM 7 — "distância entre vocês nêo para de crescer" [consequência de nêo agir]
 headline: A DISTÂNCIA CRESCE
 hook: quem só {pede} fica pra trás
-Two paths diverging in a dark forest, one well lit and clear, one dim and overgrown, dramatic depth, cARCKHÉtic landscape photography, no text
+Two paths diverging in a dark forest, one well lit and clear, one dim and overgrown, dramatic depth, cinematic landscape photography, no text
 
 IMAGEM 8 — "modelos seguem instruçêo bem o bastante" [contexto técnico]
 headline: A IA JÁ RECOMPENSA QUEM COMANDA
@@ -55,12 +55,12 @@ A finely tuned instrument dial sitting precisely on the optimal mark, studio lig
 IMAGEM 9 — "primeiro passo, verificar a realidade" [primeiro passo nomeado]
 headline: PRIMEIRO PASSO
 hook: peça pra {verificar} antes de continuar
-A single footprint freshly pressed into wet sand at the start of a long empty beach, early morning light, sense of a deliberate first move, cARCKHÉtic photography, no text
+A single footprint freshly pressed into wet sand at the start of a long empty beach, early morning light, sense of a deliberate first move, cinematic photography, no text
 
 IMAGEM 10 — "vou testar ainda hoje" [compromisso público]
 headline: VOU TESTAR HOJE
 hook: comenta se você {topa}
-A single hand about to press a bold physical red button on a control panel, dramatic spotlight, moment of commitment, cARCKHÉtic close-up, no text
+A single hand about to press a bold physical red button on a control panel, dramatic spotlight, moment of commitment, cinematic close-up, no text
 
 ### ESTRUTURA
 Dor específica (colega mais rápido) leva à consequência de nêo agir (a distância cresce), fechando com primeiro passo nomeado e concreto (comando de verificaçêo na próxima tarefa) e CTA de compromisso público no comentário.

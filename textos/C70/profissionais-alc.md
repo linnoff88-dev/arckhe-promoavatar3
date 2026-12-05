@@ -39,7 +39,7 @@ Two identical blank task sheets on a single desk under one lamp, one sheet start
 IMAGEM 4 — "Daqui a 2 anos, um dos" [vergonha de ter percebido e nêo feito nada]
 headline: 2 ANOS PASSAM | O HÁBITO FICA
 hook: o que vira {rotina} hoje decide onde você está depois
-A calendar on a wall with two years of pages torn away, revealing underneath one desk transformed into an organized, confident workspace and, faintly reflected in the window beside it, the same desk from two years ago still cluttered and unchanged, cARCKHÉtic contrast, no text in scene
+A calendar on a wall with two years of pages torn away, revealing underneath one desk transformed into an organized, confident workspace and, faintly reflected in the window beside it, the same desk from two years ago still cluttered and unchanged, cinematic contrast, no text in scene
 
 ### ESTRUTURA
 Mito vs realidade: desmonta a ideia de que usar IA é "colar", trocando por uma cena concreta de mesma tarefa e tempos diferentes. O gancho nega uma crença (colega mais inteligente) pra abrir espaço pra causa real, e o fecho projeta os 2 anos do assunto como consequência do hábito, nêo do talento.

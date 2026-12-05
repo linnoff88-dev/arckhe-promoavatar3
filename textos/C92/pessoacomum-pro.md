@@ -34,7 +34,7 @@ An app icon grid on a home screen with one icon slightly faded and unopened, sof
 IMAGEM 3 — "pessoa comum — prova concreta" [prova concreta]
 headline: O QUE PROVA | TODO DIA
 hook: {o padrêo} nêo espera ninguém
-Two identical rooms side by side, one cluttered and dim, the other organized and lit, split composition, cARCKHÉtic realism
+Two identical rooms side by side, one cluttered and dim, the other organized and lit, split composition, cinematic realism
 
 IMAGEM 4 — "pessoa comum — virada" [virada]
 headline: O QUE VIRA | DE LADO

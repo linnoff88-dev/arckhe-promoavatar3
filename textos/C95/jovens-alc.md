@@ -38,7 +38,7 @@ A young person sitting at a cluttered desk stares at a diploma certificate that 
 IMAGEM 2 — "Isso te assusta ou te alivia" [medo]
 headline: ASSUSTA | OU ALIVIA?
 hook: a pergunta que ninguém {responde} por você
-A split composition: on the left a young man's face half in shadow looking worried, on the right the same face half lit looking calm, single continuous frame divided by a hard line of light down the middle, cARCKHÉtic contrast, no text in the scene
+A split composition: on the left a young man's face half in shadow looking worried, on the right the same face half lit looking calm, single continuous frame divided by a hard line of light down the middle, cinematic contrast, no text in the scene
 
 IMAGEM 3 — "Você escolheu um curso ouvindo" [medo]
 headline: ESCOLHEU OUVINDO | OS OUTROS

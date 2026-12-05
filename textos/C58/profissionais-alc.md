@@ -45,7 +45,7 @@ A single professional nameplate on a desk next to a small modern device, ownersh
 IMAGEM 7 — "e se sua profissêo nêo fosse um teto" [pergunta final]
 headline: UM TETO | OU UM PONTO DE PARTIDA?
 hook: a pergunta que {muda a perspectiva}
-An open skylight in an old building letting daylight pour in, symbolic of ceiling becoming opening, cARCKHÉtic
+An open skylight in an old building letting daylight pour in, symbolic of ceiling becoming opening, cinematic
 
 ## ESTRUTURA
 Ampliaçêo de identidade: reposiciona a profissêo atual nêo como limite, mas como base pra expansêo via tecnologia. Sem produto, termina em pergunta reflexiva — diferente do -aut (ensina como identificar essa segunda versêo da profissêo) e do -pro (nomeia a trilha como caminho comercial).

@@ -33,7 +33,7 @@ CTA (fecho): escreve nos comentários agora
 IMAGEM 1 — "você usa IA todo dia" [medo de ficar pra trás]
 headline: QUEM DECIDE | NO FIM DAS CONTAS?
 hook: usar nêo é o mesmo que {escolher}
-A person standing at a fork in an empty road at dusk, one path lit by cold blue light, the other by warm natural light, wide cARCKHÉtic shot, no text embedded
+A person standing at a fork in an empty road at dusk, one path lit by cold blue light, the other by warm natural light, wide cinematic shot, no text embedded
 
 IMAGEM 2 — "o mundo vai mudar rápido" [perda do que já é seu]
 headline: A MÁQUINA VAI FAZER MAIS | E MENOS VAI DEPENDER DE VOCÊ

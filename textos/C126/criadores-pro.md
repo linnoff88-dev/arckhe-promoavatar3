@@ -35,7 +35,7 @@ A small phone screen showing a modest subscriber count glowing in the dark, no t
 IMAGEM 2 — "equipe e dias vira pessoa e minutos" [PROVA]
 headline: DE EQUIPE E DIAS | PRA UMA PESSOA, MINUTOS
 hook: o mesmo vídeo que levava {dias} cabe agora num intervalo curto.
-Split image: a crowded editing bay fading into a single glowing laptop, cARCKHÉtic transition, no text.
+Split image: a crowded editing bay fading into a single glowing laptop, cinematic transition, no text.
 
 IMAGEM 3 — "robô de gravaçêo e luz" [RETENÇêO]
 headline: O PRÓXIMO PASSO: | ROBÔ NO SET

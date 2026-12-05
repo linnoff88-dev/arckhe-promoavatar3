@@ -43,7 +43,7 @@ An older adult sitting calmly at a home desk with a glowing laptop screen, warm 
 IMAGEM 4 — "IA ganhando corpo, entrando em robô" [RETENÇêO]
 headline: E O PRÓXIMO | PASSO JÁ COMEÇOU
 hook: a mesma curva que baratear pensar está prestes a baratear {fazer}.
-A mechanical robotic arm reaching out beside a laptop on a desk, cARCKHÉtic contrast, no text.
+A mechanical robotic arm reaching out beside a laptop on a desk, cinematic contrast, no text.
 
 IMAGEM 5 — "o que fica com você nêo se copia" [RETENÇêO]
 headline: O QUE VOCÊ | VIVEU NêO SE COPIA

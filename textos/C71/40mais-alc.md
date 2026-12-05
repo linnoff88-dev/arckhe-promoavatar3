@@ -22,12 +22,12 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "Seu currículo ainda fala de" [ATENÇêO]
 headline: EXPERIÊNCIA | VIROU CUSTO?
 hook: o mercado parou de ouvir {experiência}
-A folded printed resume sitting on a desk next to a laptop showing a much younger candidate's video call thumbnail, warm office light fading to cool blue on the resume side, tension between old paper and new screen, no embedded text, cARCKHÉtic still photo style.
+A folded printed resume sitting on a desk next to a laptop showing a much younger candidate's video call thumbnail, warm office light fading to cool blue on the resume side, tension between old paper and new screen, no embedded text, cinematic still photo style.
 
 IMAGEM 2 — "viu a vaga ir pra alguém" [RETENÇêO]
 headline: MAIS BARATO | MAIS "ATUAL"
 hook: pesaram o que você {ainda nêo aprendeu}
-Close-up of a hand closing a laptop lid slowly in a dim home office, a faint reflection of a job rejection email visible on the screen before it shuts, muted colors, quiet defeat, cARCKHÉtic.
+Close-up of a hand closing a laptop lid slowly in a dim home office, a faint reflection of a job rejection email visible on the screen before it shuts, muted colors, quiet defeat, cinematic.
 
 IMAGEM 3 — "A empresa nêo pesou o que você" [RETENÇêO]
 headline: SABIA | NêO CONTOU

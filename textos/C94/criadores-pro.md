@@ -40,7 +40,7 @@ Close-up of a laptop screen left untouched on a desk overnight, cursor blinking 
 IMAGEM 2 — "Nêo é falta de informaçêo"
 headline: NêO É FALTA | DE INFORMAÇêO
 hook: você já viu {dez vídeos}
-Frame showing a phone with a video feed scrolling past, reflected in tired eyes in low light, cARCKHÉtic close framing, sense of passive consumption
+Frame showing a phone with a video feed scrolling past, reflected in tired eyes in low light, cinematic close framing, sense of passive consumption
 
 IMAGEM 3 — "É falta de ter aberto"
 headline: É FALTA DE | TER ABERTO UMA VEZ
@@ -60,7 +60,7 @@ Close shot of an app interface on screen with half its features greyed out and l
 IMAGEM 6 — "O primeiro passo"
 headline: O PRIMEIRO PASSO: | ABRIR UMA TELA AGORA
 hook: nada de {comprar ou cadastrar}
-Medium shot of a hand finally clicking a mouse, screen lighting up the face with a hopeful glow, shift from dim to bright lighting, cARCKHÉtic turning point
+Medium shot of a hand finally clicking a mouse, screen lighting up the face with a hopeful glow, shift from dim to bright lighting, cinematic turning point
 
 IMAGEM 7 — "Testar um comando novo"
 headline: TESTAR UM COMANDO | QUE NUNCA TESTOU

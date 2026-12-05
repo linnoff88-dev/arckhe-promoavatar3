@@ -15,7 +15,7 @@ CTA (fecho): entra na trilha de IA do seu perfil no ARCKHÉ AI
 IMAGEM 1 — "você construiu uma carreira sólida" [gancho com tensêo]
 headline: CARREIRA SÓLIDA | MEDO SILENCIOSO
 hook: o medo de ficar {pra trás}
-Person around 45-50 standing in a comfortable living room, house and family life visible in soft background blur, but expression pensive and slightly worried, warm evening light, cARCKHÉtic realism, no text visible
+Person around 45-50 standing in a comfortable living room, house and family life visible in soft background blur, but expression pensive and slightly worried, warm evening light, cinematic realism, no text visible
 
 IMAGEM 2 — "casa, filhos, um patrimônio começando" [contexto de vida]
 headline: CASA, FILHOS | PATRIMÔNIO EM CONSTRUÇêO

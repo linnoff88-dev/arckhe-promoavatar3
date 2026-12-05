@@ -22,17 +22,17 @@ CTA: comenta 1 ou 2
 IMAGEM 1 — "Você tem medo de escolher uma" [medo de ficar para trás]
 headline: MEDO DE ESCOLHER | A PROFISSêO ERRADA
 hook: {repertório} guardado vale em qualquer área
-A young person standing at a crossroads with no signs, early morning light, cARCKHÉtic wide shot, no embedded text
+A young person standing at a crossroads with no signs, early morning light, cinematic wide shot, no embedded text
 
 IMAGEM 2 — "quem só usa IA pra tarefa" [alívio negado]
 headline: USO PONTUAL | NêO CONSTRÓI NADA
 hook: sem {repertório}, cada tarefa some depois de usada
-A single used ticket stub dropped on the ground among many others, cARCKHÉtic street light, no embedded text
+A single used ticket stub dropped on the ground among many others, cinematic street light, no embedded text
 
 IMAGEM 3 — "hoje mesmo, escreve um arquivo com" [pertencimento]
 headline: ESCREVA HOJE | O QUE DEU CERTO
 hook: {repertório} começa num arquivo simples
-A small notebook opening to a fresh page under a desk lamp, cARCKHÉtic warm light, no embedded text
+A small notebook opening to a fresh page under a desk lamp, cinematic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho por medo de ficar para trás (escolha de profissêo) sem prometer emprego;

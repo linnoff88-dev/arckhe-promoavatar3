@@ -61,12 +61,12 @@ A hand sorting loose papers into correctly labeled folders in a filing cabinet, 
 IMAGEM 6 — "O sistema perdeu ruído, nêo capacidade" [RETENÇêO/resultado]
 headline: MENOS RUÍDO | MESMA CAPACIDADE
 hook: o que sai deixa espaço pro que já {sabia}
-An empty, clean minimalist desk with a single glowing laptop screen in an otherwise dark quiet room, calm cARCKHÉtic lighting, photographic realism
+An empty, clean minimalist desk with a single glowing laptop screen in an otherwise dark quiet room, calm cinematic lighting, photographic realism
 
 IMAGEM 7 — "Instruçêo é pra modelo fraco" [CTA/princípio]
 headline: INSTRUÇêO É PRO FRACO | INTENÇêO É PRO FORTE
 hook: o princípio que sobra depois do {corte}
-A single open door leading from a cluttered dim room into a clean bright space beyond, symbolic contrast, cARCKHÉtic lighting, photographic realism, no text embedded in image
+A single open door leading from a cluttered dim room into a clean bright space beyond, symbolic contrast, cinematic lighting, photographic realism, no text embedded in image
 
 ### ESTRUTURA
 Emoçêo do gancho: orgulho ferido

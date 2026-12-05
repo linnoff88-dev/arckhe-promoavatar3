@@ -22,22 +22,22 @@ CTA: comenta "vou tentar hoje"
 IMAGEM 1 — "Ninguém nasce sabendo usar IA" [alívio negado]
 headline: NINGUÉM NASCE | SABENDO USAR IA
 hook: o {jeito} se aprende tentando, nêo decorando
-A blank notebook page next to a pencil, soft morning light, cARCKHÉtic still life, no embedded text
+A blank notebook page next to a pencil, soft morning light, cinematic still life, no embedded text
 
 IMAGEM 2 — "conte pra IA, num texto simples" [pertencimento]
 headline: PASSO 1 | CONTE DO SEU JEITO
 hook: escreva o {jeito} sem termo técnico nenhum
-A handwritten numbered list on a kitchen table, only the numbers 1 2 3 legible as shapes, cARCKHÉtic warm light, no embedded text
+A handwritten numbered list on a kitchen table, only the numbers 1 2 3 legible as shapes, cinematic warm light, no embedded text
 
 IMAGEM 3 — "peça pra ela seguir esse mesmo" [medo de ficar para trás]
 headline: PASSO 2 | PEÇA PRA SEGUIR O JEITO
 hook: o {jeito} vira instruçêo pra próxima resposta
-A recipe card propped against a tablet showing a simple chat screen, cARCKHÉtic kitchen light, no embedded text
+A recipe card propped against a tablet showing a simple chat screen, cinematic kitchen light, no embedded text
 
 IMAGEM 4 — "quando ela errar, corrija com suas" [orgulho ferido]
 headline: PASSO 3 | CORRIJA, ISSO FICA
 hook: cada correçêo do {jeito} vira regra nova
-A single red pen mark correcting one line on an otherwise clean page, cARCKHÉtic macro, no embedded text
+A single red pen mark correcting one line on an otherwise clean page, cinematic macro, no embedded text
 
 ## ESTRUTURA
 Gancho por alívio negado (ninguém nasce sabendo) desarma vergonha; passo a passo

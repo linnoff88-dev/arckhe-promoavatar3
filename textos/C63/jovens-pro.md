@@ -15,7 +15,7 @@ CTA (fecho): Entra no ARCKHÉ AI e começa sua trilha hoje
 IMAGEM 1 — "Você tá com medo de escolher" [tensêo]
 headline: MEDO DE ESCOLHER | A PROFISSêO ERRADA?
 hook: e se o {medo} apontasse o caminho certo?
-Young person standing before several closed doors in a dim corridor, one door slightly open with light spilling out, cARCKHÉtic tension, photorealistic
+Young person standing before several closed doors in a dim corridor, one door slightly open with light spilling out, cinematic tension, photorealistic
 
 IMAGEM 2 — "Faz sentido esse medo"
 headline: O MEDO FAZ | SENTIDO

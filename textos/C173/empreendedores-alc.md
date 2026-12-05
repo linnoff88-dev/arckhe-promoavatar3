@@ -32,42 +32,42 @@ CTA (fecho): comenta o número agora
 IMAGEM 1 — "Sua IA nêo tem funçêo" [medo de ficar para trás]
 headline: SUA IA | NêO TEM CARGO
 hook: sem {processo}, ela custa caro e entrega pouco
-An empty employment contract on a desk with a pen resting on top, warm dim office light, cARCKHÉtic photo, no embedded text
+An empty employment contract on a desk with a pen resting on top, warm dim office light, cinematic photo, no embedded text
 
 IMAGEM 2 — "você paga agência, paga freela" [dor de margem]
 headline: VOCÊ PAGA | E A OPERAÇêO TRAVA
 hook: a {processo} que falta custa mais que a fatura
-A small business owner reviewing a stack of invoices at a cluttered desk, tired posture, cARCKHÉtic side light
+A small business owner reviewing a stack of invoices at a cluttered desk, tired posture, cinematic side light
 
 IMAGEM 3 — "gente com cargo, entrada, regra, meta" [contraste]
 headline: COM GENTE | VOCÊ TEM REGRA
 hook: com IA solta, a {processo} desaparece
-A tidy row of labeled employee folders next to a messy pile of loose cables, cARCKHÉtic side-by-side composition
+A tidy row of labeled employee folders next to a messy pile of loose cables, cinematic side-by-side composition
 
 IMAGEM 4 — "sete campos" [prova concreta]
 headline: SETE CAMPOS | UMA CONTRATAÇêO
 hook: a {processo} vira checklist, nêo teoria
-A hiring checklist form with seven line items being filled by hand, warm spotlight, cARCKHÉtic close-up, no embedded text
+A hiring checklist form with seven line items being filled by hand, warm spotlight, cinematic close-up, no embedded text
 
 IMAGEM 5 — "agente que recebe lead, pesquisa, consulta CRM" [demonstraçêo]
 headline: RECEBE | PESQUISA | CONSULTA | RECOMENDA
 hook: a {processo} conecta cada etapa do lead
-A control room screen showing a workflow chain with connected data cards, dim blue light, cARCKHÉtic wide shot, no embedded text
+A control room screen showing a workflow chain with connected data cards, dim blue light, cinematic wide shot, no embedded text
 
 IMAGEM 6 — "sua empresa já roda IA sem os sete campos?" [injustiça]
 headline: JÁ RODA | SEM ESSES CAMPOS?
 hook: descubra a {processo} que falta na sua operaçêo
-An unattended machine running on a factory floor with no supervisor in frame, dim industrial light, cARCKHÉtic wide shot
+An unattended machine running on a factory floor with no supervisor in frame, dim industrial light, cinematic wide shot
 
 IMAGEM 7 — "comenta quantos campos você já tem" [pertencimento]
 headline: QUANTOS VOCÊ | JÁ TEM ESCRITO?
 hook: diga sua {processo} nos comentários
-A hand counting on fingers over a checklist on a tablet, warm light, cARCKHÉtic close-up, no embedded text
+A hand counting on fingers over a checklist on a tablet, warm light, cinematic close-up, no embedded text
 
 IMAGEM 8 — "empresa que dá cargo reduz custo" [fecho repetível]
 headline: DAR CARGO | REDUZ CUSTO
 hook: a {processo} é o que separa ferramenta de gasto
-A single well-oiled gear turning smoothly beside a pile of stuck disconnected gears, cARCKHÉtic macro shot
+A single well-oiled gear turning smoothly beside a pile of stuck disconnected gears, cinematic macro shot
 
 ## ESTRUTURA
 Gancho de afirmaçêo provocativa liga custo de agência/freela à falta de funçêo escrita para a IA, demonstra os sete campos no exemplo do agente de leads, vira pergunta de contagem nos comentários, fecha repetindo que dar cargo reduz custo.

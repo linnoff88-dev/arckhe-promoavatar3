@@ -41,7 +41,7 @@ Prompt: A single sheet of paper resume half-swallowed by a paper shredder slot o
 IMAGEM 2 — "Um filtro descarta em três segundos"
 headline: O FILTRO NEM | CHEGA NO SEU NOME
 hook: procurando uma {palavra} que falta
-Prompt: Close-up of a computer screen glow reflected on a tired face in a dim room at night, screen shows a spinning loading icon with no readable text, hands resting motionless on a keyboard, blue monitor light, cARCKHÉtic realism.
+Prompt: Close-up of a computer screen glow reflected on a tired face in a dim room at night, screen shows a spinning loading icon with no readable text, hands resting motionless on a keyboard, blue monitor light, cinematic realism.
 
 IMAGEM 3 — "Ninguém te disse qual é"
 headline: A PALAVRA QUE | FALTA NO PAPEL
@@ -61,7 +61,7 @@ Prompt: A closed office door with a paper resume slid halfway under it on the fl
 IMAGEM 6 — "Responde 1 ou 2 aqui embaixo"
 headline: 1 OU 2 | VOCÊ ESCOLHE
 hook: {descartado} ou nunca soube por quê
-Prompt: Two identical wooden doors side by side in a dim corridor, one door slightly ajar with warm light leaking out, the other shut completely in shadow, symmetrical composition, no numbers or text painted on the doors, cARCKHÉtic contrast.
+Prompt: Two identical wooden doors side by side in a dim corridor, one door slightly ajar with warm light leaking out, the other shut completely in shadow, symmetrical composition, no numbers or text painted on the doors, cinematic contrast.
 
 ### ESTRUTURA
 

@@ -15,12 +15,12 @@ CTA: "Salva esse vídeo e testa a próxima vez que for pedir algo pra IA."
 IMAGEM 1 — "Presta atençêo nisso porque"
 headline: QUASE NINGUÉM | EXPLICA ISSO
 hook: a peça que falta no seu {prompt} muda tudo
-A single small lit lightbulb sitting isolated in the center of a vast dark table, surrounded by empty outlined spaces waiting to be filled, cARCKHÉtic top-down shot, moody lighting.
+A single small lit lightbulb sitting isolated in the center of a vast dark table, surrounded by empty outlined spaces waiting to be filled, cinematic top-down shot, moody lighting.
 
 IMAGEM 2 — "Um prompt sozinho nêo é"
 headline: PROMPT SOZINHO | NêO É SISTEMA
 hook: a {ponta} do iceberg nêo é o iceberg inteiro
-A tiny paper boat floating alone on a huge dark ocean at night, only a sliver of moonlight on the water, vast empty space around it, cARCKHÉtic wide shot.
+A tiny paper boat floating alone on a huge dark ocean at night, only a sliver of moonlight on the water, vast empty space around it, cinematic wide shot.
 
 IMAGEM 3 — "Primeiro, o contexto: o que"
 headline: PEÇA 1 | CONTEXTO
@@ -50,12 +50,12 @@ A checkmark-shaped block being the final piece placed at the top of the small wo
 IMAGEM 8 — "Junta essas cinco peças com"
 headline: CINCO PEÇAS | UM SISTEMA
 hook: o {prompt} pequeno vira o centro de tudo
-Wide shot of the complete small wooden structure now fully assembled on the table, five distinct labeled compartments surrounding a tiny glowing note in the center, cARCKHÉtic lighting.
+Wide shot of the complete small wooden structure now fully assembled on the table, five distinct labeled compartments surrounding a tiny glowing note in the center, cinematic lighting.
 
 IMAGEM 9 — "Guarda esse princípio: prompt bom"
 headline: PROMPT BOM | SAI DE SISTEMA BOM
 hook: o {princípio} que fica depois do vídeo
-Close-up of the finished wooden structure glowing steadily on the dark table, everything else out of focus, single warm spotlight, cARCKHÉtic macro.
+Close-up of the finished wooden structure glowing steadily on the dark table, everything else out of focus, single warm spotlight, cinematic macro.
 
 ### ESTRUTURA
 Formato de ensino numerado (as cinco peças) demonstra autoridade sem declará-la, entregando conteúdo verificável que o jovem pode testar sozinho na próxima conversa com a IA. A retençêo vem da contagem incompleta — cada peça nova prende até a quinta. O compromisso público (comentar qual peça faltava) engaja porque é auto-revelador sem constranger, e o "salvar" combina com quem quer voltar a consultar a lista depois.

@@ -20,7 +20,7 @@ CTA (fecho): comenta 1, 2 ou 3
 IMAGEM 1 — "Sua vaga nêo vai sumir" [consequência inesperada]
 headline: A VAGA NêO SOME | ELA ENCOLHE
 hook: três degraus até sobrar {nada}
-A single office chair in an empty dim server room, the desk in front of it slowly narrowing into a thin ledge, cARCKHÉtic low light, wide shot, no text.
+A single office chair in an empty dim server room, the desk in front of it slowly narrowing into a thin ledge, cinematic low light, wide shot, no text.
 
 IMAGEM 2 — "Primeiro a IA escreve"
 headline: DEGRAU 1 | ELA ESCREVE

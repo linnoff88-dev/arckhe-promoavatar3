@@ -30,7 +30,7 @@ Overhead shot of connected wooden blocks arranged in a flowing line on a table, 
 IMAGEM 4 — "uma etapa termina e já" [prova]
 headline: UMA ETAPA | ENTREGA A OUTRA
 hook: ninguém precisa clicar de novo pra {continuar}
-Macro shot of a row of dominoes mid-fall, warm cARCKHÉtic light, motion blur, no text, no logos, symbolic of automatic sequence.
+Macro shot of a row of dominoes mid-fall, warm cinematic light, motion blur, no text, no logos, symbolic of automatic sequence.
 
 IMAGEM 5 — "Isso é um sistema de agentes" [autoridade demonstrada]
 headline: ISSO TEM | UM NOME

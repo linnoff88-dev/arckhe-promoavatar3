@@ -40,7 +40,7 @@ Wide shot of a person in their forties smiling slightly at a laptop, relaxed pos
 IMAGEM 6 — "Se você também nunca" [pertencimento]
 headline: ESSA PORTA | TAMBÉM É SUA
 hook: escreve {QUERO} e a porta para de ser dos outros
-Close on a hand about to knock or push open a wooden door with warm light coming through the gap, low angle, cARCKHÉtic but natural lighting, no text, no holograms.
+Close on a hand about to knock or push open a wooden door with warm light coming through the gap, low angle, cinematic but natural lighting, no text, no holograms.
 
 IMAGEM 7 — "Quem constrói o primeiro" [orgulho ferido auto-dirigido]
 headline: CORAGEM ABRE | A PRIMEIRA TELA

@@ -32,42 +32,42 @@ CTA (fecho): salva pra preencher o contrato do seu agente
 IMAGEM 1 — "falha por um motivo só" [medo de ficar para trás]
 headline: SEU AGENTE FALHA | POR UM MOTIVO SÓ
 hook: sem {contrato}, decisêo vira aposta
-A single blank contract form floating alone on a dark desk under a narrow spotlight, cARCKHÉtic photo, no embedded text
+A single blank contract form floating alone on a dark desk under a narrow spotlight, cinematic photo, no embedded text
 
 IMAGEM 2 — "recebe um lead, pesquisa, consulta o CRM" [prova concreta]
 headline: RECEBE | PESQUISA | CONSULTA
 hook: cada etapa do {contrato} tem um limite
-A single glowing data card passing through three lit checkpoints on a dark panel, cARCKHÉtic macro shot
+A single glowing data card passing through three lit checkpoints on a dark panel, cinematic macro shot
 
 IMAGEM 3 — "sete campos formam o contrato" [alívio de ter um método]
 headline: SETE CAMPOS | UM CONTRATO
 hook: o {contrato} cabe numa folha só
-A structured form with seven labeled empty fields being filled in one by one by a single pen, warm desk light, cARCKHÉtic close-up
+A structured form with seven labeled empty fields being filled in one by one by a single pen, warm desk light, cinematic close-up
 
 IMAGEM 4 — "regras e ferramentas" [orgulho ferido]
 headline: REGRAS | E FERRAMENTAS
 hook: o {contrato} diz o que ele nunca ultrapassa
-A locked toolbox beside an open one, each tool labeled with a small tag, dim industrial light, cARCKHÉtic photo, no embedded text
+A locked toolbox beside an open one, each tool labeled with a small tag, dim industrial light, cinematic photo, no embedded text
 
 IMAGEM 5 — "autonomia até onde decide sozinho" [alívio negado]
 headline: AUTONOMIA | ATÉ ONDE VAI SOZINHO
 hook: o {contrato} marca a linha do humano
-A single visible line painted across a factory floor with a handoff point marked at the end, cARCKHÉtic wide shot
+A single visible line painted across a factory floor with a handoff point marked at the end, cinematic wide shot
 
 IMAGEM 6 — "saídas no formato exato" [prova]
 headline: SAÍDAS | NO FORMATO EXATO
 hook: sem {contrato}, a entrega varia toda vez
-Two identical output trays, one filled with uniform sealed packages, the other with mismatched loose items, cARCKHÉtic side-by-side composition
+Two identical output trays, one filled with uniform sealed packages, the other with mismatched loose items, cinematic side-by-side composition
 
 IMAGEM 7 — "metas medem se está funcionando" [medo de ficar para trás]
 headline: METAS | MEDEM O RESULTADO
 hook: o {contrato} sem meta nêo se corrige
-A single dial gauge with a needle pointing toward a marked target zone, warm dramatic light, cARCKHÉtic close-up, no embedded text
+A single dial gauge with a needle pointing toward a marked target zone, warm dramatic light, cinematic close-up, no embedded text
 
 IMAGEM 8 — "agente sem contrato é imprevisível" [princípio repetível]
 headline: SEM CONTRATO | É IMPREVISÍVEL
 hook: o {contrato} é o que separa agente de acidente
-A calm steady machine working beside an identical machine shaking erratically, cARCKHÉtic wide shot, no embedded text
+A calm steady machine working beside an identical machine shaking erratically, cinematic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho nomeando a causa única da falha, demonstra o checklist de sete campos aplicado ao exemplo do agente de leads campo a campo, fecha com o princípio repetível de que agente sem contrato é imprevisível.

@@ -20,7 +20,7 @@ CTA (fecho): prompt decorado expira, entender gente nêo
 IMAGEM 1 — "Seu aluno já manja" [medo de ficar pra trás]
 headline: SEU ALUNO JÁ SABE | MAIS QUE VOCÊ
 hook: Enquanto você decora comando, ele já resolveu o {problema}.
-Close on a teacher's desk at night: a red pen resting on a thick stack of ungraded papers, and right beside it a smartphone lying face-down glowing faintly at the edges. Warm desk lamp, dark classroom background. Tension between the exhausted analog stack and the quiet glowing device. No visible screen text, no readable UI, cARCKHÉtic realistic photo style.
+Close on a teacher's desk at night: a red pen resting on a thick stack of ungraded papers, and right beside it a smartphone lying face-down glowing faintly at the edges. Warm desk lamp, dark classroom background. Tension between the exhausted analog stack and the quiet glowing device. No visible screen text, no readable UI, cinematic realistic photo style.
 
 IMAGEM 2 — "nêo é bem esse o problema"
 headline: NêO É O QUE | VOCÊ TÁ PENSANDO

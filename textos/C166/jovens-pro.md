@@ -15,7 +15,7 @@ CTA: escreve agora, antes de fechar o vídeo
 IMAGEM 1 — "ninguém te ensinou a dirigir" [gatilho ATENÇêO]
 headline: NINGUÉM TE ENSINOU | A DIRIGIR NADA
 hook: a aula que faltou sobre {comandar}
-A young person standing alone in an empty classroom-like space with a blank whiteboard, uncertain posture, cold lighting fading to warm on one side, realistic cARCKHÉtic photography, no embedded text
+A young person standing alone in an empty classroom-like space with a blank whiteboard, uncertain posture, cold lighting fading to warm on one side, realistic cinematic photography, no embedded text
 
 IMAGEM 2 — "você aprendeu a estudar pra" [gatilho contexto/dor]
 headline: ESTUDAR, MANDAR CURRÍCULO | ESPERAR CHAMAREM
@@ -25,7 +25,7 @@ Young person holding a stack of papers and a resume in a waiting room with empty
 IMAGEM 3 — "vai separar quem entra bem nessa" [gatilho RETENÇêO]
 headline: DUAS PORTAS | UMA SÓ FILA
 hook: quem entra {agora} nêo faz fila depois
-Two doors in a dim corridor, one crowded with silhouettes waiting, the other open and empty leading to light, symbolic contrast, cARCKHÉtic realistic
+Two doors in a dim corridor, one crowded with silhouettes waiting, the other open and empty leading to light, symbolic contrast, cinematic realistic
 
 IMAGEM 4 — "colar pergunta e copiar resposta" [gatilho dor específica]
 headline: COLAR PERGUNTA | COPIAR RESPOSTA
@@ -35,7 +35,7 @@ Close-up of hands typing repeatedly into a basic chat interface, screen glow on 
 IMAGEM 5 — "quem aprender a olhar um processo" [gatilho consequência positiva]
 headline: OLHAR O PROCESSO INTEIRO | MUDA TUDO
 hook: quem enxerga o {todo}, dirige
-Young person looking at a large wall-mounted diagram of interconnected process steps, thoughtful posture, warm amber lighting, realistic cARCKHÉtic
+Young person looking at a large wall-mounted diagram of interconnected process steps, thoughtful posture, warm amber lighting, realistic cinematic
 
 IMAGEM 6 — "esse vira difícil de substituir" [gatilho PROVA]
 headline: QUEM PENSA | NêO SE SUBSTITUI
@@ -50,7 +50,7 @@ Close-up of a hand writing on a plain sheet of paper on a wooden desk, pen in mo
 IMAGEM 8 — "quem desenha o processo dirige" [gatilho ENGAJAMENTO/CTA final]
 headline: QUEM DESENHA | DIRIGE O FUTURO
 hook: quem só executa, {disputa} com a máquina
-Silhouette of a young person standing before a horizon made of glowing panels and open pathways, sense of forward motion and resolve, cARCKHÉtic wide shot, realistic
+Silhouette of a young person standing before a horizon made of glowing panels and open pathways, sense of forward motion and resolve, cinematic wide shot, realistic
 
 ### ESTRUTURA
 Formato dor-consequência-passo: a ATENÇêO expõe a lacuna de nunca terem ensinado a dirigir, a RETENÇêO mostra a consequência de ficar na fila rasa de quem só copia resposta, a PROVA contrasta com quem desenha processo, e o fecho entrega o passo concreto (escrever a tarefa delegável) sem produto nenhum. A emoçêo é urgência realista sem catastrofismo — medo de ficar pra trás combinado com um caminho de açêo imediato, adequado a quem tem medo de escolher errado o próprio futuro.

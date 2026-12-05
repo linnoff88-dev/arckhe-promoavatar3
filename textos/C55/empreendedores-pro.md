@@ -20,7 +20,7 @@ A hand-built wooden ship model, clearly assembled piece by piece over time with 
 IMAGEM 2 — "Isso tem nome: patrimônio intelectual" [nomeaçêo]
 headline: PATRIMÔNIO | INTELECTUAL
 hook: o que você sabe tem {valor}, mesmo sem preço
-A single ornate wooden chest, slightly ajar, warm light glowing from inside illuminating dust particles in the air, no visible contents, suggestive of stored value, cARCKHÉtic lighting
+A single ornate wooden chest, slightly ajar, warm light glowing from inside illuminating dust particles in the air, no visible contents, suggestive of stored value, cinematic lighting
 
 IMAGEM 3 — "hoje ele está guardado do jeito" [problema/fragilidade]
 headline: GUARDADO | DO JEITO MAIS FRÁGIL
@@ -55,7 +55,7 @@ A single polished gemstone displayed on a velvet stand under a focused spotlight
 IMAGEM 9 — "Comece pela trilha de IA do seu perfil" [CTA]
 headline: COMECE PELA | TRILHA DO SEU PERFIL
 hook: o próximo passo está no {ARCKHÉ AI}
-A single lit path of stepping stones leading toward a warm light in the distance, the first stone closest to camera in sharp focus, inviting and clear direction, cARCKHÉtic lighting
+A single lit path of stepping stones leading toward a warm light in the distance, the first stone closest to camera in sharp focus, inviting and clear direction, cinematic lighting
 
 ## ESTRUTURA
 Fórmula: situaçêo e transformaçêo — nomeia o patrimônio intelectual já construído, mostra a fragilidade de mantê-lo só na memória, contrasta com quem já organiza esse saber com IA, e fecha com o caminho nomeado (trilha de IA do perfil) e CTA único.

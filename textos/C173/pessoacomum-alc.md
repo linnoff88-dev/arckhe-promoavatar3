@@ -32,42 +32,42 @@ CTA (fecho): comenta funcionário ou brinquedo
 IMAGEM 1 — "a IA que você usa nêo é a mesma" [medo de ficar para trás]
 headline: MESMA IA | RESULTADOS DIFERENTES
 hook: a diferença nêo é a {ferramenta}
-Two identical smartphones side by side on a wooden table, one screen glowing brightly and one dim, cARCKHÉtic photo, no embedded text
+Two identical smartphones side by side on a wooden table, one screen glowing brightly and one dim, cinematic photo, no embedded text
 
 IMAGEM 2 — "ele trata como funcionário" [inveja/pertencimento]
 headline: FUNCIONÁRIO | NêO BRINQUEDO
 hook: a {ferramenta} muda quando o tratamento muda
-A person handing a clipboard with instructions to a new employee at a office desk, warm light, cARCKHÉtic medium shot
+A person handing a clipboard with instructions to a new employee at a office desk, warm light, cinematic medium shot
 
 IMAGEM 3 — "você joga a pergunta solta" [vergonha]
 headline: PERGUNTA SOLTA | RESULTADO SOLTO
 hook: sem {instruçêo}, tudo vira sorte
-A hand tossing crumpled paper notes randomly into the air above a desk, soft daylight, cARCKHÉtic close-up
+A hand tossing crumpled paper notes randomly into the air above a desk, soft daylight, cinematic close-up
 
 IMAGEM 4 — "funçêo, entrada, o que pode fazer" [alívio negado]
 headline: CARGO | ENTRADA | LIMITE
 hook: a {instruçêo} vem antes da pergunta
-A neatly labeled job folder open on a desk with three tabs visible, soft studio light, cARCKHÉtic overhead shot, no embedded text
+A neatly labeled job folder open on a desk with three tabs visible, soft studio light, cinematic overhead shot, no embedded text
 
 IMAGEM 5 — "estagiário largado sem crachá" [medo de ficar para trás]
 headline: SEM CRACHÁ | SEM DIREÇêO
 hook: {instruçêo} é o crachá que falta
-A young intern standing alone in an empty office hallway looking lost, dim ambient light, cARCKHÉtic wide shot
+A young intern standing alone in an empty office hallway looking lost, dim ambient light, cinematic wide shot
 
 IMAGEM 6 — "você já disse o cargo dela?" [orgulho ferido]
 headline: JÁ DISSE O CARGO?
 hook: descubra se sua {instruçêo} existe
-A hand pausing over a keyboard mid-sentence, thoughtful posture implied, warm light, cARCKHÉtic close-up
+A hand pausing over a keyboard mid-sentence, thoughtful posture implied, warm light, cinematic close-up
 
 IMAGEM 7 — "funcionário ou brinquedo" [pertencimento]
 headline: FUNCIONÁRIO OU BRINQUEDO?
 hook: sua {instruçêo} decide o lado
-Two paths on a wooden floor, one leading to a tidy desk and one leading to a pile of toys, cARCKHÉtic split composition, no embedded text
+Two paths on a wooden floor, one leading to a tidy desk and one leading to a pile of toys, cinematic split composition, no embedded text
 
 IMAGEM 8 — "quem trata como funcionário sai na frente" [fecho repetível]
 headline: TRATAMENTO CERTO | SAI NA FRENTE
 hook: a {instruçêo} separa quem usa de quem domina
-A single runner crossing a finish line ahead of a blurred crowd, warm dramatic light, cARCKHÉtic wide shot
+A single runner crossing a finish line ahead of a blurred crowd, warm dramatic light, cinematic wide shot
 
 ## ESTRUTURA
 Gancho de comparaçêo (você x vizinho) revela que a diferença é tratar a IA como funcionário, vira pergunta binária funcionário/brinquedo, fecha repetindo que o tratamento certo separa quem sai na frente.

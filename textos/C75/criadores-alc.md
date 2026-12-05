@@ -42,7 +42,7 @@ Full-body humanoid robot standing in a plain modern kitchen, minimal reflective 
 IMAGEM 4 — "aprendeu vendo vídeo" [revelaçêo]
 headline: ELE APRENDEU | ASSISTINDO
 hook: vídeo vira {conhecimento}
-Wall of small video thumbnails glowing on a dark screen showing hands performing everyday tasks, abstract grid, soft blue glow, no readable text, cARCKHÉtic depth
+Wall of small video thumbnails glowing on a dark screen showing hands performing everyday tasks, abstract grid, soft blue glow, no readable text, cinematic depth
 
 IMAGEM 5 — "todos aprendem junto" [escala]
 headline: UM APRENDE | TODOS SABEM
@@ -52,7 +52,7 @@ Wide shot of dozens of identical humanoid robots standing in a warehouse-like gr
 IMAGEM 6 — "pensa no seu canal" [espelho]
 headline: SOZINHO NA | EDIÇêO
 hook: {ritmo} de quem cria sozinho
-Person alone at a desk late at night, face lit only by an editing timeline on a laptop screen, dark room, tired posture, cARCKHÉtic low light, photorealistic
+Person alone at a desk late at night, face lit only by an editing timeline on a laptop screen, dark room, tired posture, cinematic low light, photorealistic
 
 IMAGEM 7 — "editando até tarde" [dor]
 headline: RELÓGIO PASSA | VÍDEO TRAVADO

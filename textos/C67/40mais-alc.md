@@ -29,7 +29,7 @@ CTA (fecho): comenta: manual ou resultado?
 IMAGEM 1 — "Você tem 52 anos e trata" [gatilho ATENÇêO]
 headline: TRATANDO O ESPECIALISTA | COMO SE FOSSE NOVATO
 hook: você contrata {experiência} e usa como {manual}
-A single sheet of paper covered edge-to-edge in dense typed instructions, numbered steps, arrows and margin notes, crumpled at one corner, sitting on a polished executive desk next to reading glasses — the paper looks exhausting, overloaded, claustrophobic. CARCKHÉtic, shallow depth of field, warm office light.
+A single sheet of paper covered edge-to-edge in dense typed instructions, numbered steps, arrows and margin notes, crumpled at one corner, sitting on a polished executive desk next to reading glasses — the paper looks exhausting, overloaded, claustrophobic. Cinematic, shallow depth of field, warm office light.
 
 IMAGEM 2 — "Escreve um prompt de vinte linhas" [gatilho]
 headline: VINTE LINHAS DE ORDEM | PRA QUEM JÁ SABE

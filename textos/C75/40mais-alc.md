@@ -35,7 +35,7 @@ A robotic hand mid-motion holding a wet ceramic plate under running water in a h
 IMAGEM 4 — "aprende vendo vídeo de gente trabalhando" [aprendizado]
 headline: APRENDE OBSERVANDO | GENTE TRABALHAR
 hook: ele aprende vendo você fazer o que já sabe {fazer}
-A wall-mounted screen playing a paused video of a person's hands chopping vegetables, a humanoid robot standing still in front of it in a dim room, screen glow illuminating the robot's face, photorealistic, no readable text on screen, cARCKHÉtic contrast
+A wall-mounted screen playing a paused video of a person's hands chopping vegetables, a humanoid robot standing still in front of it in a dim room, screen glow illuminating the robot's face, photorealistic, no readable text on screen, cinematic contrast
 
 IMAGEM 5 — "o que um aprende, todos aprendem junto" [escala]
 headline: UM APRENDE | TODOS HERDAM

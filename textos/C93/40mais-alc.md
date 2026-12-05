@@ -42,7 +42,7 @@ A single sheet of paper on a table with two columns of numbers, one column cross
 IMAGEM 3 — "Antes, quem tinha mais tempo"
 headline: TEMPO DE CASA | ERA A MOEDA
 hook: quando {anos trabalhados} pesavam mais que qualquer outra coisa no currículo
-A vintage bronze trophy engraved with tally marks representing years, sitting proudly on a pedestal in warm spotlight, slightly out of focus background of an empty office, cARCKHÉtic realism.
+A vintage bronze trophy engraved with tally marks representing years, sitting proudly on a pedestal in warm spotlight, slightly out of focus background of an empty office, cinematic realism.
 
 IMAGEM 4 — "Hoje, quem sabe usar IA"
 headline: VELOCIDADE | É A MOEDA NOVA
@@ -57,7 +57,7 @@ Weathered leather work gloves resting on top of a laptop keyboard, both objects 
 IMAGEM 6 — "E tem um detalhe que"
 headline: TEM UM DETALHE | QUE NINGUÉM CONTOU
 hook: a ferramenta que parecia {ameaça} pode virar a maior aliada
-A door slightly ajar revealing warm light coming through the gap, in an otherwise dark hallway, symbolic of an unexpected opening, realistic cARCKHÉtic photography, no text overlay.
+A door slightly ajar revealing warm light coming through the gap, in an otherwise dark hallway, symbolic of an unexpected opening, realistic cinematic photography, no text overlay.
 
 IMAGEM 7 — "A mesma IA que ameaça"
 headline: A MESMA IA | DEVOLVE O LUGAR

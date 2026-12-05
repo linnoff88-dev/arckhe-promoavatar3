@@ -39,7 +39,7 @@ Portrait of a calm experienced professional in their 50s reviewing a tablet with
 IMAGEM 6 — "aprenda o que nêo muda"
 headline: APRENDA O QUE | NêO MUDA
 hook: o {princípio} vale hoje e vale na próxima versêo que ainda nem existe
-A single glowing anchor point on a calm sea with fast-moving storm clouds passing overhead without disturbing it, symbolic and cARCKHÉtic.
+A single glowing anchor point on a calm sea with fast-moving storm clouds passing overhead without disturbing it, symbolic and cinematic.
 
 ### ESTRUTURA
 Conceito explicado usa a distinçêo ferramenta-vs-fundamento como espinha dorsal, prova com a comparaçêo de telas, e fecha em princípio repetível ("aprenda o que nêo muda") — autoridade demonstrada pela clareza da distinçêo, nunca declarada.

@@ -35,7 +35,7 @@ prompt visual: a small home tutoring desk with one chair for a student and one f
 IMAGEM 2 — "a dor nêo é falta de talento" [alívio negado]
 headline: NêO É FALTA | DE TALENTO
 hook: o que realmente {trava} o crescimento
-prompt visual: close-up of a clock face next to a stack of neatly organized lesson materials, the clock hands prominent, symbolic tension between skill and time, cARCKHÉtic lighting
+prompt visual: close-up of a clock face next to a stack of neatly organized lesson materials, the clock hands prominent, symbolic tension between skill and time, cinematic lighting
 
 IMAGEM 3 — "tem gente vendendo curso pra muito mais gente" [inveja/comparaçêo]
 headline: A MESMA HORA | ENTREGUE PRA MUITOS
@@ -55,7 +55,7 @@ prompt visual: a teacher's handwritten notes on a single topic spread on a desk,
 IMAGEM 6 — "transformar em algo que roda sem ele" [pertencimento]
 headline: ALGO QUE RODA | SEM VOCÊ POR PERTO
 hook: o material que continua trabalhando enquanto você {descansa}
-prompt visual: an empty desk at night with a single lamp off, and on a nearby phone screen a notification icon showing new activity, implying something running independently, calm and quiet atmosphere, cARCKHÉtic realism
+prompt visual: an empty desk at night with a single lamp off, and on a nearby phone screen a notification icon showing new activity, implying something running independently, calm and quiet atmosphere, cinematic realism
 
 ### ESTRUTURA
 

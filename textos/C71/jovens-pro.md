@@ -22,7 +22,7 @@ CTA (fecho): comenta agora
 IMAGEM 1 — "Se você nêo começar a" [ATENÇêO]
 headline: QUEM COMEÇA | FICA NA FRENTE
 hook: antes que a área {cresça}
-A young person standing at the edge of an unfinished path that continues into fog, one foot forward, cARCKHÉtic wide shot, no readable text.
+A young person standing at the edge of an unfinished path that continues into fog, one foot forward, cinematic wide shot, no readable text.
 
 IMAGEM 2 — "Nêo é sobre abandonar o que" [RETENÇêO]
 headline: NêO É ABANDONAR | É SOMAR
@@ -32,7 +32,7 @@ A backpack with books and a laptop both visible, symbolic of carrying the old an
 IMAGEM 3 — "esperar o momento certo pra" [RETENÇêO]
 headline: O MOMENTO CERTO | PARECE ARRISCADO
 hook: é assim que {sempre foi}
-A young person hesitating at a doorway with light spilling through, one hand on the frame, cARCKHÉtic tension, no readable text.
+A young person hesitating at a doorway with light spilling through, one hand on the frame, cinematic tension, no readable text.
 
 IMAGEM 4 — "O primeiro passo nêo é trocar" [PROVA]
 headline: NêO É TROCAR | É EXPLORAR

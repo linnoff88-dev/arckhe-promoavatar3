@@ -40,7 +40,7 @@ A cluttered agency meeting table with printouts and empty chairs, documentary st
 IMAGEM 3 — "uma pessoa, minutos" [PROVA]
 headline: AGORA É | UMA TELA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de uma pessoa só.
-A single entrepreneur at a minimalist desk with one glowing screen, cARCKHÉtic contrast, no text.
+A single entrepreneur at a minimalist desk with one glowing screen, cinematic contrast, no text.
 
 IMAGEM 4 — "robôs de armazém e linha" [RETENÇêO]
 headline: A PRÓXIMA | ETAPA JÁ COMEÇOU

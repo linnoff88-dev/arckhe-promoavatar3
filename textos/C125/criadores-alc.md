@@ -15,7 +15,7 @@ CTA (fecho): comenta aqui embaixo
 IMAGEM 1 — "Um gasta 300 por mês" [injustiça]
 headline: 300/MÊS EM APP | E PERDENDO DE QUEM NêO GASTA NADA
 hook: dois criadores, um pagando fortuna, outro crescendo de graça — quem tem a {vantagem}?
-Split screen concept, left side a stressed creator surrounded by floating subscription price tags and app icons, right side a calm creator with empty desk, both filming with phones, cARCKHÉtic contrast lighting, no embedded text
+Split screen concept, left side a stressed creator surrounded by floating subscription price tags and app icons, right side a calm creator with empty desk, both filming with phones, cinematic contrast lighting, no embedded text
 
 IMAGEM 2 — "A diferença nêo é a ferramenta" [alívio negado]
 headline: NêO É A FERRAMENTA | É QUEM PENSA O CONTEÚDO
@@ -30,7 +30,7 @@ Close up of a hand swiping a credit card toward a floating holographic AI interf
 IMAGEM 4 — "Quem cresce de verdade tem" [pertencimento]
 headline: A VOZ CONTINUA | MESMO SE O APP SUMIR AMANHê
 hook: tire o app da equaçêo — o que {sobra} de você?
-A single creator standing confidently in an empty room, all screens and devices around them powered off and unplugged, warm single spotlight on the person, cARCKHÉtic, no text
+A single creator standing confidently in an empty room, all screens and devices around them powered off and unplugged, warm single spotlight on the person, cinematic, no text
 
 IMAGEM 5 — "A pergunta nêo é qual" [medo de ficar pra trás]
 headline: SE A FERRAMENTA SUMIR HOJE | SOBRA ALGUMA COISA SUA?

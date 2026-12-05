@@ -20,7 +20,7 @@ CTA (fecho): Comenta o número: 1, 2 ou 3.
 IMAGEM 1 — "Isso nêo vai bater" [gatilho de atençêo]
 headline: NêO VAI BATER | NA SUA PORTA
 hook: vai chegar pelo {trabalho} que você já faz
-Close-up of a woman's hands mid-task at a home desk, suddenly frozen, papers scattered slightly, soft window light, tension in the stillness, cARCKHÉtic realism.
+Close-up of a woman's hands mid-task at a home desk, suddenly frozen, papers scattered slightly, soft window light, tension in the stillness, cinematic realism.
 
 IMAGEM 2 — "Primeiro a inteligência artificial"
 headline: DEGRAU 1 | ESCREVE

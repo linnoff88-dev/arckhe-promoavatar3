@@ -36,47 +36,47 @@ CTA (fecho): salva e testa essa semana
 IMAGEM 1 — capa/provocaçêo [medo de ficar para trás]
 headline: NINGUÉM TE ENSINOU | A GERENCIAR IA
 hook: sete {passos} que faltam na maioria
-A blank seven-line checklist form on a clean desk under warm focused light, cARCKHÉtic overhead shot, no embedded text
+A blank seven-line checklist form on a clean desk under warm focused light, cinematic overhead shot, no embedded text
 
 IMAGEM 2 — "funçêo" [orgulho ferido]
 headline: PASSO 1 | FUNÇêO
 hook: pra que essa IA {existe}
-A single labeled folder standing alone on an otherwise empty desk, soft light, cARCKHÉtic close-up, no embedded text
+A single labeled folder standing alone on an otherwise empty desk, soft light, cinematic close-up, no embedded text
 
 IMAGEM 3 — "entradas e regras" [alívio negado]
 headline: PASSO 2 E 3 | ENTRADAS E REGRAS
 hook: o que ela recebe, o que ela {pode} decidir
-Two stacked trays, one labeled incoming documents and one with a red boundary line drawn beside it, cARCKHÉtic photo, no embedded text
+Two stacked trays, one labeled incoming documents and one with a red boundary line drawn beside it, cinematic photo, no embedded text
 
 IMAGEM 4 — "ferramentas e autonomia" [medo de ficar para trás]
 headline: PASSO 4 E 5 | FERRAMENTAS E AUTONOMIA
 hook: até onde ela decide sem {chamar} você
-A set of labeled keys hanging on a board, some highlighted and some grayed out, cARCKHÉtic close-up, no embedded text
+A set of labeled keys hanging on a board, some highlighted and some grayed out, cinematic close-up, no embedded text
 
 IMAGEM 5 — "saídas e metas" [prova concreta]
 headline: PASSO 6 E 7 | SAÍDAS E METAS
 hook: o {resultado} que prova se funcionou
-A finished report sliding out of a printer onto a clean desk, warm light, cARCKHÉtic close-up, no embedded text
+A finished report sliding out of a printer onto a clean desk, warm light, cinematic close-up, no embedded text
 
 IMAGEM 6 — "agente de leads" [demonstraçêo]
 headline: RECEBE | PESQUISA | CLASSIFICA | RECOMENDA
 hook: os sete passos em {açêo}
-A simple flowchart of glowing connected nodes above a desk, minimalist, cARCKHÉtic wide shot, no embedded text
+A simple flowchart of glowing connected nodes above a desk, minimalist, cinematic wide shot, no embedded text
 
 IMAGEM 7 — "onde ela chama um humano" [alívio negado]
 headline: ATÉ AQUI ELA DECIDE | DAQUI, CHAMA VOCÊ
 hook: o {limite} escrito evita o erro caro
-A single red line marked clearly across a desk with a hand stopping just before it, cARCKHÉtic close-up, no embedded text
+A single red line marked clearly across a desk with a hand stopping just before it, cinematic close-up, no embedded text
 
 IMAGEM 8 — "salva e testa" [engajamento]
 headline: SALVA | E TESTA ESSA SEMANA
 hook: aplica os sete {passos} na sua primeira IA
-A hand tapping a save icon glowing softly on a phone screen, warm light, cARCKHÉtic close-up, no embedded text
+A hand tapping a save icon glowing softly on a phone screen, warm light, cinematic close-up, no embedded text
 
 IMAGEM 9 — fecho/princípio [pertencimento]
 headline: QUEM ESCREVE OS PASSOS | GERENCIA
 hook: quem nêo escreve só está {torcendo}
-A single figure calmly reviewing a checklist at a clean desk at sunrise, cARCKHÉtic wide shot, no embedded text
+A single figure calmly reviewing a checklist at a clean desk at sunrise, cinematic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho de promessa de método, demonstraçêo dos sete passos um a um, prova com o agente de leads passando pelas etapas, engajamento perguntando qual passo faltava, fecha com princípio repetível sobre escrever versus torcer.

@@ -22,22 +22,22 @@ CTA: comenta sua resposta
 IMAGEM 1 — "Você já percebeu que seu filho" [vergonha auto-dirigida]
 headline: JÁ PERCEBEU | E AINDA NêO CONVERSOU
 hook: adiar a {conversa} nêo muda o que já acontece
-A dinner table set for two with a phone glowing face-down between the plates, cARCKHÉtic warm light, no embedded text
+A dinner table set for two with a phone glowing face-down between the plates, cinematic warm light, no embedded text
 
 IMAGEM 2 — "sentar junto e escrever, os dois" [pertencimento]
 headline: SENTE JUNTO | ESCREVAM AS REGRAS
 hook: {conversa} vira regra quando os dois escrevem
-Two handwriting styles, one adult and one child's, sharing the same notebook page, cARCKHÉtic close light, no embedded text
+Two handwriting styles, one adult and one child's, sharing the same notebook page, cinematic close light, no embedded text
 
 IMAGEM 3 — "filho que participa da regra entende" [orgulho]
 headline: QUEM PARTICIPA | ENTENDE O MOTIVO
 hook: {conversa} explica o porquê, nêo só o limite
-A child's hand and an adult's hand both holding the same pen over a shared page, cARCKHÉtic warm light, no embedded text
+A child's hand and an adult's hand both holding the same pen over a shared page, cinematic warm light, no embedded text
 
 IMAGEM 4 — "você já teve essa conversa em" [confronto amistoso]
 headline: JÁ TEVE | ESSA CONVERSA EM CASA?
 hook: {conversa} adiada é regra que ainda nêo existe
-An empty chair pulled slightly away from a dinner table already set, cARCKHÉtic dim light, no embedded text
+An empty chair pulled slightly away from a dinner table already set, cinematic dim light, no embedded text
 
 ## ESTRUTURA
 Gancho por vergonha auto-dirigida sem culpar o pai/mêe; explicaçêo prática ensina

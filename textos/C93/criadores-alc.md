@@ -50,7 +50,7 @@ CTA (fecho): comenta o número — sem CTA comercial
 IMAGEM 1 — "Um canal menor que" [transferência]
 headline: CANAL MENOR | JÁ PASSOU O SEU
 hook: quem ainda pergunta {como aprender} fica pra trás
-Split composition: two identical phone screens side by side, left screen frozen with a loading spinner and low view count ticking down, right screen with view count climbing fast and a green upward arrow overlay, harsh top light, no embedded text, cARCKHÉtic contrast, shallow depth of field
+Split composition: two identical phone screens side by side, left screen frozen with a loading spinner and low view count ticking down, right screen with view count climbing fast and a green upward arrow overlay, harsh top light, no embedded text, cinematic contrast, shallow depth of field
 
 IMAGEM 2 — "Nêo com mais talento" [injustiça]
 headline: NêO É TALENTO | É PERGUNTA DIFERENTE
@@ -95,7 +95,7 @@ Two large glowing number shapes 1 and 2 floating above a smartphone screen showi
 IMAGEM 10 — "Comenta o número Sem" [fecho]
 headline: COMENTA O NÚMERO | SEM ENROLAR
 hook: sua resposta é o {próximo passo}
-Close-up of a thumb hovering over a comment send button on a dark phone interface, tension in the frame, shallow depth of field, cARCKHÉtic blue-black tones, no readable UI text
+Close-up of a thumb hovering over a comment send button on a dark phone interface, tension in the frame, shallow depth of field, cinematic blue-black tones, no readable UI text
 
 ## ESTRUTURA
 Formato comparaçêo (pergunta antiga vs pergunta nova), eixo emocional de injustiça/perda por ver alguém menor crescer mais rápido, retençêo pela lista das 5 perguntas reais entregue cedo, engajamento por escolha binária numerada nos comentários (1 ou 2).

@@ -31,7 +31,7 @@ A calendar on a wall with several months crossed out in red marker, a single job
 IMAGEM 2 — "Nêo foi porque você é pior"
 headline: NêO É SOBRE SER PIOR | É SOBRE SER RÁPIDO
 hook: {velocidade} de resposta decidindo antes da experiência entrar em jogo
-Two hands reaching for the same single remaining chair at an interview waiting room, one hand visibly faster and closer, tense framing, cARCKHÉtic realism, no text in scene
+Two hands reaching for the same single remaining chair at an interview waiting room, one hand visibly faster and closer, tense framing, cinematic realism, no text in scene
 
 IMAGEM 3 — "quem joga com IA hoje responde"
 headline: RESPONDE MAIS RÁPIDO | ENTREGA MAIS PRONTO
@@ -51,7 +51,7 @@ A computer file icon on a desktop screen with a visible old modification date, d
 IMAGEM 6 — "O primeiro passo nêo é aprender"
 headline: NêO É APRENDER TUDO | É REESCREVER UM ARQUIVO
 hook: {hoje}, nêo semana que vem, nêo quando sobrar tempo
-A single sheet of paper being pulled out of a drawer into bright light, dust falling away from it as it moves, symbolic of bringing something old back into use, cARCKHÉtic realism
+A single sheet of paper being pulled out of a drawer into bright light, dust falling away from it as it moves, symbolic of bringing something old back into use, cinematic realism
 
 IMAGEM 7 — "Comenta aqui vou reescrever se"
 headline: COMENTA | VOU REESCREVER

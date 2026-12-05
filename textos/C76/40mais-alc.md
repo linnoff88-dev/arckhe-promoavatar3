@@ -15,7 +15,7 @@ CTA (fecho): comenta: aguenta ou muda?
 IMAGEM 1 — "Sua vaga vai custar" [injustiça]
 headline: 1 DÓLAR | POR HORA
 hook: o preço do seu {trabalho} despencou
-A single empty factory workstation with a name tag and a coffee mug still on the counter, harsh overhead light, the chair pushed in as if someone just left, wide shot, cARCKHÉtic realism, muted industrial colors.
+A single empty factory workstation with a name tag and a coffee mug still on the counter, harsh overhead light, the chair pushed in as if someone just left, wide shot, cinematic realism, muted industrial colors.
 
 IMAGEM 2 — "robôs como o Tesla Optimus"
 headline: TRABALHA | O TURNO INTEIRO

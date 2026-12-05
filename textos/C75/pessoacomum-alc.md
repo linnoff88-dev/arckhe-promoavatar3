@@ -15,7 +15,7 @@ CTA (fecho): "Comenta SIM ou NêO aqui embaixo"
 IMAGEM 1 — "Enquanto você ainda acha" [dúvida/tensêo]
 headline: Isso já está | acontecendo
 hook: a rotina de casa muda antes do {robô} chegar na loja
-Photorealistic cARCKHÉtic close-up of a robotic humanoid hand reaching toward a kitchen sink filled with dirty dishes in a modest home, warm afternoon light through window, shallow depth of field, tension between mundane domestic scene and advanced metallic hand, vertical 9:16 composition
+Photorealistic cinematic close-up of a robotic humanoid hand reaching toward a kitchen sink filled with dirty dishes in a modest home, warm afternoon light through window, shallow depth of field, tension between mundane domestic scene and advanced metallic hand, vertical 9:16 composition
 
 IMAGEM 2 — "um robô está aprendendo" [curiosidade]
 headline: A mêo que | aprende sozinha

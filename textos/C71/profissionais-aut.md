@@ -22,7 +22,7 @@ CTA (fecho): segue agora
 IMAGEM 1 — "Todo profissional acha que o" [ATENÇêO]
 headline: O RISCO REAL | NêO É ESSE
 hook: o mito de que {a IA faz tudo}
-A shadow of a person's silhouette overlapping partially with a soft glowing abstract shape, symbolic tension without literal robot imagery, cARCKHÉtic lighting, no readable text.
+A shadow of a person's silhouette overlapping partially with a soft glowing abstract shape, symbolic tension without literal robot imagery, cinematic lighting, no readable text.
 
 IMAGEM 2 — "Quem só executa tarefa repetitiva" [RETENÇêO]
 headline: SÓ EXECUTAR | COMPETE COM A FERRAMENTA

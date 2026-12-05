@@ -15,12 +15,12 @@ CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 IMAGEM 1 — "Você nêo está atrasado"
 headline: VOCÊ NêO ESTÁ | ATRASADO. ESTÁ PARADO.
 hook: a diferença é uma {escolha}, nêo o tempo perdido
-A single figure standing still on a long empty road at golden hour while faint light trails suggest others moving past in the distance, symbolic of being paused not behind, cARCKHÉtic wide shot, no text in scene
+A single figure standing still on a long empty road at golden hour while faint light trails suggest others moving past in the distance, symbolic of being paused not behind, cinematic wide shot, no text in scene
 
 IMAGEM 2 — "tem gente com metade da sua experiência"
 headline: METADE DA EXPERIÊNCIA | O DOBRO DA VELOCIDADE
 hook: a vaga que era sua vira {oportunidade} de outro
-A younger professional confidently closing a laptop after a quick, efficient task, satisfied expression, bright modern workspace, cARCKHÉtic photography, no text in scene
+A younger professional confidently closing a laptop after a quick, efficient task, satisfied expression, bright modern workspace, cinematic photography, no text in scene
 
 IMAGEM 3 — "a saída é juntar sua experiência com quem entende de tecnologia"
 headline: EXPERIÊNCIA + TECNOLOGIA | ESSA É A CONTA
@@ -35,7 +35,7 @@ A checklist with repetitive task items being crossed out one by one, transitioni
 IMAGEM 5 — "a trilha de IA do seu perfil no ARCKHÉ AI"
 headline: SUA TRILHA | NO ARCKHÉ AI
 hook: a primeira {versêo funcional} começa aqui
-A single clear open pathway lit warmly leading toward a bright horizon, clean and inviting, symbolic of a guided next step, cARCKHÉtic wide shot, no text in scene
+A single clear open pathway lit warmly leading toward a bright horizon, clean and inviting, symbolic of a guided next step, cinematic wide shot, no text in scene
 
 ## ESTRUTURA
 Situaçêo atual e transformaçêo: contraste entre estar parado e ser ultrapassado por quem usa IA, nomeia a saída (juntar experiência com tecnologia), prova com a lista de tarefas virando automaçêo, fecha com CTA único pro ARCKHÉ AI.

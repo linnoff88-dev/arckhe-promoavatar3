@@ -49,7 +49,7 @@ A crowded grid of identical small video thumbnails filling the entire frame, uni
 IMAGEM 5 — "Quem vai formar a cabeça do seu filho é o feed" [RETENÇêO]
 headline: Se nêo for você | quem forma a cabeça dele é o feed
 hook: e o feed nêo tem compromisso nenhum com o futuro dele
-A smartphone lying face-up on a child's bed, screen glow illuminating the ceiling, empty room otherwise dark, wide shot, cARCKHÉtic low light
+A smartphone lying face-up on a child's bed, screen glow illuminating the ceiling, empty room otherwise dark, wide shot, cinematic low light
 
 IMAGEM 6 — "O primeiro passo, concreto, pra hoje" [ENGAJAMENTO]
 headline: O primeiro passo | é uma pergunta, hoje

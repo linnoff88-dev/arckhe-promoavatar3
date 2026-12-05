@@ -22,12 +22,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Testar ferramenta nova toda semana" [ATENÇêO]
 headline: TESTAR NêO É | CONSTRUIR
 hook: um hábito raso nêo vira {vantagem}
-Close-up of a hand rapidly clicking through generic chat interface windows on a monitor, blue screen glow in a dark room, cARCKHÉtic shallow focus, no legible text on screen
+Close-up of a hand rapidly clicking through generic chat interface windows on a monitor, blue screen glow in a dark room, cinematic shallow focus, no legible text on screen
 
 IMAGEM 2 — "Primeira camada: o modelo" [RETENÇêO]
 headline: MODELO, FLUXO | AGENTE
 hook: cada {camada} exige menos de você e mais do sistema
-Three translucent glowing layers stacked vertically in a dark technical space, bottom layer simple and flat, top layer intricate and branching, cool cyan lighting, cARCKHÉtic abstract render, no readable labels
+Three translucent glowing layers stacked vertically in a dark technical space, bottom layer simple and flat, top layer intricate and branching, cool cyan lighting, cinematic abstract render, no readable labels
 
 IMAGEM 3 — "Quem fica na primeira camada" [PROVA]
 headline: SUBSTITUÍVEL | OU INSUBSTITUÍVEL
@@ -37,4 +37,4 @@ Two engineers silhouetted at desks, one surrounded by scattered loose papers, th
 IMAGEM 4 — "O princípio é simples" [ENGAJAMENTO]
 headline: EM QUAL CAMADA | VOCÊ TRABALHA HOJE?
 hook: comenta: modelo, fluxo ou {agente}
-Technical desk workspace from above with three labeled zones drawn on paper, a hand pointing to the innermost zone, warm focused lighting, cARCKHÉtic overhead shot, no legible handwriting
+Technical desk workspace from above with three labeled zones drawn on paper, a hand pointing to the innermost zone, warm focused lighting, cinematic overhead shot, no legible handwriting

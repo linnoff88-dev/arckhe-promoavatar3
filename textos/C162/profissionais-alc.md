@@ -28,7 +28,7 @@ CTA (fecho): "delegar o que dá, sobra tempo pro que só humano faz"
 IMAGEM 1 — "sete da noite, exausto" [dor]
 headline: SETE DA NOITE | AINDA NO E-MAIL
 hook: a rotina que come o dia nêo avisa quando vai {parar}
-A tired professional silhouette closing a laptop in a dim office, city lights visible through window behind, cARCKHÉtic, no text
+A tired professional silhouette closing a laptop in a dim office, city lights visible through window behind, cinematic, no text
 
 IMAGEM 2 — "postando três vezes mais" [comparaçêo/injustiça]
 headline: TRÊS VEZES MAIS | MESMO HORÁRIO

@@ -22,19 +22,19 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Você já ouviu, direto ou indireto" [ATENÇêO]
 headline: CUSTA CARO | DEMAIS PRA IDADE?
 hook: a frase que ninguém {diz} na sua cara
-Close-up of a resume being flipped through quickly by unseen hands at a desk, cool detached lighting, cARCKHÉtic tension, no legible text on the page
+Close-up of a resume being flipped through quickly by unseen hands at a desk, cool detached lighting, cinematic tension, no legible text on the page
 
 IMAGEM 2 — "Ninguém vai te avisar" [RETENÇêO]
 headline: NINGUÉM AVISA | ANTES DE FECHAR A PORTA
 hook: primeiro param de {chamar}, depois você entende
-Close-up of an office door slowly closing with warm light narrowing to a sliver, dramatic shadow, cARCKHÉtic tension, no legible signage
+Close-up of an office door slowly closing with warm light narrowing to a sliver, dramatic shadow, cinematic tension, no legible signage
 
 IMAGEM 3 — "O primeiro passo nêo é aprender tudo" [PROVA]
 headline: 1 DECISêO | JULGAMENTO + IA
 hook: prove com uma decisêo, nêo com um {discurso}
-Experienced professional's hands presenting a single printed chart beside a glowing laptop screen showing a diagram, warm confident lighting, cARCKHÉtic medium shot, no legible chart text
+Experienced professional's hands presenting a single printed chart beside a glowing laptop screen showing a diagram, warm confident lighting, cinematic medium shot, no legible chart text
 
 IMAGEM 4 — "Isso muda a conversa" [ENGAJAMENTO]
 headline: QUAL DECISêO | VOCÊ MOSTRA ESTA SEMANA?
 hook: escreve nos comentários seu {compromisso}
-Close-up of a hand writing a commitment note on a notepad beside a warm desk lamp, determined posture, cARCKHÉtic still shot, no legible handwriting
+Close-up of a hand writing a commitment note on a notepad beside a warm desk lamp, determined posture, cinematic still shot, no legible handwriting

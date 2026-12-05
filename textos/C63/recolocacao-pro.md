@@ -15,7 +15,7 @@ CTA (fecho): acessa a trilha de IA do seu perfil no ARCKHÉ AI
 IMAGEM 1 — "Se você está sem emprego" [gatilho]
 headline: O MAIOR RISCO | NêO É O TEMPO PARADO
 hook: É voltar para {o mesmo lugar} de sempre
-A resume being placed back into the same stack of identical resumes on a recruiter's desk, muted tense lighting, cARCKHÉtic realism, no visible face
+A resume being placed back into the same stack of identical resumes on a recruiter's desk, muted tense lighting, cinematic realism, no visible face
 
 IMAGEM 2 — "mesma funçêo, mesma dependência"
 headline: MESMA FUNÇêO | MESMA DEPENDÊNCIA
@@ -30,7 +30,7 @@ A cracked ceramic cup being glued back together on a wooden table, close-up, war
 IMAGEM 4 — "A saída nêo é esperar"
 headline: A SAÍDA NêO É | ESPERAR A VAGA IDEAL
 hook: É usar o tempo parado para {se preparar}
-Hands opening a laptop at a home desk in early morning light, notebook and coffee beside it, calm determined mood, cARCKHÉtic
+Hands opening a laptop at a home desk in early morning light, notebook and coffee beside it, calm determined mood, cinematic
 
 IMAGEM 5 — "aprender a trabalhar com IA"
 headline: APRENDER A USAR IA | NA PRÁTICA
@@ -45,12 +45,12 @@ A tidy desk with a tablet showing a simple personalized course path, plant and n
 IMAGEM 7 — "você sai sabendo aplicar"
 headline: VOCÊ SAI | COM ALGO CONCRETO
 hook: Nêo mais um {currículo igual aos outros}
-A small finished project mockup displayed on a laptop screen, proud and calm home office setting, warm cARCKHÉtic light
+A small finished project mockup displayed on a laptop screen, proud and calm home office setting, warm cinematic light
 
 IMAGEM 8 — "Sem promessa de vaga garantida"
 headline: SEM PROMESSA | DE VAGA GARANTIDA
 hook: O que muda é {como você chega} na próxima
-Two identical doors, one worn and one freshly painted, symbolic of the same opportunity approached differently, cARCKHÉtic side light, no text embedded
+Two identical doors, one worn and one freshly painted, symbolic of the same opportunity approached differently, cinematic side light, no text embedded
 
 IMAGEM 9 — "Acessa agora a trilha"
 headline: ACESSA A TRILHA | DO SEU PERFIL

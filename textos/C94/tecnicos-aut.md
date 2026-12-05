@@ -38,7 +38,7 @@ A single glowing pathway splitting into three distinct branches on a dark surfac
 IMAGEM 2 — "Primeira: o que entra? Você" [explicaçêo]
 headline: O QUE | ENTRA
 hook: qual {gatilho} liga seu sistema?
-Close-up of a single beam of light entering a dark funnel-shaped mechanism, sharp focus on the entry point, cARCKHÉtic photo realism
+Close-up of a single beam of light entering a dark funnel-shaped mechanism, sharp focus on the entry point, cinematic photo realism
 
 IMAGEM 3 — "Sem isso, você tem um" [consequência]
 headline: BRINQUEDO | NêO AUTOMAÇêO

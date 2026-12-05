@@ -25,7 +25,7 @@ Close-up of a calendar page being torn off quickly, motion blur, warm domestic l
 IMAGEM 3 — "profissêo inteira mudando de funçêo"
 headline: A FUNÇêO MUDA | O CARGO SOME
 hook: o que você faz hoje pode virar {outra coisa}
-Split composition showing an empty office chair in shadow beside a home desk with plants and natural light, cARCKHÉtic tone
+Split composition showing an empty office chair in shadow beside a home desk with plants and natural light, cinematic tone
 
 IMAGEM 4 — "só depende de um salário"
 headline: SÓ UM SALÁRIO | SÓ UM RISCO

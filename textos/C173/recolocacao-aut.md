@@ -34,47 +34,47 @@ CTA (fecho): salva esse vídeo antes de testar a primeira IA
 IMAGEM 1 — "vaga pedindo o que seu currículo nunca teve" [injustiça]
 headline: VAGA PEDINDO | O QUE VOCÊ NUNCA TEVE?
 hook: a {vaga} virou outra coisa
-A job posting sheet with several lines left blank pinned to a corkboard, warm dim light, cARCKHÉtic photo, no embedded text
+A job posting sheet with several lines left blank pinned to a corkboard, warm dim light, cinematic photo, no embedded text
 
 IMAGEM 2 — "gerenciar IA como funcionário novo" [orgulho ferido]
 headline: GERENCIAR IA | COMO GERENCIA GENTE
 hook: o {cargo} muda o resultado
-A blank employee contract resting on a wooden desk next to a pen, soft natural light, cARCKHÉtic close-up
+A blank employee contract resting on a wooden desk next to a pen, soft natural light, cinematic close-up
 
 IMAGEM 3 — "sete perguntas" [prova]
 headline: SETE PERGUNTAS | UM CARGO ESCRITO
 hook: cada {resposta} é um limite
-Seven index cards arranged in a row on a table, each partially visible, warm light, cARCKHÉtic overhead shot, no embedded text
+Seven index cards arranged in a row on a table, each partially visible, warm light, cinematic overhead shot, no embedded text
 
 IMAGEM 4 — "recebe, pesquisa, consulta, classifica" [prova demonstrada]
 headline: RECEBE | PESQUISA | CONSULTA | CLASSIFICA
 hook: o {agente} segue uma ordem
-A sequence of arrows drawn in chalk connecting four stations on a table, soft light, cARCKHÉtic top-down shot, no embedded text
+A sequence of arrows drawn in chalk connecting four stations on a table, soft light, cinematic top-down shot, no embedded text
 
 IMAGEM 5 — "sabe quando chamar um humano" [medo de ficar pra trás]
 headline: SABE QUANDO | CHAMAR UM HUMANO
 hook: o {limite} está escrito antes
-A single red line painted on the floor in front of a closed door, dramatic soft light, cARCKHÉtic photo, no embedded text
+A single red line painted on the floor in front of a closed door, dramatic soft light, cinematic photo, no embedded text
 
 IMAGEM 6 — "funçêo nova dentro das empresas" [pertencimento]
 headline: FUNÇêO NOVA | DENTRO DAS EMPRESAS
 hook: monta o {time}, nêo só usa a ferramenta
-A round table with mixed empty chairs and open laptops, warm light, cARCKHÉtic wide shot, no embedded text
+A round table with mixed empty chairs and open laptops, warm light, cinematic wide shot, no embedded text
 
 IMAGEM 7 — "já escreveu as sete respostas?" [vergonha]
 headline: JÁ ESCREVEU AS | SETE RESPOSTAS?
 hook: ou nunca {testou} nenhuma
-A notebook open to a blank page beside a closed laptop, soft desk lamp light, cARCKHÉtic close-up
+A notebook open to a blank page beside a closed laptop, soft desk lamp light, cinematic close-up
 
 IMAGEM 8 — "salva e testa depois" [alívio negado]
 headline: SALVA | E TESTA DEPOIS
 hook: escolhe uma IA e escreve o {cargo}
-A hand bookmarking a page in a notebook with a pencil, warm light, cARCKHÉtic close-up, no embedded text
+A hand bookmarking a page in a notebook with a pencil, warm light, cinematic close-up, no embedded text
 
 IMAGEM 9 — "quem escreve isso nêo espera vaga" [fecho repetível]
 headline: QUEM ESCREVE ISSO | NêO ESPERA VAGA
 hook: cria a {próxima}
-A single open door with light flooding into a quiet room, cARCKHÉtic wide shot, no embedded text
+A single open door with light flooding into a quiet room, cinematic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho de injustiça sobre vaga com requisito novo, ensina as sete perguntas (funçêo, entradas, regras, ferramentas, autonomia, saídas, metas) com exemplo demonstrado do agente de leads, pergunta binária sobre já ter escrito essas respostas, fecha com princípio repetível e CTA de salvar pra testar.

@@ -15,7 +15,7 @@ CTA: comenta seu número agora
 IMAGEM 1 — "Currículo bom fechou vaga" [orgulho ferido]
 headline: EXPERIÊNCIA NêO | É O PROBLEMA
 hook: o currículo trava, a {experiência} nêo
-A worn leather portfolio folder torn in half on a dark wood desk, one half still crisp, warm side lighting, shallow depth of field, moody amber tones, cARCKHÉtic realism, no text overlay
+A worn leather portfolio folder torn in half on a dark wood desk, one half still crisp, warm side lighting, shallow depth of field, moody amber tones, cinematic realism, no text overlay
 
 IMAGEM 2 — "empresa nêo rejeitou sua idade"
 headline: NêO É SOBRE | TER MAIS ANOS
@@ -25,7 +25,7 @@ Close up of a hand closing a thick binder with visible dust on top, dim office l
 IMAGEM 3 — "currículo parado no tempo"
 headline: PARADO NO TEMPO | ENQUANTO O MERCADO ANDOU
 hook: o relógio andou, o {currículo} nêo
-A vintage analog clock frozen at an odd hour beside a stack of printed resumes, dust particles in amber light beam, cARCKHÉtic still life
+A vintage analog clock frozen at an odd hour beside a stack of printed resumes, dust particles in amber light beam, cinematic still life
 
 IMAGEM 4 — "existe um jeito de trabalhar"
 headline: DAR ORDEM | NêO É DAR COMANDO
@@ -40,7 +40,7 @@ A single sheet of paper with a short handwritten list on a wooden table, pen res
 IMAGEM 6 — "gerenciando gente viram vantagem"
 headline: SUA EXPERIÊNCIA | VOLTOU A VALER
 hook: gerenciar gente virou gerenciar {agentes}
-An empty chair at the head of a long meeting table, warm light streaming through blinds, dust motes floating, cARCKHÉtic composition, no people
+An empty chair at the head of a long meeting table, warm light streaming through blinds, dust motes floating, cinematic composition, no people
 
 IMAGEM 7 — "quem só sabe perguntar fica pra trás"
 headline: PERGUNTAR NêO BASTA | MAIS DELEGAR SIM

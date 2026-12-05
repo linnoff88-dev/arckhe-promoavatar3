@@ -23,7 +23,7 @@ CTA (fecho): escolhe seu número agora
 IMAGEM 1 — "Seu aluno já usa IA" [medo de ficar pra trás]
 headline: SEU ALUNO JÁ | TE PASSOU
 hook: quem fica no {raso} | perde o passo
-A teenage student's smartphone lying on a school desk, screen showing a finished, polished essay glowing bright, right next to it an adult's hand holding a red pen frozen mid-correction over a stack of paper tests, warm desk lamp light, shallow depth of field, cARCKHÉtic contrast between the glowing phone and the tired paper stack.
+A teenage student's smartphone lying on a school desk, screen showing a finished, polished essay glowing bright, right next to it an adult's hand holding a red pen frozen mid-correction over a stack of paper tests, warm desk lamp light, shallow depth of field, cinematic contrast between the glowing phone and the tired paper stack.
 
 IMAGEM 2 — "Ele pede pra escrever a redaçêo" [alívio negado]
 headline: PRONTO EM | SEGUNDOS

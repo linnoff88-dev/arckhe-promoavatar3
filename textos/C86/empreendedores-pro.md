@@ -21,7 +21,7 @@ An overflowing stack of unpaid-looking invoice envelopes on a desk next to a lap
 IMAGEM 2 — "seu concorrente já cortou custo de" [RETENÇêO]
 headline: ENQUANTO ISSO | ELE JÁ CORTOU CUSTO
 hook: o que seu {concorrente} fez que você ainda nêo fez
-Two identical small storefronts side by side, one with a long line of customers and a delivery scooter parked outside, the other empty with lights dim, same street, cARCKHÉtic realism
+Two identical small storefronts side by side, one with a long line of customers and a delivery scooter parked outside, the other empty with lights dim, same street, cinematic realism
 
 IMAGEM 3 — "depender de terceiro pra algo que" [RETENÇêO]
 headline: DEPENDER DE TERCEIRO | É A RAIZ DO PROBLEMA

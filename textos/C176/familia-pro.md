@@ -15,7 +15,7 @@ CTA: comenta antes de fechar o vídeo
 IMAGEM 1 — "sabe pedir melhor do que explicar" [medo de ficar pra trás]
 headline: ELE PEDE BEM | MAS NêO EXPLICA
 hook: pedir sem explicar cobra um {preço}
-A child's homework notebook open with a single unfinished sentence, warm desk lamp light, shallow depth of field, cARCKHÉtic realism, no text overlay
+A child's homework notebook open with a single unfinished sentence, warm desk lamp light, shallow depth of field, cinematic realism, no text overlay
 
 IMAGEM 2 — "vantagem hoje, desvantagem depois" [consequência]
 headline: VANTAGEM HOJE | DESVANTAGEM DEPOIS
@@ -30,12 +30,12 @@ A row of identical closed textbooks stacked on a classroom shelf, warm ambient l
 IMAGEM 4 — "ninguém em casa mostrar a diferença" [urgência do vazio]
 headline: SE NINGUÉM MOSTRAR | A DIFERENÇA EM CASA
 hook: a diferença precisa de alguém pra {ensinar}
-An empty chair beside a small kitchen table with an open notebook, warm evening light, cARCKHÉtic composition, no people
+An empty chair beside a small kitchen table with an open notebook, warm evening light, cinematic composition, no people
 
 IMAGEM 5 — "chega na escolha de profissêo sem"
 headline: SEM ESSA HABILIDADE | NA HORA DE ESCOLHER
 hook: a lacuna aparece na escolha da {profissêo}
-A single path forking on a dim floor illuminated by warm light from above, cARCKHÉtic still life, no people visible
+A single path forking on a dim floor illuminated by warm light from above, cinematic still life, no people visible
 
 IMAGEM 6 — "nêo é aula nova, é uma tarefa" [açêo concreta]
 headline: NêO É AULA NOVA | É UMA TAREFA JÁ SUA
@@ -50,7 +50,7 @@ A neatly folded three-part checklist paper on a kitchen table beside a pencil, w
 IMAGEM 8 — "faz isso uma vez com ele essa semana"
 headline: UMA VEZ | ESSA SEMANA
 hook: praticar junto começa o {hábito}
-Two small chairs pulled close together at a kitchen table with an open notebook between them, warm evening light, cARCKHÉtic composition, no people
+Two small chairs pulled close together at a kitchen table with an open notebook between them, warm evening light, cinematic composition, no people
 
 IMAGEM 9 — "comenta se vai fazer o exercício" [engajamento]
 headline: VAI FAZER | ESSE EXERCÍCIO COM ELE

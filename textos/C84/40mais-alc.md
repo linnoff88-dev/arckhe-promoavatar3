@@ -20,7 +20,7 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "Sua experiência virou motivo de"
 headline: EXPERIÊNCIA | VIROU "CUSTO"?
 hook: quando {ferramentas} mudam, sua experiência ainda vale?
-A weathered pair of hands resting on a closed laptop on a wooden desk, dim window light, single dramatic shadow crossing the desk, tense stillness, cARCKHÉtic realism, no text.
+A weathered pair of hands resting on a closed laptop on a wooden desk, dim window light, single dramatic shadow crossing the desk, tense stillness, cinematic realism, no text.
 
 IMAGEM 2 — "Você levou vinte anos pra"
 headline: 20 ANOS | DE DOMÍNIO

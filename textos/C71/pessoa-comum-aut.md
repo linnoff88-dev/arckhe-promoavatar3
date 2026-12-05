@@ -42,7 +42,7 @@ A recipe card with visibly adjusted ingredients matching what's on the counter, 
 IMAGEM 5 — "O princípio que fica: o" [PROVA]
 headline: PREGUIÇOSO PERGUNTA GERAL | QUEM USA BEM DESCREVE
 hook: a diferença está em {descrever a situaçêo}
-An abstract split visual: a vague cloud shape versus a sharply detailed sketch shape, symbolic contrast, cARCKHÉtic lighting, no text.
+An abstract split visual: a vague cloud shape versus a sharply detailed sketch shape, symbolic contrast, cinematic lighting, no text.
 
 IMAGEM 6 — "Salva esse vídeo e testa isso" [ENGAJAMENTO]
 headline: SALVA | ESSE VÍDEO

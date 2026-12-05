@@ -15,7 +15,7 @@ CTA: comenta "sozinho" ou "time" e marca quem também vive nesse ritmo
 IMAGEM 1 — "seu canal menor tá crescendo" [gatilho ATENÇêO]
 headline: SEU CANAL TÁ PERDENDO | PRA QUEM NEM POSTA SOZINHO
 hook: o {ritmo} que cansa você nêo é o mesmo que cansa quem já delegou
-A lone creator sits in a cluttered small room lit by a ring light, editing on a laptop late at night, exhausted posture, phone buzzing with notifications piling up beside the keyboard, warm desk lamp glow against dark surroundings, cARCKHÉtic realism, shallow depth of field
+A lone creator sits in a cluttered small room lit by a ring light, editing on a laptop late at night, exhausted posture, phone buzzing with notifications piling up beside the keyboard, warm desk lamp glow against dark surroundings, cinematic realism, shallow depth of field
 
 IMAGEM 2 — "você grava, edita, posta" [gatilho RETENÇêO]
 headline: VOCÊ FAZ TUDO | SOZINHO, TODO DIA
@@ -35,7 +35,7 @@ Overhead view of a sleek control desk with several floating task panels showing 
 IMAGEM 5 — "enquanto essa pessoa dorme" [gatilho virada emocional]
 headline: ELE DORME | O TRABALHO CONTINUA
 hook: o {resultado} chega de manhê, pronto, sem ninguém acordado
-Dark bedroom window view at night, city lights outside, a laptop screen glowing faintly on a desk showing tasks still completing, peaceful atmosphere, quiet cARCKHÉtic tone
+Dark bedroom window view at night, city lights outside, a laptop screen glowing faintly on a desk showing tasks still completing, peaceful atmosphere, quiet cinematic tone
 
 IMAGEM 6 — "quem aqui ainda faz tudo" [gatilho ENGAJAMENTO/CTA]
 headline: VOCÊ OPERA | OU VOCÊ DIRIGE?

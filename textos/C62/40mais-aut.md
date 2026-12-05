@@ -15,7 +15,7 @@ CTA (fecho): salva esse vídeo antes de esquecer o passo um
 IMAGEM 1 — "existe um caminho que a maioria ignora"
 headline: O CAMINHO QUE | 90% IGNORA
 hook: nêo é aprender a programar, é achar o {parceiro certo}
-A narrow lit pathway cutting through a busy, cluttered office floor full of people working the old repetitive way, one clear trail leading toward an open door with daylight, symbolic and cARCKHÉtic, no text in scene
+A narrow lit pathway cutting through a busy, cluttered office floor full of people working the old repetitive way, one clear trail leading toward an open door with daylight, symbolic and cinematic, no text in scene
 
 IMAGEM 2 — "olha pro seu próprio trabalho e anota"
 headline: PASSO 1 | O QUE MAIS CUSTA CARO?
@@ -35,7 +35,7 @@ A simple whiteboard sketch of connected boxes and arrows representing an automat
 IMAGEM 5 — "você usa isso dentro do seu próprio negócio"
 headline: PASSO 4 | POR DENTRO, NêO PRA FORA
 hook: mesmo serviço, {operaçêo} mais enxuta
-A small, organized professional office space with fewer desks but clearly efficient setup, orderly and calm atmosphere compared to a cluttered one, cARCKHÉtic photography, no text in scene
+A small, organized professional office space with fewer desks but clearly efficient setup, orderly and calm atmosphere compared to a cluttered one, cinematic photography, no text in scene
 
 IMAGEM 6 — "salva esse vídeo antes de esquecer"
 headline: SALVA ISSO | ANTES DE ESQUECER O PASSO 1

@@ -30,7 +30,7 @@ A single seedling growing through cracked pavement toward light, resilience and 
 IMAGEM 3 — "Isso se treina cedo" [PROVA]
 headline: ESTÁBULO VAZIO | GARAGEM CHEIA
 hook: quem se adapta cedo nêo vira {estábulo} vazio
-Split-frame image: left side an empty dusty horse stable, right side a modern garage full of cars, same architecture different era, cARCKHÉtic documentary lighting, no text overlays in scene
+Split-frame image: left side an empty dusty horse stable, right side a modern garage full of cars, same architecture different era, cinematic documentary lighting, no text overlays in scene
 
 IMAGEM 4 — "Criança que já discute com um" [ENGAJAMENTO]
 headline: TREINAR CEDO | DECIDE O PRÓXIMO MOMENTO

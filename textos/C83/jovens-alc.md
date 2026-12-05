@@ -35,13 +35,13 @@ IMAGEM 2 — "As outras cinco prometiam renda" [tensêo]
 headline: PROMESSA FÁCIL | NO CHêO
 hook: Fórmula pronta é a isca.
 {Teste} é o que sobra depois.
-Close-up of a torn promotional flyer lying crumpled on wet pavement, faded bold typography area intentionally left blank with no legible text, rain droplets, moody blue-gray tones, cARCKHÉtic street photography
+Close-up of a torn promotional flyer lying crumpled on wet pavement, faded bold typography area intentionally left blank with no legible text, rain droplets, moody blue-gray tones, cinematic street photography
 
 IMAGEM 3 — "Você tem dezenove anos, já" [cena/identificaçêo]
 headline: TINHA 19 ANOS | SEGUIU O PASSO A PASSO
 hook: Baixou o app, fez tudo certo.
 O {resultado} nunca chegou.
-A young person around nineteen years old sitting cross-legged on a bedroom floor at night, phone screen glowing on their face showing a blank loading spinner with no readable text, empty desk in soft background, cARCKHÉtic low light, realistic photography
+A young person around nineteen years old sitting cross-legged on a bedroom floor at night, phone screen glowing on their face showing a blank loading spinner with no readable text, empty desk in soft background, cinematic low light, realistic photography
 
 IMAGEM 4 — "O problema nêo foi você" [virada]
 headline: O PROBLEMA | NêO FOI VOCÊ
@@ -65,7 +65,7 @@ IMAGEM 7 — "Quem some é quem espera" [princípio]
 headline: QUEM SOME | ESPERA MILAGRE
 hook: Quem fica testa até acertar.
 {Constância} separa quem desiste de quem chega.
-A dirt path splitting into two directions in a foggy field at dawn, one path fading into thick fog and disappearing, the other continuing forward with visible footprints, cARCKHÉtic wide shot, moody atmosphere
+A dirt path splitting into two directions in a foggy field at dawn, one path fading into thick fog and disappearing, the other continuing forward with visible footprints, cinematic wide shot, moody atmosphere
 
 IMAGEM 8 — "Comenta aqui: qual ferramenta" [ENGAJAMENTO/CTA]
 headline: QUAL FERRAMENTA | JÁ TE DECEPCIONOU?

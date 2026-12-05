@@ -23,7 +23,7 @@ CTA (fecho): nenhum CTA comercial
 IMAGEM 1 — "Se o seu melhor vendedor" [ATENÇêO]
 headline: SE ELE SAIR | AMANHê
 hook: o {processo} inteiro estava só na cabeça dele
-An empty office chair pushed away from a desk, phone still lit up with unanswered calls stacking on the screen, morning light, nobody else moving to answer, tense stillness, cARCKHÉtic realism
+An empty office chair pushed away from a desk, phone still lit up with unanswered calls stacking on the screen, morning light, nobody else moving to answer, tense stillness, cinematic realism
 
 IMAGEM 2 — "Se o atendente que resolve"
 headline: NINGUÉM MAIS | SABE FAZER IGUAL

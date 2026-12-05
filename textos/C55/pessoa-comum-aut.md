@@ -35,7 +35,7 @@ A small handmade paper boat resting at the edge of a still puddle reflecting the
 IMAGEM 5 — "A maioria das pessoas trava no primeiro passo" [erro comum]
 headline: A MAIORIA | TRAVA NO PASSO UM
 hook: acha que precisa ser {especialista} pra começar
-A single closed door with a worn welcome mat in front, slightly ajar with light coming through the gap, cARCKHÉtic
+A single closed door with a worn welcome mat in front, slightly ajar with light coming through the gap, cinematic
 
 IMAGEM 6 — "Nêo precisa. O princípio é esse" [princípio]
 headline: NêO É CRIAR | DO ZERO

@@ -31,42 +31,42 @@ CTA (fecho): salva agora
 IMAGEM 1 — "Uma equipe de IA se organiza igual uma equipe de gente." [identificaçêo]
 headline: 5 NÍVEIS | DE AUTONOMIA
 hook: quase ninguém usa essa {qualificaçêo}
-Five glowing platforms rising in height side by side, only the tallest one lit fully, cARCKHÉtic wide shot, no embedded text
+Five glowing platforms rising in height side by side, only the tallest one lit fully, cinematic wide shot, no embedded text
 
 IMAGEM 2 — "Renata nêo era a ferramenta" [vergonha de já ter percebido e nêo ter feito nada]
 headline: NêO ERA A FERRAMENTA
 hook: era falta de {qualificaçêo}
-A tool lying broken on a table while an untouched instruction manual sits closed beside it, cARCKHÉtic still life
+A tool lying broken on a table while an untouched instruction manual sits closed beside it, cinematic still life
 
 IMAGEM 3 — "nível zero consulta, um recomenda" [alívio negado (o conforto que engana)]
 headline: CONSULTA | RECOMENDA
 hook: a base da {qualificaçêo} é pequena e segura
-A small glowing lightbulb sitting quietly on a desk beside a closed notebook, soft warm light, cARCKHÉtic close-up
+A small glowing lightbulb sitting quietly on a desk beside a closed notebook, soft warm light, cinematic close-up
 
 IMAGEM 4 — "dois prepara e humano aprova, três executa" [alívio negado (o conforto que engana)]
 headline: PREPARA + APROVA | EXECUTA
 hook: a {qualificaçêo} cresce degrau por degrau
-A hand signing an approval stamp onto a glowing document before a mechanical arm proceeds, cARCKHÉtic close-up
+A hand signing an approval stamp onto a glowing document before a mechanical arm proceeds, cinematic close-up
 
 IMAGEM 5 — "autonomia se conquista com desempenho" [medo de ficar para trás]
 headline: AUTONOMIA | SE CONQUISTA
 hook: sem {qualificaçêo} provada, sem nível maior
-A single staircase where each step lights up only after weight is placed on the one before, cARCKHÉtic wide shot, no embedded text
+A single staircase where each step lights up only after weight is placed on the one before, cinematic wide shot, no embedded text
 
 IMAGEM 6 — "normal, duvidoso, crítico" [orgulho ferido]
 headline: NORMAL | DUVIDOSO | CRÍTICO
 hook: cada exceçêo tem sua {qualificaçêo}
-Three doors of different sizes, a small one for routine, a medium one guarded, a large reinforced one, cARCKHÉtic composition
+Three doors of different sizes, a small one for routine, a medium one guarded, a large reinforced one, cinematic composition
 
 IMAGEM 7 — "salva pra usar na próxima IA" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: SALVA PRA APLICAR
 hook: guarda a {qualificaçêo} pra próxima vez
-A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cARCKHÉtic close-up, no embedded text
+A hand tucking a small glowing bookmark into a notebook on a warm-lit desk, cinematic close-up, no embedded text
 
 IMAGEM 8 — "organizar por nível ganha controle" [fecho repetível]
 headline: POR NÍVEL | GANHA CONTROLE
 hook: a {qualificaçêo} bem dosada nêo vira problema
-A calm control room with organized glowing dashboards versus a dark room with one overloaded flickering screen, cARCKHÉtic wide shot
+A calm control room with organized glowing dashboards versus a dark room with one overloaded flickering screen, cinematic wide shot
 
 ## ESTRUTURA
 Gancho de desmontagem de um erro sobre os cinco níveis de autonomia, demonstra com o caso de Renata, fecha com o princípio de que autonomia se conquista por nível.

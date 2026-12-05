@@ -25,7 +25,7 @@ CTA (fecho): a diferença nêo é a ferramenta, é quem manda ela trabalhar
 IMAGEM 1 — "Você pergunta. Tem gente mandando"
 headline: VOCÊ SÓ PERGUNTA | TEM GENTE MANDANDO TRABALHAR
 hook: dois monitores lado a lado, um cheio de {perguntas} e outro com uma tarefa já {concluída}
-Two identical desks side by side in the same office at night. Left desk: chair pulled in tight, monitor glowing with a long scrolling wall of text, keyboard mid-motion blur from constant typing. Right desk: chair empty, monitor showing a finished file icon and a printed report sliding out of a small printer tray, nobody present. Same lighting, same room, opposite outcomes. CARCKHÉtic wide shot, cool blue tones, shallow depth of field, no text overlays in the scene itself.
+Two identical desks side by side in the same office at night. Left desk: chair pulled in tight, monitor glowing with a long scrolling wall of text, keyboard mid-motion blur from constant typing. Right desk: chair empty, monitor showing a finished file icon and a printed report sliding out of a small printer tray, nobody present. Same lighting, same room, opposite outcomes. Cinematic wide shot, cool blue tones, shallow depth of field, no text overlays in the scene itself.
 
 IMAGEM 2 — "Enquanto você copia a resposta"
 headline: COPIAR RESPOSTA | OU FAZER A IA DECIDIR
@@ -40,7 +40,7 @@ Overhead flat-lay shot of a wooden desk split down the middle by a hard shadow l
 IMAGEM 4 — "2027 já é citado como"
 headline: 2027 SE APROXIMA | METADE SÓ ENSINA A RESPONDER
 hook: um calendário de parede virando a página sozinho, sem ninguém tocar nele, marcando {2027}
-A wall calendar mounted in a dim server room, its page caught mid-flip by an unseen breeze from a cooling fan, motion blur on the paper edge. Server rack lights blinking steadily in the background, nobody in frame. The flipping page implies time passing on its own, tension between stillness of the room and the calendar moving. Moody teal and amber lighting, cARCKHÉtic depth.
+A wall calendar mounted in a dim server room, its page caught mid-flip by an unseen breeze from a cooling fan, motion blur on the paper edge. Server rack lights blinking steadily in the background, nobody in frame. The flipping page implies time passing on its own, tension between stillness of the room and the calendar moving. Moody teal and amber lighting, cinematic depth.
 
 IMAGEM 5 — "Responde aqui: 1 se você"
 headline: 1: SÓ PERGUNTO | 2: JÁ FIZ EXECUTAR

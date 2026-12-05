@@ -14,7 +14,7 @@ CTA: comenta agora, sem enrolar
 ## IMAGENS
 IMAGEM 1 — "Achismo comum: agente de IA" [medo de ficar pra trás]
 headline: VOCÊ AINDA | SÓ PERGUNTA?
-Two identical wooden desks side by side, one cluttered with scattered sticky notes and an open notebook, the other clean with a single sealed envelope resting center, split composition, cool to warm light gradient, cARCKHÉtic realism, no text overlay
+Two identical wooden desks side by side, one cluttered with scattered sticky notes and an open notebook, the other clean with a single sealed envelope resting center, split composition, cool to warm light gradient, cinematic realism, no text overlay
 hook: um lado pergunta, o outro {delega}
 
 IMAGEM 2 — "Comando você digita e espera"
@@ -30,7 +30,7 @@ A sealed manila folder with a red string tie resting on a desk, warm directional
 IMAGEM 4 — "sair de estagiário pra funcionário"
 headline: MESMO SALTO | DE SEMPRE
 hook: você já treinou gente, agora treina {agentes}
-An empty office chair facing a tidy desk with a closed laptop, warm afternoon light through blinds, no people visible, cARCKHÉtic still
+An empty office chair facing a tidy desk with a closed laptop, warm afternoon light through blinds, no people visible, cinematic still
 
 IMAGEM 5 — "explica o que precisa ficar pronto"
 headline: RESULTADO PRIMEIRO | DETALHE DEPOIS

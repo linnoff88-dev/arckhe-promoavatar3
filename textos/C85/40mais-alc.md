@@ -27,12 +27,12 @@ CTA (fecho): comenta agora
 IMAGEM 1 — "Todo mundo tá caçando" [tensêo]
 headline: A CHAVE CERTA | NA PORTA ERRADA
 hook: milhares repetem o mesmo prompt enquanto {a porta certa} fica fechada
-A hand holds an ornate brass key trying it uselessly against a wall of identical locked doors stretching into the distance, one door slightly ajar and glowing far down the row unnoticed, moody cARCKHÉtic lighting, shallow depth of field, no text visible in scene
+A hand holds an ornate brass key trying it uselessly against a wall of identical locked doors stretching into the distance, one door slightly ajar and glowing far down the row unnoticed, moody cinematic lighting, shallow depth of field, no text visible in scene
 
 IMAGEM 2 — "O prompt é só a chave" [contraste]
 headline: CHAVE ABRE PORTA | NêO ESCOLHE CASA
 hook: a ferramenta {abre}, mas quem escolhe o caminho é você
-Close-up of a single key resting on an open palm, background split between a generic office corridor and a warm lit house interior, soft focus transition between the two, cARCKHÉtic still life, no text visible
+Close-up of a single key resting on an open palm, background split between a generic office corridor and a warm lit house interior, soft focus transition between the two, cinematic still life, no text visible
 
 IMAGEM 3 — "compete pra decorar o comando" [ironia]
 headline: DECORAR COMANDO | NêO É ESTRATÉGIA
@@ -47,7 +47,7 @@ A person's hand drawing a simple diagram in chalk on a dark chalkboard — a sti
 IMAGEM 5 — "Isso muda de mês em mês" [efemeridade]
 headline: HOJE ELE PEDE PROMPT | AMANHê NEM PRECISA
 hook: a ferramenta que você domina hoje pode {sumir amanhê}
-A stack of outdated technology devices — old remote controls, a cracked tablet, an obsolete gadget — half buried in dust on a shelf, one spot empty where something was removed, cARCKHÉtic still life, no text visible
+A stack of outdated technology devices — old remote controls, a cracked tablet, an obsolete gadget — half buried in dust on a shelf, one spot empty where something was removed, cinematic still life, no text visible
 
 IMAGEM 6 — "O que nêo muda é entender" [permanência]
 headline: ENTENDER GENTE | NêO SAI DE MODA
@@ -62,7 +62,7 @@ A tangled maze of pipes and wires behind a wall panel, exposed and chaotic, with
 IMAGEM 8 — "Você acha que tá atrás" [confronto]
 headline: ATRÁS NA CORRIDA | OU NA APOSTA ERRADA?
 hook: a pergunta nêo é velocidade, é {direçêo}
-A person standing still at a fork in an empty road at dusk, one path crowded with blurred running figures chasing something unseen, the other path quiet and open, cARCKHÉtic wide shot, no text visible
+A person standing still at a fork in an empty road at dusk, one path crowded with blurred running figures chasing something unseen, the other path quiet and open, cinematic wide shot, no text visible
 
 IMAGEM 9 — "Comenta: você tá caçando" [engajamento]
 headline: FERRAMENTA OU PROBLEMA? | RESPONDE AÍ

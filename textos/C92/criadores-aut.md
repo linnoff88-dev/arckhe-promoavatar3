@@ -29,7 +29,7 @@ A ring light switched off beside a phone showing a blank recording screen, clutt
 IMAGEM 2 — "criadores de conteúdo — tensêo" [tensêo]
 headline: O QUE CUSTA | ESPERAR
 hook: {o tempo} nêo espera ninguém
-A single subscriber counter on a screen frozen mid-number, blurred motion around it, dark room, no legible digits, cARCKHÉtic realism
+A single subscriber counter on a screen frozen mid-number, blurred motion around it, dark room, no legible digits, cinematic realism
 
 IMAGEM 3 — "criadores de conteúdo — prova concreta" [prova concreta]
 headline: O QUE PROVA | TODO DIA

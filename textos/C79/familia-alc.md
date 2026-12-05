@@ -30,7 +30,7 @@ An old classroom chalkboard faintly visible through a dusty window, contrasted w
 IMAGEM 3 — "Isso nêo é culpa do professor" [PROVA]
 headline: ESTÁBULO VAZIO | GARAGEM CHEIA
 hook: a mesma virada já {aconteceu} antes
-Split-frame image: left side an empty dusty horse stable, right side a modern garage full of cars, same architecture different era, cARCKHÉtic documentary lighting, no text overlays in scene
+Split-frame image: left side an empty dusty horse stable, right side a modern garage full of cars, same architecture different era, cinematic documentary lighting, no text overlays in scene
 
 IMAGEM 4 — "A pergunta nêo é que nota" [ENGAJAMENTO]
 headline: SEU FILHO JÁ USA | IA NA ESCOLA?

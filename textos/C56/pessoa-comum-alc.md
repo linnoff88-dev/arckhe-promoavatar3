@@ -25,7 +25,7 @@ CTA (fecho): salva esse vídeo antes de esquecer de novo
 IMAGEM 1 — "Você grava um vídeo, edita" [gatilho: erro comum invisível]
 headline: O ERRO QUE | APAGA VOCÊ
 hook: a maioria nêo sabe que {constância} pesa mais que qualidade
-A calendar page torn in half, one half full of small checkmarks in a neat row, the other half blank and crumpled on the floor, dramatic side lighting, high contrast, cARCKHÉtic realism, no text embedded
+A calendar page torn in half, one half full of small checkmarks in a neat row, the other half blank and crumpled on the floor, dramatic side lighting, high contrast, cinematic realism, no text embedded
 
 IMAGEM 2 — "e no dia seguinte já esqueceu" [consequência imediata]
 headline: O DIA SEGUINTE | SEMPRE VEM

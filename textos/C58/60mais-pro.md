@@ -20,7 +20,7 @@ A framed diploma hanging slightly crooked on a wall, dust visible in the light, 
 IMAGEM 2 — "as portas que existiam" [obstáculo]
 headline: AS PORTAS PARECIAM | FECHADAS
 hook: sem {tecnologia}, sem {tempo}
-A row of closed doors down a long hallway, only the last one slightly ajar with light coming through, cARCKHÉtic
+A row of closed doors down a long hallway, only the last one slightly ajar with light coming through, cinematic
 
 IMAGEM 3 — "o conhecimento acumulado fica" [consequência]
 headline: O CONHECIMENTO FICA | SÓ GUARDADO

@@ -59,7 +59,7 @@ A single weathered leather notebook filled with handwritten notes sitting closed
 IMAGEM 7 — "Responde 1 ou 2" [ENGAJAMENTO]
 headline: 1: produzir mais | 2: ser insubstituível
 hook: as duas apostas nêo pagam o {mesmo prêmio}
-Two identical open doors side by side in a plain corridor, one leading to a bright blurred light, the other to a dim textured brick wall, centered symmetrical composition, cARCKHÉtic contrast
+Two identical open doors side by side in a plain corridor, one leading to a bright blurred light, the other to a dim textured brick wall, centered symmetrical composition, cinematic contrast
 
 ### ESTRUTURA
 

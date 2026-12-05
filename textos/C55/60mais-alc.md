@@ -15,7 +15,7 @@ CTA (fecho): nenhum CTA comercial
 IMAGEM 1 — "Tem um erro que quase" [ATENÇêO]
 headline: O ERRO QUE | NINGUÉM PERCEBE
 hook: você nêo esqueceu, só falta {lugar}
-A closed wooden drawer slightly ajar with a warm golden light spilling out from inside, dust particles visible in the light beam, dark wood desk surface, cARCKHÉtic still life, shallow depth of field
+A closed wooden drawer slightly ajar with a warm golden light spilling out from inside, dust particles visible in the light beam, dark wood desk surface, cinematic still life, shallow depth of field
 
 IMAGEM 2 — "Passa a vida inteira acumulando" [construçêo]
 headline: UMA VIDA INTEIRA | DE CONHECIMENTO

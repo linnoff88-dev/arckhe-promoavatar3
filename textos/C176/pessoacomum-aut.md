@@ -15,7 +15,7 @@ CTA: comenta agora embaixo
 IMAGEM 1 — "jeito de usar IA que" [alívio negado]
 headline: UM JEITO CANSA | O OUTRO TRABALHA POR VOCÊ
 hook: existe um caminho que {poupa} você
-Two paths diverging on a dark floor, one covered in scattered crumpled papers, the other clear and lit, cARCKHÉtic top-down angle, no text overlay
+Two paths diverging on a dark floor, one covered in scattered crumpled papers, the other clear and lit, cinematic top-down angle, no text overlay
 
 IMAGEM 2 — "pergunta lê a resposta edita"
 headline: PERGUNTAR, LER | EDITAR, PERGUNTAR DE NOVO
@@ -25,7 +25,7 @@ A circular loop of crumpled paper drafts arranged on a dark table, warm dim ligh
 IMAGEM 3 — "preso no meio do processo"
 headline: PRESO NO MEIO | DO PROCESSO INTEIRO
 hook: ficar no {meio} é o que cansa
-A single figure-less chair wedged between two stacks of paper on either side, warm dim light, cARCKHÉtic composition, no people
+A single figure-less chair wedged between two stacks of paper on either side, warm dim light, cinematic composition, no people
 
 IMAGEM 4 — "monta a missêo uma vez"
 headline: MONTA A MISSêO | UMA VEZ SÓ
@@ -35,12 +35,12 @@ A short handwritten checklist with five lines on paper, pen resting on top, warm
 IMAGEM 5 — "resultado contexto o que pode"
 headline: RESULTADO, CONTEXTO | LIMITE E CONFERÊNCIA
 hook: cada parte da missêo evita um {retrabalho}
-A closed wooden gate with warm light behind the slats, cARCKHÉtic silhouette, dark foreground, no text
+A closed wooden gate with warm light behind the slats, cinematic silhouette, dark foreground, no text
 
 IMAGEM 6 — "entra só no início e"
 headline: VOCÊ ENTRA | NO INÍCIO E NO FIM
 hook: menos {meio}, mais início e fim
-A single open door at the start of a corridor and another lit doorway at its end, dark corridor between them, cARCKHÉtic depth, no people
+A single open door at the start of a corridor and another lit doorway at its end, dark corridor between them, cinematic depth, no people
 
 IMAGEM 7 — "muito menos tempo pro mesmo"
 headline: MESMO RESULTADO | BEM MENOS TEMPO

@@ -50,7 +50,7 @@ A simple compass held steady on an open palm, pointing clearly in one direction,
 IMAGEM 8 — "Acessa agora a trilha de IA" [CTA]
 headline: ACESSA AGORA | A TRILHA DO SEU PERFIL
 hook: o primeiro passo é {hoje}, nêo semana que vem
-A single door opening onto a bright sunlit path leading toward green horizon, warm inviting light spilling into a dim foreground room, hopeful cARCKHÉtic composition
+A single door opening onto a bright sunlit path leading toward green horizon, warm inviting light spilling into a dim foreground room, hopeful cinematic composition
 
 ## ESTRUTURA
 Fórmula: problema e soluçêo — nomeia o medo do pai/mêe sobre a formaçêo do filho, mostra por que pesquisar sozinho falha, apresenta a trilha nomeada com prova social dos gestores e fecha com CTA único pro ARCKHÉ AI.

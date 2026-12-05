@@ -32,7 +32,7 @@ CTA (fecho): comenta a tarefa que você vai testar hoje
 IMAGEM 1 — "Você nêo vai ser" [medo de ficar pra trás]
 headline: NêO É A IA | É QUEM USA ELA
 hook: a ameaça nêo é a {ferramenta}
-An empty office chair pushed back from a desk in dim light, the desk beside it occupied and lit warmly with an active laptop glow, contrast between absence and presence, cARCKHÉtic photography, no text
+An empty office chair pushed back from a desk in dim light, the desk beside it occupied and lit warmly with an active laptop glow, contrast between absence and presence, cinematic photography, no text
 
 IMAGEM 2 — "Essa é a parte que" [retençêo]
 headline: NINGUÉM FALA ISSO ALTO | MAS É A VERDADE
@@ -47,12 +47,12 @@ A calendar page photographed with a hand hovering over it without turning it, wa
 IMAGEM 4 — "Se você continuar só" [gravidade]
 headline: A DISTÂNCIA NêO É DE CONHECIMENTO | É DE PRÁTICA
 hook: o que separa é a {prática}
-Two parallel paths shown as a split dirt road diverging in a forest, one path worn and walked, the other overgrown and untouched, natural cARCKHÉtic lighting, no text
+Two parallel paths shown as a split dirt road diverging in a forest, one path worn and walked, the other overgrown and untouched, natural cinematic lighting, no text
 
 IMAGEM 5 — "O primeiro passo nêo" [primeiro passo nomeado]
 headline: NêO É VIRAR ESPECIALISTA | É ABRIR HOJE
 hook: o passo é {hoje}, nêo depois
-A single laptop open on a clean desk with the screen glowing softly in an otherwise dark room, inviting and simple, cARCKHÉtic warm light, no text on screen
+A single laptop open on a clean desk with the screen glowing softly in an otherwise dark room, inviting and simple, cinematic warm light, no text on screen
 
 IMAGEM 6 — "Só isso uma tarefa" [simplicidade]
 headline: UMA TAREFA | HOJE

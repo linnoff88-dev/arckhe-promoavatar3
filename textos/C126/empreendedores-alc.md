@@ -28,7 +28,7 @@ CTA (fecho): nenhuma ordem comercial — apenas o convite de resposta reforçado
 IMAGEM 1 — "concorrente menor entrega mais rápido" [ATENÇêO]
 headline: SEU CONCORRENTE | ENTREGA MAIS RÁPIDO
 hook: o {motivo} por trás disso nêo é sorte, é processo.
-A small delivery box sitting alone on a doorstep at dawn, cARCKHÉtic light, photorealistic, no text.
+A small delivery box sitting alone on a doorstep at dawn, cinematic light, photorealistic, no text.
 
 IMAGEM 2 — "agência, freela, semanas" [PROVA]
 headline: ANTES ERA | AGÊNCIA E SEMANAS
@@ -38,7 +38,7 @@ A cluttered agency meeting room with printouts and empty chairs, documentary sty
 IMAGEM 3 — "uma pessoa, minutos" [PROVA]
 headline: AGORA É | UMA TELA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de uma pessoa só.
-A single entrepreneur working calmly at a clean desk with one glowing screen, cARCKHÉtic contrast, no text.
+A single entrepreneur working calmly at a clean desk with one glowing screen, cinematic contrast, no text.
 
 IMAGEM 4 — "robô ganhando corpo, entrando em armazém" [RETENÇêO]
 headline: E O PRÓXIMO | PASSO JÁ COMEÇOU

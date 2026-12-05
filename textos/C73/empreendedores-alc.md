@@ -15,7 +15,7 @@ CTA (fecho): comenta: perguntou ou construiu
 IMAGEM 1 — "Todo negócio que morre por" [medo de ficar pra trás]
 headline: TODO NEGÓCIO QUE MORRE | POR IA, MORRE IGUAL
 hook: painel escuro com a frase {morre por IA}
-Extreme close-up of a hand hovering over a laptop trackpad, screen glow reflected on face, dim office at night, tense stillness, cARCKHÉtic shallow depth of field, no embedded text
+Extreme close-up of a hand hovering over a laptop trackpad, screen glow reflected on face, dim office at night, tense stillness, cinematic shallow depth of field, no embedded text
 
 IMAGEM 2 — "alguém gasta semanas montando"
 headline: SEMANAS MONTANDO | E NINGUÉM USA

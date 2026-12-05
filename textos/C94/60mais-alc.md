@@ -24,7 +24,7 @@ CTA (fecho): "Responde 1 ou 2 aqui embaixo"
 IMAGEM 1 — "Quantas vezes esse mês você" [vergonha]
 headline: O OLHAR | QUE VOCÊ DESVIOU
 hook: {evitar} nêo faz o tempo parar
-An elderly hand hovering an inch above a glowing tablet screen on a kitchen table, not touching it, screen light reflecting on the hand, rest of the room in soft shadow, cARCKHÉtic, photorealistic, warm domestic lighting
+An elderly hand hovering an inch above a glowing tablet screen on a kitchen table, not touching it, screen light reflecting on the hand, rest of the room in soft shadow, cinematic, photorealistic, warm domestic lighting
 
 IMAGEM 2 — "você viu alguém usando IA" [reconhecimento]
 headline: TODO MUNDO | JÁ VIU ISSO
@@ -54,7 +54,7 @@ An hourglass with sand mid-fall positioned in front of an out-of-focus glowing s
 IMAGEM 7 — "a pergunta nêo é se você vai" [pertencimento]
 headline: NêO É SE | É QUANDO
 hook: a {decisêo} já está tomada, falta a data
-A single door left slightly ajar with warm light spilling out into a dark hallway, inviting but unresolved, photorealistic, cARCKHÉtic contrast
+A single door left slightly ajar with warm light spilling out into a dark hallway, inviting but unresolved, photorealistic, cinematic contrast
 
 IMAGEM 8 — "Responde aqui: 1 se você já" [engajamento]
 headline: 1 OU 2 | RESPONDE AGORA

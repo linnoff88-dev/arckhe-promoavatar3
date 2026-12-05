@@ -57,7 +57,7 @@ Close-up of an open notebook page full of handwritten diagrams and arrows connec
 IMAGEM 7 — "Escolher o que ensinar direito" [decisêo]
 headline: Escolher o que | vale a pena
 hook: a decisêo que a máquina nêo {toma}
-Teacher standing at the front of an empty classroom at dusk, arms crossed, looking thoughtfully at rows of empty desks, soft window light, cARCKHÉtic quiet moment, photorealistic, contemplative mood
+Teacher standing at the front of an empty classroom at dusk, arms crossed, looking thoughtfully at rows of empty desks, soft window light, cinematic quiet moment, photorealistic, contemplative mood
 
 IMAGEM 8 — "Comenta: transmitir ou pensar" [engajamento]
 headline: TRANSMITIR | ou PENSAR

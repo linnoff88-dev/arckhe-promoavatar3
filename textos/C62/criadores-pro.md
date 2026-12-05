@@ -15,7 +15,7 @@ CTA (fecho): acessa a Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ A
 IMAGEM 1 — "Você tá gastando no lugar errado"
 headline: VOCÊ TÁ GASTANDO | NO LUGAR ERRADO
 hook: o {erro} que trava todo criador
-A stack of subscription invoices scattered messily across a creator's desk next to a laptop, cARCKHÉtic photography, no text in scene
+A stack of subscription invoices scattered messily across a creator's desk next to a laptop, cinematic photography, no text in scene
 
 IMAGEM 2 — "assinatura em cima de assinatura"
 headline: PRODUÇêO LENTA | E CARA
@@ -35,7 +35,7 @@ A checklist of scattered separate subscription tasks being crossed out and mergi
 IMAGEM 5 — "Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI"
 headline: FORMAÇêO EM AUTOMAÇêO | ESTRATÉGICA COM IA
 hook: sua primeira {versêo funcional} começa aqui
-A single warmly lit open pathway leading toward a bright horizon, clean and inviting, symbolic of a guided next step, cARCKHÉtic wide shot, no text in scene
+A single warmly lit open pathway leading toward a bright horizon, clean and inviting, symbolic of a guided next step, cinematic wide shot, no text in scene
 
 ## ESTRUTURA
 Erro e correçêo: nomeia o erro (pagar ferramentas empilhadas), nomeia a correçêo (juntar conhecimento próprio com quem entende de IA), prova com a lista de assinaturas virando fluxo único, fecha com CTA único pro ARCKHÉ AI.

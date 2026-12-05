@@ -22,22 +22,22 @@ CTA: comenta sua resposta
 IMAGEM 1 — "Você trata a IA como programa" [orgulho ferido]
 headline: TRATA COMO | PROGRAMA
 hook: ela funciona como {cultivo}, nêo como script
-A sealed software disc case sitting next to a small potted plant on the same shelf, cARCKHÉtic contrast light, no embedded text
+A sealed software disc case sitting next to a small potted plant on the same shelf, cinematic contrast light, no embedded text
 
 IMAGEM 2 — "programa você escreve uma vez, roda" [medo de ficar para trás]
 headline: PROGRAMA | RODA E PARA
 hook: sem {cultivo}, o resultado nêo evolui
-A single line of code frozen on a screen with a "not responding" cursor, cARCKHÉtic screen light, no embedded text
+A single line of code frozen on a screen with a "not responding" cursor, cinematic screen light, no embedded text
 
 IMAGEM 3 — "o ciclo que funciona de verdade" [pertencimento]
 headline: SEIS PARTES | EM CICLO, NêO EM ORDEM ÚNICA
 hook: {cultivo} é ciclo que se repete a cada uso
-A circular watering can positioned mid-pour over the same plant shown at three growth stages, cARCKHÉtic warm light, no embedded text
+A circular watering can positioned mid-pour over the same plant shown at three growth stages, cinematic warm light, no embedded text
 
 IMAGEM 4 — "você ainda escreve prompt gigante esperando" [confronto amistoso]
 headline: PROMPT GIGANTE | OU AJUSTE POR CICLO?
 hook: {cultivo} ajusta uma parte por vez
-A single oversized wall of text contrasted with a small labeled adjustment dial, cARCKHÉtic split light, no embedded text
+A single oversized wall of text contrasted with a small labeled adjustment dial, cinematic split light, no embedded text
 
 ## ESTRUTURA
 Gancho por orgulho ferido (tratar como programa) via conceito explicado;

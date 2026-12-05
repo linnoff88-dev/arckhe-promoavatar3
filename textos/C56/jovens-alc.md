@@ -25,7 +25,7 @@ CTA (fecho): comenta aqui embaixo o que você acha
 IMAGEM 1 — "Em cinco anos, metade das profissões" [previsêo-choque]
 headline: A PROFISSêO QUE VOCÊ | ESCOLHEU JÁ MUDOU DE NOME
 hook: metade dos cargos de hoje vira {irreconhecível} em 5 anos
-Split frame: on the left a dusty diploma frame hanging crooked on a wall, on the right the same wall empty with just a lighter rectangle mark where it used to hang, cARCKHÉtic contrast lighting, no text embedded
+Split frame: on the left a dusty diploma frame hanging crooked on a wall, on the right the same wall empty with just a lighter rectangle mark where it used to hang, cinematic contrast lighting, no text embedded
 
 IMAGEM 2 — "Você nêo precisa escolher a profissêo certa" [virada]
 headline: NêO É A ESCOLHA CERTA | É A CONSTÂNCIA CERTA

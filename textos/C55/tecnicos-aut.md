@@ -40,7 +40,7 @@ A wind turbine standing still next to an identical one turning steadily under th
 IMAGEM 6 — "demonstraçêo nêo vira reconhecimento" [virada]
 headline: DEMONSTRAÇêO | NêO É RECONHECIMENTO
 hook: sem você do lado, ninguém consegue {usar de novo}
-A stage spotlight shining on an empty chair after the show ended, folding chairs stacked in the dark background, melancholic cARCKHÉtic lighting
+A stage spotlight shining on an empty chair after the show ended, folding chairs stacked in the dark background, melancholic cinematic lighting
 
 IMAGEM 7 — "você só tem um sistema quando" [PRINCÍPIO]
 headline: O TESTE | FUNCIONA SEM VOCÊ?

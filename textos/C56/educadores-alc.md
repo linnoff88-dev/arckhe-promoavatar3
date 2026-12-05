@@ -33,7 +33,7 @@ A cracked hourglass sitting on an empty teacher's desk, sand spilled and still, 
 IMAGEM 3 — "Quem vai perder espaço" [virada]
 headline: NêO É QUEM USA IA | É QUEM SUMIU
 hook: o risco real é {desaparecer}, nêo a ferramenta
-An empty chair facing a full lecture hall of chairs, single spotlight on the empty one, cARCKHÉtic contrast, no text
+An empty chair facing a full lecture hall of chairs, single spotlight on the empty one, cinematic contrast, no text
 
 IMAGEM 4 — "Parou de aparecer, de gravar aula" [consequência]
 headline: PAROU DE APARECER | SUMIU DO RADAR
@@ -48,7 +48,7 @@ A phone screen glowing in a dark room being the only light source, symbolic of w
 IMAGEM 6 — "Vira referência no assunto" [prova/virada positiva]
 headline: POSTA TODA SEMANA | VIRA REFERÊNCIA
 hook: repetiçêo constrói {reputaçêo}
-A single lit lighthouse beam cutting through fog over a dark sea, guiding, cARCKHÉtic wide shot, no text
+A single lit lighthouse beam cutting through fog over a dark sea, guiding, cinematic wide shot, no text
 
 IMAGEM 7 — "Existe um jeito de gerar" [curiosidade]
 headline: TEM UM JEITO | DE GERAR SOZINHO

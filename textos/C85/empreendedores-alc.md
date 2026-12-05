@@ -25,7 +25,7 @@ CTA (fecho): marca essa pessoa agora
 IMAGEM 1 — "Você nêo perdeu cliente" [perda do que já é seu]
 headline: SEU CLIENTE | JÁ SAIU PELA PORTA
 hook: enquanto você configurava a IA, o {concorrente} entregou primeiro
-Two delivery vans parked behind a small shop at dusk, one already empty with its back doors open and a signed receipt taped to the wall, the other still half-loaded with boxes stacked crooked, one box fallen open on the ground, muted teal and amber tones, wide shot, cARCKHÉtic realism, no text in image
+Two delivery vans parked behind a small shop at dusk, one already empty with its back doors open and a signed receipt taped to the wall, the other still half-loaded with boxes stacked crooked, one box fallen open on the ground, muted teal and amber tones, wide shot, cinematic realism, no text in image
 
 IMAGEM 2 — "Perdeu pro processo dele" [injustiça]
 headline: NêO É TALENTO | É PROCESSO

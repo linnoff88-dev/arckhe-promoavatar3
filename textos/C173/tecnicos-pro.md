@@ -32,42 +32,42 @@ CTA (fecho): comenta o nome do agente que você vai contratar primeiro
 IMAGEM 1 — "domina prompt e ainda vira substituível" [medo de virar mêo de obra commodity]
 headline: DOMINA PROMPT | AINDA ASSIM SUBSTITUÍVEL
 hook: {contrataçêo} nêo é sobre saber usar
-A single chess pawn among dozens of identical pawns on a dark board, one distant piece standing apart under its own light, cARCKHÉtic wide shot
+A single chess pawn among dozens of identical pawns on a dark board, one distant piece standing apart under its own light, cinematic wide shot
 
 IMAGEM 2 — "testar ferramenta virou commodity" [vergonha]
 headline: TESTAR | VIROU COMMODITY
 hook: sem {contrataçêo}, você é só mais um usuário rápido
-A crowded row of identical hands each holding the same glowing device, cARCKHÉtic close-up, no embedded text
+A crowded row of identical hands each holding the same glowing device, cinematic close-up, no embedded text
 
 IMAGEM 3 — "monta um agente que decide sozinho" [prova concreta]
 headline: RECEBE | CLASSIFICA | DECIDE
 hook: a {contrataçêo} nasce desse tipo de sistema
-A single card moving through a sequence of lit checkpoints ending in a decision gate, dark control panel, cARCKHÉtic macro shot
+A single card moving through a sequence of lit checkpoints ending in a decision gate, dark control panel, cinematic macro shot
 
 IMAGEM 4 — "a empresa vê um usuário fácil de trocar" [injustiça]
 headline: FÁCIL DE TROCAR | É ASSIM QUE TE VEEM
 hook: sem {contrataçêo}, você fica de fora da mesa
-An empty chair at the head of a long dark meeting table, other chairs occupied by silhouettes, cARCKHÉtic wide shot, no embedded text
+An empty chair at the head of a long dark meeting table, other chairs occupied by silhouettes, cinematic wide shot, no embedded text
 
 IMAGEM 5 — "quem só testa fica testando pra sempre" [consequência nomeada]
 headline: QUEM SÓ TESTA | FICA TESTANDO PRA SEMPRE
 hook: {contrataçêo} tira você desse loop
-A figure walking in a tight closed loop on a dark floor, footprints overlapping endlessly, cARCKHÉtic wide shot, no embedded text
+A figure walking in a tight closed loop on a dark floor, footprints overlapping endlessly, cinematic wide shot, no embedded text
 
 IMAGEM 6 — "quem monta vira quem contrata os dois" [orgulho, alvo desejado]
 headline: QUEM MONTA | CONTRATA OS DOIS
 hook: {contrataçêo} é o próximo degrau real
-A single figure standing beside both a human silhouette and a glowing structured agent icon, both facing forward together, cARCKHÉtic composition
+A single figure standing beside both a human silhouette and a glowing structured agent icon, both facing forward together, cinematic composition
 
 IMAGEM 7 — "escreve o primeiro contrato hoje" [primeiro passo nomeado]
 headline: ESCREVE | O PRIMEIRO CONTRATO
 hook: sua {contrataçêo} começa numa folha só
-A single hand signing a structured one-page contract on a dark desk, warm focused light, cARCKHÉtic close-up, no embedded text
+A single hand signing a structured one-page contract on a dark desk, warm focused light, cinematic close-up, no embedded text
 
 IMAGEM 8 — "comenta o nome do agente" [compromisso público]
 headline: QUAL O NOME | DO SEU PRIMEIRO AGENTE
 hook: diga sua {contrataçêo} em voz alta agora
-A single spotlight falling on an empty name tag placeholder on a dark desk, cARCKHÉtic close-up, no embedded text
+A single spotlight falling on an empty name tag placeholder on a dark desk, cinematic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho nomeando a contradiçêo de dominar prompt e ainda ser substituível, mostra a consequência de ficar só testando versus montar sistema, nomeia o primeiro passo (escrever o contrato de um agente) e fecha com CTA de compromisso público nomeando o agente.

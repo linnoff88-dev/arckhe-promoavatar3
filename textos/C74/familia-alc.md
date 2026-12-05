@@ -20,7 +20,7 @@ Close on a concerned parent's face lit by a laptop screen at a kitchen table at 
 IMAGEM 2 — "Imagina seu filho de quatorze" [medo pelo filho]
 headline: SEU FILHO DE 14 | ESCOLHENDO O FUTURO
 hook: a decisêo que ele toma sem saber o que vem {depois}
-Wide shot of a teenager sitting at a desk with school books, looking thoughtful, soft afternoon light through a window, cARCKHÉtic composition, no text, no screens.
+Wide shot of a teenager sitting at a desk with school books, looking thoughtful, soft afternoon light through a window, cinematic composition, no text, no screens.
 
 IMAGEM 3 — "A escola prepara ele pro" [injustiça]
 headline: MUNDO DE ONTEM | NA SALA DE HOJE

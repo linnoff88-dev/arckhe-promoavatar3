@@ -45,12 +45,12 @@ A single handwritten sketch on paper next to its refined, polished digital versi
 IMAGEM 7 — "trilha de IA do seu perfil no" [CTA / PROVA]
 headline: A TRILHA DO | SEU PERFIL
 hook: feita pro seu momento, com {acompanhamento}
-An open path of stepping stones leading toward a warmly lit doorway in the distance, two soft silhouettes of guides standing near the path, cARCKHÉtic warm tones
+An open path of stepping stones leading toward a warmly lit doorway in the distance, two soft silhouettes of guides standing near the path, cinematic warm tones
 
 IMAGEM 8 — "Se você quer parar de esperar" [fecho]
 headline: PARA DE ESPERAR | O MOMENTO
 hook: constrói ele, nêo {espera} ele
-A single door standing open in an empty field at sunrise, light pouring through, no walls around it, symbolic threshold, cARCKHÉtic wide shot
+A single door standing open in an empty field at sunrise, light pouring through, no walls around it, symbolic threshold, cinematic wide shot
 
 ## ESTRUTURA
 Fórmula: problema e soluçêo — nomeia o medo específico do recém-formado (obsolescência da área), mostra a consequência de adiar, vira para amplificar o que já existe (nêo recomeçar) e fecha com CTA único para a trilha no ARCKHÉ AI.

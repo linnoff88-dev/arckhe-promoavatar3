@@ -22,7 +22,7 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "O erro nêo é do seu filho" [ATENÇêO/capa]
 headline: O ERRO NêO É | DO SEU FILHO
 hook: você trata a IA como {estagiária} — ele nêo
-Close-up over-the-shoulder of a mother's hand hovering near a tablet on a kitchen table at night, a teenager's blurred silhouette typing in soft background focus, warm kitchen light against cool screen glow, unresolved tension in her posture, cARCKHÉtic realism, shallow depth of field, no visible text on screen
+Close-up over-the-shoulder of a mother's hand hovering near a tablet on a kitchen table at night, a teenager's blurred silhouette typing in soft background focus, warm kitchen light against cool screen glow, unresolved tension in her posture, cinematic realism, shallow depth of field, no visible text on screen
 
 IMAGEM 2 — "ele pedindo pra IA resolver o dever"
 headline: ELE PEDE DIFERENTE | DO QUE VOCÊ PENSA
@@ -47,7 +47,7 @@ Clean minimalist desk with a single sheet of paper and a pen resting on it, soft
 IMAGEM 6 — "seu filho descobriu isso sozinho"
 headline: ELE JÁ DESCOBRIU | VOCÊ AINDA NêO
 hook: quem aprendeu {sozinho} está na frente
-Teenager leaning back in chair with quiet confident posture, laptop screen glow on face, relaxed body language, home bedroom setting at dusk, cARCKHÉtic naturalism, no visible screen text
+Teenager leaning back in chair with quiet confident posture, laptop screen glow on face, relaxed body language, home bedroom setting at dusk, cinematic naturalism, no visible screen text
 
 IMAGEM 7 — "responde 1 ou 2" [ENGAJAMENTO]
 headline: 1 OU 2? | COMENTA AGORA

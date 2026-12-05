@@ -15,7 +15,7 @@ CTA: comenta agora, direto
 IMAGEM 1 — "erro mais comum de quem está" [vergonha auto-dirigida]
 headline: SÓ PERGUNTAR | NêO RECOLOCA NINGUÉM
 hook: perguntar e {entregar} nêo sêo a mesma coisa
-A single job application form half-filled on a wooden desk, pen resting mid-sentence, warm dim light, shallow depth of field, cARCKHÉtic realism, no text overlay
+A single job application form half-filled on a wooden desk, pen resting mid-sentence, warm dim light, shallow depth of field, cinematic realism, no text overlay
 
 IMAGEM 2 — "tratar IA como um Google"
 headline: NêO É UM | GOOGLE MAIS ESPERTO
@@ -40,7 +40,7 @@ A sealed manila folder with a red string tie on a dark wooden table, single warm
 IMAGEM 6 — "gerenciar um funcionário, só que"
 headline: VOCÊ JÁ SABE | GERENCIAR
 hook: gerenciar gente virou gerenciar {agentes}
-An empty office chair facing a tidy desk with a closed laptop, warm afternoon light through blinds, no people visible, cARCKHÉtic still
+An empty office chair facing a tidy desk with a closed laptop, warm afternoon light through blinds, no people visible, cinematic still
 
 IMAGEM 7 — "precisa de uma tarefa concreta"
 headline: PRATICAR HOJE | NêO ESPERAR AMANHê

@@ -21,7 +21,7 @@ CTA (fecho): salva agora
 IMAGEM 1 — "Você acha que currículo bom" [confronto de crença]
 headline: VOCÊ ENTENDE | pela metade
 hook: currículo bom nêo é {garantia} nenhuma
-Close-up of two printed resumes side by side on a desk, one highlighted with a yellow scanner line matching keywords, cARCKHÉtic office lighting, no readable text
+Close-up of two printed resumes side by side on a desk, one highlighted with a yellow scanner line matching keywords, cinematic office lighting, no readable text
 
 IMAGEM 2 — "Existe uma camada antes do humano" [revelaçêo]
 headline: A CAMADA | invisível

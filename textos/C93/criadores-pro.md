@@ -75,7 +75,7 @@ A single conveyor belt with only one item moving slowly across it in an otherwis
 IMAGEM 6 — "Um vídeo por vez" [padrêo atual]
 headline: 1 VÍDEO | 1 APP | 1 CANSAÇO
 hook: tudo isolado, {nada conectado}
-Three separate small islands floating apart in dark water, disconnected by gaps, moody blue lighting, cARCKHÉtic wide shot, no text visible
+Three separate small islands floating apart in dark water, disconnected by gaps, moody blue lighting, cinematic wide shot, no text visible
 
 IMAGEM 7 — "O primeiro passo nêo" [correçêo de expectativa]
 headline: NêO É COMPRAR | OUTRA FERRAMENTA
@@ -95,7 +95,7 @@ A single gear starting to turn among two still gears, motion blur only on the mo
 IMAGEM 10 — "Comenta aqui qual das" [compromisso público]
 headline: COMENTA QUAL | VOCÊ ESCOLHE
 hook: escrito, pra nêo {fingir que esqueceu}
-Close-up of a thumb typing a short comment into a dark phone interface, cursor blinking, tense shallow focus, cARCKHÉtic blue-black tones, no readable UI text
+Close-up of a thumb typing a short comment into a dark phone interface, cursor blinking, tense shallow focus, cinematic blue-black tones, no readable UI text
 
 ## ESTRUTURA
 Formato dor específica → consequência de nêo agir → primeiro passo nomeado (listar as 3 etapas manuais), eixo emocional de vergonha auto-dirigida por já ter percebido e nêo ter agido, retençêo pela reformulaçêo honesta da consequência (nêo é parar, é continuar sem fábrica), engajamento por compromisso público nomeado (ideia/ediçêo/variaçêo) escrito nos comentários.

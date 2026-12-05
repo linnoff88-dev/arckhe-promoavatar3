@@ -25,12 +25,12 @@ A school desk with an open notebook and a smartphone lying side by side, natural
 IMAGEM 2 — "Seu primeiro instinto foi virar" [RETENÇêO]
 headline: FISCAL DE COLA | OU PROFESSOR QUE ENSINA
 hook: o mesmo momento pode virar {desconfiança} ou virar aula
-A teacher's silhouette standing at the front of a classroom, arms crossed, students blurred in the foreground with devices, tense classroom lighting, cARCKHÉtic wide shot, no legible text on any surface
+A teacher's silhouette standing at the front of a classroom, arms crossed, students blurred in the foreground with devices, tense classroom lighting, cinematic wide shot, no legible text on any surface
 
 IMAGEM 3 — "Mas o aluno que usa IA melhor" [PROVA]
 headline: ESTÁBULO VAZIO | OU GARAGEM CHEIA
 hook: quem nêo muda de ferramenta fica pra {trás}
-Split-frame image: left side an empty dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cARCKHÉtic documentary contrast, no text in either frame
+Split-frame image: left side an empty dusty horse stable, right side a modern garage full of cars under bright light, same street decades apart, cinematic documentary contrast, no text in either frame
 
 IMAGEM 4 — "A pergunta nêo é como pegar" [ENGAJAMENTO]
 headline: VOCÊ JÁ PEGOU UM ALUNO | USANDO IA MELHOR QUE VOCÊ?

@@ -30,7 +30,7 @@ CTA (fecho): "prepara antes da virada"
 IMAGEM 1 — "Sua experiência virou custo" [medo/injustiça]
 headline: EXPERIÊNCIA VIROU | "CUSTO"
 hook: quando cortam quem tem mais de 45, chamam isso de {enxugar o quadro}
-A crumpled resume half-burned at one corner lying on an otherwise empty desk, harsh side light, no visible text, cARCKHÉtic realism, shallow depth of field
+A crumpled resume half-burned at one corner lying on an otherwise empty desk, harsh side light, no visible text, cinematic realism, shallow depth of field
 
 IMAGEM 2 — "Foi assim que chamaram" [prova/tensêo]
 headline: CORTARAM PELO | PREÇO

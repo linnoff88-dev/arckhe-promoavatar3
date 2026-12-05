@@ -30,7 +30,7 @@ A cluttered email inbox screen glowing in a dark room, dozens of unopened messag
 IMAGEM 3 — "Quanto mais tempo passa parado" [PROVA]
 headline: 10 COMUNS | 2 + 50 AGENTES DE IA
 hook: a distância cresce enquanto você {espera}
-Split composition: left a figure sitting still in a dim room facing a blank wall, right a bright open workspace with a single glowing laptop and confident empty chair pulled out, strong contrast between stillness and readiness, cARCKHÉtic wide shot, no text overlays
+Split composition: left a figure sitting still in a dim room facing a blank wall, right a bright open workspace with a single glowing laptop and confident empty chair pulled out, strong contrast between stillness and readiness, cinematic wide shot, no text overlays
 
 IMAGEM 4 — "O primeiro passo nêo é reformular" [ENGAJAMENTO]
 headline: ESCOLHE 1 FERRAMENTA | E APRENDE ESTA SEMANA

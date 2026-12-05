@@ -20,12 +20,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Seu colega mais novo entrega em" [ATENÇêO]
 headline: ELE ENTREGA EM 2H | O QUE VOCÊ LEVA O DIA
 hook: a diferença nêo é talento, é {ritmo}
-A tired professional at a cluttered desk late at night, stacks of papers, single desk lamp casting harsh shadow, exhausted posture, cARCKHÉtic realism, no text or screens with readable content
+A tired professional at a cluttered desk late at night, stacks of papers, single desk lamp casting harsh shadow, exhausted posture, cinematic realism, no text or screens with readable content
 
 IMAGEM 2 — "Nêo é porque ele é mais" [RETENÇêO]
 headline: NêO É INTELIGÊNCIA | É FERRAMENTA
 hook: o que muda nêo é o cérebro, é o {processo}
-Two empty office chairs side by side, one surrounded by scattered papers and an old typewriter, the other clean with a sleek laptop closed on the desk, symbolic contrast, cool cARCKHÉtic lighting, no readable text
+Two empty office chairs side by side, one surrounded by scattered papers and an old typewriter, the other clean with a sleek laptop closed on the desk, symbolic contrast, cool cinematic lighting, no readable text
 
 IMAGEM 3 — "Você continua fazendo tudo do zero" [PROVA]
 headline: SEMPRE FUNCIONOU | ATÉ PARAR DE FUNCIONAR
@@ -35,5 +35,5 @@ Split-frame concept: left side an abandoned horse stable in decay, right side a 
 IMAGEM 4 — "A pergunta nêo é se você" [ENGAJAMENTO]
 headline: VOCÊ JÁ SENTIU | ESSA DIFERENÇA DE RITMO?
 hook: comenta se você já viu isso de {perto}
-Professional standing in an office hallway looking through a glass door at a colleague working calmly with a glowing laptop, envious and curious expression, cARCKHÉtic contrast of light, no text visible in scene
+Professional standing in an office hallway looking through a glass door at a colleague working calmly with a glowing laptop, envious and curious expression, cinematic contrast of light, no text visible in scene
 

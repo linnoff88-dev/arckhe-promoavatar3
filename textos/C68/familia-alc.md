@@ -23,7 +23,7 @@ CTA (fecho): comenta 1 ou 2 e marca outro pai que precisa ver isso
 IMAGEM 1 — "Seu filho tem 12 anos e" [gatilho ATENÇêO]
 headline: ELE JÁ ESCOLHEU | A PROFISSêO
 hook: a decisêo de {hoje} pode nêo existir no {futuro}
-A child's school desk with an open notebook, "ENGENHEIRO" written carefully in handwriting on the top of a page, backpack hanging on the chair, warm afternoon light through a window — the scene feels earnest and hopeful, but the notebook page is otherwise empty, as if the plan stops right there. CARCKHÉtic, shallow depth of field.
+A child's school desk with an open notebook, "ENGENHEIRO" written carefully in handwriting on the top of a page, backpack hanging on the chair, warm afternoon light through a window — the scene feels earnest and hopeful, but the notebook page is otherwise empty, as if the plan stops right there. Cinematic, shallow depth of field.
 
 IMAGEM 2 — "Só que ninguém contou pra" [gatilho]
 headline: NINGUÉM CONTOU PRA ELE | O QUE VEM DEPOIS

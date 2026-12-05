@@ -32,42 +32,42 @@ CTA (fecho): salva o vídeo e testa nos seus próprios agentes
 IMAGEM 1 — "existe um formulário que sua IA nunca preencheu" [alívio negado]
 headline: O FORMULÁRIO | QUE FALTA
 hook: sete {campos} decidem tudo
-A blank seven-line hiring form resting on a clean desk, single warm spotlight, cARCKHÉtic photo, no embedded text
+A blank seven-line hiring form resting on a clean desk, single warm spotlight, cinematic photo, no embedded text
 
 IMAGEM 2 — "gerenciar ela como gerencia gente" [pertencimento]
 headline: GERENCIA IA | COMO GERENCIA GENTE
 hook: o mesmo {campo}, outro contratado
-Two identical desks side by side, one with a person's nameplate and one with a small terminal, symmetrical cARCKHÉtic composition
+Two identical desks side by side, one with a person's nameplate and one with a small terminal, symmetrical cinematic composition
 
 IMAGEM 3 — "funçêo, entradas, regras" [prova concreta]
 headline: FUNÇêO | ENTRADAS | REGRAS
 hook: os três primeiros {campos}
-Three labeled index cards laid in a row on a wooden table, soft daylight, cARCKHÉtic overhead shot, no embedded text
+Three labeled index cards laid in a row on a wooden table, soft daylight, cinematic overhead shot, no embedded text
 
 IMAGEM 4 — "ferramentas, autonomia, saídas, metas" [prova concreta]
 headline: FERRAMENTAS | AUTONOMIA | METAS
 hook: os quatro {campos} finais
-Four small labeled toolboxes arranged in a neat line, warm workshop light, cARCKHÉtic wide shot, no embedded text
+Four small labeled toolboxes arranged in a neat line, warm workshop light, cinematic wide shot, no embedded text
 
 IMAGEM 5 — "agente recebe lead, pesquisa, consulta CRM" [demonstraçêo]
 headline: RECEBE | PESQUISA | CLASSIFICA
 hook: o {campo} vira etapa real
-A single document passing through three open trays labeled in sequence on a desk, cARCKHÉtic top-down shot, no embedded text
+A single document passing through three open trays labeled in sequence on a desk, cinematic top-down shot, no embedded text
 
 IMAGEM 6 — "sabe quando chamar um humano" [alívio]
 headline: SABE QUANDO | PARAR
 hook: a autonomia tem {campo} de limite
-A hand resting near a small bell on a desk, calm warm light, cARCKHÉtic close-up, no embedded text
+A hand resting near a small bell on a desk, calm warm light, cinematic close-up, no embedded text
 
 IMAGEM 7 — "preenche antes de ligar a IA" [medo de ficar pra trás]
 headline: PREENCHE | ANTES DE LIGAR
 hook: sem {campo}, ela decide sozinha
-A finger about to press a power switch beside a completed checklist, dramatic side light, cARCKHÉtic close-up
+A finger about to press a power switch beside a completed checklist, dramatic side light, cinematic close-up
 
 IMAGEM 8 — "gerenciar IA é gerenciar gente com um campo a mais" [princípio repetível]
 headline: GENTE + UM CAMPO
 hook: é assim que se gerencia {campo}
-A single completed seven-line form pinned neatly at the center of an otherwise empty corkboard, cARCKHÉtic wide shot, no embedded text
+A single completed seven-line form pinned neatly at the center of an otherwise empty corkboard, cinematic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho de formulário ausente, ensina os sete campos em blocos de três e quatro, demonstra com o exemplo do agente de leads, fecha em princípio repetível pra salvar e testar.

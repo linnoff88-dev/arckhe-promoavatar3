@@ -32,7 +32,7 @@ A cluttered desk with dozens of app icons printed on sticky notes covering every
 IMAGEM 2 — "Mas técnica nêo é o" [gatilho]
 headline: NêO É QUEM SABE MAIS | É QUEM É OUVIDO
 hook: {competência} sem {alcance} nêo chega a ninguém
-A skilled craftsman's workbench full of precision tools, immaculate and well-organized, positioned inside a windowless room with no door visible — the mastery is real but the room has no way out to anyone else. CARCKHÉtic, isolating composition.
+A skilled craftsman's workbench full of precision tools, immaculate and well-organized, positioned inside a windowless room with no door visible — the mastery is real but the room has no way out to anyone else. Cinematic, isolating composition.
 
 IMAGEM 3 — "Repara: a IA está deixando" [gatilho RETENÇêO]
 headline: A IA NIVELOU A PRODUÇêO | NêO NIVELOU A ATENÇêO

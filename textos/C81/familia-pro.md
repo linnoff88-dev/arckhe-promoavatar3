@@ -50,7 +50,7 @@ Small labeled typographic tags arranged in a precise row on a dark table, clean 
 IMAGEM 8 — "pedido vago recebe resposta vaga"
 headline: PEDIDO VAGO | RESPOSTA VAGA
 hook: comando específico exige o {trabalho difícil}
-Two paths in a foggy landscape, one blurred and indistinct, the other sharply lit, symbolic fork, cARCKHÉtic depth
+Two paths in a foggy landscape, one blurred and indistinct, the other sharply lit, symbolic fork, cinematic depth
 
 IMAGEM 9 — "comenta primeiro passo, compromisso público"
 headline: COMENTA | "PRIMEIRO PASSO"

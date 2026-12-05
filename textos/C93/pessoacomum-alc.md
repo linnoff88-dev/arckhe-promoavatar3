@@ -45,7 +45,7 @@ IMAGEM 4 — "duas portas, dois caminhos" [bifurcaçêo]
 headline: APRENDER SOBRE | OU CRIAR COM
 Duas portas iguais por fora, luz diferente vazando por baixo de cada uma
 hook: escolher entre {aprender} e {fazer}
-Symmetrical corridor with two identical doors, one leaking dim blue light, the other leaking warm gold light, converging perspective, cARCKHÉtic contrast, no on-screen text
+Symmetrical corridor with two identical doors, one leaking dim blue light, the other leaking warm gold light, converging perspective, cinematic contrast, no on-screen text
 
 IMAGEM 5 — "objeto fora de lugar: diploma empoeirado" [consequência concreta]
 headline: SÓ ENTENDER NêO | MUDA NADA

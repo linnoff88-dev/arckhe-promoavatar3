@@ -15,7 +15,7 @@ CTA (fecho): salva e testa montar o seu
 IMAGEM 1 — "Quase todo mundo que sabe"
 headline: SABER PROMPT | NêO É SABER IA
 hook: a metade do caminho que parece {o caminho todo}
-A single glowing speech-bubble icon floating alone in dark space, isolated and small, surrounded by empty void, moody blue lighting, no text embedded, cARCKHÉtic
+A single glowing speech-bubble icon floating alone in dark space, isolated and small, surrounded by empty void, moody blue lighting, no text embedded, cinematic
 
 IMAGEM 2 — "A outra metade é fazer"
 headline: A OUTRA METADE | É VIRAR SISTEMA
@@ -35,7 +35,7 @@ Chat bubble dissolving into scattered fragments of light in dark space, dispersi
 IMAGEM 5 — "A conversa você repete toda"
 headline: CONVERSA VOCÊ REPETE | AGENTE VOCÊ ACIONA
 hook: a diferença entre {refazer} e {disparar}
-Split composition: left a person typing the same message repeatedly on a dim screen, right a single glowing button triggering a chain reaction of connected lights, dark cARCKHÉtic contrast
+Split composition: left a person typing the same message repeatedly on a dim screen, right a single glowing button triggering a chain reaction of connected lights, dark cinematic contrast
 
 IMAGEM 6 — "É aí que mora o"
 headline: O PORTFÓLIO TÉCNICO | NêO SêO PRINTS
@@ -50,7 +50,7 @@ Warm amber-lit mentorship scene silhouette, two figures reviewing a glowing tech
 IMAGEM 8 — "Guarda esse princípio: ferramenta você"
 headline: FERRAMENTA VOCÊ USA | SISTEMA VOCÊ POSSUI
 hook: o princípio que fica depois do {vídeo acabar}
-Solid glowing geometric structure standing alone in dark space, stable and self-illuminated, symbolic of ownership and permanence, cARCKHÉtic wide shot
+Solid glowing geometric structure standing alone in dark space, stable and self-illuminated, symbolic of ownership and permanence, cinematic wide shot
 
 ## ESTRUTURA
 Explicaçêo de conceito: expõe a crença incompleta (prompt = saber IA), revela a peça que falta (pipeline com decisêo e açêo), contrasta os dois resultados, e fecha com um princípio memorável — marca aparece de leve no meio, nêo na abertura.

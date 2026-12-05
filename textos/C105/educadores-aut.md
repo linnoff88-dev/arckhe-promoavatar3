@@ -30,7 +30,7 @@ A student frozen mid-sentence in front of a teacher's desk, printed essay in han
 IMAGEM 2 — "Sabe o quê, nêo o porquê"
 headline: SABE O QUÊ. | NêO SABE O PORQUÊ.
 hook: a lacuna que separa copiar de {aprender}
-Two overlapping thought bubbles above a student's head, one filled with a clear answer, the other empty and cracked, soft cARCKHÉtic lighting
+Two overlapping thought bubbles above a student's head, one filled with a clear answer, the other empty and cracked, soft cinematic lighting
 
 IMAGEM 3 — "A letra U do framework"
 headline: A LETRA U | DE UM FRAMEWORK

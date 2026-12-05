@@ -21,7 +21,7 @@ A cluttered desk with a dozen identical sticky notes each reading a different ap
 IMAGEM 2 — "Enquanto você experimenta prompt novo" [RETENÇêO]
 headline: ENQUANTO ISSO | O CONCORRENTE JÁ RODA
 hook: seu concorrente cortou {custo} enquanto você ainda testa
-Split composition: left side a small shop with lights off and a closed sign, right side the same shop type fully lit and busy with a delivery van outside, same street, same time of day, cARCKHÉtic contrast
+Split composition: left side a small shop with lights off and a closed sign, right side the same shop type fully lit and busy with a delivery van outside, same street, same time of day, cinematic contrast
 
 IMAGEM 3 — "aprendeu a montar um projeto do início" [PROVA]
 headline: MONTAR DO ZERO | ATÉ FUNCIONAR

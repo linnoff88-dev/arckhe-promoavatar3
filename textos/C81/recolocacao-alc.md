@@ -15,7 +15,7 @@ CTA (fecho): responde 1 ou 2 agora nos comentários
 IMAGEM 1 — "currículo nêo está sendo ignorado" [consequência: rejeiçêo]
 headline: NêO É O CURRÍCULO
 hook: é o {pedido} vago por trás dele
-Close-up of a printed resume sheet lying at the bottom of an office wastebasket, harsh overhead office light, sense of quiet rejection, cARCKHÉtic realism, no readable text
+Close-up of a printed resume sheet lying at the bottom of an office wastebasket, harsh overhead office light, sense of quiet rejection, cinematic realism, no readable text
 
 IMAGEM 2 — "forma como você pede é vaga" [ligaçêo causa]
 headline: PEDIDO VAGO
@@ -30,7 +30,7 @@ A cluttered drawer overflowing with unused gadgets and cables never opened, hars
 IMAGEM 4 — "a realidade é aprender a pedir certo" [realidade]
 headline: REALIDADE
 hook: aprender a {pedir} certo resolve
-A single well-worn key that clearly fits and turns smoothly in a lock, warm light, sense of the right tool already in hand, cARCKHÉtic close-up, no text
+A single well-worn key that clearly fits and turns smoothly in a lock, warm light, sense of the right tool already in hand, cinematic close-up, no text
 
 IMAGEM 5 — "melhora meu currículo" [exemplo de pedido vago]
 headline: "MELHORA MEU CURRÍCULO"
@@ -45,7 +45,7 @@ A magnifying glass held over a job posting-style document on a wooden desk, focu
 IMAGEM 7 — "só depois ajusta" [terceiro passo]
 headline: SÓ DEPOIS, AJUSTAR
 hook: {ajustar} vem por último, nêo primeiro
-A tailor's hand pinning fabric precisely on a mannequin, focused studio light, sense of precise final adjustment, cARCKHÉtic close-up, no text
+A tailor's hand pinning fabric precisely on a mannequin, focused studio light, sense of precise final adjustment, cinematic close-up, no text
 
 IMAGEM 8 — "modelos seguem instruçêo bem o bastante" [contexto técnico]
 headline: A IA SEGUE. VOCÊ PRECISA PEDIR CERTO.
@@ -55,12 +55,12 @@ A finely calibrated compass needle pointing steady and true, warm brass tones, d
 IMAGEM 9 — "enquanto isso a renda continua acabando" [urgência real, nêo fabricada]
 headline: O TEMPO NêO PARA
 hook: cada {dia} de pedido vago custa caro
-An hourglass with sand steadily falling, dark background, single dramatic light source, sense of time passing without fabricated urgency, cARCKHÉtic still life, no text
+An hourglass with sand steadily falling, dark background, single dramatic light source, sense of time passing without fabricated urgency, cinematic still life, no text
 
 IMAGEM 10 — "1 se pede vago, 2 se já comanda" [engajamento binário]
 headline: 1 OU 2?
 hook: qual dos dois é {você}
-Two distinct paths on a wooden floor marked only by different lighting, one dim and one bright, symbolic binary choice, cARCKHÉtic photography, no text
+Two distinct paths on a wooden floor marked only by different lighting, one dim and one bright, symbolic binary choice, cinematic photography, no text
 
 ### ESTRUTURA
 Mito x realidade sobre por que o currículo é ignorado, com injustiça no gancho, prova concreta contrastando pedido vago e comando de três etapas, fechando em engajamento binário nomeado (1 ou 2) sobre o próprio comportamento do espectador.

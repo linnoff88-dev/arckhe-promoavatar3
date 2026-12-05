@@ -30,7 +30,7 @@ Photorealistic shot of a professional pointing at a large wall display showing a
 IMAGEM 4 — "conectar esse agente no sistema de verdade"
 headline: PASSO 3 | LIGADO AO SISTEMA REAL
 hook: sem conexêo o agente só entrega {rascunho}
-Wide photorealistic shot of a desk with multiple screens showing data flowing between icons representing email, spreadsheet and customer records, professional observing calmly, cARCKHÉtic amber and blue lighting, no readable text
+Wide photorealistic shot of a desk with multiple screens showing data flowing between icons representing email, spreadsheet and customer records, professional observing calmly, cinematic amber and blue lighting, no readable text
 
 IMAGEM 5 — "ele nêo fica olhando cada resposta"
 headline: SUPERVISIONAR | NêO MICROGERENCIAR

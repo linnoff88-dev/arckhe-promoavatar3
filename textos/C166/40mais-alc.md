@@ -20,7 +20,7 @@ A tense split-screen scene: on one side a person in their 50s standing alone in 
 IMAGEM 2 — "vinte anos aprendendo a resolver"
 headline: 20 ANOS | DE EXPERIÊNCIA
 hook: o que levou décadas pra construir nêo cabe num teste de velocidade
-Close-up of weathered, experienced hands working through stacks of paper documents and a laptop, warm desk lamp light, sense of accumulated skill, cARCKHÉtic depth of field.
+Close-up of weathered, experienced hands working through stacks of paper documents and a laptop, warm desk lamp light, sense of accumulated skill, cinematic depth of field.
 
 IMAGEM 3 — "gente de vinte e cinco anos te chamando de lento"
 headline: "VOCÊ É LENTO" | DIZEM PRA VOCÊ
@@ -35,12 +35,12 @@ A large control room screen splitting into multiple glowing task panels, abstrac
 IMAGEM 5 — "nêo é sobre quem digita mais rápido"
 headline: NêO É VELOCIDADE | É DIREÇêO
 hook: o vencedor nêo é quem aperta mais teclas — é quem sabe {orquestrar}
-Wide shot of a command desk with multiple monitors showing parallel automated workflows completing tasks, one person calmly overseeing, confident posture, cARCKHÉtic corporate lighting.
+Wide shot of a command desk with multiple monitors showing parallel automated workflows completing tasks, one person calmly overseeing, confident posture, cinematic corporate lighting.
 
 IMAGEM 6 — "sabe dirigir um time de agentes de IA"
 headline: DIRIGIR | UM TIME DE AGENTES
 hook: a nova funçêo nêo é operar — é {comandar} um time que nunca cansa
-Multiple abstract task panels on a large curved display each showing a different automated process progressing independently, a mature professional pointing calmly at one panel, confident and in control, cARCKHÉtic tone.
+Multiple abstract task panels on a large curved display each showing a different automated process progressing independently, a mature professional pointing calmly at one panel, confident and in control, cinematic tone.
 
 IMAGEM 7 — "exatamente o que você tem: juízo, experiência"
 headline: JUÍZO | E EXPERIÊNCIA

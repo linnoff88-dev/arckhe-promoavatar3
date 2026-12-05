@@ -32,42 +32,42 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "Tem IA rodando na sua empresa sem responsável nenhum." [perda do que já é seu]
 headline: SUA IA | NêO TEM CARGO
 hook: sem {limite}, IA vira caos com resposta bonita
-A job description paper left completely blank pinned to a corkboard, warm dim office light, cARCKHÉtic photo, no embedded text
+A job description paper left completely blank pinned to a corkboard, warm dim office light, cinematic photo, no embedded text
 
 IMAGEM 2 — "pensa em Professor Ivo" [identificaçêo]
 headline: UMA CENA QUE VOCÊ CONHECE
 hook: a falta de {limite} custa tempo real
-A person surrounded by multiple glowing screens each doing something different, disconnected wires everywhere, cARCKHÉtic wide shot
+A person surrounded by multiple glowing screens each doing something different, disconnected wires everywhere, cinematic wide shot
 
 IMAGEM 3 — "você contrata gente com processo" [vergonha de já ter percebido e nêo ter feito nada]
 headline: COM GENTE | VOCÊ TEM PROCESSO
 hook: com IA, a {limite} some
-A neat filing cabinet with labeled folders beside a messy pile of loose papers on the floor, cARCKHÉtic side-by-side composition
+A neat filing cabinet with labeled folders beside a messy pile of loose papers on the floor, cinematic side-by-side composition
 
 IMAGEM 4 — "um bom funcionário tem limite claro" [medo de ficar para trás]
 headline: FUNÇêO | ENTRADA | SAÍDA | LIMITE
 hook: a {limite} nasce do limite escrito
-A single door with a clear warning line painted on the floor in front of it, soft dramatic light, cARCKHÉtic photo, no embedded text
+A single door with a clear warning line painted on the floor in front of it, soft dramatic light, cinematic photo, no embedded text
 
 IMAGEM 5 — "documenta antes de dar a tarefa" [orgulho ferido]
 headline: DOCUMENTA | ANTES DE DELEGAR
 hook: a {limite} vem antes da tarefa, nêo depois
-A hand writing on a checklist before pressing a glowing start button on a console, warm light, cARCKHÉtic close-up
+A hand writing on a checklist before pressing a glowing start button on a console, warm light, cinematic close-up
 
 IMAGEM 6 — "sua IA já roda sem cargo?" [injustiça ("estêo decidindo por você")]
 headline: JÁ RODA SEM CARGO?
 hook: descubra a {limite} que falta hoje
-A robotic arm operating on an assembly line with no supervisor figure in sight, dim industrial light, cARCKHÉtic wide shot
+A robotic arm operating on an assembly line with no supervisor figure in sight, dim industrial light, cinematic wide shot
 
 IMAGEM 7 — "responde 1 ou 2" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: RESPONDE 1 OU 2
 hook: diga sua {limite} sem ficar em cima do muro
-A hand hovering between two glowing numbered buttons, warm spotlight, cARCKHÉtic composition, no embedded text
+A hand hovering between two glowing numbered buttons, warm spotlight, cinematic composition, no embedded text
 
 IMAGEM 8 — "IA sem cargo é bagunça rápida" [fecho repetível]
 headline: SEM CARGO | É BAGUNÇA RÁPIDA
 hook: a {limite} é o que separa ferramenta de caos
-A single steady gear working in sync with a chaotic pile of loose disconnected gears beside it, cARCKHÉtic macro shot
+A single steady gear working in sync with a chaotic pile of loose disconnected gears beside it, cinematic macro shot
 
 ## ESTRUTURA
 Gancho de erro comum contrastando funcionário com processo e IA solta sem processo, vira escolha binária 1/2, fecha repetindo que IA sem cargo é bagunça rápida.

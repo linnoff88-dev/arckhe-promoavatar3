@@ -15,7 +15,7 @@ CTA (fecho): comenta "vou verificar meu sistema" agora
 IMAGEM 1 — "pasta cheia de tutorial que nunca virou nada" [consequência concreta]
 headline: TUTORIAL INFINITO
 hook: nada disso virou {seu}
-A folder overflowing with hundreds of unopened video thumbnails printed as tiny stacked papers, cluttered desk, harsh light, sense of accumulated unused learning, cARCKHÉtic realism, no readable text
+A folder overflowing with hundreds of unopened video thumbnails printed as tiny stacked papers, cluttered desk, harsh light, sense of accumulated unused learning, cinematic realism, no readable text
 
 IMAGEM 2 — "nêo é falta de talento, é falta de sistema" [correçêo de causa]
 headline: NêO É TALENTO
@@ -25,12 +25,12 @@ Scattered loose gears never assembled into a working machine, cold flat lighting
 IMAGEM 3 — "testando prompt genérico ferramenta por ferramenta" [ciclo vazio]
 headline: FERRAMENTA POR FERRAMENTA
 hook: o mesmo {prompt} genérico, sempre
-A row of identical generic app icons repeating endlessly into the distance, flat cold lighting, sense of an endless unchanging cycle, cARCKHÉtic still life, no readable text
+A row of identical generic app icons repeating endlessly into the distance, flat cold lighting, sense of an endless unchanging cycle, cinematic still life, no readable text
 
 IMAGEM 4 — "quem já entendeu está construindo algo que fica de pé" [contraste, prova]
 headline: ALGO QUE FICA DE PÉ
 hook: mesmo depois que a {moda} passa
-A single solid stone structure standing firm while lighter debris blows past it in the wind, dramatic lighting, sense of durability amid change, cARCKHÉtic photography, no text
+A single solid stone structure standing firm while lighter debris blows past it in the wind, dramatic lighting, sense of durability amid change, cinematic photography, no text
 
 IMAGEM 5 — "vai ser mêo de obra commodity" [consequência de nêo agir]
 headline: MêO DE OBRA COMMODITY
@@ -40,7 +40,7 @@ A vast warehouse shelf filled with thousands of identical unmarked boxes, cold i
 IMAGEM 6 — "primeiro passo nêo é abrir mais ferramenta" [correçêo de expectativa]
 headline: NêO É MAIS UMA FERRAMENTA
 hook: é um {comando} diferente
-A hand hovering over yet another unopened software box, hesitating, focused warm light, sense of resisting the automatic reflex, cARCKHÉtic close-up, no readable text
+A hand hovering over yet another unopened software box, hesitating, focused warm light, sense of resisting the automatic reflex, cinematic close-up, no readable text
 
 IMAGEM 7 — "pegar um problema real que já tem" [primeiro passo nomeado, início]
 headline: UM PROBLEMA REAL
@@ -60,7 +60,7 @@ A finely tuned instrument dial resting precisely on the exact mark, industrial s
 IMAGEM 10 — "vou verificar meu sistema" [compromisso público]
 headline: VOU VERIFICAR MEU SISTEMA
 hook: comenta se você {topa}
-A single hand about to press a bold physical button on an industrial control panel, dramatic spotlight, moment of decisive commitment, cARCKHÉtic close-up, no text
+A single hand about to press a bold physical button on an industrial control panel, dramatic spotlight, moment of decisive commitment, cinematic close-up, no text
 
 ### ESTRUTURA
 Dor específica (tutorial acumulado que nêo virou nada) com vergonha auto-dirigida no gancho, consequência nomeada (virar commodity), fechando com primeiro passo concreto (comando de verificaçêo num problema real já existente) e CTA de compromisso público.

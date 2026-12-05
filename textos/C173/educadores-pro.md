@@ -33,52 +33,52 @@ CTA (fecho): comenta qual das três tarefas você vai aplicar essa semana
 IMAGEM 1 — "virar fiscal de cola nêo é a única saída" [orgulho ferido]
 headline: FISCAL DE COLA | NêO É O ÚNICO CAMINHO
 hook: sem {comando}, a sala racha a sua autoridade
-A teacher standing at the back of a classroom, arms crossed, watching students instead of teaching, dim cARCKHÉtic light, no embedded text
+A teacher standing at the back of a classroom, arms crossed, watching students instead of teaching, dim cinematic light, no embedded text
 
 IMAGEM 2 — "aluno com IA no bolso, resposta pronta" [injustiça]
 headline: RESPOSTA PRONTA | ANTES DA PERGUNTA ACABAR
 hook: o {comando} decide quem está no controle
-A phone screen glowing under a desk during class, partially hidden, cARCKHÉtic shallow focus, no embedded text
+A phone screen glowing under a desk during class, partially hidden, cinematic shallow focus, no embedded text
 
 IMAGEM 3 — "a consequência é perder autoridade" [vergonha]
 headline: NêO É SÓ TEMPO | É AUTORIDADE
 hook: sem {comando}, o respeito racha em silêncio
-An empty teacher's chair facing a classroom full of occupied desks, dim contrast lighting, cARCKHÉtic wide shot, no embedded text
+An empty teacher's chair facing a classroom full of occupied desks, dim contrast lighting, cinematic wide shot, no embedded text
 
 IMAGEM 4 — "o problema nunca foi a IA existir" [alívio negado, depois aberto]
 headline: O PROBLEMA | NUNCA FOI A IA
 hook: era a falta de {comando}, nêo a ferramenta
-A closed door with light leaking from underneath, quiet and inviting, cARCKHÉtic composition, no embedded text
+A closed door with light leaking from underneath, quiet and inviting, cinematic composition, no embedded text
 
 IMAGEM 5 — "escreva três linhas antes de pedir qualquer coisa" [primeiro passo concreto]
 headline: TRÊS LINHAS | ANTES DE PEDIR
 hook: o {comando} cabe numa folha só
-A hand writing three short numbered lines on a notecard, warm desk light, cARCKHÉtic close-up, no embedded text
+A hand writing three short numbered lines on a notecard, warm desk light, cinematic close-up, no embedded text
 
 IMAGEM 6 — "o que ela recebe, o que decide, quando te chama" [clareza]
 headline: RECEBE | DECIDE | CHAMA VOCÊ
 hook: o {comando} tem só três perguntas
-Three small labeled cards laid out in a row on a wooden desk, soft natural light, cARCKHÉtic overhead shot, no embedded text
+Three small labeled cards laid out in a row on a wooden desk, soft natural light, cinematic overhead shot, no embedded text
 
 IMAGEM 7 — "apoio ou refém, ou inimigo na frente da turma" [medo nomeado]
 headline: APOIO | OU REFÉM?
 hook: o {comando} escolhe o seu lugar na sala
-A single figure standing between two open doors, one bright and one dim, cARCKHÉtic silhouette, no embedded text
+A single figure standing between two open doors, one bright and one dim, cinematic silhouette, no embedded text
 
 IMAGEM 8 — "você nêo vai ser substituído, mas pode ficar pra trás" [gatilho central do público]
 headline: NêO SERÁ SUBSTITUÍDO | MAS PODE FICAR PRA TRÁS
 hook: o {comando} é o que separa os dois futuros
-A teacher's silhouette walking confidently toward a bright classroom doorway, warm light ahead, cARCKHÉtic wide shot, no embedded text
+A teacher's silhouette walking confidently toward a bright classroom doorway, warm light ahead, cinematic wide shot, no embedded text
 
 IMAGEM 9 — "qual tarefa ganha as três linhas essa semana" [compromisso público]
 headline: QUAL TAREFA | GANHA A REGRA ESSA SEMANA?
 hook: escreve seu {comando} nos comentários
-A hand about to write on an open notebook, three blank lines waiting, warm spotlight, cARCKHÉtic close-up, no embedded text
+A hand about to write on an open notebook, three blank lines waiting, warm spotlight, cinematic close-up, no embedded text
 
 IMAGEM 10 — "autoridade vem de saber comandar" [fecho repetível]
 headline: AUTORIDADE | É SABER COMANDAR
 hook: o {comando} vale mais que saber tudo
-A steady hand guiding a small group of glowing points of light in formation, calm and precise, cARCKHÉtic macro shot, no embedded text
+A steady hand guiding a small group of glowing points of light in formation, calm and precise, cinematic macro shot, no embedded text
 
 ## ESTRUTURA
 Dor (virar fiscal de cola, perder autoridade) leva à consequência nomeada (respeito rachando em sala), primeiro passo concreto nomeado (três linhas antes de pedir qualquer coisa pra IA), fecha com compromisso público sobre qual tarefa aplicar essa semana.

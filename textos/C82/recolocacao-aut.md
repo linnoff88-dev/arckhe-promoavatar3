@@ -26,7 +26,7 @@ A single worn Swiss Army knife lying next to a stack of unopened specialized too
 IMAGEM 2 — "testando currículo, carta" [cena concreta]
 headline: MESMO TEXTO | MESMA FERRAMENTA
 hook: sempre o {mesmo} resultado
-A person's hands typing on a laptop with three browser tabs open showing similar draft documents, tired posture, dim home office light, cARCKHÉtic realism
+A person's hands typing on a laptop with three browser tabs open showing similar draft documents, tired posture, dim home office light, cinematic realism
 
 IMAGEM 3 — "cada modelo é bom" [conceito]
 headline: CADA UM | SERVE PRA ALGO

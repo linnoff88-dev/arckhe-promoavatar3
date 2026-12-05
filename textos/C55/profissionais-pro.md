@@ -50,12 +50,12 @@ Two steady hands offering a compass to a third hand reaching forward, warm colla
 IMAGEM 8 — "Sua experiência já é a base" [ENGAJAMENTO]
 headline: SUA EXPERIÊNCIA | JÁ É A BASE
 hook: falta só o {multiplicador} certo
-Solid stone foundation blocks perfectly laid, with soft glowing light rising from between the cracks as if energy is about to build upward, cARCKHÉtic and hopeful
+Solid stone foundation blocks perfectly laid, with soft glowing light rising from between the cracks as if energy is about to build upward, cinematic and hopeful
 
 IMAGEM 9 — "Acessa a trilha de IA do seu perfil" [CTA]
 headline: ACESSA A TRILHA | NO ARCKHÉ AI
 hook: o próximo passo é {simples}
-A single door standing open with warm light spilling out onto a dark floor, inviting and clear, minimal composition, cARCKHÉtic warmth
+A single door standing open with warm light spilling out onto a dark floor, inviting and clear, minimal composition, cinematic warmth
 
 ## ESTRUTURA
 Fórmula: situaçêo e transformaçêo — nomeia a dor de quem entrega bem mas nêo se destaca, reposiciona como falta de diferenciaçêo (nêo de competência), introduz a IA como multiplicador da experiência e fecha com CTA único para a trilha do ARCKHÉ AI.

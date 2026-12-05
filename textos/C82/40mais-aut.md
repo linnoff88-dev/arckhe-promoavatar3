@@ -26,7 +26,7 @@ Two identical toolboxes open side by side on a workbench, one nearly empty with 
 IMAGEM 2 — "Existe um erro que quase" [nomeaçêo do erro]
 headline: O ERRO MAIS COMUM | DEPOIS DOS 40
 hook: a mesma chave abrindo {portas} diferentes, sem abrir nenhuma
-A single master key attempting to fit into three different distinct lock shapes mounted on a wall, the key visibly too large for two of them, cARCKHÉtic side lighting, no text in frame
+A single master key attempting to fit into three different distinct lock shapes mounted on a wall, the key visibly too large for two of them, cinematic side lighting, no text in frame
 
 IMAGEM 3 — "cada modelo de IA é" [conceito explicado]
 headline: CADA FERRAMENTA | SERVE PRA UMA COISA

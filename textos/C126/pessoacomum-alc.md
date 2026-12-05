@@ -38,12 +38,12 @@ A cluttered professional desk with paperwork stacked high, documentary style, no
 IMAGEM 3 — "qualquer pessoa, minutos" [PROVA]
 headline: AGORA É | QUALQUER PESSOA, MINUTOS
 hook: o mesmo resultado cabe hoje num {minuto} de qualquer pessoa comum.
-A person sitting calmly at a simple desk with one glowing screen, cARCKHÉtic contrast, no text.
+A person sitting calmly at a simple desk with one glowing screen, cinematic contrast, no text.
 
 IMAGEM 4 — "IA ganhando corpo" [RETENÇêO]
 headline: E O PRÓXIMO | PASSO JÁ COMEÇOU
 hook: a curva que baixou o preço de pensar vai baixar o preço de {fazer}.
-A robotic arm reaching out beside a laptop on a desk, cARCKHÉtic contrast, no text.
+A robotic arm reaching out beside a laptop on a desk, cinematic contrast, no text.
 
 IMAGEM 5 — "aprendizado se copia pra mil máquinas" [RETENÇêO]
 headline: O QUE A MÁQUINA | APRENDE, MIL REPETEM

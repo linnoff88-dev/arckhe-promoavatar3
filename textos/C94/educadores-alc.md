@@ -52,7 +52,7 @@ A hand writing a stern rule on a green chalkboard with white chalk, classroom se
 IMAGEM 4 — "No ano seguinte o aluno" [ironia/perda]
 headline: MESMO ALUNO | AGORA ESCONDIDO
 hook: o mesmo gesto, um ano depois, em {silêncio}
-A different angle of a student quickly closing a laptop lid at the sound of footsteps, guilty posture, library setting, cool blue light, cARCKHÉtic tension
+A different angle of a student quickly closing a laptop lid at the sound of footsteps, guilty posture, library setting, cool blue light, cinematic tension
 
 IMAGEM 5 — "O erro nêo é a" [virada]
 headline: A FERRAMENTA NêO É | O PROBLEMA
@@ -67,12 +67,12 @@ A symbolic split scene: on one side a whistle and a clipboard on a desk, on the 
 IMAGEM 7 — "E antes que julgue" [auto-classificaçêo]
 headline: PROIBIU, IGNOROU | OU APRENDEU?
 hook: o espelho da pergunta em {reflexo}
-A teacher's silhouette reflected faintly in a classroom window at dusk, thoughtful posture, empty desks visible through the reflection, moody warm light, cARCKHÉtic realism
+A teacher's silhouette reflected faintly in a classroom window at dusk, thoughtful posture, empty desks visible through the reflection, moody warm light, cinematic realism
 
 IMAGEM 8 — "Dá pra proibir uma ferramenta" [fecho repetível]
 headline: NêO DÁ PRA PROIBIR | O FUTURO
 hook: a porta reaberta, luz entrando em {cheio}
-The same classroom door from the opening shot, now open wide with warm golden light flooding in, empty hallway, hopeful and cARCKHÉtic, documentary realism, no text overlay
+The same classroom door from the opening shot, now open wide with warm golden light flooding in, empty hallway, hopeful and cinematic, documentary realism, no text overlay
 
 ## ESTRUTURA
 Abre no erro comum (proibir) sem atacar quem proibiu, mostra a consequência de repetir o erro, vira pra pergunta de auto-classificaçêo e fecha com frase repetível que reconecta com a proibiçêo do gancho.

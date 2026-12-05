@@ -15,7 +15,7 @@ CTA: comenta agora, antes que esfrie
 IMAGEM 1 — "Seu colega mais novo nêo é" [perda do que já é seu]
 headline: ELE NêO FICOU | MAIS INTELIGENTE
 hook: ele só parou de {perguntar}
-Two office chairs side by side, one empty and pushed in neatly, the other pulled out mid-motion as if just used, warm contrasting light, cARCKHÉtic realism, no text overlay
+Two office chairs side by side, one empty and pushed in neatly, the other pulled out mid-motion as if just used, warm contrasting light, cinematic realism, no text overlay
 
 IMAGEM 2 — "parou de perguntar pra IA"
 headline: PARAR DE PERGUNTAR | COMEÇAR A DELEGAR
@@ -25,7 +25,7 @@ A hand pushing a folded note across a desk toward an out-of-frame recipient, war
 IMAGEM 3 — "você ainda escreve prompt e copia"
 headline: COPIAR RESPOSTA | NêO É TRABALHAR
 hook: copiar {resposta} trava você no mesmo lugar
-A hand copying handwritten notes from a phone screen onto paper, dim warm light, close shallow focus, cARCKHÉtic
+A hand copying handwritten notes from a phone screen onto paper, dim warm light, close shallow focus, cinematic
 
 IMAGEM 4 — "delega tarefa inteira: explica o"
 headline: MISSêO INTEIRA | NêO SÓ UM PEDIDO
@@ -35,7 +35,7 @@ A sealed envelope with a wax stamp resting on a dark wooden desk, single warm sp
 IMAGEM 5 — "mesma lógica de gerenciar um funcionário"
 headline: VOCÊ JÁ SABE | FAZER ISSO
 hook: gerenciar gente virou gerenciar {agentes}
-An empty chair at the head of a long meeting table, warm light through blinds, dust motes floating, cARCKHÉtic composition, no people
+An empty chair at the head of a long meeting table, warm light through blinds, dust motes floating, cinematic composition, no people
 
 IMAGEM 6 — "distância entre vocês dois nêo"
 headline: A DISTÂNCIA | NêO PARA DE CRESCER

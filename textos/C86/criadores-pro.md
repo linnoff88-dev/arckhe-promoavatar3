@@ -16,7 +16,7 @@ CTA (fecho): COMECE A TRILHA DE IA DO SEU PERFIL NO ARCKHÉ AI
 IMAGEM 1 — "O que te esgota nêo" [ATENÇêO]
 headline: NêO É POSTAR TODO DIA | É FAZER TUDO NA MêO
 hook: o que te esgota de verdade é a falta de {conexêo}
-Close-up of exhausted-looking hands resting on a desk crowded with disconnected small devices and loose cables forming a tangled knot in the center, cold blue-hour light through a window, cARCKHÉtic realism, no text baked in.
+Close-up of exhausted-looking hands resting on a desk crowded with disconnected small devices and loose cables forming a tangled knot in the center, cold blue-hour light through a window, cinematic realism, no text baked in.
 
 IMAGEM 2 — "É fazer tudo na mêo" [RETENÇêO]
 headline: FERRAMENTA POR FERRAMENTA, NADA CONVERSA

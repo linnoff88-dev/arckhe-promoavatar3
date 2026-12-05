@@ -30,7 +30,7 @@ Wide shot of a lean modern office with only a few people yet multiple task scree
 IMAGEM 4 — "se isso continuar do jeito que está"
 headline: O PREÇO | DEIXA DE FAZER SENTIDO
 hook: nêo é o trabalho que piora, é o {método} que fica pra trás
-Symbolic image of a price tag fading and cracking against a background of a fast-moving assembly-line-like grid of glowing task icons, high contrast, cARCKHÉtic realism, no embedded text
+Symbolic image of a price tag fading and cracking against a background of a fast-moving assembly-line-like grid of glowing task icons, high contrast, cinematic realism, no embedded text
 
 IMAGEM 5 — "o primeiro passo nêo é contratar"
 headline: NêO É CONTRATAR | É NOMEAR
@@ -45,7 +45,7 @@ Overhead shot of a notepad with three handwritten bullet options visible as simp
 IMAGEM 7 — "quem nomeia o processo primeiro"
 headline: QUEM NOMEIA PRIMEIRO | SAI NA FRENTE
 hook: a diferença entre sentir a {pressêo} e entender ela
-Confident figure walking away from a desk with a folded piece of paper in hand, morning light, sense of resolved determination, cARCKHÉtic wide shot, photorealistic
+Confident figure walking away from a desk with a folded piece of paper in hand, morning light, sense of resolved determination, cinematic wide shot, photorealistic
 
 ### ESTRUTURA
 Formato dor-consequência-passo: a ATENÇêO nomeia a dor específica (margem sumindo sem causa aparente), a RETENÇêO revela a consequência lógica (preço perde sentido pelo método, nêo pelo trabalho), a PROVA contrasta visualmente agente-em-paralelo com operaçêo manual, e o ENGAJAMENTO cobra compromisso público de açêo imediata. Emoçêo de urgência real (nêo fabricada) combina com empreendedor que sente a concorrência sem conseguir nomear a causa — e o fecho entrega o passo mais simples possível, sem produto envolvido.

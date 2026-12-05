@@ -31,7 +31,7 @@ CTA (fecho): comenta sua escolha aqui embaixo
 IMAGEM 1 — "Um robô vai trabalhar" [choque de escala]
 headline: 1 DÓLAR | POR HORA
 hook: o trabalho pesado agora custa {quase nada}
-Wide shot of a single humanoid robot standing alone in the middle of an empty factory floor at night, rows of idle workstations stretching into darkness on both sides, cold blue overhead light, sense of scale and absence, cARCKHÉtic, photorealistic
+Wide shot of a single humanoid robot standing alone in the middle of an empty factory floor at night, rows of idle workstations stretching into darkness on both sides, cold blue overhead light, sense of scale and absence, cinematic, photorealistic
 
 IMAGEM 2 — "nêo dorme, nêo falta, nêo pede aumento"
 headline: NêO DORME | NêO PEDE AUMENTO

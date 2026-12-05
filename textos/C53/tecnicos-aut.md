@@ -15,7 +15,7 @@ CTA (fecho): salva e testa esse modelo no seu próximo agente
 IMAGEM 1 — "Existe um modelo pra parar" [ATENÇêO]
 headline: PARE DE TESTAR | COMECE A PROJETAR
 hook: a diferença entre {brincar} e {construir} sistema
-A hand-drawn architectural blueprint on a drafting table transitioning into a glowing precise 3D wireframe structure rising from the paper, workshop lighting, sense of transformation from sketch to structure, cARCKHÉtic
+A hand-drawn architectural blueprint on a drafting table transitioning into a glowing precise 3D wireframe structure rising from the paper, workshop lighting, sense of transformation from sketch to structure, cinematic
 
 IMAGEM 2 — "mapeia a cadeia de execuçêo" [RETENÇêO]
 headline: PASSO 1 | A CADEIA

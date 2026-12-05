@@ -42,7 +42,7 @@ A kitchen counter with a phone propped up showing a simple chat interface while 
 IMAGEM 5 — "você nêo precisa de tempo" [PROVA]
 headline: NêO É TEMPO | É MOTIVO
 hook: um motivo real {dentro do seu dia}
-An abstract visual of a clock face where the hands are replaced by a simple checkmark shape, symbolic of purpose over duration, warm cARCKHÉtic glow, no text.
+An abstract visual of a clock face where the hands are replaced by a simple checkmark shape, symbolic of purpose over duration, warm cinematic glow, no text.
 
 IMAGEM 6 — "Segue esse perfil pra ver mais" [ENGAJAMENTO]
 headline: SEGUE | PRA MAIS EXEMPLOS

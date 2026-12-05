@@ -15,7 +15,7 @@ CTA (fecho): segue pra ver o resto da lista
 IMAGEM 1 — "comando de IA quase como linguagem de programaçêo" [conceito, gancho]
 headline: COMANDO COMO LINGUAGEM
 hook: quem entende isso trabalha {diferente}
-A programmer's terminal window glowing with clean structured code lines, dark room, focused blue light, sense of precise deliberate syntax, cARCKHÉtic realism, no readable text
+A programmer's terminal window glowing with clean structured code lines, dark room, focused blue light, sense of precise deliberate syntax, cinematic realism, no readable text
 
 IMAGEM 2 — "famílias de comando fixas, cada uma um trabalho" [estrutura do conceito]
 headline: FAMÍLIAS DE COMANDO
@@ -30,12 +30,12 @@ A level tool checking the true alignment of a wall, focused workshop light, sens
 IMAGEM 4 — "/gaps acha o que ficou de fora" [comando 2]
 headline: /GAPS
 hook: o que ficou {de fora}
-A single missing tile in an otherwise complete mosaic floor, dramatic side lighting, sense of an overlooked gap, cARCKHÉtic close-up, no text
+A single missing tile in an otherwise complete mosaic floor, dramatic side lighting, sense of an overlooked gap, cinematic close-up, no text
 
 IMAGEM 5 — "/challenge ataca a própria tese" [comando 3]
 headline: /CHALLENGE
 hook: atacar a {própria} ideia de propósito
-A single candle flame bending hard against a strong wind but still lit, dark background, dramatic tension, cARCKHÉtic still life, no text
+A single candle flame bending hard against a strong wind but still lit, dark background, dramatic tension, cinematic still life, no text
 
 IMAGEM 6 — "/rank compara as alternativas" [comando 4]
 headline: /RANK
@@ -45,7 +45,7 @@ Three distinct keys laid out in a row under a single spotlight on dark velvet, s
 IMAGEM 7 — "/decide fecha com recomendaçêo" [comando 5]
 headline: /DECIDE
 hook: a {recomendaçêo} final
-A road sign at a crossroads with one path clearly more traveled, golden hour light, sense of a decision reached, cARCKHÉtic landscape
+A road sign at a crossroads with one path clearly more traveled, golden hour light, sense of a decision reached, cinematic landscape
 
 IMAGEM 8 — "blueprint, redteam, evidence, prototype" [famílias maiores]
 headline: E MAIS: /BLUEPRINT /REDTEAM /EVIDENCE /PROTOTYPE
@@ -55,7 +55,7 @@ An architect's drafting table with blueprints, a red pen, a stack of evidence fo
 IMAGEM 9 — "um comando nomeado, um comportamento garantido" [princípio técnico]
 headline: 1 COMANDO = 1 COMPORTAMENTO
 hook: {garantido}, nêo aleatório
-A precisely calibrated metronome swinging with a visible consistent motion trail, warm studio light, sense of reliable repetition, cARCKHÉtic still life, no text
+A precisely calibrated metronome swinging with a visible consistent motion trail, warm studio light, sense of reliable repetition, cinematic still life, no text
 
 IMAGEM 10 — "nêo sêo prompts secretos, é convençêo" [princípio final, demonstraçêo/açêo]
 headline: NêO É SEGREDO. É CONVENÇêO.

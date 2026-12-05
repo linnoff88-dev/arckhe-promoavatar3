@@ -27,7 +27,7 @@ A school backpack and an outdated printed textbook resting on a desk beside a gl
 IMAGEM 2 — "ninguém vai ensinar ele a pensar junto com a IA"
 headline: NINGUÉM VAI ENSINAR | ISSO PRA ELE
 hook: pensar junto com uma IA capaz nêo é {matéria}
-A teenager sitting alone at a desk at home in the evening, laptop open, empty chair beside him where a parent could sit, quiet isolated composition, warm lamp light, cARCKHÉtic realism, no legible text on screen
+A teenager sitting alone at a desk at home in the evening, laptop open, empty chair beside him where a parent could sit, quiet isolated composition, warm lamp light, cinematic realism, no legible text on screen
 
 IMAGEM 3 — "se ele aprender do jeito errado, fica pra trás"
 headline: APRENDER ERRADO | É FICAR PRA TRÁS
@@ -57,4 +57,4 @@ A single hand about to press an unmarked button or send icon on a phone screen, 
 IMAGEM 8 — "quem ensina intençêo forma pro próximo momento"
 headline: INTENÇêO FORMA | PRO PRÓXIMO MOMENTO
 hook: o que fica depois do {vídeo}
-A clear open road or path stretching toward a bright horizon at dawn, symbolic forward motion, cARCKHÉtic wide shot, no text visible, no people
+A clear open road or path stretching toward a bright horizon at dawn, symbolic forward motion, cinematic wide shot, no text visible, no people

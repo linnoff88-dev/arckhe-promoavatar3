@@ -66,7 +66,7 @@ Close-up of a hand typing a comment on a phone screen, thumb hovering over the p
 IMAGEM 9 — "quem parou de comprar soluçêo e montou fluxo" [fecho]
 headline: NêO É TER MAIS FERRAMENTA | É MONTAR FLUXO
 hook: {peças soltas} virando uma única linha de produçêo
-Wide shot of scattered disconnected tool icons on the left slowly aligning into a single smooth production line on the right, symbolic transformation within one frame, warm cARCKHÉtic lighting, realistic photography, no text embedded
+Wide shot of scattered disconnected tool icons on the left slowly aligning into a single smooth production line on the right, symbolic transformation within one frame, warm cinematic lighting, realistic photography, no text embedded
 
 ## ESTRUTURA
 Gatilho emocional: vergonha (a soma das assinaturas esquecidas cobrando sem uso). Mecanismo de retençêo: pergunta que obriga a fazer contas mentalmente, puxando de "quanto pagou" pra "por que continua no mesmo lugar", até o primeiro passo nomeado (um vídeo só, sem app novo). Engajamento: compromisso público nomeado ("vou testar com um vídeo só") mais marcaçêo com motivo.

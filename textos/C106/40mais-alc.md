@@ -43,7 +43,7 @@ Two identical envelopes on a table, one sealed and fat, one thin and open with a
 IMAGEM 4 — "Sabe quem ganha nesse jogo" [RETENÇêO]
 headline: Nêo é quem tem mais | seguidor
 hook: o que decide agora é {confiança}, nêo alcance
-A crowded stadium bleacher shot from behind, one single empty seat highlighted by a spotlight in the middle of the crowd, cARCKHÉtic wide shot, dusk lighting
+A crowded stadium bleacher shot from behind, one single empty seat highlighted by a spotlight in the middle of the crowd, cinematic wide shot, dusk lighting
 
 IMAGEM 5 — "Confiança nêo se compra" [PROVA]
 headline: Identidade | nêo se copia

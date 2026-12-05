@@ -15,7 +15,7 @@ CTA: comenta e marca outro pai que se preocupa com isso
 IMAGEM 1 — "a pergunta nêo vai ser" [medo de ficar pra trás]
 headline: A PERGUNTA VAI | MUDAR EM BREVE
 hook: o que se cobra do seu {filho} muda
-A child's empty school desk with a closed notebook and a pencil placed neatly on top, warm afternoon light through a window, cARCKHÉtic realism, no text overlay
+A child's empty school desk with a closed notebook and a pencil placed neatly on top, warm afternoon light through a window, cinematic realism, no text overlay
 
 IMAGEM 2 — "escola ainda ensina decorar"
 headline: DECORAR RESPOSTA | JÁ NêO BASTA
@@ -35,7 +35,7 @@ A folded note being handed between two small hands across a table, warm rim ligh
 IMAGEM 5 — "mesma habilidade de coordenar time"
 headline: COORDENAR TIME | SÓ QUE CEDO
 hook: a habilidade certa começa {cedo}
-A child-sized chair pulled up to a small round table with an open notebook, warm window light, cARCKHÉtic composition, no people
+A child-sized chair pulled up to a small round table with an open notebook, warm window light, cinematic composition, no people
 
 IMAGEM 6 — "ajudando organizar tarefa da família"
 headline: UMA TAREFA | DA FAMÍLIA JUNTO
@@ -45,7 +45,7 @@ A shared task list handwritten on a kitchen notepad beside a mug, warm kitchen l
 IMAGEM 7 — "nêo chega atrás na profissêo"
 headline: NêO CHEGA ATRÁS | NA PROFISSêO QUE VEM
 hook: o preparo certo evita ficar {atrás}
-A single door slightly ajar with warm light spilling into a dim hallway, cARCKHÉtic still life, no people visible
+A single door slightly ajar with warm light spilling into a dim hallway, cinematic still life, no people visible
 
 IMAGEM 8 — "comenta e marca outro pai" [engajamento]
 headline: JÁ USA IA | OU AINDA NêO

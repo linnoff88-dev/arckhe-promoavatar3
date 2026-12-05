@@ -15,7 +15,7 @@ CTA (fecho): Comenta e compartilha com quem tá escolhendo profissêo
 IMAGEM 1 — "Em dez anos, boa parte" [choque]
 headline: SUA PROFISSêO | PODE SUMIR
 hook: o que resta quando a {tarefa} acaba?
-Wide shot of an empty office cubicle at dusk, chair pushed in, desk bare except for a dusty diploma frame leaning against the wall, cold blue light through blinds, cARCKHÉtic melancholy mood, no text overlays, photorealistic
+Wide shot of an empty office cubicle at dusk, chair pushed in, desk bare except for a dusty diploma frame leaning against the wall, cold blue light through blinds, cinematic melancholy mood, no text overlays, photorealistic
 
 IMAGEM 2 — "Nêo é ficçêo científica, é matemática"
 headline: NêO É FICÇêO | É MATEMÁTICA

@@ -20,12 +20,12 @@ CTA (fecho): nenhum texto de marca na fala — o clipe final da marca entra sozi
 IMAGEM 1 — "Você tem medo de ser substituído" [ATENÇêO]
 headline: MEDO DE SER | SUBSTITUÍDO?
 hook: esse medo tem um {endereço} certo
-A professional sitting alone in a dim office at night, empty desks visible in the background, worried expression lit by a single monitor glow, cARCKHÉtic tension, no readable text on screen
+A professional sitting alone in a dim office at night, empty desks visible in the background, worried expression lit by a single monitor glow, cinematic tension, no readable text on screen
 
 IMAGEM 2 — "Se você continuar adiando, a distância" [RETENÇêO]
 headline: A DISTÂNCIA NêO PARA | ELA ACELERA
 hook: adiar nêo mantém o lugar, ele {encolhe}
-Two parallel running tracks in an empty stadium at dusk, one lane far ahead illuminated, the other fading into darkness behind, symbolic visual metaphor, cARCKHÉtic wide shot, no text in scene
+Two parallel running tracks in an empty stadium at dusk, one lane far ahead illuminated, the other fading into darkness behind, symbolic visual metaphor, cinematic wide shot, no text in scene
 
 IMAGEM 3 — "O primeiro passo nêo é aprender" [PROVA]
 headline: 2 PESSOAS + 50 AGENTES | VS 10 COMUNS
@@ -35,5 +35,5 @@ Split-frame concept: left side a crowded dim office with many identical workers,
 IMAGEM 4 — "Escreve nos comentários qual tarefa" [ENGAJAMENTO]
 headline: QUAL TAREFA | VOCÊ VAI TESTAR PRIMEIRO?
 hook: escreve nos comentários o seu {compromisso}
-Close-up of hands writing a short list on paper next to a laptop with soft glow, focused and determined mood, warm lamp light in dark office, cARCKHÉtic intimacy, no visible readable text
+Close-up of hands writing a short list on paper next to a laptop with soft glow, focused and determined mood, warm lamp light in dark office, cinematic intimacy, no visible readable text
 

@@ -22,17 +22,17 @@ CTA: marca essa pessoa e escreve sua regra hoje
 IMAGEM 1 — "Você já percebeu que colega mais" [vergonha auto-dirigida]
 headline: JÁ PERCEBEU | E AINDA NêO FEZ NADA
 hook: sem {rotina} escrita, o alcance nêo vem sozinho
-A single runner tying their shoelaces while others are already mid-race in the background, cARCKHÉtic wide shot, no embedded text
+A single runner tying their shoelaces while others are already mid-race in the background, cinematic wide shot, no embedded text
 
 IMAGEM 2 — "se continuar só usando o chat" [medo de ficar para trás]
 headline: SEM REGRA | SEMPRE CORRENDO ATRÁS
 hook: {rotina} nêo escrita mantém o mesmo ritmo de sempre
-A treadmill running at full speed with no distance covered on the display, cARCKHÉtic dramatic light, no embedded text
+A treadmill running at full speed with no distance covered on the display, cinematic dramatic light, no embedded text
 
 IMAGEM 3 — "escreva a rotina do seu cargo" [pertencimento]
 headline: ESCREVA A ROTINA | DO SEU CARGO
 hook: {rotina} escrita hoje muda a próxima tarefa
-A short handwritten job routine list next to a keyboard, cARCKHÉtic warm desk light, no embedded text
+A short handwritten job routine list next to a keyboard, cinematic warm desk light, no embedded text
 
 ## ESTRUTURA
 Gancho por vergonha auto-dirigida sem culpar o profissional; direçêo liga dor →

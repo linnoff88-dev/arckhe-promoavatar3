@@ -27,7 +27,7 @@ Two resumes on a wood office desk under harsh overhead light, one thick and worn
 IMAGEM 2 — "Imagina o seguinte: dois currículos" [injustiça]
 headline: EXPERIÊNCIA | CONTRA VELOCIDADE
 hook: {tempo} decide antes do talento
-Split composition on a single office desk, left side a stack of handwritten notes and printed spreadsheets half-finished, right side a laptop screen glow finishing the same task, an analog clock on the wall showing very different hours implied by light angle, no text in the scene, cARCKHÉtic realism
+Split composition on a single office desk, left side a stack of handwritten notes and printed spreadsheets half-finished, right side a laptop screen glow finishing the same task, an analog clock on the wall showing very different hours implied by light angle, no text in the scene, cinematic realism
 
 IMAGEM 3 — "ele pensa junto com uma IA" [orgulho ferido]
 headline: PENSAR SOZINHO | JÁ CUSTA CARO

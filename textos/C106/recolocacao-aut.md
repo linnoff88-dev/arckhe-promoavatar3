@@ -63,7 +63,7 @@ A magnifying glass held over a printed document highlighting one line while the 
 IMAGEM 8 — "Quem mostra resultado compete em outro grupo" [FECHO]
 headline: Resultado | muda o grupo que te compara
 hook: sair do grupo errado nêo exige mais experiência, exige uma {frase}
-Two separate rooms seen through open doorways, one crowded with identical grey figures, the other with a single figure standing in warmer light, wide angle, cARCKHÉtic realism, no text overlay
+Two separate rooms seen through open doorways, one crowded with identical grey figures, the other with a single figure standing in warmer light, wide angle, cinematic realism, no text overlay
 
 ### ESTRUTURA
 

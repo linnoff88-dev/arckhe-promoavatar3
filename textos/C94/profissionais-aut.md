@@ -57,7 +57,7 @@ Three small labeled wooden blocks arranged in a row on a desk, each block plain 
 IMAGEM 6 — "A IA nêo lê sua" [princípio]
 headline: ELA NêO LÊ SUA MENTE | RESPONDE AO SEU CONTEXTO
 hook: quanto mais {específico}, melhor
-A pair of hands typing on a keyboard with a soft glowing screen reflection on a desk in a dim room, calm focused atmosphere, cARCKHÉtic professional photography, no text on screen
+A pair of hands typing on a keyboard with a soft glowing screen reflection on a desk in a dim room, calm focused atmosphere, cinematic professional photography, no text on screen
 
 ## ESTRUTURA
 Abre nomeando o erro comum (pedido genérico), demonstra a causa e a diferença de quem pede bem, entrega fórmula prática (objetivo + público + prioridade) e fecha com princípio repetível sobre especificidade.

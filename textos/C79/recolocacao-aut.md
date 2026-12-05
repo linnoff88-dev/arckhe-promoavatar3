@@ -30,9 +30,9 @@ A worn hallway with identical closed doors repeating into the distance, uniform 
 IMAGEM 3 — "Se você mostra que já testou" [PROVA]
 headline: 10 COMUNS | 2 + 50 AGENTES DE IA
 hook: o sinal forte é testar antes de {precisar}
-Split composition: left a cluttered old workstation with paper stacks, right a clean minimal desk with a single glowing laptop and one notebook, contrast between clutter and precision, cARCKHÉtic side light, no readable text
+Split composition: left a cluttered old workstation with paper stacks, right a clean minimal desk with a single glowing laptop and one notebook, contrast between clutter and precision, cinematic side light, no readable text
 
 IMAGEM 4 — "Quem aprende mais rápido que" [ENGAJAMENTO]
 headline: A PAUSA NêO PODE | SER MAIOR QUE VOCÊ
 hook: aprender rápido é o que encurta a {espera}
-A single figure silhouette walking through a doorway from a dim room into a brighter open space, strong directional light, sense of forward motion and resolve, cARCKHÉtic wide shot, no text overlays
+A single figure silhouette walking through a doorway from a dim room into a brighter open space, strong directional light, sense of forward motion and resolve, cinematic wide shot, no text overlays

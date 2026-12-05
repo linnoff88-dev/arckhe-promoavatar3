@@ -30,7 +30,7 @@ CTA (fecho): "marca ele agora, antes de fechar o vídeo."
 IMAGEM 1 — "professor nêo vai ser substituído" [medo]
 headline: PROFESSOR NêO SERÁ | SUBSTITUÍDO. SERÁ TROCADO
 hook: a diferença entre {substituir} e substituir
-prompt visual: two empty teacher's chairs facing a classroom, one chair worn and dusty, the other chair new and well-kept with a laptop open on the desk beside it, symbolic contrast, no text, cARCKHÉtic lighting
+prompt visual: two empty teacher's chairs facing a classroom, one chair worn and dusty, the other chair new and well-kept with a laptop open on the desk beside it, symbolic contrast, no text, cinematic lighting
 
 IMAGEM 2 — "vai ser trocado pelo professor" [confronto amistoso]
 headline: TROCADO PELO PROFESSOR | QUE USA, NêO PROÍBE
@@ -50,7 +50,7 @@ prompt visual: a teacher's hand pointing at a whiteboard explaining something to
 IMAGEM 5 — "isso muda antes de 2027" [urgência lógica]
 headline: A FUNÇêO MUDA | ANTES DE 2027
 hook: o prazo que nêo é {imposto}, é lógico
-prompt visual: a calendar on a classroom wall with pages appearing to turn forward in a blur, no readable numbers, symbolic passage of time, cARCKHÉtic depth of field
+prompt visual: a calendar on a classroom wall with pages appearing to turn forward in a blur, no readable numbers, symbolic passage of time, cinematic depth of field
 
 IMAGEM 6 — "marca um professor" [pertencimento]
 headline: MARCA UM PROFESSOR | QUE PRECISA VER ISSO

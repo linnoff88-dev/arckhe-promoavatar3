@@ -66,7 +66,7 @@ A single lightbulb-free scene: a group of robots turning their heads simultaneou
 IMAGEM 8 — "quem entende antes escolhe melhor"
 headline: ENTENDER ANTES | ESCOLHER MELHOR
 hook: o caminho muda pra quem {vê primeiro}
-A young person standing at a fork in an empty road at dusk, two paths diverging, one leading toward distant factory lights, symbolic and cARCKHÉtic, photorealistic
+A young person standing at a fork in an empty road at dusk, two paths diverging, one leading toward distant factory lights, symbolic and cinematic, photorealistic
 
 ## ESTRUTURA
 - Ideia escolhida do assunto: a diferença entre automaçêo tradicional e aprendizado compartilhado de frota, usando o custo de 1 dólar/hora como reforço.

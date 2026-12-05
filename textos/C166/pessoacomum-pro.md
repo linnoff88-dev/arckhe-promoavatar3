@@ -15,7 +15,7 @@ CTA: comenta qual tarefa você escreveu no papel
 IMAGEM 1 — "ninguém te avisou que o jogo"
 headline: NINGUÉM TE AVISOU | QUE O JOGO JÁ VIROU
 hook: a {virada} aconteceu antes de alguém te contar
-A person standing still in a busy street at dusk while everyone around them walks fast in motion blur, isolated and frozen in the crowd, cARCKHÉtic wide shot, cold color grade, sense of being left behind
+A person standing still in a busy street at dusk while everyone around them walks fast in motion blur, isolated and frozen in the crowd, cinematic wide shot, cold color grade, sense of being left behind
 
 IMAGEM 2 — "você aprendeu a perguntar"
 headline: PERGUNTAR BEM | JÁ NêO BASTA MAIS

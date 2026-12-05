@@ -16,7 +16,7 @@ CTA (fecho): SALVA ESSE VÍDEO
 IMAGEM 1 — "Automaçêo de conteúdo tem uma" [ATENÇêO]
 headline: TEM UMA ORDEM | A MAIORIA INVERTE
 hook: automatizar fora de ordem só acelera {o erro}
-Overhead shot of three numbered wooden blocks (1, 2, 3 carved, no other text) scattered out of sequence on a dark studio table, one spotlight isolating the scene, dramatic shadow suggesting disorder, cARCKHÉtic product photography.
+Overhead shot of three numbered wooden blocks (1, 2, 3 carved, no other text) scattered out of sequence on a dark studio table, one spotlight isolating the scene, dramatic shadow suggesting disorder, cinematic product photography.
 
 IMAGEM 2 — "Primeiro construçêo: um roteiro que" [RETENÇêO]
 headline: PASSO 1 — ROTEIRO FIXO

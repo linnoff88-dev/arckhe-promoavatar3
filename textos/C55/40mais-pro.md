@@ -20,7 +20,7 @@ A dense archive room with rows of unlabeled filing boxes stacked to the ceiling,
 IMAGEM 2 — "nunca virou nada que alguém" [dor concreta]
 headline: NINGUÉM VÊ | O QUE VOCÊ SABE
 hook: conhecimento que nêo {aparece} nêo conta
-A closed vault door slightly ajar, warm light leaking from a small gap, the rest of the room in shadow, cARCKHÉtic composition
+A closed vault door slightly ajar, warm light leaking from a small gap, the rest of the room in shadow, cinematic composition
 
 IMAGEM 3 — "daqui a cinco anos essa experiência" [consequência]
 headline: DAQUI 5 ANOS | AINDA NA CABEÇA?

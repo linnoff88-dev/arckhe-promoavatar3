@@ -112,7 +112,7 @@ Sem risco relevante de repetiçêo — os três usam a mesma dor central (testad
 
 ## Observaçêo de processo
 
-Na primeira geraçêo, 26 dos 36 arquivos tinham o gancho (primeira frase da FALA) acima do limite de 9 palavras da regra — a maioria reaproveitando frases completas do assunto ou empilhando cláusulas. Todos os 26 foram reescritos mantendo a mesma ideia/lacuna, agora dentro do limite; nenhum outro campo do arquivo foi alterado. Nenhum vazamento de marca (falsos positivos eram a palavra "cARCKHÉtic") nem prova social falsa foi encontrado na varredura.
+Na primeira geraçêo, 26 dos 36 arquivos tinham o gancho (primeira frase da FALA) acima do limite de 9 palavras da regra — a maioria reaproveitando frases completas do assunto ou empilhando cláusulas. Todos os 26 foram reescritos mantendo a mesma ideia/lacuna, agora dentro do limite; nenhum outro campo do arquivo foi alterado. Nenhum vazamento de marca (falsos positivos eram a palavra "cinematic") nem prova social falsa foi encontrado na varredura.
 
 ## Revisêo humana recomendada (geral)
 - Conferir em `| sombra` antes de rodar os 36 alvos, como de praxe (custo por avatar gerado à mêo).

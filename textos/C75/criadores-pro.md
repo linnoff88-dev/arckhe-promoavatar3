@@ -30,7 +30,7 @@ Split-screen composition: a small simple camera setup on one side, a sharply ris
 IMAGEM 2 — "nêo é inveja, é injustiça" [emoçêo nomeada]
 headline: NêO É INVEJA | É INJUSTIÇA
 hook: o que você sente e nêo {nomeia}
-Close-up of a person's face lit by a laptop screen, expression of quiet frustration, dark room, cARCKHÉtic low light, photorealistic
+Close-up of a person's face lit by a laptop screen, expression of quiet frustration, dark room, cinematic low light, photorealistic
 
 IMAGEM 3 — "mêo carrega peso e segura ovo" [prova]
 headline: FORÇA E | CUIDADO

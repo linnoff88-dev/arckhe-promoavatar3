@@ -15,7 +15,7 @@ CTA (fecho): acessa a trilha de IA agora no ARCKHÉ AI
 IMAGEM 1 — "Você sente que está"
 headline: CORRENDO ATRÁS | O TEMPO TODO
 hook: a rotina de {sobrecarga} nêo para
-A tired teacher at a kitchen table late at night surrounded by papers, laptop glowing in a dim room, cARCKHÉtic realistic photo, no on-screen text
+A tired teacher at a kitchen table late at night surrounded by papers, laptop glowing in a dim room, cinematic realistic photo, no on-screen text
 
 IMAGEM 2 — "Corrigindo prova até tarde"
 headline: NOITE CORRIGINDO | FIM DE SEMANA PLANEJANDO

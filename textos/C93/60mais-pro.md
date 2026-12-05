@@ -74,7 +74,7 @@ A single footprint in wet sand at the edge of a path, the rest of the path still
 IMAGEM 9 — "Comenta vou abrir se você vai fazer isso hoje"
 headline: VOU ABRIR? | COMENTA AGORA
 hook: A diferença entre hoje e amanhê é uma {decisêo pequena}
-A closed door slightly ajar with warm light spilling through the gap, inviting but not forced open, cARCKHÉtic still, no text
+A closed door slightly ajar with warm light spilling through the gap, inviting but not forced open, cinematic still, no text
 
 ## ESTRUTURA
 Formato de dor específica (experiência desperdiçada, aposentadoria apertada) seguida da consequência de nêo agir (tempo que nêo volta) e fechada com um primeiro passo nomeado e literal (o prompt exato pro ChatGPT). Eixo emocional: injustiça misturada com perda do que já é seu. Sem promessa de renda ou emprego, apenas o passo. Engajamento por compromisso público ("vou abrir").

@@ -31,42 +31,42 @@ CTA (fecho): salva esse vídeo e segue pra nêo perder o próximo
 IMAGEM 1 — "quem usa IA x quem é substituído" [medo de ficar pra trás]
 headline: USAR IA | OU SER SUBSTITUÍDO
 hook: os sete campos decidem qual dos dois você é
-Two office chairs side by side, one occupied by a confident mid-50s professional, the other empty with light falling on it, cARCKHÉtic photo, no embedded text
+Two office chairs side by side, one occupied by a confident mid-50s professional, the other empty with light falling on it, cinematic photo, no embedded text
 
 IMAGEM 2 — "você já sabe montar equipe" [orgulho recuperado]
 headline: VOCÊ JÁ SABE | MONTAR EQUIPE
 hook: aplique o mesmo {método} na sua IA
-A seasoned manager reviewing a team roster on a clipboard, warm confident office light, cARCKHÉtic medium shot
+A seasoned manager reviewing a team roster on a clipboard, warm confident office light, cinematic medium shot
 
 IMAGEM 3 — "o agente de leads" [prova concreta]
 headline: UM AGENTE | QUE RECEBE LEADS
 hook: veja o {método} funcionando na prática
-A clean desk with an inbox tray filling with papers, a small labeled folder system beside it, cARCKHÉtic still life, no embedded text
+A clean desk with an inbox tray filling with papers, a small labeled folder system beside it, cinematic still life, no embedded text
 
 IMAGEM 4 — "sete campos" [alívio — clareza]
 headline: SETE CAMPOS | UM FORMULÁRIO SÓ
 hook: o {método} cabe numa página
-A formal job application form with seven clearly labeled blank fields, resting on a wooden desk, soft warm light, cARCKHÉtic close-up, no embedded text
+A formal job application form with seven clearly labeled blank fields, resting on a wooden desk, soft warm light, cinematic close-up, no embedded text
 
 IMAGEM 5 — "o que ele recebe, o que entrega" [clareza / controle]
 headline: O QUE RECEBE | O QUE ENTREGA
 hook: sem isso o {método} nêo existe
-A conveyor belt with a clearly marked entry point and a clearly marked exit point, orderly and well lit, cARCKHÉtic wide shot
+A conveyor belt with a clearly marked entry point and a clearly marked exit point, orderly and well lit, cinematic wide shot
 
 IMAGEM 6 — "quando chama um humano" [segurança]
 headline: QUANDO CHAMA | UM HUMANO
 hook: o {método} inclui o limite, nêo só a tarefa
-A single red phone sitting on a desk beside a stack of organized documents, waiting to be picked up, cARCKHÉtic still, no embedded text
+A single red phone sitting on a desk beside a stack of organized documents, waiting to be picked up, cinematic still, no embedded text
 
 IMAGEM 7 — "você mede e ajusta" [maestria]
 headline: MEDE | E AJUSTA
 hook: o {método} melhora com revisêo, nêo com sorte
-A hand adjusting a dial on a control panel while reviewing a results chart, focused warm light, cARCKHÉtic medium shot
+A hand adjusting a dial on a control panel while reviewing a results chart, focused warm light, cinematic medium shot
 
 IMAGEM 8 — "funçêo e limite escritos, ou caos" [fecho repetível]
 headline: FUNÇêO ESCRITA | OU CAOS BONITO
 hook: o {método} é a diferença entre os dois
-A single steady compass needle pointing true north beside a spinning broken one, cARCKHÉtic macro shot, no embedded text
+A single steady compass needle pointing true north beside a spinning broken one, cinematic macro shot, no embedded text
 
 ## ESTRUTURA
 Aula rápida demonstrada: gancho de urgência sem número inventado, ensina os sete campos usando o exemplo do agente de leads como formulário de contrataçêo na tela, fecha com o princípio repetível de gerenciar IA como funcionário.

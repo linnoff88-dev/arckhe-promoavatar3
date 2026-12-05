@@ -15,42 +15,42 @@ CTA (fecho): guarda esse princípio: acesso é o que define maturidade, nêo cap
 IMAGEM 1 — "Você vai ouvir muito essa" [ATENÇêO]
 headline: BRAIN AGENT | NêO É CHATBOT
 hook: a diferença está no {acesso}, nêo na {conversa}
-A single brass key resting on top of a sealed vault door, the door slightly ajar showing only darkness beyond, dramatic single-source lighting, cARCKHÉtic realism, no text in scene
+A single brass key resting on top of a sealed vault door, the door slightly ajar showing only darkness beyond, dramatic single-source lighting, cinematic realism, no text in scene
 
 IMAGEM 2 — "nêo é um chatbot que responde" [RETENÇêO]
 headline: LIGADO A TUDO | NêO SÓ RESPONDE
 hook: {pergunta} e {resposta} viram o menor pedaço do sistema
-A control room desk with multiple analog dials and levers, cables running from the desk into a wall of small labeled drawers, tactile and mechanical, cool blue lighting, cARCKHÉtic realism
+A control room desk with multiple analog dials and levers, cables running from the desk into a wall of small labeled drawers, tactile and mechanical, cool blue lighting, cinematic realism
 
 IMAGEM 3 — "Pessoas falam com o agente" [PROVA]
 headline: PESSOAS | CANAIS | AGENTE
 hook: a cadeia começa em {gente}, termina em {açêo}
-A row of six brass gears of increasing size interlocking in sequence across a wooden workbench, the smallest gear at one end and the largest driving a small mechanical arm at the other, macro detail, cARCKHÉtic realism
+A row of six brass gears of increasing size interlocking in sequence across a wooden workbench, the smallest gear at one end and the largest driving a small mechanical arm at the other, macro detail, cinematic realism
 
 IMAGEM 4 — "skills, ferramentas, até outros" [PROVA]
 headline: SKILLS VIRAM | PATRIMÔNIO
 hook: o "como fazemos aqui" fica guardado em {módulos}
-A wooden toolbox with individually labeled compartments, each compartment holding a different specialized tool neatly organized, lid open, warm workshop lighting, cARCKHÉtic realism
+A wooden toolbox with individually labeled compartments, each compartment holding a different specialized tool neatly organized, lid open, warm workshop lighting, cinematic realism
 
 IMAGEM 5 — "Ninguém dá acesso total a" [RETENÇêO]
 headline: NINGUÉM DÁ | A CHAVE TODA
 hook: acesso total é o {risco}, nêo o {avanço}
-A single master key on a ring next to a bundle of dozens of small individual keys, the master key isolated and set apart under a spotlight, the rest in shadow, cARCKHÉtic realism
+A single master key on a ring next to a bundle of dozens of small individual keys, the master key isolated and set apart under a spotlight, the rest in shadow, cinematic realism
 
 IMAGEM 6 — "Existe uma cadeia pessoa identidade" [PROVA]
 headline: IDENTIDADE | POLÍTICA | AÇêO
 hook: cada elo da cadeia é um {portêo}, nêo um {detalhe}
-A sequence of security checkpoint turnstiles in an office lobby, each one slightly different in design, fading into a well-lit corridor beyond, symmetrical perspective, cARCKHÉtic realism
+A sequence of security checkpoint turnstiles in an office lobby, each one slightly different in design, fading into a well-lit corridor beyond, symmetrical perspective, cinematic realism
 
 IMAGEM 7 — "O CEO pergunta uma coisa" [PROVA]
 headline: MESMA PERGUNTA | RESPOSTA DIFERENTE
 hook: {cargo} muda o que a política deixa {ver}
-Three office name badges laid side by side on a desk, each attached to a different colored lanyard, one badge fully visible and detailed, the other two partially obscured by shadow, cARCKHÉtic realism
+Three office name badges laid side by side on a desk, each attached to a different colored lanyard, one badge fully visible and detailed, the other two partially obscured by shadow, cinematic realism
 
 IMAGEM 8 — "uma empresa madura nêo mede" [ENGAJAMENTO]
 headline: MEDIDA CERTA | É PERMISSêO
 hook: o que o agente {sabe} importa menos que o que {pode}
-An old brass balance scale on a wooden desk, one side holding a small gear, the other side holding a single ornate key, both sides level, warm focused lighting, cARCKHÉtic realism
+An old brass balance scale on a wooden desk, one side holding a small gear, the other side holding a single ornate key, both sides level, warm focused lighting, cinematic realism
 
 ## ESTRUTURA
 Fórmula: conceito explicado — desmonta "brain agent" nas duas cadeias que o compõem (operacional e de segurança) e fecha com um princípio de avaliaçêo que a pessoa carrega consigo.

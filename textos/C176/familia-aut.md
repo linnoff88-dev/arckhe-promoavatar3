@@ -15,7 +15,7 @@ CTA: comenta o número, 1 ou 2
 IMAGEM 1 — "duas formas de crescer usando IA" [medo de ficar pra trás]
 headline: DUAS FORMAS | ENSINAM COISAS OPOSTAS
 hook: o caminho certo depende do {método}
-Two paths diverging on a study desk, one path made of scattered flashcards, the other of a neat folded checklist, warm side light, cARCKHÉtic realism, no text overlay
+Two paths diverging on a study desk, one path made of scattered flashcards, the other of a neat folded checklist, warm side light, cinematic realism, no text overlay
 
 IMAGEM 2 — "perguntar e copiar"
 headline: PERGUNTAR E COPIAR | ENSINA A TERCEIRIZAR
@@ -35,7 +35,7 @@ A small hand placing a puzzle piece into an almost-complete puzzle, warm window 
 IMAGEM 5 — "quem só pede resposta compete"
 headline: QUEM SÓ PEDE | COMPETE COM A MÁQUINA
 hook: pedir resposta vira uma {corrida} perdida
-A single runner's shoe left behind on a track lane, warm dusk light, cARCKHÉtic still life, no people visible
+A single runner's shoe left behind on a track lane, warm dusk light, cinematic still life, no people visible
 
 IMAGEM 6 — "quem dá missêo clara coordena"
 headline: QUEM DÁ MISSêO | COORDENA O TRABALHO

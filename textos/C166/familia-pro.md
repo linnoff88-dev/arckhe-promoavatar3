@@ -15,7 +15,7 @@ CTA: faz o exercício hoje e conta o que seu filho respondeu
 IMAGEM 1 — "Você tem medo da"
 headline: MEDO DA PROFISSêO | CERTA?
 hook: um mapa de carreiras com {caminhos} se apagando
-A worn paper career map on a table with several path lines fading into blank white, a single lamp casting warm light, quiet tense mood, cARCKHÉtic realistic photography, no text overlays
+A worn paper career map on a table with several path lines fading into blank white, a single lamp casting warm light, quiet tense mood, cinematic realistic photography, no text overlays
 
 IMAGEM 2 — "metade do que existe muda"
 headline: METADE MUDA DE | FORMA
@@ -25,7 +25,7 @@ A large analog clock on a wall in soft focus with faint overlapping motion blur 
 IMAGEM 3 — "vai competir com todo mundo que aprendeu o mesmo"
 headline: TODO MUNDO SABE | A MESMA COISA
 hook: uma fila idêntica de {candidatos} repetindo o gesto
-A long line of people at identical desks each typing the same single question into a glowing screen, symmetrical repetitive composition, cool light, cARCKHÉtic realism
+A long line of people at identical desks each typing the same single question into a glowing screen, symmetrical repetitive composition, cool light, cinematic realism
 
 IMAGEM 4 — "quem vai sobrar é quem organiza"
 headline: QUEM ORGANIZA | O TRABALHO SOBRA

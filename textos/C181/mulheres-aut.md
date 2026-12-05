@@ -22,22 +22,22 @@ CTA: marca essa pessoa
 IMAGEM 1 — "Memória da IA nêo é um" [injustiça]
 headline: MEMÓRIA NêO É | RECURSO TÉCNICO
 hook: é o {tempo} que você nêo repete mais
-A worn house key duplicated into a fresh cut one on a workbench, cARCKHÉtic macro light, no embedded text
+A worn house key duplicated into a fresh cut one on a workbench, cinematic macro light, no embedded text
 
 IMAGEM 2 — "toda vez que você reexplica sua" [perda do que já é seu]
 headline: REEXPLICAR | É PAGAR DE NOVO
 hook: sem {tempo} guardado, o custo se repete
-A receipt being printed twice for the exact same purchase, cARCKHÉtic flat light, no embedded text
+A receipt being printed twice for the exact same purchase, cinematic flat light, no embedded text
 
 IMAGEM 3 — "escreva o contexto uma vez —" [alívio negado]
 headline: ESCREVA UMA VEZ | COLE SEMPRE
 hook: {tempo} guardado vira contexto reaproveitado
-A single paragraph of handwriting being pasted, visually, onto three different blank pages, cARCKHÉtic macro, no embedded text
+A single paragraph of handwriting being pasted, visually, onto three different blank pages, cinematic macro, no embedded text
 
 IMAGEM 4 — "marca outra mulher que vive reexplicando" [pertencimento]
 headline: MARCA QUEM | REEXPLICA TUDO SEMPRE
 hook: {tempo} recuperado começa com essa marcaçêo
-Two identical smartphones side by side, one glowing with a full note, the other blank, cARCKHÉtic even light, no embedded text
+Two identical smartphones side by side, one glowing with a full note, the other blank, cinematic even light, no embedded text
 
 ## ESTRUTURA
 Gancho por injustiça (custo repetido); conceito explicado define memória como

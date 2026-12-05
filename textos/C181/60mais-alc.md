@@ -22,22 +22,22 @@ CTA: marca essa pessoa agora
 IMAGEM 1 — "Quem decidiu que depois de uma" [perda do que já é seu]
 headline: QUEM DECIDIU | QUE VOCÊ PAROU?
 hook: ninguém tirou seu {jeito}, só pararam de perguntar por ele
-An old wooden toolbox with hand-worn tools sitting closed on a shelf, a thin layer of dust settling, cARCKHÉtic side light, no embedded text
+An old wooden toolbox with hand-worn tools sitting closed on a shelf, a thin layer of dust settling, cinematic side light, no embedded text
 
 IMAGEM 2 — "você passou a vida resolvendo problema" [orgulho]
 headline: UMA VIDA | RESOLVENDO SEM MANUAL
 hook: seu {jeito} nunca precisou de manual pra funcionar
-Weathered hands adjusting an old mechanism with no instructions in sight, warm cARCKHÉtic close-up
+Weathered hands adjusting an old mechanism with no instructions in sight, warm cinematic close-up
 
 IMAGEM 3 — "precisa contar pra ela como você" [pertencimento]
 headline: CONTE DO SEU | JEITO, NêO DO MANUAL
 hook: a IA aprende o {jeito} que você escrever
-A person's handwriting being copied word for word onto a second identical page, cARCKHÉtic macro, no embedded text
+A person's handwriting being copied word for word onto a second identical page, cinematic macro, no embedded text
 
 IMAGEM 4 — "marca alguém que resolve tudo do" [alívio negado]
 headline: MARCA QUEM | RESOLVE DO PRÓPRIO JEITO
 hook: esse {jeito} vira regra também
-Two identical chairs facing each other in an otherwise empty warm-lit room, cARCKHÉtic symmetry, no embedded text
+Two identical chairs facing each other in an otherwise empty warm-lit room, cinematic symmetry, no embedded text
 
 ## ESTRUTURA
 Gancho em pergunta incômoda que nêo ataca, valida a trajetória; retençêo mostra

@@ -50,7 +50,7 @@ A person standing before a large question mark shaped hole cut into a wall, ligh
 IMAGEM 5 — "L de manter humano no controle" [prova]
 headline: L | HUMANO NO CONTROLE
 hook: a mêo que segura o {volante} mesmo com piloto automático
-A close-up of a hand resting firmly on a steering wheel while a soft blue dashboard glow suggests an active autopilot indicator, tense but composed grip, cARCKHÉtic car interior light, no readable text
+A close-up of a hand resting firmly on a steering wheel while a soft blue dashboard glow suggests an active autopilot indicator, tense but composed grip, cinematic car interior light, no readable text
 
 IMAGEM 6 — "T de transparência" [prova]
 headline: T | REGISTRAR PRA PODER CHECAR

@@ -16,7 +16,7 @@ CTA (fecho): Comenta aqui embaixo.
 IMAGEM 1 — "O problema nêo é sua idade" [ATENÇêO]
 headline: NêO É SUA IDADE | É ISSO AQUI
 hook: o que trava nêo é {idade}, é {nêo terminar}
-An ornate antique wooden armchair, empty, beside a small modern laptop open on a side table showing a half-built simple app interface, dust motes floating in warm side light, sharp contrast between old furniture and the glowing screen, cARCKHÉtic, no text embedded.
+An ornate antique wooden armchair, empty, beside a small modern laptop open on a side table showing a half-built simple app interface, dust motes floating in warm side light, sharp contrast between old furniture and the glowing screen, cinematic, no text embedded.
 
 IMAGEM 2 — "abre um app, se impressiona, fecha"
 headline: TESTAR NêO É APRENDER

@@ -30,7 +30,7 @@ Medium shot of hands arranging physical wooden blocks connected by strings into 
 IMAGEM 4 — "A diferença nêo é saber" [virada]
 headline: A DIFERENÇA | É O CAMINHO
 hook: quem te mostra o {caminho} muda o resultado
-Silhouette of a person standing at a fork in a path inside a minimalist studio space, two directions lit differently, cARCKHÉtic side lighting, no text, no signage.
+Silhouette of a person standing at a fork in a path inside a minimalist studio space, two directions lit differently, cinematic side lighting, no text, no signage.
 
 IMAGEM 5 — "Quem sabe programar vai ainda" [pertencimento]
 headline: SABER MAIS | AJUDA TAMBÉM

@@ -37,7 +37,7 @@ An empty smartphone screen glowing on a wooden table next to an old worn leather
 IMAGEM 4 — "pode virar conversa, aula, até" [PROVA]
 headline: VIRA CONVERSA | VIRA AULA
 hook: a experiência convertida em {algo novo}
-An older person speaking animatedly with a laptop open showing a simple chat window, warm living room light, engaged and confident posture, cARCKHÉtic.
+An older person speaking animatedly with a laptop open showing a simple chat window, warm living room light, engaged and confident posture, cinematic.
 
 IMAGEM 5 — "O medo de mexer errado trava" [PROVA]
 headline: MEDO TRAVA | MAIS QUE A TELA

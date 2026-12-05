@@ -15,7 +15,7 @@ CTA (fecho): comenta aqui embaixo agora
 IMAGEM 1 — "Tem professor que vai perder"
 headline: VOCÊ NêO VAI PERDER | PRA UMA MÁQUINA
 hook: o risco real é o colega que já usa {IA} na correçêo
-A tired teacher late at night surrounded by a tall stack of paper exams and lesson planners under a single desk lamp, warm classroom in the background, cARCKHÉtic realistic photo, shallow depth of field, no on-screen text
+A tired teacher late at night surrounded by a tall stack of paper exams and lesson planners under a single desk lamp, warm classroom in the background, cinematic realistic photo, shallow depth of field, no on-screen text
 
 IMAGEM 2 — "Pra um colega que aprendeu"
 headline: OUTRO PROFESSOR | JÁ SAIU NA FRENTE
@@ -30,7 +30,7 @@ A teacher sitting with a single student at a small table, engaged conversation, 
 IMAGEM 4 — "A escola nêo vai escolher"
 headline: A ESCOLA ESCOLHE | QUEM ENTREGA MAIS
 hook: nêo é sobre resistir, é sobre {resultado}
-An empty school hallway with two classroom doors, one door glowing warmly with light spilling out, subtle visual metaphor without text, cARCKHÉtic photo, no on-screen text
+An empty school hallway with two classroom doors, one door glowing warmly with light spilling out, subtle visual metaphor without text, cinematic photo, no on-screen text
 
 IMAGEM 5 — "Isso já está acontecendo"
 headline: JÁ ESTÁ ACONTECENDO | NA SALA AO LADO

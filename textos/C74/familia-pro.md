@@ -35,7 +35,7 @@ Calendar pages falling or turning in soft motion blur on a desk, warm light, no 
 IMAGEM 5 — "Seu filho chegar aos dezoito" [medo pelo filho]
 headline: 18 ANOS | ESCOLHENDO NO ESCURO
 hook: a decisêo tomada sem enxergar o {futuro}
-Young adult standing at a crossroads path outdoors, backlit, uncertain posture, cARCKHÉtic wide shot, no text.
+Young adult standing at a crossroads path outdoors, backlit, uncertain posture, cinematic wide shot, no text.
 
 IMAGEM 6 — "O primeiro passo nêo é" [alívio negado]
 headline: O PRIMEIRO PASSO | NêO É MATRÍCULA

@@ -25,7 +25,7 @@ CTA (fecho): comenta "vou fazer" agora
 IMAGEM 1 — "Ficar só olhando cobra a" [medo]
 headline: OLHAR | TEM UM PREÇO
 hook: adiar {cobra} depois
-Wide shot of a single empty chair left behind at a finish line while a blurred crowd moves far ahead in the distance, dusk lighting, emotional cARCKHÉtic composition, photorealistic
+Wide shot of a single empty chair left behind at a finish line while a blurred crowd moves far ahead in the distance, dusk lighting, emotional cinematic composition, photorealistic
 
 IMAGEM 2 — "todo mundo comentando sobre IA" [pertencimento negado]
 headline: TODO MUNDO | FALA DISSO

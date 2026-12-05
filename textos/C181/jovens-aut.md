@@ -23,22 +23,22 @@ CTA: começa seu arquivo hoje
 IMAGEM 1 — "Quem já entendeu isso nêo perde" [pertencimento]
 headline: QUEM ENTENDE | NêO PERDE MAIS NADA
 hook: {arquivo} pessoal é o que ninguém mais tem igual
-A single labeled folder glowing slightly brighter than the unlabeled stack around it, cARCKHÉtic spotlight, no embedded text
+A single labeled folder glowing slightly brighter than the unlabeled stack around it, cinematic spotlight, no embedded text
 
 IMAGEM 2 — "quando um resultado sair bom, copia" [orgulho]
 headline: PASSO 1 | GUARDE O QUE FUNCIONOU
 hook: {arquivo} começa na primeira resposta boa
-A single handwritten line being copied into a small notebook next to a glowing phone, cARCKHÉtic close light, no embedded text
+A single handwritten line being copied into a small notebook next to a glowing phone, cinematic close light, no embedded text
 
 IMAGEM 3 — "da próxima vez que for pedir" [alívio negado]
 headline: PASSO 2 | COLE ANTES DE PEDIR
 hook: {arquivo} poupa o recomeço do zero
-A sticky note being pressed onto the top of a blank page before writing starts, cARCKHÉtic macro, no embedded text
+A sticky note being pressed onto the top of a blank page before writing starts, cinematic macro, no embedded text
 
 IMAGEM 4 — "a cada resposta melhor que a" [medo de ficar para trás]
 headline: PASSO 3 | ATUALIZE SEMPRE
 hook: {arquivo} cresce a cada resposta melhor
-A single notebook shown at three different thicknesses side by side, cARCKHÉtic even light, no embedded text
+A single notebook shown at three different thicknesses side by side, cinematic even light, no embedded text
 
 ## ESTRUTURA
 Gancho por pertencimento; passo a passo curto ensina montar arquivo pessoal;

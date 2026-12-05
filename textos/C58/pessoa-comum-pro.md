@@ -30,7 +30,7 @@ A single dripping faucet with a bucket underneath, slow persistent drip, symboli
 IMAGEM 4 — "a diferença exige um passo a mais" [virada]
 headline: A DIFERENÇA | É UM PASSO A MAIS
 hook: descrever com {clareza}
-A single beam of light cutting through fog onto a clear path, cARCKHÉtic contrast
+A single beam of light cutting through fog onto a clear path, cinematic contrast
 
 IMAGEM 5 — "construir uma primeira versêo" [soluçêo nomeada]
 headline: UMA PRIMEIRA VERSêO | COM APOIO DE QUEM ENTENDE

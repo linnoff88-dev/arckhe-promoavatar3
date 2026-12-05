@@ -41,7 +41,7 @@ prompt: split composition, left side a cluttered desk with scattered tool icons,
 IMAGEM 5 — "A pergunta nêo é qual IA" [confronto]
 headline: TESTANDO | OU CONSTRUINDO
 hook: qual das duas é {você} hoje
-prompt: a fork in a hallway floor made of floor tiles, left path scattered with loose gadgets, right path leading to a closed door with a faint light under it, low angle, cARCKHÉtic contrast
+prompt: a fork in a hallway floor made of floor tiles, left path scattered with loose gadgets, right path leading to a closed door with a faint light under it, low angle, cinematic contrast
 
 IMAGEM 6 — "Comenta 1 ou comenta 2" [engajamento]
 headline: 1 CAÇA-WRAPPER | 2 CONSTRUTOR

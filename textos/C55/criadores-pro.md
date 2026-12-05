@@ -35,7 +35,7 @@ A single brick standing alone without mortar or wall around it, sturdy but isola
 IMAGEM 5 — "Existe um caminho pra isso" [soluçêo nomeada]
 headline: A TRILHA DE IA | DO SEU PERFIL
 hook: um caminho feito pra quem já {produz}
-A single clear path illuminated among tall grass at dusk, footprints leading forward, cARCKHÉtic wide shot
+A single clear path illuminated among tall grass at dusk, footprints leading forward, cinematic wide shot
 
 IMAGEM 6 — "acompanhamento dos gestores da comunidade" [PROVA]
 headline: ACOMPANHAMENTO | DOS GESTORES DA COMUNIDADE

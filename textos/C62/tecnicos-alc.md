@@ -15,7 +15,7 @@ CTA (fecho): comenta e compartilha com quem só fica testando
 IMAGEM 1 — "Mito: testar prompt"
 headline: MITO | TESTAR PROMPT BASTA
 hook: {brincar com IA} nêo é o mesmo que {lucrar com IA}
-A desk cluttered with multiple glowing browser windows open simultaneously, chaotic overwhelming energy, cARCKHÉtic realism, no text in scene
+A desk cluttered with multiple glowing browser windows open simultaneously, chaotic overwhelming energy, cinematic realism, no text in scene
 
 IMAGEM 2 — "Realidade: isso te deixa"
 headline: REALIDADE | SÓ TE DEIXA INFORMADO
@@ -35,7 +35,7 @@ Abstract glowing nodes connecting into a complete closed loop diagram floating a
 IMAGEM 5 — "algo que funciona sozinho"
 headline: FUNCIONA SOZINHO | DEPOIS DE PRONTO
 hook: {o sistema} continua rodando sem você
-A single glowing gear turning autonomously in an otherwise quiet dark workspace, symbolic of automation, cARCKHÉtic, no text in scene
+A single glowing gear turning autonomously in an otherwise quiet dark workspace, symbolic of automation, cinematic, no text in scene
 
 IMAGEM 6 — "A maioria fica testando"
 headline: MAIORIA TESTA | POUCOS CONSTROEM

@@ -15,7 +15,7 @@ CTA (fecho): comenta o número aí embaixo e compartilha com quem também paga d
 IMAGEM 1 — "Você tá pagando ferramenta cara"
 headline: VOCÊ TÁ PAGANDO | O QUE PODIA SER DE GRAÇA
 hook: a assinatura empilhada é o {erro} mais comum
-A stack of small receipts and invoices piling up on a desk next to a laptop, each one slightly different, symbolic of accumulating subscription costs, cARCKHÉtic photography, no text in scene
+A stack of small receipts and invoices piling up on a desk next to a laptop, each one slightly different, symbolic of accumulating subscription costs, cinematic photography, no text in scene
 
 IMAGEM 2 — "assinatura empilhada em assinatura"
 headline: CUSTO MAIOR | QUE O RESULTADO
@@ -25,7 +25,7 @@ Multiple small app icons represented as physical tiles scattered unevenly across
 IMAGEM 3 — "outros criadores pararam de comprar ferramenta"
 headline: ELES PARARAM | DE PAGAR FERRAMENTA
 hook: e começaram a montar a própria {fábrica}
-A content creator at a clean desk with a single organized setup, calm and confident, warm natural light, cARCKHÉtic photography, no text in scene
+A content creator at a clean desk with a single organized setup, calm and confident, warm natural light, cinematic photography, no text in scene
 
 IMAGEM 4 — "um sistema com IA que já entrega tudo"
 headline: UM SISTEMA | ENTREGA TUDO JUNTO

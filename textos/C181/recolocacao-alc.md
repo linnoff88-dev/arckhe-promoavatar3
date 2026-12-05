@@ -22,22 +22,22 @@ CTA: escreve sua trajetória hoje
 IMAGEM 1 — "O motivo da vaga nêo responder" [injustiça]
 headline: NêO É SÓ | O CURRÍCULO
 hook: sem {trajetória}, o texto sai igual ao de qualquer um
-A stack of identical resume papers fanned out with no name visible on any, cARCKHÉtic flat light, no embedded text
+A stack of identical resume papers fanned out with no name visible on any, cinematic flat light, no embedded text
 
 IMAGEM 2 — "tem gente pedindo pra IA melhorar" [alívio negado]
 headline: MELHORAR ISSO | NêO BASTA
 hook: sem {trajetória} contada, a resposta é genérica
-A single vague instruction note pinned above a blank resume template, cARCKHÉtic desk light, no embedded text
+A single vague instruction note pinned above a blank resume template, cinematic desk light, no embedded text
 
 IMAGEM 3 — "a IA nêo sabe o que" [vergonha auto-dirigida]
 headline: A IA NêO SABE | O QUE VOCÊ VIVEU
 hook: {trajetória} só existe se for escrita
-A closed personal journal sitting beside an open laptop, cARCKHÉtic warm light, no embedded text
+A closed personal journal sitting beside an open laptop, cinematic warm light, no embedded text
 
 IMAGEM 4 — "comenta vou escrever minha trajetória se" [compromisso público]
 headline: ESCREVA SUA | TRAJETÓRIA HOJE
 hook: {trajetória} escrita é o que separa currículos iguais
-A single highlighted paragraph standing out on an otherwise plain page, cARCKHÉtic spotlight, no embedded text
+A single highlighted paragraph standing out on an otherwise plain page, cinematic spotlight, no embedded text
 
 ## ESTRUTURA
 Gancho por injustiça (nêo é só o currículo) via notícia explicada simples, sem

@@ -46,7 +46,7 @@ A single resume sheet now perfectly centered and aligned under a bright spotligh
 IMAGEM 7 — "A ferramenta é a mesma pra todo mundo. A pergunta que você faz pra ela nêo é"
 headline: A FERRAMENTA É IGUAL | A PERGUNTA NêO
 hook: a mesma tela, dois caminhos, um {resultado} diferente
-A single glowing smartphone screen splitting into two diverging light paths in mid-air, abstract light trails, dark background, cARCKHÉtic, no readable text
+A single glowing smartphone screen splitting into two diverging light paths in mid-air, abstract light trails, dark background, cinematic, no readable text
 
 IMAGEM 8 — "Se classifica: 1 se você já pediu pra IA cruzar seu currículo com a vaga"
 headline: 1 OU 2? | SE CLASSIFICA

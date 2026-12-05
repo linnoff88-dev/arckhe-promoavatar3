@@ -25,7 +25,7 @@ CTA (fecho): comenta 1, 2 ou 3 agora
 IMAGEM 1 — "Todo canal pequeno crescendo" [perda]
 headline: O CANAL MENOR | JÁ TE ULTRAPASSOU
 hook: enquanto você edita, ele já postou {três} vezes
-A cramped home desk at night, one exhausted creator hunched over a laptop timeline still mid-edit, while a second empty desk beside it shows a phone screen already displaying a published video with a rising view counter, both desks lit only by screen glow, wide shot, cARCKHÉtic contrast
+A cramped home desk at night, one exhausted creator hunched over a laptop timeline still mid-edit, while a second empty desk beside it shows a phone screen already displaying a published video with a rising view counter, both desks lit only by screen glow, wide shot, cinematic contrast
 
 IMAGEM 2 — "Nêo é hashtag, nêo é horário"
 headline: NêO É HASHTAG | NêO É HORÁRIO

@@ -33,52 +33,52 @@ CTA (fecho): salva o vídeo e testa
 IMAGEM 1 — "Sua fábrica de conteúdo cabe em sete campos" [alívio negado]
 headline: SUA FÁBRICA | EM SETE CAMPOS
 hook: {processo} substitui ferramenta cara
-A small assembly line model on a desk with seven labeled stations, warm dim light, cARCKHÉtic macro shot, no embedded text
+A small assembly line model on a desk with seven labeled stations, warm dim light, cinematic macro shot, no embedded text
 
 IMAGEM 2 — "o problema nunca foi o preço" [vergonha]
 headline: NêO É O PREÇO | É A FUNÇêO
 hook: sem {processo}, toda ferramenta cara falha
-A premium subscription receipt lying next to an empty notebook page, dim desk light, cARCKHÉtic close-up
+A premium subscription receipt lying next to an empty notebook page, dim desk light, cinematic close-up
 
 IMAGEM 3 — "funçêo: gerar pauta e roteiro" [identificaçêo]
 headline: FUNÇêO | PAUTA E ROTEIRO
 hook: o {processo} começa nomeando o cargo
-A single blank job card being filled in by hand under a desk lamp, cARCKHÉtic close-up, no embedded text
+A single blank job card being filled in by hand under a desk lamp, cinematic close-up, no embedded text
 
 IMAGEM 4 — "entrada: nicho, tom, vídeos que performaram" [prova]
 headline: ENTRADA | NICHO E DESEMPENHO
 hook: o {processo} precisa de dado real
-A hand sorting printed analytics charts into a labeled folder, cARCKHÉtic overhead shot
+A hand sorting printed analytics charts into a labeled folder, cinematic overhead shot
 
 IMAGEM 5 — "regra: nunca copiar, sempre citar fonte" [orgulho ferido]
 headline: REGRA | NUNCA COPIAR
 hook: o {processo} protege sua voz original
-A stamp marking "verified source" on a printed page, warm dim light, cARCKHÉtic close-up, no embedded text
+A stamp marking "verified source" on a printed page, warm dim light, cinematic close-up, no embedded text
 
 IMAGEM 6 — "ferramenta: busca de tendência e banco de roteiros" [alívio]
 headline: FERRAMENTA | SÓ O NECESSÁRIO
 hook: o {processo} limita o excesso de acesso
-A small curated toolbox with exactly two tools inside, resting on a clean desk, cARCKHÉtic top-down shot
+A small curated toolbox with exactly two tools inside, resting on a clean desk, cinematic top-down shot
 
 IMAGEM 7 — "autonomia: rascunho sozinho, polêmica chama humano" [alívio negado]
 headline: AUTONOMIA | ATÉ ONDE VAI
 hook: o {processo} define o limite certo
-A single door left half open with a soft light coming through, cARCKHÉtic composition, no embedded text
+A single door left half open with a soft light coming through, cinematic composition, no embedded text
 
 IMAGEM 8 — "saída: roteiro pronto toda segunda" [pertencimento]
 headline: SAÍDA | ROTEIRO TODA SEGUNDA
 hook: o {processo} vira rotina previsível
-A finished printed script placed neatly on a desk calendar marked Monday, warm morning light, cARCKHÉtic photo
+A finished printed script placed neatly on a desk calendar marked Monday, warm morning light, cinematic photo
 
 IMAGEM 9 — "preenche uma vez, nêo paga de novo" [medo de ficar pra trás]
 headline: PREENCHE UMA VEZ | USA SEMPRE
 hook: o {processo} sai do improviso pra rotina
-A completed checklist form pinned above a quiet, organized creator desk, cARCKHÉtic wide shot, no embedded text
+A completed checklist form pinned above a quiet, organized creator desk, cinematic wide shot, no embedded text
 
 IMAGEM 10 — "guarda e testa no próximo roteiro" [fecho repetível]
 headline: SALVA | E TESTA HOJE
 hook: o {processo} só funciona se for usado
-A bookmark ribbon placed inside an open notebook on a desk, soft warm light, cARCKHÉtic close-up, no embedded text
+A bookmark ribbon placed inside an open notebook on a desk, soft warm light, cinematic close-up, no embedded text
 
 ## ESTRUTURA
 Tutorial demonstrado: abre nomeando os sete campos como promessa, percorre cada campo aplicado a um agente de conteúdo real (pauta e roteiro), fecha com princípio repetível de que o formulário preenchido substitui gasto com ferramenta.

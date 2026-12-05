@@ -15,7 +15,7 @@ CTA: "Escreve o que você vai mudar."
 IMAGEM 1 — "Você já sabe que precisa"
 headline: VOCÊ JÁ SABE | O QUE TÁ EM JOGO
 hook: a pressa por {renda} nêo perdoa escolha errada
-A young person's backpack sitting alone on an empty bus stop bench at dusk, city lights blurred in the background, cARCKHÉtic depth of field.
+A young person's backpack sitting alone on an empty bus stop bench at dusk, city lights blurred in the background, cinematic depth of field.
 
 IMAGEM 2 — "se virar cedo, arrumar renda"
 headline: SE VIRAR CEDO | ESCOLHER CERTO
@@ -40,7 +40,7 @@ Two runners on a treadmill side by side, both stuck mid-stride, motion blur sugg
 IMAGEM 6 — "Nêo é isso que separa quem"
 headline: NêO É ISSO | QUE SEPARA
 hook: sair na frente exige mais que {atalho}
-A single runner stepping off the treadmill onto real open road at sunrise, clear contrast between artificial and real motion, cARCKHÉtic wide shot.
+A single runner stepping off the treadmill onto real open road at sunrise, clear contrast between artificial and real motion, cinematic wide shot.
 
 IMAGEM 7 — "O primeiro passo é simples:"
 headline: O PRIMEIRO PASSO | É SIMPLES
@@ -55,7 +55,7 @@ Close-up of a checklist being drawn by hand on a notepad, checkmarks appearing o
 IMAGEM 9 — "Faz isso na próxima vez"
 headline: NA PRÓXIMA VEZ | QUE ABRIR O CHAT
 hook: o {hábito} novo começa na próxima tentativa
-A laptop screen glowing in a dark room with a single sticky note attached to the edge of the screen, blurred background, cARCKHÉtic close shot.
+A laptop screen glowing in a dark room with a single sticky note attached to the edge of the screen, blurred background, cinematic close shot.
 
 ### ESTRUTURA
 Formato dor-consequência-passo fala diretamente com o medo do jovem de escolher errado e ficar pra trás mesmo tentando se atualizar. A consequência ("competir com quem também só copia") é honesta e sem promessa de emprego garantido, só lógica de mercado. O primeiro passo é literalmente extraído do assunto (definir critério de sucesso antes do prompt) e é acionável sem comprar nada. Compromisso público fecha bem porque jovem responde a desafio público entre pares.

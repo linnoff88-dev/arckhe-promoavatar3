@@ -15,7 +15,7 @@ CTA: "Salva antes de esquecer as 5 peças"
 IMAGEM 1 — "O prompt perfeito nêo existe"
 headline: O PROMPT PERFEITO | NêO EXISTE
 hook: o mito da {frase mágica} finalmente cai
-A single ornate golden key floating alone in darkness, suddenly cracking down the middle, sharp studio lighting, cARCKHÉtic close-up.
+A single ornate golden key floating alone in darkness, suddenly cracking down the middle, sharp studio lighting, cinematic close-up.
 
 IMAGEM 2 — "O que existe é o sistema"
 headline: EXISTE SIM | O SISTEMA EM VOLTA
@@ -55,7 +55,7 @@ All five previous objects — cracked key, fence, magnifying glass, glowing card
 IMAGEM 9 — "A regra que fica: prompt"
 headline: MÉTODO | NêO SORTE
 hook: {sistema} bom transforma prompt simples em resultado certo
-A simple wooden gear turning a much larger complex machine behind it, cause and effect visible in one frame, cARCKHÉtic depth.
+A simple wooden gear turning a much larger complex machine behind it, cause and effect visible in one frame, cinematic depth.
 
 IMAGEM 10 — "Salva esse vídeo antes de"
 headline: SALVA AGORA | AS 5 PEÇAS

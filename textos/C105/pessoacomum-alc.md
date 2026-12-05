@@ -30,7 +30,7 @@ CTA (fecho): responde aqui embaixo agora
 IMAGEM 1 — "Você pede pra IA responder" [vergonha]
 headline: VOCÊ CONFIA CEGO | NA IA?
 hook: a resposta que você nunca {conferiu}
-A hand hovering over a phone screen showing a wall of typed text, thumb already moving toward copy without the eyes even settling on the words, dim room, blue screen glow as the only light, cARCKHÉtic shallow focus, no legible text in the image
+A hand hovering over a phone screen showing a wall of typed text, thumb already moving toward copy without the eyes even settling on the words, dim room, blue screen glow as the only light, cinematic shallow focus, no legible text in the image
 
 IMAGEM 2 — "cola a primeira frase sem olhar de novo" [vergonha]
 headline: COPIAR NêO É | CONFERIR

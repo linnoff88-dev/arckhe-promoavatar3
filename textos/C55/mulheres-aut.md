@@ -25,7 +25,7 @@ A single sturdy wooden stool standing alone in an empty room, fully self-support
 IMAGEM 3 — "mulheres que dominam um assunto" [erro comum]
 headline: O ERRO COMUM | ESPERAR ABRIREM A PORTA
 hook: o que falta nêo é {permissêo}, é estrutura
-A closed door with a doorknob but no visible lock, hand resting near it without turning it, hesitant composition, cARCKHÉtic side light
+A closed door with a doorknob but no visible lock, hand resting near it without turning it, hesitant composition, cinematic side light
 
 IMAGEM 4 — "Primeiro passo: você separa" [passo 1]
 headline: PASSO 1 | O QUE VOCÊ JÁ SABE
@@ -40,7 +40,7 @@ A tangled ball of yarn on one side of a table, on the other side the same yarn n
 IMAGEM 6 — "Terceiro passo: esse material vira" [passo 3]
 headline: PASSO 3 | VIRA ALGO VISÍVEL
 hook: o que estava guardado agora pode ser {visto}
-A single framed photograph being hung on an empty wall, hammer resting nearby, the frame catching the only light in the room, cARCKHÉtic realism
+A single framed photograph being hung on an empty wall, hammer resting nearby, the frame catching the only light in the room, cinematic realism
 
 IMAGEM 7 — "o gargalo nunca foi competência" [PROVA/virada]
 headline: O GARGALO NUNCA FOI | COMPETÊNCIA

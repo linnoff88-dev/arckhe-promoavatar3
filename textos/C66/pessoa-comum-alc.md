@@ -35,7 +35,7 @@ Close-up of a hand writing a long numbered list on a notepad, pen pressing hard,
 IMAGEM 3 — "Um cara testou o contrário"
 headline: TIROU REGRA | TIROU INSTRUÇêO
 hook: sobrou só o {problema} de verdade
-A cluttered desk being cleared by a hand sweeping away sticky notes and papers, motion blur on the falling notes, single clean sheet remaining in the center, minimalist dark background, cARCKHÉtic contrast
+A cluttered desk being cleared by a hand sweeping away sticky notes and papers, motion blur on the falling notes, single clean sheet remaining in the center, minimalist dark background, cinematic contrast
 
 IMAGEM 4 — "A IA ficou melhor. Nêo pior"
 headline: FICOU MELHOR | NêO PIOR
@@ -50,7 +50,7 @@ Two open books side by side, one extremely thick with dense small print, one thi
 IMAGEM 6 — "Responde 1 ou 2 aqui embaixo"
 headline: 1 OU 2 | RESPONDE AGORA
 hook: qual das duas é a sua {resposta}
-Two identical empty chairs facing each other under a single spotlight in a dark room, one chair slightly turned away, symmetrical composition, cARCKHÉtic mood, no people
+Two identical empty chairs facing each other under a single spotlight in a dark room, one chair slightly turned away, symmetrical composition, cinematic mood, no people
 
 ### ESTRUTURA
 Emoçêo do gancho: medo de ficar pra trás

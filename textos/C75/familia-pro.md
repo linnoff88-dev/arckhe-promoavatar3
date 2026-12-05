@@ -35,7 +35,7 @@ Medium shot of a teenager looking at a wall of career pamphlets or old posters, 
 IMAGEM 5 — "vai descobrir tarde que a" [medo de ficar pra trás]
 headline: DESCOBRIR TARDE | CUSTA MAIS CARO
 hook: o momento em que a {surpresa} vira arrependimento
-Close on an adult's face with a realizing, slightly troubled expression, dim indoor lighting, cARCKHÉtic mood, no text.
+Close on an adult's face with a realizing, slightly troubled expression, dim indoor lighting, cinematic mood, no text.
 
 IMAGEM 6 — "O primeiro passo é simples" [alívio negado]
 headline: O PRIMEIRO PASSO | É UMA PERGUNTA

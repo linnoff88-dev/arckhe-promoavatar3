@@ -30,7 +30,7 @@ A small bright flashlight beam cutting through fog versus a large dim lantern ba
 IMAGEM 4 — "aprendeu a usar inteligência artificial" [conceito]
 headline: NêO É SORTE | É AMPLIFICADOR
 hook: a diferença está em quem usa {alavanca}
-A single long lever resting under one end of a massive stone block, the lever thin but positioned exactly right, dramatic low angle, cARCKHÉtic lighting
+A single long lever resting under one end of a massive stone block, the lever thin but positioned exactly right, dramatic low angle, cinematic lighting
 
 IMAGEM 5 — "A experiência que você acumulou" [reforço]
 headline: A EXPERIÊNCIA | NêO PERDEU VALOR

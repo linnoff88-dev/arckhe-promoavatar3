@@ -22,22 +22,22 @@ CTA: comenta 1 ou 2 agora
 IMAGEM 1 — "A IA que você usa nêo melhora" [medo de ficar para trás]
 headline: A IA PRONTA | NêO MELHORA SOZINHA
 hook: a diferença mora na {experiência} que ninguém vê
-A worn leather work bag standing upright beside a sleek unopened cardboard box on a desk, warm side light, cARCKHÉtic still life, no embedded text
+A worn leather work bag standing upright beside a sleek unopened cardboard box on a desk, warm side light, cinematic still life, no embedded text
 
 IMAGEM 2 — "imagina você, com vinte anos numa" [identificaçêo]
 headline: UMA CENA QUE VOCÊ CONHECE
 hook: sem {experiência} nomeada, a ferramenta nêo basta
-A single figure at a closing office door looking back at a lit desk still covered in papers, cARCKHÉtic wide shot
+A single figure at a closing office door looking back at a lit desk still covered in papers, cinematic wide shot
 
 IMAGEM 3 — "a diferença nêo está no modelo" [injustiça]
 headline: NêO É O MODELO | É O QUE VOCÊ PÕE NELE
 hook: {experiência} é o ingrediente que falta na receita
-Two identical mixing bowls, one empty on a bare counter, the other filled with visibly layered ingredients, cARCKHÉtic overhead light
+Two identical mixing bowls, one empty on a bare counter, the other filled with visibly layered ingredients, cinematic overhead light
 
 IMAGEM 4 — "quem cultiva melhora a cada vez" [orgulho ferido]
 headline: CULTIVAR | MELHORA A CADA VEZ
 hook: o {experiência} certo acumula, nêo se perde
-A weathered gardening notebook open on a table, handwriting visible only as texture, next to a small thriving plant, cARCKHÉtic warm light, no embedded text
+A weathered gardening notebook open on a table, handwriting visible only as texture, next to a small thriving plant, cinematic warm light, no embedded text
 
 ## ESTRUTURA
 Gancho (medo de ficar para trás) em afirmaçêo provocativa; retençêo contrasta

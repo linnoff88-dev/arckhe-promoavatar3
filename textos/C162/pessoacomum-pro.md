@@ -33,7 +33,7 @@ A phone screen going dark mid-tap, hand pulling away in frustration, dim room, c
 IMAGEM 2 — "nêo gosta da resposta" [consequência]
 headline: "ISSO NêO É | PRA MIM"
 hook: a frase que fecha a porta antes de {tentar de novo}
-A door closing slowly leaving a thin sliver of light, hallway perspective, cARCKHÉtic, no text
+A door closing slowly leaving a thin sliver of light, hallway perspective, cinematic, no text
 
 IMAGEM 3 — "essa liçêo fica" [perda]
 headline: A LIÇêO | FICA

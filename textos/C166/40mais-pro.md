@@ -15,7 +15,7 @@ CTA: "Comenta quantas tarefas repetitivas você encontrou"
 IMAGEM 1 — "Você sabe fazer o trabalho melhor"
 headline: SABE FAZER MELHOR | MAS NINGUÉM PERGUNTA
 hook: a pergunta que falta é sobre {critério}, nêo sobre {velocidade}
-A composed experienced professional in their 40s standing still while a blurred rush of younger colleagues moves quickly around them, calm central figure amid motion blur, cARCKHÉtic contrast, no embedded text.
+A composed experienced professional in their 40s standing still while a blurred rush of younger colleagues moves quickly around them, calm central figure amid motion blur, cinematic contrast, no embedded text.
 
 IMAGEM 2 — "quem tem vinte anos a menos vai sempre"
 headline: A CORRIDA | VOCÊ NêO GANHA
@@ -25,7 +25,7 @@ Split image: a young hand typing rapidly on a keyboard versus an older hand rest
 IMAGEM 3 — "tem uma frente onde sua experiência pesa mais"
 headline: OUTRA FRENTE | ONDE VOCÊ VENCE
 hook: a régua muda de {velocidade} para {julgamento}
-A control panel with multiple automated task streams, an experienced hand pointing decisively at one panel to approve it, confident and deliberate gesture, dark ambient cARCKHÉtic lighting.
+A control panel with multiple automated task streams, an experienced hand pointing decisively at one panel to approve it, confident and deliberate gesture, dark ambient cinematic lighting.
 
 IMAGEM 4 — "decidir o que pode ser feito por um agente"
 headline: DECIDIR | O QUE DELEGAR

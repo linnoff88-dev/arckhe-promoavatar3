@@ -50,7 +50,7 @@ A pair of reading glasses resting on top of a closed laptop, warm lamp light, su
 IMAGEM 8 — "Entra na trilha de IA do seu perfil" [CTA]
 headline: ENTRA NA | TRILHA DE IA
 hook: comece a transformar sua história em {legado}
-An open door revealing a warmly lit room beyond, soft golden light spilling into a darker foreground hallway, inviting forward motion, cARCKHÉtic
+An open door revealing a warmly lit room beyond, soft golden light spilling into a darker foreground hallway, inviting forward motion, cinematic
 
 ## ESTRUTURA
 Fórmula: desejo e próximo passo — nomeia a vontade represada de deixar legado, remove o mito de que exige exposiçêo pública, e aponta o próximo passo concreto e nomeado dentro da comunidade.

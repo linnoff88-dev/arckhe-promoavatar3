@@ -40,7 +40,7 @@ Close-up of hands adjusting an old radio dial, tactile and warm, symbolic of sma
 IMAGEM 6 — "perda de tempo ou é exatamente a hora certa"
 headline: PERDA DE TEMPO | OU HORA CERTA?
 hook: sua resposta aqui diz mais sobre {crença} do que sobre idade
-Split image: on one side a closed door, on the other an open door with warm light spilling through, symbolic choice, cARCKHÉtic.
+Split image: on one side a closed door, on the other an open door with warm light spilling through, symbolic choice, cinematic.
 
 ### ESTRUTURA
 Mito versus realidade ataca a crença de que idade encerra aprendizado, prova com o argumento do tempo disponível, e fecha pedindo posicionamento simples — emoçêo de pertencimento e alívio negado (a crença que engana).

@@ -21,7 +21,7 @@ CTA (fecho): responde agora, 1 ou 2
 IMAGEM 1 — "Enquanto você hesita, outra mulher já resolveu"
 headline: UMA JÁ RESOLVEU | A OUTRA AINDA HESITA
 hook: enquanto uma {espera}, a outra já {resolveu}
-Split composition: on the left a woman's hand hovering over a phone screen, frozen mid-scroll, tired kitchen counter cluttered with dishes in soft shadow; on the right the same kitchen but tidy, a printed résumé sitting neatly on the counter under warm light. No visible text on any surface. Muted warm palette, cARCKHÉtic contrast between the two halves.
+Split composition: on the left a woman's hand hovering over a phone screen, frozen mid-scroll, tired kitchen counter cluttered with dishes in soft shadow; on the right the same kitchen but tidy, a printed résumé sitting neatly on the counter under warm light. No visible text on any surface. Muted warm palette, cinematic contrast between the two halves.
 
 IMAGEM 2 — "Você chega em casa depois de um dia inteiro"
 headline: FIM DE DIA | AINDA TEM TRABALHO

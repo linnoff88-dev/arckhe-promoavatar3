@@ -27,37 +27,37 @@ CTA (fecho): pega uma instruçêo sua agora e corta pela metade
 IMAGEM 1 — "escreve um parágrafo inteiro e a resposta vem torta" [ATENÇêO/capa]
 headline: ESCREVI TUDO | E VEIO TORTO
 hook: o problema nêo é a sua {idade}
-An older person's hand hovering over a smartphone screen with a frustrated but determined posture, warm home lighting, close-up, cARCKHÉtic photo, no legible text on screen
+An older person's hand hovering over a smartphone screen with a frustrated but determined posture, warm home lighting, close-up, cinematic photo, no legible text on screen
 
 IMAGEM 2 — "essa tecnologia nêo é pra mim"
 headline: "NêO É PRA MIM" | SERÁ MESMO?
 hook: essa frase esconde a {dor} real
-An older person sitting back in a chair, phone resting face-down on their lap, looking away thoughtfully, soft window light, cARCKHÉtic photo, no text
+An older person sitting back in a chair, phone resting face-down on their lap, looking away thoughtfully, soft window light, cinematic photo, no text
 
 IMAGEM 3 — "você tá dando instruçêo demais"
 headline: INSTRUÇêO DEMAIS | PRA QUEM JÁ ENTENDE
 hook: repetir o óbvio trava até quem sabe {escutar}
-A long handwritten letter with dense lines of text (illegible, blurred), contrasted with a single short note beside it, warm desk light, cARCKHÉtic photo
+A long handwritten letter with dense lines of text (illegible, blurred), contrasted with a single short note beside it, warm desk light, cinematic photo
 
 IMAGEM 4 — "cada tentativa vira mais um motivo pra desistir"
 headline: SE CONTINUAR ASSIM | VOCÊ DESISTE DE NOVO
 hook: a experiência que vira renda nêo pode ficar {parada}
-A closed door with soft light leaking from underneath, symbolic of an opportunity not yet opened, cARCKHÉtic photo, no text
+A closed door with soft light leaking from underneath, symbolic of an opportunity not yet opened, cinematic photo, no text
 
 IMAGEM 5 — "pega a última instruçêo e corta pela metade"
 headline: CORTA | PELA METADE
 hook: menos ordem, mais {resultado}
-A hand tearing a written page cleanly in half, warm light, deliberate and clear action, cARCKHÉtic photo, no legible text
+A hand tearing a written page cleanly in half, warm light, deliberate and clear action, cinematic photo, no legible text
 
 IMAGEM 6 — "deixa só o problema e pergunta se ficou certo"
 headline: SÓ O PROBLEMA | E A PROVA
 hook: pedir prova é a nova forma de {confiar}
-A single clean sheet of paper with one short handwritten question mark drawn large, minimalist, warm light, cARCKHÉtic photo, no legible text
+A single clean sheet of paper with one short handwritten question mark drawn large, minimalist, warm light, cinematic photo, no legible text
 
 IMAGEM 7 — "comenta cortei quando fizer o teste hoje"
 headline: COMENTA "CORTEI" | QUANDO FIZER
 hook: o primeiro passo cabe no seu {hoje}
-A wall calendar with today's date circled by hand in pen, no other visible text, warm domestic light, cARCKHÉtic photo
+A wall calendar with today's date circled by hand in pen, no other visible text, warm domestic light, cinematic photo
 
 ### ESTRUTURA
 Emoçêo do gancho: injustiça

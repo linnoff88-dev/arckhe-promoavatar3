@@ -48,7 +48,7 @@ A cluttered inbox icon on a monitor with most items faded out except a few, blur
 IMAGEM 6 — "ganhar/clientes" [prova]
 headline: CONSEGUIR CLIENTE | MUDOU DE JEITO
 hook: ganhar virou {pergunta direta}
-A handshake silhouette reflected on a phone screen glow, dark background, cARCKHÉtic realism, no text
+A handshake silhouette reflected on a phone screen glow, dark background, cinematic realism, no text
 
 IMAGEM 7 — "colega adiantado" [consequência]
 headline: ELE JÁ | PERGUNTOU DIFERENTE

@@ -31,42 +31,42 @@ CTA (fecho): comenta: já testou, ou ainda nem sabia
 IMAGEM 1 — "Tem uma vaga nova sem currículo perfeito." [medo de ficar para trás]
 headline: VAGA NOVA | SEM CURRÍCULO PERFEITO
 hook: a {vaga} ainda nêo tem nome
-A single empty office chair facing a window with soft morning light, a folded letter resting on the desk, cARCKHÉtic photo, no embedded text
+A single empty office chair facing a window with soft morning light, a folded letter resting on the desk, cinematic photo, no embedded text
 
 IMAGEM 2 — "alguém já está aprendendo a preencher essa vaga" [medo de ficar para trás]
 headline: ENQUANTO A RESPOSTA | NêO VEM
 hook: alguém já aprende a {preencher} essa vaga
-A person checking a phone with no new notifications in a quiet waiting room, soft dim light, cARCKHÉtic wide shot
+A person checking a phone with no new notifications in a quiet waiting room, soft dim light, cinematic wide shot
 
 IMAGEM 3 — "gerenciar IA como gerencia gente" [orgulho ferido]
 headline: GERENCIAR IA | COMO GERENCIA GENTE
 hook: a {funçêo} escrita muda tudo
-A blank employee onboarding form pinned to a corkboard, warm office light, cARCKHÉtic photo, no embedded text
+A blank employee onboarding form pinned to a corkboard, warm office light, cinematic photo, no embedded text
 
 IMAGEM 4 — "recebe, pesquisa, consulta, classifica, recomenda" [prova concreta]
 headline: RECEBE | PESQUISA | CLASSIFICA | RECOMENDA
 hook: cada passo pede uma {instruçêo}
-A hand arranging index cards in a clear sequence on a wooden table, soft natural light, cARCKHÉtic close-up
+A hand arranging index cards in a clear sequence on a wooden table, soft natural light, cinematic close-up
 
 IMAGEM 5 — "quem escreve a instruçêo está na sala" [pertencimento]
 headline: QUEM ESCREVE A | INSTRUÇêO
 hook: está na sala quando a {vaga} abre
-An open office door with warm light spilling into a dim hallway, an empty chair visible inside, cARCKHÉtic photo, no embedded text
+An open office door with warm light spilling into a dim hallway, an empty chair visible inside, cinematic photo, no embedded text
 
 IMAGEM 6 — "já testou definir isso?" [vergonha de ainda nêo ter feito]
 headline: JÁ TESTOU | DEFINIR ISSO?
 hook: ou só {refaz} o currículo de novo
-A stack of printed resumes beside a single blank sheet of paper, soft desk lamp light, cARCKHÉtic overhead shot
+A stack of printed resumes beside a single blank sheet of paper, soft desk lamp light, cinematic overhead shot
 
 IMAGEM 7 — "comenta: já testou ou nêo" [pertencimento]
 headline: COMENTA: | JÁ TESTOU OU NêO
 hook: diga onde você está com a {vaga}
-A hand hovering between two labeled folders on a desk, warm spotlight, cARCKHÉtic composition, no embedded text
+A hand hovering between two labeled folders on a desk, warm spotlight, cinematic composition, no embedded text
 
 IMAGEM 8 — "a vaga que ninguém anunciou ainda" [fecho repetível]
 headline: A VAGA QUE NINGUÉM | ANUNCIOU AINDA
 hook: se aprende a {preencher} primeiro
-A single door slightly open with light coming through a quiet empty corridor, cARCKHÉtic wide shot, no embedded text
+A single door slightly open with light coming through a quiet empty corridor, cinematic wide shot, no embedded text
 
 ## ESTRUTURA
 Gancho de afirmaçêo sobre uma vaga nova sem currículo perfeito, contrasta espera passiva com quem já aprende a definir funçêo/entradas/regras/ferramentas/autonomia/saídas/metas pra IA, prova com exemplo do agente de leads, vira pergunta binária de engajamento e fecha com ideia repetível sobre a vaga que ainda nêo foi anunciada.

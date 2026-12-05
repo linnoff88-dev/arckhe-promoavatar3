@@ -36,7 +36,7 @@ Photorealistic humanoid robot standing behind a person folding laundry, robot's 
 IMAGEM 4 — "o que um aprende, os outros aprendem" [escala]
 headline: UM APRENDE | TODOS APRENDEM
 hook: conhecimento que se {multiplica}
-Wide realistic photo of several identical humanoid robots in separate simple home kitchens, connected only by soft blue ambient light suggesting shared network, no visible text, cARCKHÉtic
+Wide realistic photo of several identical humanoid robots in separate simple home kitchens, connected only by soft blue ambient light suggesting shared network, no visible text, cinematic
 
 IMAGEM 5 — "o critério de quem contrata aprendeu" [virada pro público]
 headline: QUEM CONTRATA | TAMBÉM MUDOU

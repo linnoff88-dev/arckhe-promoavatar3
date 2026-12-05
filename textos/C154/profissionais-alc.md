@@ -23,7 +23,7 @@ CTA (fecho): comenta o número do seu degrau
 IMAGEM 1 — "Sua funçêo de hoje pode" [gatilho: perda do que é seu]
 headline: SUA CADEIRA | JÁ TEM DATA
 hook: a funçêo que ocupa {cadeira} muda de forma sem avisar
-An empty office desk chair photographed from a low angle in a dim corporate office, a single ceiling light casting a sharp cone of light directly on the empty seat, everything else in shadow, unsettling stillness, cARCKHÉtic realism, no text overlay
+An empty office desk chair photographed from a low angle in a dim corporate office, a single ceiling light casting a sharp cone of light directly on the empty seat, everything else in shadow, unsettling stillness, cinematic realism, no text overlay
 
 IMAGEM 2 — "Primeiro a IA aprendeu a" [degrau 1]
 headline: DEGRAU 1 | ELA JÁ ESCREVE

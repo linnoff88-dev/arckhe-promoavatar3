@@ -30,42 +30,42 @@ CTA (fecho): comenta "primeiro passo" como compromisso desta semana
 IMAGEM 1 — "aprende IA nêo é instruçêo, é esperança disfarçada" [vergonha]
 headline: "APRENDE IA" | NêO É CONSELHO
 hook: é uma {esperança} disfarçada de instruçêo
-A parent's mouth mid-sentence blurred in foreground, teenager looking away distracted in background, dim warm light, cARCKHÉtic photo, no embedded text
+A parent's mouth mid-sentence blurred in foreground, teenager looking away distracted in background, dim warm light, cinematic photo, no embedded text
 
 IMAGEM 2 — "ele escuta, concorda, e nêo muda nada" [identificaçêo]
 headline: ELE ESCUTA | E NADA MUDA
 hook: sem a {esperança} virar açêo, nada acontece
-A teenager nodding while scrolling a phone, same posture in two moments side by side, dim room light, cARCKHÉtic composition
+A teenager nodding while scrolling a phone, same posture in two moments side by side, dim room light, cinematic composition
 
 IMAGEM 3 — "a consequência vem devagar" [medo de ficar para trás]
 headline: A CONSEQUÊNCIA | VEM DEVAGAR
 hook: a {esperança} vira atraso sem se notar
-A calendar page with days quietly turning, soft fading light, cARCKHÉtic close-up, no embedded text
+A calendar page with days quietly turning, soft fading light, cinematic close-up, no embedded text
 
 IMAGEM 4 — "usar x gerenciar" [injustiça]
 headline: USAR IA | OU GERENCIAR IA
 hook: o mercado nêo separa mais pela {esperança}, separa por isso
-Two paths diverging in an office hallway, one leading to a closed door and one to an open one, dramatic light, cARCKHÉtic wide shot
+Two paths diverging in an office hallway, one leading to a closed door and one to an open one, dramatic light, cinematic wide shot
 
 IMAGEM 5 — "o primeiro passo nêo é curso" [alívio negado]
 headline: O PRIMEIRO PASSO | NêO É CURSO
 hook: a {esperança} vira açêo com uma conversa só
-A parent and teenager sitting together at a table with a single phone between them, warm home light, cARCKHÉtic medium shot, no embedded text
+A parent and teenager sitting together at a table with a single phone between them, warm home light, cinematic medium shot, no embedded text
 
 IMAGEM 6 — "escolhe uma tarefa e pergunta junto" [prova concreta]
 headline: UMA TAREFA | TRÊS PERGUNTAS
 hook: troque a {esperança} por essas perguntas
-A short handwritten list of three questions on a notepad beside a phone, warm desk light, cARCKHÉtic close-up, no embedded text
+A short handwritten list of three questions on a notepad beside a phone, warm desk light, cinematic close-up, no embedded text
 
 IMAGEM 7 — "isso é orientaçêo de verdade, o resto é torcida" [orgulho ferido]
 headline: ORIENTAÇêO | OU SÓ TORCIDA?
 hook: a {esperança} sozinha nunca foi orientaçêo
-A steady hand guiding a compass needle versus a hand tossing a coin, split composition, dramatic light, cARCKHÉtic photo, no embedded text
+A steady hand guiding a compass needle versus a hand tossing a coin, split composition, dramatic light, cinematic photo, no embedded text
 
 IMAGEM 8 — "comenta primeiro passo, compromisso desta semana" [pertencimento]
 headline: COMENTA | "PRIMEIRO PASSO"
 hook: assuma a {esperança} virando açêo essa semana
-A hand circling a date on a calendar with a pen, warm light, cARCKHÉtic close-up, no embedded text
+A hand circling a date on a calendar with a pen, warm light, cinematic close-up, no embedded text
 
 ## ESTRUTURA
 Gancho de dor nomeada (conselho vago "aprende IA"), consequência do atraso silencioso, primeiro passo concreto (conversa de três perguntas), fecha com CTA de compromisso público via comentário.

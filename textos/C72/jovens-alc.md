@@ -34,7 +34,7 @@ Split-screen composition on a single desk: left side a plain printed page, right
 IMAGEM 4 — "enquanto você ainda copia o mesmo modelo"
 headline: O MESMO MODELO | DE SEMPRE
 hook: copiar e colar nêo é {estratégia}, é piloto automático
-A young person sitting at a small desk at night, shoulders slightly hunched, staring at an old printed resume template under a dim lamp, tired posture, realistic photo style, cARCKHÉtic mood
+A young person sitting at a small desk at night, shoulders slightly hunched, staring at an old printed resume template under a dim lamp, tired posture, realistic photo style, cinematic mood
 
 IMAGEM 5 — "responde rápido, 1 ou 2"
 headline: 1 OU 2 | RESPONDE AGORA

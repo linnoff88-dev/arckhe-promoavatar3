@@ -45,7 +45,7 @@ Screen recording style capture of simple drag-and-drop blocks connecting on a cl
 IMAGEM 7 — "Tirar esse peso das costas" [alívio negado]
 headline: TIRAR O PESO | DAS COSTAS DELA
 hook: o {peso} de corrigir sozinha pode diminuir
-Silhouette of a person's shoulders relaxing, sitting back from a desk at night, warm light fading in behind, cARCKHÉtic documentary style, no text.
+Silhouette of a person's shoulders relaxing, sitting back from a desk at night, warm light fading in behind, cinematic documentary style, no text.
 
 IMAGEM 8 — "Existe forma de fazer" [pertencimento]
 headline: EXISTE UM | JEITO DE COMEÇAR

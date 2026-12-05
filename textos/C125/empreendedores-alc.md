@@ -33,7 +33,7 @@ stack of invoices growing taller on a desk next to a shrinking pile of cash, clo
 IMAGEM 3 — "concorrente lança mais rápido, mais barato" [medo de ficar pra trás]
 headline: O CONCORRENTE | JÁ LANÇOU
 hook: enquanto você espera aprovaçêo, ele já {vendeu}
-two race cars on a track, one crossing finish line, the other still stuck in the pit with mechanics arguing, wide shot, cARCKHÉtic tension
+two race cars on a track, one crossing finish line, the other still stuck in the pit with mechanics arguing, wide shot, cinematic tension
 
 IMAGEM 4 — "quem decide o próximo passo nêo é você" [perda do que já é seu]
 headline: QUEM DECIDE | NêO É VOCÊ

@@ -27,7 +27,7 @@ CTA (fecho): comenta 1 ou 2 aí embaixo
 IMAGEM 1 — "Você tem 18 anos e está" [gatilho ATENÇêO]
 headline: ESCOLHENDO A PROFISSêO | ANTES DELA MUDAR DE NOVO
 hook: você decide {curso} sem saber o {futuro} dele
-A teenager's desk at night, a university course catalog open next to a blank enrollment form, pen hovering mid-air over the signature line, the rest of the page still empty. CARCKHÉtic, warm desk lamp light, sense of a decision suspended.
+A teenager's desk at night, a university course catalog open next to a blank enrollment form, pen hovering mid-air over the signature line, the rest of the page still empty. Cinematic, warm desk lamp light, sense of a decision suspended.
 
 IMAGEM 2 — "Imagina um estábulo cheio" [gatilho]
 headline: O ESTÁBULO ESTAVA CHEIO | ATÉ NêO ESTAR MAIS

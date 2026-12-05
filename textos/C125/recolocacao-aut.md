@@ -55,7 +55,7 @@ A single potted plant with roots visibly confined to a small cracked pot, dramat
 IMAGEM 7 — "Autonomia é nunca depender de um só" [pertencimento]
 headline: AUTONOMIA | NUNCA DE UM SÓ
 hook: o princípio que fica depois do vídeo acabar: {nunca de um só}
-Wide shot of multiple small independent light sources illuminating a dark room together, no single source dominant, warm glow, cARCKHÉtic, no embedded text
+Wide shot of multiple small independent light sources illuminating a dark room together, no single source dominant, warm glow, cinematic, no embedded text
 
 ### ESTRUTURA
 Gatilho emocional: vergonha auto-dirigida na primeira frase (currículo ignorado, sob 9 palavras).

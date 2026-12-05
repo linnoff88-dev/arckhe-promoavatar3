@@ -41,7 +41,7 @@ A wall calendar with several days crossed out in red pen, a laptop closed and un
 IMAGEM 2 — "Enquanto isso o aluno já" [contraste]
 headline: O ALUNO JÁ TESTOU | VOCÊ AINDA NêO
 hook: a tela acesa do lado errado da {sala}
-A student's smartphone screen glowing in a dim classroom while the teacher's desk in the background sits dark and empty, shallow depth of field, cARCKHÉtic contrast lighting
+A student's smartphone screen glowing in a dim classroom while the teacher's desk in the background sits dark and empty, shallow depth of field, cinematic contrast lighting
 
 IMAGEM 3 — "Você continua preparando aula do" [consequência atual]
 headline: A MESMA NOITE | GASTA DO MESMO JEITO
@@ -51,7 +51,7 @@ A cold cup of coffee beside a tall stack of ungraded papers on a home desk at ni
 IMAGEM 4 — "Se continuar adiando a distância" [consequência futura]
 headline: A DISTÂNCIA | NêO PARA DE CRESCER
 hook: duas trilhas se afastando em {direções opostas}
-A wide shot of two footpaths diverging in an open field at dusk, one path well-lit and the other fading into shadow, symbolic and cARCKHÉtic, no text overlay
+A wide shot of two footpaths diverging in an open field at dusk, one path well-lit and the other fading into shadow, symbolic and cinematic, no text overlay
 
 IMAGEM 5 — "Vira o professor que corrige" [consequência específica]
 headline: CORRIGINDO O QUE | NêO ENTENDE DIREITO

@@ -34,7 +34,7 @@ A hand hovering over a closed laptop, reflection of a window on the dark screen,
 IMAGEM 3 — "40+ — prova concreta" [prova concreta]
 headline: O QUE PROVA | TODO DIA
 hook: {o padrêo} nêo espera ninguém
-Two chairs at an empty interview table, one pushed in, one pulled out mid-motion, warm light from a side window, cARCKHÉtic realism
+Two chairs at an empty interview table, one pushed in, one pulled out mid-motion, warm light from a side window, cinematic realism
 
 IMAGEM 4 — "40+ — virada" [virada]
 headline: O QUE VIRA | DE LADO

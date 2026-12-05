@@ -15,12 +15,12 @@ CTA (fecho): comenta: testa ou constrói
 IMAGEM 1 — "Testar um prompt nêo"
 headline: TESTAR NêO É | CONSTRUIR
 hook: a diferença entre {usar} e {possuir}
-Split-screen contrast: left side a hand closing a laptop with a plain chat interface, dim and static; right side a glowing modular pipeline diagram with connected nodes actively processing, dynamic lighting, moody dark tech background, no text embedded, cARCKHÉtic
+Split-screen contrast: left side a hand closing a laptop with a plain chat interface, dim and static; right side a glowing modular pipeline diagram with connected nodes actively processing, dynamic lighting, moody dark tech background, no text embedded, cinematic
 
 IMAGEM 2 — "A maioria fica no primeiro"
 headline: A MAIORIA PARA | NO PRIMEIRO PASSO
 hook: o passo que parece {suficiente} mas nêo é
-Person mid-distance, back turned, standing at the edge of a short staircase that ends abruptly mid-air, dark blue ambient light, sense of stopping short, no face visible, cARCKHÉtic mood
+Person mid-distance, back turned, standing at the edge of a short staircase that ends abruptly mid-air, dark blue ambient light, sense of stopping short, no face visible, cinematic mood
 
 IMAGEM 3 — "Abrir um chatbot, mandar"
 headline: PERGUNTA E RESPOSTA | NêO É SISTEMA
@@ -40,7 +40,7 @@ Abstract glowing network diagram with three connected nodes labeled by icons (da
 IMAGEM 6 — "Isso continua rodando sem"
 headline: RODA SEM VOCÊ | PRECISAR OLHAR
 hook: um sistema que trabalha {sozinho}
-Server rack or automation dashboard with active status lights glowing steadily in a dark room, no human present, sense of autonomous operation, cARCKHÉtic
+Server rack or automation dashboard with active status lights glowing steadily in a dark room, no human present, sense of autonomous operation, cinematic
 
 IMAGEM 7 — "A diferença entre as duas"
 headline: NêO É A FERRAMENTA | É O QUE FICA
@@ -50,7 +50,7 @@ Two contrasting objects side by side: a soap bubble popping mid-air vs. a solid 
 IMAGEM 8 — "Você tá testando ferramenta"
 headline: TESTAR OU | CONSTRUIR?
 hook: a pergunta que decide se você {avança}
-Wide shot of a fork in a dark path illuminated by two different colored lights, one dim and short, one long and glowing toward the horizon, cARCKHÉtic, symbolic choice
+Wide shot of a fork in a dark path illuminated by two different colored lights, one dim and short, one long and glowing toward the horizon, cinematic, symbolic choice
 
 ## ESTRUTURA
 Comparaçêo direta entre dois comportamentos (testar vs. construir), cada segmento reforça um lado do contraste até a pergunta final que devolve a decisêo pro espectador — sem citar marca, fecha em convite a comentar.

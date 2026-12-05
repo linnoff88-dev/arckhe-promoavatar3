@@ -21,7 +21,7 @@ CTA (fecho): comenta o número e marca alguém perdido igual você
 IMAGEM 1 — "Sua profissêo ainda nem tem" [medo de ficar pra trás]
 headline: SUA PROFISSêO | AINDA NEM TEM NOME
 hook: enquanto você escolhe {faculdade}, alguém já escolheu o futuro
-A teenager stands alone at a fork in an empty school hallway at dusk, one path lit by fluorescent lights leading to a closed door, the other path fading into darkness with faint glowing particles drifting from it, backpack on the floor, wide shot, cARCKHÉtic, muted colors
+A teenager stands alone at a fork in an empty school hallway at dusk, one path lit by fluorescent lights leading to a closed door, the other path fading into darkness with faint glowing particles drifting from it, backpack on the floor, wide shot, cinematic, muted colors
 
 IMAGEM 2 — "Você tá terminando a escola" [pertencimento]
 headline: TERMINANDO A ESCOLA | SEM SABER O QUE ESCOLHER

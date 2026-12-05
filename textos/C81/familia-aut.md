@@ -45,7 +45,7 @@ A chess piece knocked over on its side on a board mid-game, dramatic side light,
 IMAGEM 7 — "comando quatro: comparar e recomendar"
 headline: COMANDO 4 | COMPARAR E RECOMENDAR
 hook: só entêo vem a {decisêo}
-Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cARCKHÉtic wide shot
+Two roads diverging in a foggy landscape, one clearly lit and the other dim, symbolic fork, cinematic wide shot
 
 IMAGEM 8 — "com o Nei e a Tiza discutindo na comunidade"
 headline: DISCUTINDO JUNTO | NA COMUNIDADE

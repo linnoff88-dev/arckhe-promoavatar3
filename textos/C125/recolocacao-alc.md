@@ -25,7 +25,7 @@ CTA (fecho): "Comenta aqui embaixo"
 IMAGEM 1 — "Você já mandou currículo" [vergonha auto-dirigida]
 headline: A VAGA PEDIA | O QUE VOCÊ AINDA NêO TEM
 hook: currículo travado numa fila de espera enquanto a conta chega — {experiência} que ainda nem existe
-Close-up of a printed resume half-visible under a stack of rejection letters on a cluttered desk, warm desk lamp light, shallow depth of field, no embedded text, cARCKHÉtic realism
+Close-up of a printed resume half-visible under a stack of rejection letters on a cluttered desk, warm desk lamp light, shallow depth of field, no embedded text, cinematic realism
 
 IMAGEM 2 — "Qualificado demais pra um lado" [injustiça]
 headline: DEMAIS PRA UM LADO | DE MENOS PRO OUTRO

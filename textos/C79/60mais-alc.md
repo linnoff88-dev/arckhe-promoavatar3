@@ -30,7 +30,7 @@ A weathered wooden desk with an old telex machine and a rotary phone side by sid
 IMAGEM 3 — "Aprendeu telex, aprendeu fax" [PROVA]
 headline: MêOS QUE JÁ | MUDARAM DE FERRAMENTA
 hook: as mesmas mêos que aprenderam antes podem aprender {de novo}
-Close-up dissolve composition: aged hands typing on a vintage manual typewriter on the left half, transitioning into hands typing on a modern laptop keyboard on the right half, soft warm to cool light gradient, cARCKHÉtic macro photography, no text visible
+Close-up dissolve composition: aged hands typing on a vintage manual typewriter on the left half, transitioning into hands typing on a modern laptop keyboard on the right half, soft warm to cool light gradient, cinematic macro photography, no text visible
 
 IMAGEM 4 — "A diferença agora é que ninguém" [ENGAJAMENTO]
 headline: QUAL FOI A ÚLTIMA | COISA QUE VOCÊ APRENDEU?

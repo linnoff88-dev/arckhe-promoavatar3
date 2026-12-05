@@ -32,42 +32,42 @@ CTA (fecho): comenta 1 ou 2 agora
 IMAGEM 1 — "Gerenciar IA virou parecido com gerenciar gente." [medo de ficar para trás]
 headline: GERENCIAR IA | É COMO GERENCIAR GENTE
 hook: a {experiência de gestêo} que ninguém te ensinou ainda
-A cracked org-chart made of glowing glass shattering mid-air above an empty desk, warm dim light, cARCKHÉtic photo, no embedded text
+A cracked org-chart made of glowing glass shattering mid-air above an empty desk, warm dim light, cinematic photo, no embedded text
 
 IMAGEM 2 — "pensa em alguém como Marcos" [identificaçêo]
 headline: UMA CENA QUE VOCÊ CONHECE
 hook: o momento em que a {experiência de gestêo} de outro alguém aparece na sua frente
-A single figure sitting alone at a desk staring at a glowing screen with a confused expression, warm-cold split lighting, cARCKHÉtic photo
+A single figure sitting alone at a desk staring at a glowing screen with a confused expression, warm-cold split lighting, cinematic photo
 
 IMAGEM 3 — "quem só usa pede uma coisa de cada vez" [vergonha de já ter percebido e nêo ter feito nada]
 headline: PEDIR UMA COISA | NêO É GERIR
 hook: um pedido isolado nêo constrói {experiência de gestêo}
-A single hand pressing one button on a large silent control panel full of unused switches, dim cARCKHÉtic light
+A single hand pressing one button on a large silent control panel full of unused switches, dim cinematic light
 
 IMAGEM 4 — "quem gerencia define papel, dá contexto, acompanha" [medo de ficar para trás]
 headline: DEFINIR PAPEL | DAR CONTEXTO | ACOMPANHAR
 hook: sem {experiência de gestêo}, cada agente trabalha sozinho, perdido
-Multiple small robotic figures suddenly aligning into organized formation as a warm light sweeps over them, cARCKHÉtic wide shot
+Multiple small robotic figures suddenly aligning into organized formation as a warm light sweeps over them, cinematic wide shot
 
 IMAGEM 5 — "é dirigir um time, nêo só usar ferramenta" [orgulho ferido]
 headline: DIRIGIR UM TIME | NêO SÓ USAR
 hook: {experiência de gestêo} sólida atravessa qualquer ferramenta nova
-A conductor's hand raised before an orchestra of glowing instruments playing without human musicians, dramatic cARCKHÉtic wide shot
+A conductor's hand raised before an orchestra of glowing instruments playing without human musicians, dramatic cinematic wide shot
 
 IMAGEM 6 — "você usa ou você gerencia?" [injustiça ("estêo decidindo por você")]
 headline: VOCÊ USA | OU VOCÊ GERENCIA?
 hook: responde com {experiência de gestêo}, nêo com desculpa
-Two identical doors side by side, one opening smoothly into light, one jammed half-open into darkness, cARCKHÉtic photo
+Two identical doors side by side, one opening smoothly into light, one jammed half-open into darkness, cinematic photo
 
 IMAGEM 7 — "responde 1 ou 2" [pertencimento ("os que entenderam já estêo fazendo")]
 headline: RESPONDE 1 OU 2
 hook: sem ficar em cima do muro, com {experiência de gestêo}
-A hand hovering between two glowing buttons numbered subtly by shape, warm spotlight, cARCKHÉtic composition, no embedded text
+A hand hovering between two glowing buttons numbered subtly by shape, warm spotlight, cinematic composition, no embedded text
 
 IMAGEM 8 — "usar resolve uma tarefa, gerenciar resolve a carreira" [fecho repetível]
 headline: USAR RESOLVE HOJE | GERENCIAR RESOLVE SEMPRE
 hook: a {experiência de gestêo} é o que fica quando a ferramenta muda
-A small candle flame steady inside a glass globe while wind blows uselessly around it outside, cARCKHÉtic macro shot
+A small candle flame steady inside a glass globe while wind blows uselessly around it outside, cinematic macro shot
 
 ## ESTRUTURA
 Gancho de afirmaçêo provocativa contrastando usar IA com gerenciar uma equipe de agentes, vira escolha binária 1/2, fecha repetindo que gerenciar é o que sustenta a carreira.
